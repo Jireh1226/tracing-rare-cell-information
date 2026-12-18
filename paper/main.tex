@@ -269,10 +269,14 @@ in the logistic ranking. Weighting favored cells seen in training. Across 577 pa
 retained 35.6\% of their profiles when included in training and 1.6\% when omitted (Figure~\ref{fig:units}A).
 
 \begin{figure}[!ht]
-\centering
-\includegraphics[width=0.745\linewidth]{figures/marker_directions.pdf}
+\begin{minipage}[c]{0.71\linewidth}
+\includegraphics[width=\linewidth,trim=0 8bp 0 7bp,clip]{figures/marker_directions.pdf}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.27\linewidth}
+\raggedright
 \caption{Blood profile retention (A). Removing the span of three receptor genes lowered AP (B).}
 \label{fig:units}
+\end{minipage}
 \end{figure}
 
 Weighting still improved logistic AP on new donors. Removing three receptor inputs erased nearly
@@ -282,7 +286,7 @@ Mean MLP AP improved only after retuning, with gains in seven of eight donors.
 Weighting cut misses for protein-defined \vd{} cells (Table~\ref{tab:blood}). At a retrospectively matched 1\% test
 budget and 5\% loss share, using 500 targets instead of 140 cut mean misses from 140 to 83 of 1,619.
 
-\begin{table}[!ht]
+\begin{table}[!t]
 \centering\small
 \caption{\vd{} test false-positive rates exceeded the 1\% validation limit. Ranges span three draws.}
 \label{tab:blood}
@@ -323,10 +327,13 @@ more cDC2 cells across marrow. We therefore recommend testing against all other 
 Across 40 seeds, $A$ barely changed with rarity, giving no support for H1, and fell with weighting,
 contradicting H2. Only the five-seed study supported both. All eight atlas blocks supported H3.
 Even when weighting lowered $A$, it improved identification. In both marrow cohorts, reweighting
-a tenth as many cDC2 cells brought AP within 0.005 of baseline, so we would try it first.
-In blood, weighting cut misses but raised decoder error, while adding \vd{} cells reduced both.
-We would next add equal numbers from new or existing donors at a
-5\% loss share and compare misses on unseen donors.
+a tenth as many cDC2 cells brought AP within 0.005 of its original value. This suggests reweighting
+labeled cells before collecting more. In blood, weighting cut misses but raised decoder error,
+while adding \vd{} cells reduced both.
+
+\textbf{Future work.} With additional resources, we would increase the number of rare cells using either
+existing or new donors while holding the loss share fixed. Comparing identification on unseen donors
+would help determine whether greater donor diversity improves generalization.
 
 \begingroup\small
 \textbf{Contributions and tools.} Tyler Nguyen contributed the five-seed study, sensitivity tests and draft.
