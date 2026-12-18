@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "models": 96,
+  "pca_bases": 12,
+  "boundary_selections": 41,
+  "checks": [
+    "upstream donor/sampling audit",
+    "training eigen residual and orthogonality",
+    "source hashes",
+    "scores and labels",
+    "saved model prediction replay",
+    "validation-optimal selection"
+  ]
+}

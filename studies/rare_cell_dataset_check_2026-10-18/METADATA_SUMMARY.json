@@ -1,0 +1,706 @@
+{
+  "scope": "Public metadata-only read; expression arrays not loaded; no fitting",
+  "url": "https://datasets.cellxgene.cziscience.com/2cf4ad28-177f-4326-ab49-c4cb012c295d.h5ad",
+  "remote_file_bytes": 2829047593,
+  "etag": "\"1de70872ef15ba9b5c61b95488cac330-338\"",
+  "last_modified": "Tue, 13 Oct 2026 03:19:14 GMT",
+  "obs_shape": [
+    263159,
+    31
+  ],
+  "unique_cell_ids": true,
+  "columns": [
+    "AuthorCellType",
+    "AuthorCellType_Broad",
+    "Shannon.Diversity.Normalized",
+    "nCount_RNA",
+    "nFeature_RNA",
+    "Study",
+    "donor_id",
+    "Sorting",
+    "S.Score",
+    "G2M.Score",
+    "CyclePhase",
+    "scrublet_scores",
+    "assay_ontology_term_id",
+    "development_stage_ontology_term_id",
+    "disease_ontology_term_id",
+    "is_primary_data",
+    "self_reported_ethnicity_ontology_term_id",
+    "suspension_type",
+    "tissue_ontology_term_id",
+    "sex_ontology_term_id",
+    "cell_type_ontology_term_id",
+    "Donor_Age_Group",
+    "tissue_type",
+    "cell_type",
+    "assay",
+    "disease",
+    "sex",
+    "tissue",
+    "self_reported_ethnicity",
+    "development_stage",
+    "observation_joinid"
+  ],
+  "matrix_structure": {
+    "X": {
+      "attributes": {
+        "encoding-type": "csr_matrix",
+        "encoding-version": "0.1.0",
+        "shape": [
+          263159,
+          27571
+        ]
+      },
+      "children": {
+        "data": {
+          "shape": [
+            420967983
+          ],
+          "dtype": "float32"
+        },
+        "indices": {
+          "shape": [
+            420967983
+          ],
+          "dtype": "int64"
+        },
+        "indptr": {
+          "shape": [
+            263160
+          ],
+          "dtype": "int64"
+        }
+      }
+    },
+    "raw/X": {
+      "attributes": {
+        "encoding-type": "csr_matrix",
+        "encoding-version": "0.1.0",
+        "shape": [
+          263159,
+          27571
+        ]
+      },
+      "children": {
+        "data": {
+          "shape": [
+            420967983
+          ],
+          "dtype": "float32"
+        },
+        "indices": {
+          "shape": [
+            420967983
+          ],
+          "dtype": "int64"
+        },
+        "indptr": {
+          "shape": [
+            263160
+          ],
+          "dtype": "int64"
+        }
+      }
+    },
+    "var": {
+      "attributes": {
+        "_index": "_index",
+        "column-order": [
+          "HCA_Hay2018",
+          "Oetjen2018",
+          "Granja2019",
+          "Mende2022",
+          "Setty2019",
+          "Ainciburu2023",
+          "HVG_intersect3000",
+          "nCells_Detected",
+          "nDatasets_Detected",
+          "gene_symbols",
+          "feature_is_filtered",
+          "feature_name",
+          "feature_reference",
+          "feature_biotype",
+          "feature_length",
+          "feature_type"
+        ],
+        "encoding-type": "dataframe",
+        "encoding-version": "0.2.0"
+      },
+      "children": {
+        "Ainciburu2023": {
+          "shape": [
+            27571
+          ],
+          "dtype": "int64"
+        },
+        "Granja2019": {
+          "shape": [
+            27571
+          ],
+          "dtype": "int64"
+        },
+        "HCA_Hay2018": {
+          "shape": [
+            27571
+          ],
+          "dtype": "int64"
+        },
+        "HVG_intersect3000": {
+          "shape": [
+            27571
+          ],
+          "dtype": "bool"
+        },
+        "Mende2022": {
+          "shape": [
+            27571
+          ],
+          "dtype": "int64"
+        },
+        "Oetjen2018": {
+          "shape": [
+            27571
+          ],
+          "dtype": "int64"
+        },
+        "Setty2019": {
+          "shape": [
+            27571
+          ],
+          "dtype": "int64"
+        },
+        "_index": {
+          "shape": [
+            27571
+          ],
+          "dtype": "object"
+        },
+        "feature_biotype": {
+          "group": true
+        },
+        "feature_is_filtered": {
+          "shape": [
+            27571
+          ],
+          "dtype": "bool"
+        },
+        "feature_length": {
+          "group": true
+        },
+        "feature_name": {
+          "group": true
+        },
+        "feature_reference": {
+          "group": true
+        },
+        "feature_type": {
+          "group": true
+        },
+        "gene_symbols": {
+          "shape": [
+            27571
+          ],
+          "dtype": "object"
+        },
+        "nCells_Detected": {
+          "shape": [
+            27571
+          ],
+          "dtype": "int64"
+        },
+        "nDatasets_Detected": {
+          "shape": [
+            27571
+          ],
+          "dtype": "int64"
+        }
+      }
+    },
+    "raw/var": {
+      "attributes": {
+        "_index": "_index",
+        "column-order": [
+          "HCA_Hay2018",
+          "Oetjen2018",
+          "Granja2019",
+          "Mende2022",
+          "Setty2019",
+          "Ainciburu2023",
+          "HVG_intersect3000",
+          "nCells_Detected",
+          "nDatasets_Detected",
+          "gene_symbols",
+          "feature_name",
+          "feature_reference",
+          "feature_biotype",
+          "feature_length",
+          "feature_type"
+        ],
+        "encoding-type": "dataframe",
+        "encoding-version": "0.2.0"
+      },
+      "children": {
+        "Ainciburu2023": {
+          "shape": [
+            27571
+          ],
+          "dtype": "int64"
+        },
+        "Granja2019": {
+          "shape": [
+            27571
+          ],
+          "dtype": "int64"
+        },
+        "HCA_Hay2018": {
+          "shape": [
+            27571
+          ],
+          "dtype": "int64"
+        },
+        "HVG_intersect3000": {
+          "shape": [
+            27571
+          ],
+          "dtype": "bool"
+        },
+        "Mende2022": {
+          "shape": [
+            27571
+          ],
+          "dtype": "int64"
+        },
+        "Oetjen2018": {
+          "shape": [
+            27571
+          ],
+          "dtype": "int64"
+        },
+        "Setty2019": {
+          "shape": [
+            27571
+          ],
+          "dtype": "int64"
+        },
+        "_index": {
+          "shape": [
+            27571
+          ],
+          "dtype": "object"
+        },
+        "feature_biotype": {
+          "group": true
+        },
+        "feature_length": {
+          "group": true
+        },
+        "feature_name": {
+          "group": true
+        },
+        "feature_reference": {
+          "group": true
+        },
+        "feature_type": {
+          "group": true
+        },
+        "gene_symbols": {
+          "shape": [
+            27571
+          ],
+          "dtype": "object"
+        },
+        "nCells_Detected": {
+          "shape": [
+            27571
+          ],
+          "dtype": "int64"
+        },
+        "nDatasets_Detected": {
+          "shape": [
+            27571
+          ],
+          "dtype": "int64"
+        }
+      }
+    },
+    "obsm": {
+      "attributes": {
+        "encoding-type": "dict",
+        "encoding-version": "0.1.0"
+      },
+      "children": {
+        "X_harmony": {
+          "shape": [
+            263159,
+            50
+          ],
+          "dtype": "float64"
+        },
+        "X_pca": {
+          "shape": [
+            263159,
+            50
+          ],
+          "dtype": "float64"
+        },
+        "X_umap": {
+          "shape": [
+            263159,
+            2
+          ],
+          "dtype": "float64"
+        }
+      }
+    }
+  },
+  "metadata_value_counts": {
+    "AuthorCellType": {
+      "CD4 Naive": 24063,
+      "CD14 Mono": 23957,
+      "HSC": 12641,
+      "CD4 Central Memory": 12152,
+      "Early GMP": 11432,
+      "Cycling Progenitor": 9366,
+      "CD8 Naive": 8502,
+      "CD8 Effector Memory 2": 8486,
+      "Pro-Erythroblast": 7390,
+      "CD4 Effector Memory": 7361,
+      "CFU-E": 7318,
+      "Mature B": 6730,
+      "LMPP": 6718,
+      "BFU-E": 6554,
+      "MPP-MkEry": 5771,
+      "NK": 5771,
+      "MPP-MyLy": 5591,
+      "Basophilic Erythroblast": 5253,
+      "Early ProMono": 5086,
+      "Polychromatic Erythroblast": 5061,
+      "CD16 Mono": 4996,
+      "Pro-B VDJ": 4909,
+      "MEP": 4856,
+      "GMP-Mono": 4557,
+      "pDC": 4269,
+      "Orthochromatic Erythroblast": 3734,
+      "cDC2": 3714,
+      "Pre-cDC": 3704,
+      "GMP-Neut": 3518,
+      "Large Pre-B": 3488,
+      "CD8 Effector Memory 1": 3360,
+      "Late ProMono": 2993,
+      "Plasma Cell": 2539,
+      "CD8 Central Memory": 2458,
+      "Pre-pDC": 2179,
+      "Megakaryocyte Precursor": 2053,
+      "GMP-Cycle": 1993,
+      "NK CD56high": 1935,
+      "EoBasoMast Precursor": 1930,
+      "Pre-pDC Cycling": 1880,
+      "Immature B": 1751,
+      "CD4 Regulatory": 1538,
+      "CD8 Tissue Resident Memory": 1478,
+      "CLP": 1274,
+      "MLP": 1242,
+      "Small Pre-B": 1213,
+      "Pro-B Cycling": 1118,
+      "Pre-ProB": 787,
+      "T Proliferating": 580,
+      "ASDC": 552,
+      "MLP-II": 506,
+      "cDC1": 370,
+      "NK Proliferating": 215,
+      "Stromal": 213,
+      "Megakaryocyte": 54
+    },
+    "AuthorCellType_Broad": {
+      "Naive T": 32565,
+      "Monocyte": 28953,
+      "HSC MPP": 24003,
+      "CD4 Memory T": 21051,
+      "Early Erythroid": 19961,
+      "CD8 Memory T": 16362,
+      "Early GMP": 11432,
+      "MEP": 11410,
+      "Late GMP": 10068,
+      "Cycling Progenitor": 9366,
+      "Late Erythroid": 8795,
+      "B": 8481,
+      "cDC": 8340,
+      "pDC": 8328,
+      "Pro-Monocyte": 8079,
+      "NK": 7921,
+      "LMPP": 6718,
+      "Pro-B": 6027,
+      "Pre-B": 4701,
+      "Early Lymphoid": 3809,
+      "Plasma_Cell": 2539,
+      "Megakaryocyte Precursor": 2107,
+      "EoBasoMast Precursor": 1930,
+      "Stromal": 213
+    },
+    "Study": {
+      "HCA_BM": 96791,
+      "Oetjen2018": 64813,
+      "Ainciburu2022": 48095,
+      "Setty2019": 22055,
+      "Granja2019": 20159,
+      "Mende2022": 11246
+    },
+    "donor_id": {
+      "Ainciburu2022_elderly2": 18114,
+      "HCA_BM_BM2": 13888,
+      "HCA_BM_BM6": 13510,
+      "HCA_BM_BM3": 13121,
+      "HCA_BM_BM4": 12959,
+      "HCA_BM_BM1": 12220,
+      "HCA_BM_BM5": 11861,
+      "Setty2019_BM3": 10932,
+      "HCA_BM_BM8": 10009,
+      "HCA_BM_BM7": 9223,
+      "Ainciburu2022_young4": 8911,
+      "Ainciburu2022_elderly1": 8141,
+      "Oetjen2018_K": 6186,
+      "Granja2019_BMMC_D1T2": 6122,
+      "Granja2019_BMMC_D1T1": 6029,
+      "Setty2019_BM2": 5854,
+      "Ainciburu2022_young3": 5807,
+      "Mende2022_BM_DOD2": 5753,
+      "Granja2019_CD34_D3T1": 5611,
+      "Mende2022_BM_DOD1": 5493,
+      "Setty2019_BM1": 5269,
+      "Ainciburu2022_young2": 4495,
+      "Oetjen2018_Sk": 4472,
+      "Oetjen2018_O": 4249,
+      "Oetjen2018_N": 3940,
+      "Oetjen2018_L": 3924,
+      "Oetjen2018_T": 3730,
+      "Oetjen2018_S": 3574,
+      "Oetjen2018_U": 3545,
+      "Oetjen2018_H": 3269,
+      "Oetjen2018_C": 3192,
+      "Oetjen2018_P": 3085,
+      "Oetjen2018_F": 2885,
+      "Oetjen2018_J": 2650,
+      "Ainciburu2022_young1": 2627,
+      "Oetjen2018_A": 2569,
+      "Oetjen2018_M": 2560,
+      "Granja2019_CD34_D2T1": 2397,
+      "Oetjen2018_B": 2236,
+      "Oetjen2018_G": 2137,
+      "Oetjen2018_R": 1888,
+      "Oetjen2018_W": 1669,
+      "Oetjen2018_E": 1439,
+      "Oetjen2018_Q": 944,
+      "Oetjen2018_Ck": 670
+    },
+    "Sorting": {
+      "Bulk": 173755,
+      "CD34+CD64-CD19-CD10-CD3-CD36+CD61+": 48095,
+      "CD34+": 30063,
+      "CD34+CD19-": 11246
+    },
+    "CyclePhase": {
+      "G0/G1": 200539,
+      "S": 38548,
+      "G2M": 24072
+    },
+    "assay_ontology_term_id": {
+      "EFO:0009899": 251008,
+      "EFO:0009922": 12151
+    },
+    "development_stage_ontology_term_id": {
+      "HsapDv:0000227": 26255,
+      "HsapDv:0000123": 24820,
+      "HsapDv:0000266": 21840,
+      "HsapDv:0000144": 21406,
+      "HsapDv:0000226": 20159,
+      "HsapDv:0000113": 16425,
+      "HsapDv:0000120": 13510,
+      "HsapDv:0000133": 13121,
+      "HsapDv:0000146": 12220,
+      "HsapDv:0000129": 11022,
+      "HsapDv:0000126": 10009,
+      "HsapDv:0000130": 9223,
+      "HsapDv:0000122": 7523,
+      "HsapDv:0000154": 6422,
+      "HsapDv:0000210": 6186,
+      "HsapDv:0000152": 5222,
+      "HsapDv:0000149": 4472,
+      "HsapDv:0000161": 3940,
+      "HsapDv:0000151": 3924,
+      "HsapDv:0000118": 3730,
+      "HsapDv:0000150": 3574,
+      "HsapDv:0000140": 3545,
+      "HsapDv:0000135": 2885,
+      "HsapDv:0000137": 2650,
+      "HsapDv:0000153": 2569,
+      "HsapDv:0000141": 2236,
+      "HsapDv:0000125": 1888,
+      "HsapDv:0000124": 1439,
+      "HsapDv:0000160": 944
+    },
+    "disease_ontology_term_id": {
+      "PATO:0000461": 263159
+    },
+    "is_primary_data": {
+      "True": 176291,
+      "False": 86868
+    },
+    "self_reported_ethnicity_ontology_term_id": {
+      "unknown": 263159
+    },
+    "suspension_type": {
+      "cell": 263159
+    },
+    "tissue_ontology_term_id": {
+      "UBERON:0002371": 263159
+    },
+    "sex_ontology_term_id": {
+      "PATO:0000383": 136559,
+      "PATO:0000384": 126600
+    },
+    "cell_type_ontology_term_id": {
+      "CL:0000895": 24063,
+      "CL:0001054": 23957,
+      "CL:0000557": 21500,
+      "CL:0000038": 21262,
+      "CL:0000037": 12641,
+      "CL:0000904": 12152,
+      "CL:0000913": 11846,
+      "CL:0000837": 11362,
+      "CL:0000049": 9366,
+      "CL:0000900": 8502,
+      "CL:0001058": 8328,
+      "CL:0000559": 8079,
+      "CL:0000905": 7361,
+      "CL:0000785": 6730,
+      "CL:0002032": 6718,
+      "CL:0002048": 6027,
+      "CL:0000623": 5986,
+      "CL:0000549": 5253,
+      "CL:0000550": 5061,
+      "CL:0002397": 4996,
+      "CL:0000050": 4856,
+      "CL:0000990": 4084,
+      "CL:0000552": 3734,
+      "CL:0002010": 3704,
+      "CL:0000957": 3488,
+      "CL:0000051": 3022,
+      "CL:0000786": 2539,
+      "CL:0000907": 2458,
+      "CL:0000553": 2053,
+      "CL:0000938": 1935,
+      "CL:0002028": 1930,
+      "CL:0000816": 1751,
+      "CL:0000792": 1538,
+      "CL:0000909": 1478,
+      "CL:0000954": 1213,
+      "CL:0000826": 787,
+      "CL:0000084": 580,
+      "CL:0000451": 552,
+      "CL:0010001": 213,
+      "CL:0000556": 54
+    },
+    "Donor_Age_Group": {
+      "18-39": 134550,
+      "40-59": 64703,
+      "60-85": 43747,
+      "NA": 20159
+    },
+    "tissue_type": {
+      "tissue": 263159
+    },
+    "cell_type": {
+      "naive thymus-derived CD4-positive, alpha-beta T cell": 24063,
+      "CD14-positive monocyte": 23957,
+      "granulocyte monocyte progenitor cell": 21500,
+      "erythroid progenitor cell": 21262,
+      "hematopoietic stem cell": 12641,
+      "central memory CD4-positive, alpha-beta T cell": 12152,
+      "effector memory CD8-positive, alpha-beta T cell": 11846,
+      "hematopoietic multipotent progenitor cell": 11362,
+      "common myeloid progenitor": 9366,
+      "naive thymus-derived CD8-positive, alpha-beta T cell": 8502,
+      "plasmacytoid dendritic cell, human": 8328,
+      "promonocyte": 8079,
+      "effector memory CD4-positive, alpha-beta T cell": 7361,
+      "mature B cell": 6730,
+      "hematopoietic oligopotent progenitor cell": 6718,
+      "late pro-B cell": 6027,
+      "natural killer cell": 5986,
+      "basophilic erythroblast": 5253,
+      "polychromatophilic erythroblast": 5061,
+      "CD14-positive, CD16-positive monocyte": 4996,
+      "megakaryocyte-erythroid progenitor cell": 4856,
+      "conventional dendritic cell": 4084,
+      "orthochromatic erythroblast": 3734,
+      "pre-conventional dendritic cell": 3704,
+      "large pre-B-II cell": 3488,
+      "common lymphoid progenitor": 3022,
+      "plasma cell": 2539,
+      "central memory CD8-positive, alpha-beta T cell": 2458,
+      "megakaryocyte progenitor cell": 2053,
+      "CD16-negative, CD56-bright natural killer cell, human": 1935,
+      "basophil mast progenitor cell": 1930,
+      "immature B cell": 1751,
+      "CD4-positive, CD25-positive, alpha-beta regulatory T cell": 1538,
+      "CD8-positive, alpha-beta memory T cell": 1478,
+      "small pre-B-II cell": 1213,
+      "pro-B cell": 787,
+      "T cell": 580,
+      "dendritic cell": 552,
+      "stromal cell of bone marrow": 213,
+      "megakaryocyte": 54
+    },
+    "assay": {
+      "10x 3' v2": 251008,
+      "10x 3' v3": 12151
+    },
+    "disease": {
+      "normal": 263159
+    },
+    "sex": {
+      "female": 136559,
+      "male": 126600
+    },
+    "tissue": {
+      "bone marrow": 263159
+    },
+    "self_reported_ethnicity": {
+      "unknown": 263159
+    },
+    "development_stage": {
+      "late adult stage": 26255,
+      "29-year-old stage": 24820,
+      "young adult stage": 21840,
+      "50-year-old stage": 21406,
+      "prime adult stage": 20159,
+      "19-year-old stage": 16425,
+      "26-year-old stage": 13510,
+      "39-year-old stage": 13121,
+      "52-year-old stage": 12220,
+      "35-year-old stage": 11022,
+      "32-year-old stage": 10009,
+      "36-year-old stage": 9223,
+      "28-year-old stage": 7523,
+      "60-year-old stage": 6422,
+      "84-year-old stage": 6186,
+      "58-year-old stage": 5222,
+      "55-year-old stage": 4472,
+      "67-year-old stage": 3940,
+      "57-year-old stage": 3924,
+      "24-year-old stage": 3730,
+      "56-year-old stage": 3574,
+      "46-year-old stage": 3545,
+      "41-year-old stage": 2885,
+      "43-year-old stage": 2650,
+      "59-year-old stage": 2569,
+      "47-year-old stage": 2236,
+      "31-year-old stage": 1888,
+      "30-year-old stage": 1439,
+      "66-year-old stage": 944
+    }
+  },
+  "metadata_bytes_fetched": 46389033,
+  "range_requests": 177
+}

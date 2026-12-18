@@ -1,0 +1,457 @@
+{
+  "status": "complete",
+  "utc": "2026-11-15T18:58:06.099253+00:00",
+  "runs": [
+    {
+      "fold": 0,
+      "seed": 0,
+      "m": 0,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f0_s0_m0_c0"
+    },
+    {
+      "fold": 0,
+      "seed": 0,
+      "m": 1,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f0_s0_m1_c0"
+    },
+    {
+      "fold": 0,
+      "seed": 0,
+      "m": 0,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f0_s0_m0_c1"
+    },
+    {
+      "fold": 0,
+      "seed": 0,
+      "m": 1,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f0_s0_m1_c1"
+    },
+    {
+      "fold": 0,
+      "seed": 1,
+      "m": 0,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f0_s1_m0_c0"
+    },
+    {
+      "fold": 0,
+      "seed": 1,
+      "m": 1,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f0_s1_m1_c0"
+    },
+    {
+      "fold": 0,
+      "seed": 1,
+      "m": 0,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f0_s1_m0_c1"
+    },
+    {
+      "fold": 0,
+      "seed": 1,
+      "m": 1,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f0_s1_m1_c1"
+    },
+    {
+      "fold": 0,
+      "seed": 2,
+      "m": 0,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f0_s2_m0_c0"
+    },
+    {
+      "fold": 0,
+      "seed": 2,
+      "m": 1,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f0_s2_m1_c0"
+    },
+    {
+      "fold": 0,
+      "seed": 2,
+      "m": 0,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f0_s2_m0_c1"
+    },
+    {
+      "fold": 0,
+      "seed": 2,
+      "m": 1,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f0_s2_m1_c1"
+    },
+    {
+      "fold": 0,
+      "seed": 3,
+      "m": 0,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f0_s3_m0_c0"
+    },
+    {
+      "fold": 0,
+      "seed": 3,
+      "m": 1,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f0_s3_m1_c0"
+    },
+    {
+      "fold": 0,
+      "seed": 3,
+      "m": 0,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f0_s3_m0_c1"
+    },
+    {
+      "fold": 0,
+      "seed": 3,
+      "m": 1,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f0_s3_m1_c1"
+    },
+    {
+      "fold": 0,
+      "seed": 4,
+      "m": 0,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f0_s4_m0_c0"
+    },
+    {
+      "fold": 0,
+      "seed": 4,
+      "m": 1,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f0_s4_m1_c0"
+    },
+    {
+      "fold": 0,
+      "seed": 4,
+      "m": 0,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f0_s4_m0_c1"
+    },
+    {
+      "fold": 0,
+      "seed": 4,
+      "m": 1,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f0_s4_m1_c1"
+    },
+    {
+      "fold": 1,
+      "seed": 0,
+      "m": 0,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f1_s0_m0_c0"
+    },
+    {
+      "fold": 1,
+      "seed": 0,
+      "m": 1,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f1_s0_m1_c0"
+    },
+    {
+      "fold": 1,
+      "seed": 0,
+      "m": 0,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f1_s0_m0_c1"
+    },
+    {
+      "fold": 1,
+      "seed": 0,
+      "m": 1,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f1_s0_m1_c1"
+    },
+    {
+      "fold": 1,
+      "seed": 1,
+      "m": 0,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f1_s1_m0_c0"
+    },
+    {
+      "fold": 1,
+      "seed": 1,
+      "m": 1,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f1_s1_m1_c0"
+    },
+    {
+      "fold": 1,
+      "seed": 1,
+      "m": 0,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f1_s1_m0_c1"
+    },
+    {
+      "fold": 1,
+      "seed": 1,
+      "m": 1,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f1_s1_m1_c1"
+    },
+    {
+      "fold": 1,
+      "seed": 2,
+      "m": 0,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f1_s2_m0_c0"
+    },
+    {
+      "fold": 1,
+      "seed": 2,
+      "m": 1,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f1_s2_m1_c0"
+    },
+    {
+      "fold": 1,
+      "seed": 2,
+      "m": 0,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f1_s2_m0_c1"
+    },
+    {
+      "fold": 1,
+      "seed": 2,
+      "m": 1,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f1_s2_m1_c1"
+    },
+    {
+      "fold": 1,
+      "seed": 3,
+      "m": 0,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f1_s3_m0_c0"
+    },
+    {
+      "fold": 1,
+      "seed": 3,
+      "m": 1,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f1_s3_m1_c0"
+    },
+    {
+      "fold": 1,
+      "seed": 3,
+      "m": 0,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f1_s3_m0_c1"
+    },
+    {
+      "fold": 1,
+      "seed": 3,
+      "m": 1,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f1_s3_m1_c1"
+    },
+    {
+      "fold": 1,
+      "seed": 4,
+      "m": 0,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f1_s4_m0_c0"
+    },
+    {
+      "fold": 1,
+      "seed": 4,
+      "m": 1,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f1_s4_m1_c0"
+    },
+    {
+      "fold": 1,
+      "seed": 4,
+      "m": 0,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f1_s4_m0_c1"
+    },
+    {
+      "fold": 1,
+      "seed": 4,
+      "m": 1,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f1_s4_m1_c1"
+    },
+    {
+      "fold": 2,
+      "seed": 0,
+      "m": 0,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f2_s0_m0_c0"
+    },
+    {
+      "fold": 2,
+      "seed": 0,
+      "m": 1,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f2_s0_m1_c0"
+    },
+    {
+      "fold": 2,
+      "seed": 0,
+      "m": 0,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f2_s0_m0_c1"
+    },
+    {
+      "fold": 2,
+      "seed": 0,
+      "m": 1,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f2_s0_m1_c1"
+    },
+    {
+      "fold": 2,
+      "seed": 1,
+      "m": 0,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f2_s1_m0_c0"
+    },
+    {
+      "fold": 2,
+      "seed": 1,
+      "m": 1,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f2_s1_m1_c0"
+    },
+    {
+      "fold": 2,
+      "seed": 1,
+      "m": 0,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f2_s1_m0_c1"
+    },
+    {
+      "fold": 2,
+      "seed": 1,
+      "m": 1,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f2_s1_m1_c1"
+    },
+    {
+      "fold": 2,
+      "seed": 2,
+      "m": 0,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f2_s2_m0_c0"
+    },
+    {
+      "fold": 2,
+      "seed": 2,
+      "m": 1,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f2_s2_m1_c0"
+    },
+    {
+      "fold": 2,
+      "seed": 2,
+      "m": 0,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f2_s2_m0_c1"
+    },
+    {
+      "fold": 2,
+      "seed": 2,
+      "m": 1,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f2_s2_m1_c1"
+    },
+    {
+      "fold": 2,
+      "seed": 3,
+      "m": 0,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f2_s3_m0_c0"
+    },
+    {
+      "fold": 2,
+      "seed": 3,
+      "m": 1,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f2_s3_m1_c0"
+    },
+    {
+      "fold": 2,
+      "seed": 3,
+      "m": 0,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f2_s3_m0_c1"
+    },
+    {
+      "fold": 2,
+      "seed": 3,
+      "m": 1,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f2_s3_m1_c1"
+    },
+    {
+      "fold": 2,
+      "seed": 4,
+      "m": 0,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f2_s4_m0_c0"
+    },
+    {
+      "fold": 2,
+      "seed": 4,
+      "m": 1,
+      "c": 0,
+      "run": "mechanism_v5/output_loss/f2_s4_m1_c0"
+    },
+    {
+      "fold": 2,
+      "seed": 4,
+      "m": 0,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f2_s4_m0_c1"
+    },
+    {
+      "fold": 2,
+      "seed": 4,
+      "m": 1,
+      "c": 1,
+      "run": "mechanism_v5/output_loss/f2_s4_m1_c1"
+    }
+  ],
+  "input_hashes": {
+    "mechanism_v5/OUTPUT_LOSS_SPEC.md": "8c972b699dcf28451fd06800ffad0518a277d560a9a17ca1ebb13989a33556ae",
+    "mechanism_v5/output_loss.py": "c963f959290bdbb2c61a3b508fd3359c78b808e25141d08fe108ee87381484da",
+    "scripts/study_core.py": "648f6569b49d45af842a96b9652ceb10b646d0d4f7b72469e5a1be3ec683286a",
+    "amendment_v2/common.py": "e73801f7049d92bb0622596eb8f0f3b9b77da18913245d97c7eeef58eab4fe34",
+    "data/raw/hca_observations.csv.gz": "130a7c3faf71fbb46796341ececc84b153f92c885c3ec1ed2608b07db75e7033",
+    "data/processed/fold_0/expression_log1p.npz": "dc04aeeae65555130dd0a2da7dc424b0cd681e8bb5ba1cb82686deaa70733ad9",
+    "data/processed/fold_0/partitions.npz": "4c3bb088c591e382516e76ec4aa419ce18f257b92e77ea73a54a7f150a7e1f58",
+    "data/processed/fold_0/manifest.json": "30a22973941dd47ffd25fc6bbdb4eb195eaa8092389eed726ad05bb48d2eba2b",
+    "data/processed/fold_0/samples_seed_0.npz": "dd155d421b698f6f2a236c81ec11940e89bbee740c7eb08026f81b7cec0ab1d6",
+    "data/processed/fold_0/samples_seed_1.npz": "ceb346920ed095fdb0266ec6028296f513b150d6aba33aa03271d4334eb4b78a",
+    "data/processed/fold_0/samples_seed_2.npz": "33698c3b15af77fc6a3e24911a5b13b19c78e49cd98fc489a340bdfc89706a6f",
+    "data/processed/fold_0/samples_seed_3.npz": "8454a74c6f8ce6fc5fadf5bf3624a017a0ef94a3295b30e3b8eb42e003455dd2",
+    "data/processed/fold_0/samples_seed_4.npz": "ebf4dedfd6fd6f393072556c27074654bec60f1899aeaee82a8f93dc31c3bee2",
+    "data/processed/fold_1/expression_log1p.npz": "410677c037b9418a25295e5b2b72d74fdc7b08a199d9ba3acb40bae8e656b5d9",
+    "data/processed/fold_1/partitions.npz": "63d6442f4109e676240249a2dc2745bd4f4760018177668076c6d6ee602e3698",
+    "data/processed/fold_1/manifest.json": "ed1f9cb8df051d1c41ade2b1b7a9bc233274e5ff8465fcbe604e11711fdfec2c",
+    "data/processed/fold_1/samples_seed_0.npz": "b5a0908c92aade282ccd9d9b8aa514eac065b703a6cc326f744e9ba0d71d3e6d",
+    "data/processed/fold_1/samples_seed_1.npz": "d1e4573bfc5fb99f6f7b7868c780ae73b9f553e9342149723c966aa653426594",
+    "data/processed/fold_1/samples_seed_2.npz": "6b0f78fac149c3b446e044cf77bee1f1e0dd7d18860bd75b4a30885061e16540",
+    "data/processed/fold_1/samples_seed_3.npz": "e8c0f0b7f18810ec8b0a025a305632c6253f5a7b0fec0f27b0dc8c8a5feb9f55",
+    "data/processed/fold_1/samples_seed_4.npz": "ed4a3c205de8de67d429697deb929d06dd3b4188dad868fe371aa98a6e58dd4f",
+    "data/processed/fold_2/expression_log1p.npz": "6b5014d90a52b1a7d6d695695f652ffd552c1405dce7c6a15da29f655da68e9c",
+    "data/processed/fold_2/partitions.npz": "c510d2d3ecf29c9258e9d42dbc32460f63068f7dc899de23f53d5cfe973a9f60",
+    "data/processed/fold_2/manifest.json": "500546976e5e37b73d1638394f14ea4e74bdfa33f83b29531f21ce98268c0724",
+    "data/processed/fold_2/samples_seed_0.npz": "e70dbe8ffa4eeb08684d81d190bbc3af5bd221d9030e25a7ca793597812babeb",
+    "data/processed/fold_2/samples_seed_1.npz": "d55b49e909abac967b93131aa6d33de626ad475144e2c6a8a25d10621a865662",
+    "data/processed/fold_2/samples_seed_2.npz": "69dfa506b3a0cb34b7bf5a17bac76347af29d49a30b1ac3d1e3423fc8528acf9",
+    "data/processed/fold_2/samples_seed_3.npz": "b737e897b47ad631f56c0b77ab4c714c7ae316c1dec502e615f1806a976f6d7f",
+    "data/processed/fold_2/samples_seed_4.npz": "9a903887e8769ec9078db9a5cc95203957b3f15a6a90da914a0823f9fcb1b158"
+  }
+}

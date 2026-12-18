@@ -1,0 +1,1049 @@
+{
+  "means": [
+    {
+      "representation": "AE20",
+      "target": "MAIT",
+      "family": "logistic",
+      "metric": "AP",
+      "donor_mean": 0.8698488697104385,
+      "by_donor": {
+        "P1": 0.7531355396330746,
+        "P2": 0.9001316492166449,
+        "P3": 0.9478437490305787,
+        "P4": 0.9647762127141876,
+        "P5": 0.8722523342312375,
+        "P6": 0.958759825799265,
+        "P7": 0.9451166604069957,
+        "P8": 0.6167749866515234
+      }
+    },
+    {
+      "representation": "AE50",
+      "target": "MAIT",
+      "family": "logistic",
+      "metric": "AP",
+      "donor_mean": 0.8721407252800945,
+      "by_donor": {
+        "P1": 0.7646543001429418,
+        "P2": 0.9255702943149963,
+        "P3": 0.9602518058685884,
+        "P4": 0.9771037971685071,
+        "P5": 0.8910746294655577,
+        "P6": 0.9658254495143112,
+        "P7": 0.9281614451024641,
+        "P8": 0.5644840806633891
+      }
+    },
+    {
+      "representation": "AE20",
+      "target": "MAIT",
+      "family": "logistic",
+      "metric": "log_loss",
+      "donor_mean": 0.04141471002959244,
+      "by_donor": {
+        "P1": 0.01105337162774001,
+        "P2": 0.02134667681223633,
+        "P3": 0.03798086524699439,
+        "P4": 0.12574294351709364,
+        "P5": 0.03485819170889923,
+        "P6": 0.05547966915911475,
+        "P7": 0.02005362944999706,
+        "P8": 0.024802332714664085
+      }
+    },
+    {
+      "representation": "AE50",
+      "target": "MAIT",
+      "family": "logistic",
+      "metric": "log_loss",
+      "donor_mean": 0.04084761056513807,
+      "by_donor": {
+        "P1": 0.012039421251550358,
+        "P2": 0.018808738991655492,
+        "P3": 0.03814943789481938,
+        "P4": 0.10971529297129629,
+        "P5": 0.038421876952104216,
+        "P6": 0.055573144242467565,
+        "P7": 0.023039330084957163,
+        "P8": 0.031033642132254027
+      }
+    },
+    {
+      "representation": "AE20",
+      "target": "MAIT",
+      "family": "MLP",
+      "metric": "AP",
+      "donor_mean": 0.8670671718465266,
+      "by_donor": {
+        "P1": 0.8146267058539026,
+        "P2": 0.9480329459570398,
+        "P3": 0.9429943921305822,
+        "P4": 0.979011047536165,
+        "P5": 0.8291186774012446,
+        "P6": 0.9370517639425167,
+        "P7": 0.9348997323533691,
+        "P8": 0.5508021095973925
+      }
+    },
+    {
+      "representation": "AE50",
+      "target": "MAIT",
+      "family": "MLP",
+      "metric": "AP",
+      "donor_mean": 0.869471958020642,
+      "by_donor": {
+        "P1": 0.7954746199640258,
+        "P2": 0.9612241989520672,
+        "P3": 0.9688647172168618,
+        "P4": 0.9764556686355824,
+        "P5": 0.8432844384548038,
+        "P6": 0.960420034178795,
+        "P7": 0.9250230954142116,
+        "P8": 0.5250288913487884
+      }
+    },
+    {
+      "representation": "AE20",
+      "target": "MAIT",
+      "family": "MLP",
+      "metric": "log_loss",
+      "donor_mean": 0.0357588432202877,
+      "by_donor": {
+        "P1": 0.00884894973692677,
+        "P2": 0.014892725882387154,
+        "P3": 0.03744015444354096,
+        "P4": 0.07569228258706624,
+        "P5": 0.042288049099007595,
+        "P6": 0.05569073142454108,
+        "P7": 0.022209318254601627,
+        "P8": 0.02900853433423024
+      }
+    },
+    {
+      "representation": "AE50",
+      "target": "MAIT",
+      "family": "MLP",
+      "metric": "log_loss",
+      "donor_mean": 0.03316333416750399,
+      "by_donor": {
+        "P1": 0.011002617635766808,
+        "P2": 0.014068895833991173,
+        "P3": 0.030533640079698676,
+        "P4": 0.06790735724802954,
+        "P5": 0.03899310998220141,
+        "P6": 0.042429563198015406,
+        "P7": 0.025015666122133056,
+        "P8": 0.035355823240195844
+      }
+    },
+    {
+      "representation": "AE20",
+      "target": "gdT",
+      "family": "logistic",
+      "metric": "AP",
+      "donor_mean": 0.5852386453440639,
+      "by_donor": {
+        "P1": 0.4109431979824325,
+        "P2": 0.8715795382152063,
+        "P3": 0.38541707786359886,
+        "P4": 0.6718947695955011,
+        "P5": 0.7190908866544673,
+        "P6": 0.6646117225576845,
+        "P7": 0.29852764452126435,
+        "P8": 0.6598443253623568
+      }
+    },
+    {
+      "representation": "AE50",
+      "target": "gdT",
+      "family": "logistic",
+      "metric": "AP",
+      "donor_mean": 0.6639724179008988,
+      "by_donor": {
+        "P1": 0.5803780034257797,
+        "P2": 0.9190917964047086,
+        "P3": 0.4816107811513864,
+        "P4": 0.6919892216232674,
+        "P5": 0.7849205678417993,
+        "P6": 0.7992671707344812,
+        "P7": 0.39206106212589975,
+        "P8": 0.6624607398998678
+      }
+    },
+    {
+      "representation": "AE20",
+      "target": "gdT",
+      "family": "logistic",
+      "metric": "log_loss",
+      "donor_mean": 0.10465432139951632,
+      "by_donor": {
+        "P1": 0.038955968750171016,
+        "P2": 0.10778521396970099,
+        "P3": 0.03016759382056025,
+        "P4": 0.041573650121164325,
+        "P5": 0.18395970961626937,
+        "P6": 0.0787992736180813,
+        "P7": 0.1990194508283378,
+        "P8": 0.15697371047184552
+      }
+    },
+    {
+      "representation": "AE50",
+      "target": "gdT",
+      "family": "logistic",
+      "metric": "log_loss",
+      "donor_mean": 0.09100432493614903,
+      "by_donor": {
+        "P1": 0.0313601405763409,
+        "P2": 0.060356690318767316,
+        "P3": 0.02976210255652162,
+        "P4": 0.041657488036723034,
+        "P5": 0.16160255965591472,
+        "P6": 0.06453571312593837,
+        "P7": 0.18603979793115896,
+        "P8": 0.15272010728782737
+      }
+    },
+    {
+      "representation": "AE20",
+      "target": "gdT",
+      "family": "MLP",
+      "metric": "AP",
+      "donor_mean": 0.6750654689693417,
+      "by_donor": {
+        "P1": 0.4901968349816248,
+        "P2": 0.929834615107043,
+        "P3": 0.5501756731856813,
+        "P4": 0.7611589077630576,
+        "P5": 0.8219218240934993,
+        "P6": 0.7558197651299157,
+        "P7": 0.4040895387057861,
+        "P8": 0.6873265927881258
+      }
+    },
+    {
+      "representation": "AE50",
+      "target": "gdT",
+      "family": "MLP",
+      "metric": "AP",
+      "donor_mean": 0.6714285707771523,
+      "by_donor": {
+        "P1": 0.4893541953242398,
+        "P2": 0.9342386847338462,
+        "P3": 0.5377383889842006,
+        "P4": 0.7443272242896563,
+        "P5": 0.8215171393591887,
+        "P6": 0.772321785991493,
+        "P7": 0.40240529937312536,
+        "P8": 0.6695258481614683
+      }
+    },
+    {
+      "representation": "AE20",
+      "target": "gdT",
+      "family": "MLP",
+      "metric": "log_loss",
+      "donor_mean": 0.08765091152876525,
+      "by_donor": {
+        "P1": 0.03356779364608893,
+        "P2": 0.07563200742724953,
+        "P3": 0.02531267249407121,
+        "P4": 0.03279391711536581,
+        "P5": 0.13633084027350809,
+        "P6": 0.06304499088709768,
+        "P7": 0.171818574173669,
+        "P8": 0.1627064962130719
+      }
+    },
+    {
+      "representation": "AE50",
+      "target": "gdT",
+      "family": "MLP",
+      "metric": "log_loss",
+      "donor_mean": 0.08668189304335469,
+      "by_donor": {
+        "P1": 0.034055714819485744,
+        "P2": 0.05695370261575866,
+        "P3": 0.031103526621072186,
+        "P4": 0.03850413347939503,
+        "P5": 0.13448100060304,
+        "P6": 0.06175884674802377,
+        "P7": 0.1825484344037391,
+        "P8": 0.1540497850563231
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "comparison": "AE20 minus expression",
+      "target": "MAIT",
+      "family": "logistic",
+      "metric": "AP",
+      "difference": 0.007163674340822754,
+      "paired_donor_bootstrap_95": [
+        -0.005208337148476613,
+        0.018711161801007518
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE20 minus PCA20",
+      "target": "MAIT",
+      "family": "logistic",
+      "metric": "AP",
+      "difference": 0.02366480414102297,
+      "paired_donor_bootstrap_95": [
+        0.010474754800053415,
+        0.03854348687189399
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE50 minus expression",
+      "target": "MAIT",
+      "family": "logistic",
+      "metric": "AP",
+      "difference": 0.009455529910478794,
+      "paired_donor_bootstrap_95": [
+        -0.007915875736845074,
+        0.027278344406894625
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE50 minus PCA50",
+      "target": "MAIT",
+      "family": "logistic",
+      "metric": "AP",
+      "difference": 0.031232606358602213,
+      "paired_donor_bootstrap_95": [
+        0.01920766689648316,
+        0.04434020446826711
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE20 minus expression",
+      "target": "MAIT",
+      "family": "logistic",
+      "metric": "log_loss",
+      "difference": -0.0404224776015343,
+      "paired_donor_bootstrap_95": [
+        -0.08730795219655149,
+        -0.010979682619322962
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE20 minus PCA20",
+      "target": "MAIT",
+      "family": "logistic",
+      "metric": "log_loss",
+      "difference": -0.005355905998837947,
+      "paired_donor_bootstrap_95": [
+        -0.009425308347923647,
+        -0.0025209258824347093
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE50 minus expression",
+      "target": "MAIT",
+      "family": "logistic",
+      "metric": "log_loss",
+      "difference": -0.04098957706598867,
+      "paired_donor_bootstrap_95": [
+        -0.09280953154997484,
+        -0.00868469880028959
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE50 minus PCA50",
+      "target": "MAIT",
+      "family": "logistic",
+      "metric": "log_loss",
+      "difference": -0.0039938998736525145,
+      "paired_donor_bootstrap_95": [
+        -0.006378248125125753,
+        -0.001885339567430309
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE20 minus expression",
+      "target": "MAIT",
+      "family": "MLP",
+      "metric": "AP",
+      "difference": 0.15028286414994246,
+      "paired_donor_bootstrap_95": [
+        0.06722005560725348,
+        0.2556606710001334
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE20 minus PCA20",
+      "target": "MAIT",
+      "family": "MLP",
+      "metric": "AP",
+      "difference": 0.020562269121651974,
+      "paired_donor_bootstrap_95": [
+        -0.00732847252182295,
+        0.04741283512455763
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE50 minus expression",
+      "target": "MAIT",
+      "family": "MLP",
+      "metric": "AP",
+      "difference": 0.1526876503240579,
+      "paired_donor_bootstrap_95": [
+        0.07728248265559662,
+        0.248413329102453
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE50 minus PCA50",
+      "target": "MAIT",
+      "family": "MLP",
+      "metric": "AP",
+      "difference": 0.00991555533020326,
+      "paired_donor_bootstrap_95": [
+        -0.017606475890085672,
+        0.03162963366784565
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE20 minus expression",
+      "target": "MAIT",
+      "family": "MLP",
+      "metric": "log_loss",
+      "difference": -0.059257855706543745,
+      "paired_donor_bootstrap_95": [
+        -0.08267258687969671,
+        -0.038797725625309185
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE20 minus PCA20",
+      "target": "MAIT",
+      "family": "MLP",
+      "metric": "log_loss",
+      "difference": -0.004776359240177275,
+      "paired_donor_bootstrap_95": [
+        -0.009717128931735354,
+        -5.926182587047642e-05
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE50 minus expression",
+      "target": "MAIT",
+      "family": "MLP",
+      "metric": "log_loss",
+      "difference": -0.06185336475932747,
+      "paired_donor_bootstrap_95": [
+        -0.08740752220400434,
+        -0.04003908358159481
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE50 minus PCA50",
+      "target": "MAIT",
+      "family": "MLP",
+      "metric": "log_loss",
+      "difference": -0.0055957024687671025,
+      "paired_donor_bootstrap_95": [
+        -0.01339584129354819,
+        0.0004726703435909258
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE20 minus expression",
+      "target": "gdT",
+      "family": "logistic",
+      "metric": "AP",
+      "difference": 0.3269986264457263,
+      "paired_donor_bootstrap_95": [
+        0.2647483264383027,
+        0.3884320119307188
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE20 minus PCA20",
+      "target": "gdT",
+      "family": "logistic",
+      "metric": "AP",
+      "difference": 0.1925352681152408,
+      "paired_donor_bootstrap_95": [
+        0.1601543021896259,
+        0.22272893464744836
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE50 minus expression",
+      "target": "gdT",
+      "family": "logistic",
+      "metric": "AP",
+      "difference": 0.4057323990025611,
+      "paired_donor_bootstrap_95": [
+        0.329983060229133,
+        0.4732147621852575
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE50 minus PCA50",
+      "target": "gdT",
+      "family": "logistic",
+      "metric": "AP",
+      "difference": 0.15369909901047796,
+      "paired_donor_bootstrap_95": [
+        0.11917658208372724,
+        0.19052336214837934
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE20 minus expression",
+      "target": "gdT",
+      "family": "logistic",
+      "metric": "log_loss",
+      "difference": -0.04589499654156336,
+      "paired_donor_bootstrap_95": [
+        -0.0730724178778886,
+        -0.023412031360259968
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE20 minus PCA20",
+      "target": "gdT",
+      "family": "logistic",
+      "metric": "log_loss",
+      "difference": -0.03202319856439452,
+      "paired_donor_bootstrap_95": [
+        -0.04790475218892982,
+        -0.018099552428924172
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE50 minus expression",
+      "target": "gdT",
+      "family": "logistic",
+      "metric": "log_loss",
+      "difference": -0.059544993004930644,
+      "paired_donor_bootstrap_95": [
+        -0.09614167090269492,
+        -0.029756761675676303
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE50 minus PCA50",
+      "target": "gdT",
+      "family": "logistic",
+      "metric": "log_loss",
+      "difference": -0.029400355061967354,
+      "paired_donor_bootstrap_95": [
+        -0.0397787727575159,
+        -0.01962694577746652
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE20 minus expression",
+      "target": "gdT",
+      "family": "MLP",
+      "metric": "AP",
+      "difference": 0.3883603915975113,
+      "paired_donor_bootstrap_95": [
+        0.3339136825712767,
+        0.4386130364407008
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE20 minus PCA20",
+      "target": "gdT",
+      "family": "MLP",
+      "metric": "AP",
+      "difference": 0.18655341549681437,
+      "paired_donor_bootstrap_95": [
+        0.1580256564540942,
+        0.21662087395582538
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE50 minus expression",
+      "target": "gdT",
+      "family": "MLP",
+      "metric": "AP",
+      "difference": 0.38472349340532186,
+      "paired_donor_bootstrap_95": [
+        0.3349792690029519,
+        0.43261711772791783
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE50 minus PCA50",
+      "target": "gdT",
+      "family": "MLP",
+      "metric": "AP",
+      "difference": 0.1390726509504339,
+      "paired_donor_bootstrap_95": [
+        0.0851351508022161,
+        0.1960688321022043
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE20 minus expression",
+      "target": "gdT",
+      "family": "MLP",
+      "metric": "log_loss",
+      "difference": -0.07654696081360712,
+      "paired_donor_bootstrap_95": [
+        -0.10001430843968953,
+        -0.05534009893970541
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE20 minus PCA20",
+      "target": "gdT",
+      "family": "MLP",
+      "metric": "log_loss",
+      "difference": -0.030130339443933157,
+      "paired_donor_bootstrap_95": [
+        -0.04680625356549183,
+        -0.01607263812298496
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE50 minus expression",
+      "target": "gdT",
+      "family": "MLP",
+      "metric": "log_loss",
+      "difference": -0.07751597929901768,
+      "paired_donor_bootstrap_95": [
+        -0.10617639825857644,
+        -0.0517050594217892
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "AE50 minus PCA50",
+      "target": "gdT",
+      "family": "MLP",
+      "metric": "log_loss",
+      "difference": -0.020106130041622053,
+      "paired_donor_bootstrap_95": [
+        -0.03559796216690162,
+        -0.0073139056018522415
+      ],
+      "material_accessibility_loss": false
+    }
+  ],
+  "reconstruction_by_donor": [
+    {
+      "fold": 0,
+      "seed": 0,
+      "width": 20,
+      "donor": "P1",
+      "ae_mse": 1.2441201210021973,
+      "mean_predictor_mse": 1.3388679027557373
+    },
+    {
+      "fold": 0,
+      "seed": 0,
+      "width": 20,
+      "donor": "P2",
+      "ae_mse": 1.2325702905654907,
+      "mean_predictor_mse": 1.328485131263733
+    },
+    {
+      "fold": 0,
+      "seed": 0,
+      "width": 50,
+      "donor": "P1",
+      "ae_mse": 1.2317429780960083,
+      "mean_predictor_mse": 1.3388679027557373
+    },
+    {
+      "fold": 0,
+      "seed": 0,
+      "width": 50,
+      "donor": "P2",
+      "ae_mse": 1.2204320430755615,
+      "mean_predictor_mse": 1.328485131263733
+    },
+    {
+      "fold": 0,
+      "seed": 1,
+      "width": 20,
+      "donor": "P1",
+      "ae_mse": 1.243164300918579,
+      "mean_predictor_mse": 1.3384318351745605
+    },
+    {
+      "fold": 0,
+      "seed": 1,
+      "width": 20,
+      "donor": "P2",
+      "ae_mse": 1.2315037250518799,
+      "mean_predictor_mse": 1.328041672706604
+    },
+    {
+      "fold": 0,
+      "seed": 1,
+      "width": 50,
+      "donor": "P1",
+      "ae_mse": 1.2315702438354492,
+      "mean_predictor_mse": 1.3384318351745605
+    },
+    {
+      "fold": 0,
+      "seed": 1,
+      "width": 50,
+      "donor": "P2",
+      "ae_mse": 1.220239281654358,
+      "mean_predictor_mse": 1.328041672706604
+    },
+    {
+      "fold": 0,
+      "seed": 2,
+      "width": 20,
+      "donor": "P1",
+      "ae_mse": 1.2435379028320312,
+      "mean_predictor_mse": 1.3387408256530762
+    },
+    {
+      "fold": 0,
+      "seed": 2,
+      "width": 20,
+      "donor": "P2",
+      "ae_mse": 1.2318133115768433,
+      "mean_predictor_mse": 1.328367829322815
+    },
+    {
+      "fold": 0,
+      "seed": 2,
+      "width": 50,
+      "donor": "P1",
+      "ae_mse": 1.2317222356796265,
+      "mean_predictor_mse": 1.3387408256530762
+    },
+    {
+      "fold": 0,
+      "seed": 2,
+      "width": 50,
+      "donor": "P2",
+      "ae_mse": 1.2206867933273315,
+      "mean_predictor_mse": 1.328367829322815
+    },
+    {
+      "fold": 1,
+      "seed": 0,
+      "width": 20,
+      "donor": "P3",
+      "ae_mse": 1.257552146911621,
+      "mean_predictor_mse": 1.3142445087432861
+    },
+    {
+      "fold": 1,
+      "seed": 0,
+      "width": 20,
+      "donor": "P4",
+      "ae_mse": 1.218252182006836,
+      "mean_predictor_mse": 1.277632713317871
+    },
+    {
+      "fold": 1,
+      "seed": 0,
+      "width": 50,
+      "donor": "P3",
+      "ae_mse": 1.2466903924942017,
+      "mean_predictor_mse": 1.3142445087432861
+    },
+    {
+      "fold": 1,
+      "seed": 0,
+      "width": 50,
+      "donor": "P4",
+      "ae_mse": 1.2075133323669434,
+      "mean_predictor_mse": 1.277632713317871
+    },
+    {
+      "fold": 1,
+      "seed": 1,
+      "width": 20,
+      "donor": "P3",
+      "ae_mse": 1.2580890655517578,
+      "mean_predictor_mse": 1.314185619354248
+    },
+    {
+      "fold": 1,
+      "seed": 1,
+      "width": 20,
+      "donor": "P4",
+      "ae_mse": 1.21881103515625,
+      "mean_predictor_mse": 1.2775768041610718
+    },
+    {
+      "fold": 1,
+      "seed": 1,
+      "width": 50,
+      "donor": "P3",
+      "ae_mse": 1.2467517852783203,
+      "mean_predictor_mse": 1.314185619354248
+    },
+    {
+      "fold": 1,
+      "seed": 1,
+      "width": 50,
+      "donor": "P4",
+      "ae_mse": 1.2075856924057007,
+      "mean_predictor_mse": 1.2775768041610718
+    },
+    {
+      "fold": 1,
+      "seed": 2,
+      "width": 20,
+      "donor": "P3",
+      "ae_mse": 1.2632358074188232,
+      "mean_predictor_mse": 1.3143393993377686
+    },
+    {
+      "fold": 1,
+      "seed": 2,
+      "width": 20,
+      "donor": "P4",
+      "ae_mse": 1.223819375038147,
+      "mean_predictor_mse": 1.277725100517273
+    },
+    {
+      "fold": 1,
+      "seed": 2,
+      "width": 50,
+      "donor": "P3",
+      "ae_mse": 1.2465567588806152,
+      "mean_predictor_mse": 1.3143393993377686
+    },
+    {
+      "fold": 1,
+      "seed": 2,
+      "width": 50,
+      "donor": "P4",
+      "ae_mse": 1.2073777914047241,
+      "mean_predictor_mse": 1.277725100517273
+    },
+    {
+      "fold": 2,
+      "seed": 0,
+      "width": 20,
+      "donor": "P5",
+      "ae_mse": 1.5586273670196533,
+      "mean_predictor_mse": 1.689655065536499
+    },
+    {
+      "fold": 2,
+      "seed": 0,
+      "width": 20,
+      "donor": "P6",
+      "ae_mse": 1.4967862367630005,
+      "mean_predictor_mse": 1.6034783124923706
+    },
+    {
+      "fold": 2,
+      "seed": 0,
+      "width": 50,
+      "donor": "P5",
+      "ae_mse": 1.547028660774231,
+      "mean_predictor_mse": 1.689655065536499
+    },
+    {
+      "fold": 2,
+      "seed": 0,
+      "width": 50,
+      "donor": "P6",
+      "ae_mse": 1.4852769374847412,
+      "mean_predictor_mse": 1.6034783124923706
+    },
+    {
+      "fold": 2,
+      "seed": 1,
+      "width": 20,
+      "donor": "P5",
+      "ae_mse": 1.5578384399414062,
+      "mean_predictor_mse": 1.6886403560638428
+    },
+    {
+      "fold": 2,
+      "seed": 1,
+      "width": 20,
+      "donor": "P6",
+      "ae_mse": 1.4959197044372559,
+      "mean_predictor_mse": 1.6025093793869019
+    },
+    {
+      "fold": 2,
+      "seed": 1,
+      "width": 50,
+      "donor": "P5",
+      "ae_mse": 1.5461578369140625,
+      "mean_predictor_mse": 1.6886403560638428
+    },
+    {
+      "fold": 2,
+      "seed": 1,
+      "width": 50,
+      "donor": "P6",
+      "ae_mse": 1.4844893217086792,
+      "mean_predictor_mse": 1.6025093793869019
+    },
+    {
+      "fold": 2,
+      "seed": 2,
+      "width": 20,
+      "donor": "P5",
+      "ae_mse": 1.558143138885498,
+      "mean_predictor_mse": 1.6890881061553955
+    },
+    {
+      "fold": 2,
+      "seed": 2,
+      "width": 20,
+      "donor": "P6",
+      "ae_mse": 1.496376395225525,
+      "mean_predictor_mse": 1.6029568910598755
+    },
+    {
+      "fold": 2,
+      "seed": 2,
+      "width": 50,
+      "donor": "P5",
+      "ae_mse": 1.5466029644012451,
+      "mean_predictor_mse": 1.6890881061553955
+    },
+    {
+      "fold": 2,
+      "seed": 2,
+      "width": 50,
+      "donor": "P6",
+      "ae_mse": 1.4848250150680542,
+      "mean_predictor_mse": 1.6029568910598755
+    },
+    {
+      "fold": 3,
+      "seed": 0,
+      "width": 20,
+      "donor": "P7",
+      "ae_mse": 1.4308960437774658,
+      "mean_predictor_mse": 1.51334547996521
+    },
+    {
+      "fold": 3,
+      "seed": 0,
+      "width": 20,
+      "donor": "P8",
+      "ae_mse": 1.528612494468689,
+      "mean_predictor_mse": 1.6244261264801025
+    },
+    {
+      "fold": 3,
+      "seed": 0,
+      "width": 50,
+      "donor": "P7",
+      "ae_mse": 1.4187910556793213,
+      "mean_predictor_mse": 1.51334547996521
+    },
+    {
+      "fold": 3,
+      "seed": 0,
+      "width": 50,
+      "donor": "P8",
+      "ae_mse": 1.5167936086654663,
+      "mean_predictor_mse": 1.6244261264801025
+    },
+    {
+      "fold": 3,
+      "seed": 1,
+      "width": 20,
+      "donor": "P7",
+      "ae_mse": 1.431091547012329,
+      "mean_predictor_mse": 1.5139012336730957
+    },
+    {
+      "fold": 3,
+      "seed": 1,
+      "width": 20,
+      "donor": "P8",
+      "ae_mse": 1.528916835784912,
+      "mean_predictor_mse": 1.6250593662261963
+    },
+    {
+      "fold": 3,
+      "seed": 1,
+      "width": 50,
+      "donor": "P7",
+      "ae_mse": 1.4198054075241089,
+      "mean_predictor_mse": 1.5139012336730957
+    },
+    {
+      "fold": 3,
+      "seed": 1,
+      "width": 50,
+      "donor": "P8",
+      "ae_mse": 1.5184519290924072,
+      "mean_predictor_mse": 1.6250593662261963
+    },
+    {
+      "fold": 3,
+      "seed": 2,
+      "width": 20,
+      "donor": "P7",
+      "ae_mse": 1.4322117567062378,
+      "mean_predictor_mse": 1.5134190320968628
+    },
+    {
+      "fold": 3,
+      "seed": 2,
+      "width": 20,
+      "donor": "P8",
+      "ae_mse": 1.52988862991333,
+      "mean_predictor_mse": 1.6245169639587402
+    },
+    {
+      "fold": 3,
+      "seed": 2,
+      "width": 50,
+      "donor": "P7",
+      "ae_mse": 1.4191572666168213,
+      "mean_predictor_mse": 1.5134190320968628
+    },
+    {
+      "fold": 3,
+      "seed": 2,
+      "width": 50,
+      "donor": "P8",
+      "ae_mse": 1.517322301864624,
+      "mean_predictor_mse": 1.6245169639587402
+    }
+  ],
+  "interval_scope": "Exploratory paired donor bootstrap after seed averaging; eight donors; overlapping outer training folds."
+}

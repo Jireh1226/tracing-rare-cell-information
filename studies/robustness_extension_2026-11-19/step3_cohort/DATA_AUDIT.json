@@ -1,0 +1,219 @@
+{
+ "cells": 704281,
+ "genes": 32357,
+ "nnz": 1074995091,
+ "shared_genes_with_hao": 32357,
+ "signature_matches_with_hao": 0,
+ "duplicate_cells_with_hao": 0,
+ "normalization": "log1p(raw / all-gene cell total * 1e6)",
+ "blocks": [
+  {
+   "block": 0,
+   "cells": 90496,
+   "genes_kept": 20368,
+   "cells_by_role": {
+    "fitting": 46565,
+    "validation": 23856,
+    "test": 20075
+   },
+   "gdT_by_role": {
+    "fitting": 2781,
+    "validation": 579,
+    "test": 448
+   },
+   "test_prevalence": 0.02231631382316314,
+   "marker_detection_in_fitting_gdT": {
+    "TRGV9": 0.2876663070837828,
+    "TRDV2": 0.3340524991010428,
+    "TRDC": 0.9611650485436891
+   },
+   "marker_detection_in_fitting_other": {
+    "TRGV9": 0.007354284670199158,
+    "TRDV2": 0.0007308605883427736,
+    "TRDC": 0.023387538826968757
+   }
+  },
+  {
+   "block": 1,
+   "cells": 86069,
+   "genes_kept": 20321,
+   "cells_by_role": {
+    "fitting": 40552,
+    "validation": 22573,
+    "test": 22944
+   },
+   "gdT_by_role": {
+    "fitting": 1337,
+    "validation": 1054,
+    "test": 490
+   },
+   "test_prevalence": 0.02135634588563459,
+   "marker_detection_in_fitting_gdT": {
+    "TRGV9": 0.40463724756918473,
+    "TRDV2": 0.3919222139117427,
+    "TRDC": 0.9536275243081525
+   },
+   "marker_detection_in_fitting_other": {
+    "TRGV9": 0.012469718220068851,
+    "TRDV2": 0.00045900803264057113,
+    "TRDC": 0.020706362361341324
+   }
+  },
+  {
+   "block": 2,
+   "cells": 86505,
+   "genes_kept": 20265,
+   "cells_by_role": {
+    "fitting": 42937,
+    "validation": 21200,
+    "test": 22368
+   },
+   "gdT_by_role": {
+    "fitting": 1477,
+    "validation": 872,
+    "test": 867
+   },
+   "test_prevalence": 0.038760729613733905,
+   "marker_detection_in_fitting_gdT": {
+    "TRGV9": 0.3155044008124577,
+    "TRDV2": 0.35071090047393366,
+    "TRDC": 0.9316181448882873
+   },
+   "marker_detection_in_fitting_other": {
+    "TRGV9": 0.009864930053063194,
+    "TRDV2": 0.0007477086348287506,
+    "TRDC": 0.035311143270622285
+   }
+  },
+  {
+   "block": 3,
+   "cells": 88477,
+   "genes_kept": 20225,
+   "cells_by_role": {
+    "fitting": 43260,
+    "validation": 21534,
+    "test": 23683
+   },
+   "gdT_by_role": {
+    "fitting": 1569,
+    "validation": 1383,
+    "test": 434
+   },
+   "test_prevalence": 0.018325381075032725,
+   "marker_detection_in_fitting_gdT": {
+    "TRGV9": 0.130019120458891,
+    "TRDV2": 0.14340344168260039,
+    "TRDC": 0.8693435309114084
+   },
+   "marker_detection_in_fitting_other": {
+    "TRGV9": 0.016670264565493753,
+    "TRDV2": 0.00035978988270849826,
+    "TRDC": 0.02439375404763618
+   }
+  },
+  {
+   "block": 4,
+   "cells": 85208,
+   "genes_kept": 20210,
+   "cells_by_role": {
+    "fitting": 38413,
+    "validation": 25586,
+    "test": 21209
+   },
+   "gdT_by_role": {
+    "fitting": 1313,
+    "validation": 1627,
+    "test": 1138
+   },
+   "test_prevalence": 0.05365646659437032,
+   "marker_detection_in_fitting_gdT": {
+    "TRGV9": 0.23305407463823308,
+    "TRDV2": 0.18126428027418126,
+    "TRDC": 0.9375476009139376
+   },
+   "marker_detection_in_fitting_other": {
+    "TRGV9": 0.020134770889487872,
+    "TRDV2": 0.0008086253369272236,
+    "TRDC": 0.027385444743935308
+   }
+  },
+  {
+   "block": 5,
+   "cells": 88438,
+   "genes_kept": 20603,
+   "cells_by_role": {
+    "fitting": 49755,
+    "validation": 19115,
+    "test": 19568
+   },
+   "gdT_by_role": {
+    "fitting": 3225,
+    "validation": 1097,
+    "test": 752
+   },
+   "test_prevalence": 0.038430089942763694,
+   "marker_detection_in_fitting_gdT": {
+    "TRGV9": 0.31596899224806196,
+    "TRDV2": 0.28527131782945736,
+    "TRDC": 0.8967441860465115
+   },
+   "marker_detection_in_fitting_other": {
+    "TRGV9": 0.023124865678057164,
+    "TRDV2": 0.0006662368364496025,
+    "TRDC": 0.03010960670535139
+   }
+  },
+  {
+   "block": 6,
+   "cells": 89267,
+   "genes_kept": 20481,
+   "cells_by_role": {
+    "fitting": 46056,
+    "validation": 20600,
+    "test": 22611
+   },
+   "gdT_by_role": {
+    "fitting": 2343,
+    "validation": 1078,
+    "test": 1112
+   },
+   "test_prevalence": 0.049179602848171244,
+   "marker_detection_in_fitting_gdT": {
+    "TRGV9": 0.3060179257362356,
+    "TRDV2": 0.33333333333333337,
+    "TRDC": 0.933845497225779
+   },
+   "marker_detection_in_fitting_other": {
+    "TRGV9": 0.00921922540205431,
+    "TRDV2": 0.0011438244915700135,
+    "TRDC": 0.024066067302633082
+   }
+  },
+  {
+   "block": 7,
+   "cells": 89821,
+   "genes_kept": 20519,
+   "cells_by_role": {
+    "fitting": 42205,
+    "validation": 25657,
+    "test": 21959
+   },
+   "gdT_by_role": {
+    "fitting": 2403,
+    "validation": 690,
+    "test": 315
+   },
+   "test_prevalence": 0.014344915524386357,
+   "marker_detection_in_fitting_gdT": {
+    "TRGV9": 0.44277985851019563,
+    "TRDV2": 0.4989596337910945,
+    "TRDC": 0.9513108614232209
+   },
+   "marker_detection_in_fitting_other": {
+    "TRGV9": 0.013843525450982361,
+    "TRDV2": 0.0005527360434149037,
+    "TRDC": 0.02499874378171951
+   }
+  }
+ ]
+}

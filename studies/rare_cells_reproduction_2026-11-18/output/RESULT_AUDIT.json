@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "clusterings_checked": 30,
+  "F1_scores_recomputed": 120,
+  "max_absolute_F1_discrepancy": 0.0,
+  "source_hashes_unchanged": true,
+  "expression_labels_and_normalization_recomputed": true,
+  "scope": "Saved-result audit; not independent refitting or software parity"
+}

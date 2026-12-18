@@ -1,0 +1,39 @@
+{
+  "scope": "natural-frequency numerical development, no H1/H2 results",
+  "pca": {
+    "train_mse": 0.048895147906463064,
+    "mean_train_mse": 0.1194081083994058,
+    "seconds": 1.0727297590347007
+  },
+  "fits": {
+    "linear": {
+      "best_epoch": 371,
+      "best_validation_mse": 0.05354386820981098,
+      "selected_train_mse": 0.04905313454270363,
+      "final_train_mse": 0.049058559328317645,
+      "final_validation_mse": 0.053602816485458615,
+      "seconds": 19.878788575006183,
+      "steps": 16000,
+      "peak_torch_allocated_mib": 369.59716796875,
+      "selected_sha256": "71ed01a8aee4d7c3f8e7a280b03e267bbd21d53868e9027d3051bded5a736c7f",
+      "config_sha256": "1bb864345357de4381bda6696557e24726d0465963794aba2c0d221610e9d818"
+    },
+    "relu": {
+      "best_epoch": 371,
+      "best_validation_mse": 0.04842607866804482,
+      "selected_train_mse": 0.04314412804245949,
+      "final_train_mse": 0.04312832725644112,
+      "final_validation_mse": 0.0484422426679062,
+      "seconds": 19.780609423993155,
+      "steps": 16000,
+      "peak_torch_allocated_mib": 369.59716796875,
+      "selected_sha256": "b78063090dd70d8f0cf2a6bdced25e7667738fd926715c97f0af4235db94d3a4",
+      "config_sha256": "d3f66224b9cfdfa6d70bbc12ec4a14a91840700327e01345c8256c35bbf0eaec"
+    }
+  },
+  "final_linear_relative_excess": 0.0023174664730030194,
+  "selected_linear_relative_excess": 0.0022405333024753385,
+  "optimization_gate": true,
+  "repeatability_max_parameter_difference": 0.0,
+  "repeatability_gate": true
+}

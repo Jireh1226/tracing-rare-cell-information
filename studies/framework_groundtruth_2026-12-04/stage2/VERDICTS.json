@@ -1,0 +1,5911 @@
+{
+ "frozen_values": {
+  "m_safe": 0.4,
+  "m_unsafe": 0.9,
+  "gap_threshold": 1.25,
+  "ap_margin": 0.05,
+  "gap_ratio": "relative to condition A of the same unit, dimension and model",
+  "frozen_utc": "2026-12-05T08:07:35.361591+00:00"
+ },
+ "units_evaluated": 24,
+ "run_checks": {
+  "all_units_pass": true,
+  "code_path_check": [
+   {
+    "fold": 0,
+    "passed": true,
+    "largest_relative_difference": 0.0
+   }
+  ],
+  "code_path_passed": true,
+  "frozen_files_unchanged": true,
+  "files_changed_since_freeze": [],
+  "spec_amended_since_freeze": false,
+  "references_complete": 8,
+  "references_fitted_with_frozen_files": true,
+  "index_equals_frozen_prediction": true,
+  "gpu_hours_fits": 13.153801725582712,
+  "units": [
+   {
+    "unit": "Vd2_fold0_draw0",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.9895227544204266e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 2090.4975583329797,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "Vd2_fold0_draw1",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.9852027281565665e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 2085.4306341367774,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "Vd2_fold0_draw2",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.9897497757427946e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 2083.614095953759,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "Vd2_fold1_draw0",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.9732884781364505e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 2047.637843922712,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "Vd2_fold1_draw1",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.969048325941593e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 2046.4361561238766,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "Vd2_fold1_draw2",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.9644066948852208e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 2042.7646884080023,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "Vd2_fold2_draw0",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 3.076405572835971e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 1882.603758205194,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "Vd2_fold2_draw1",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 3.13534890992602e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 1843.4746837001294,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "Vd2_fold2_draw2",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 3.0956838550338564e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 1839.9335145489313,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "Vd2_fold3_draw0",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.2898492749991883e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 1925.0151125253178,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "Vd2_fold3_draw1",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.2791729657748276e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 1918.1786106629297,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "Vd2_fold3_draw2",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.2836663254881386e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 1913.9787827888504,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "MAIT_fold0_draw0",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.9727374823705656e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 2086.7885995819233,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "MAIT_fold0_draw1",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.9636214403916835e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 2079.152326365933,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "MAIT_fold0_draw2",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.983120598630152e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 2077.7314574099146,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "MAIT_fold1_draw0",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.9914984923276038e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 2041.9142267191783,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "MAIT_fold1_draw1",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.962204375027064e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 2041.89860085072,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "MAIT_fold1_draw2",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.9831600018600587e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 2037.5354594248347,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "MAIT_fold2_draw0",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 3.1121387013649616e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 1876.544797169976,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "MAIT_fold2_draw1",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 3.090016320696331e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 1836.2398211867549,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "MAIT_fold2_draw2",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 3.059136697913752e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 1832.4986950489692,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "MAIT_fold3_draw0",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.2729620402997219e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 1913.906388425734,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "MAIT_fold3_draw1",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.2769078140646698e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 1907.023682453204,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "MAIT_fold3_draw2",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 1.2763339487276005e-14,
+    "pca_residual_ok": true,
+    "gpu_seconds": 1902.8867181511596,
+    "relu_fits": 32,
+    "evaluated_with_frozen_files": true
+   }
+  ]
+ },
+ "primary": {
+  "Vd2": {
+   "G1a pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.1781957584399859
+     ],
+     "1": [
+      0.3825227379783094
+     ],
+     "2": [
+      0.16877163814265958
+     ],
+     "3": [
+      0.40575941848189734
+     ]
+    },
+    "mean": [
+     0.2838123882607131
+    ]
+   },
+   "G2 pca d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.6007641537355175,
+     0.7531536775429188,
+     0.726442235962264,
+     0.7924163081032444
+    ],
+    "mean": 0.7181940938359862,
+    "reference": "all genes",
+    "AP_code": 0.12615462982339348,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.5372717550048675,
+     0.7733634682925992,
+     0.5577309804657137,
+     0.7328988512681759
+    ],
+    "mean": 0.6503162637578391,
+    "reference": "all genes",
+    "AP_code": 0.19403245990154064,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=25": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.34500784331146006,
+     0.6682971559554013,
+     0.26742868694468,
+     0.5379626011792181
+    ],
+    "mean": 0.45467407184769,
+    "reference": "all genes",
+    "AP_code": 0.38967465181168975,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=50": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.288795520360621,
+     0.6399940746989289,
+     0.21307033716154086,
+     0.4851188311325679
+    ],
+    "mean": 0.40674469083841464,
+    "reference": "all genes",
+    "AP_code": 0.4376040328209651,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=100": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.2842803698010852,
+     0.6256428543962228,
+     0.20509172641407045,
+     0.47957594783874513
+    ],
+    "mean": 0.3986477246125309,
+    "reference": "all genes",
+    "AP_code": 0.44570099904684873,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=200": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.268187529979347,
+     0.590246206573503,
+     0.19779352625662247,
+     0.4771635023667396
+    ],
+    "mean": 0.38334769129405305,
+    "reference": "all genes",
+    "AP_code": 0.46100103236532664,
+    "AP_reference": 0.8443487236593796
+   },
+   "F1 pca": {
+    "verdict": "unresolved",
+    "units": 12,
+    "as_predicted": 4,
+    "opposite": 0,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      0.7904761904761904
+     ],
+     "1": [
+      0.8285714285714287
+     ],
+     "2": [
+      0.6
+     ],
+     "3": [
+      0.6
+     ]
+    },
+    "mean": [
+     0.7047619047619048
+    ]
+   },
+   "F2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.049896955719108,
+      1.3389751282917857,
+      1.5221392586291607
+     ],
+     "1": [
+      1.074648135594647,
+      1.3872091777998177,
+      1.4730965851088051
+     ],
+     "2": [
+      1.073343966102838,
+      1.2907744675204997,
+      1.494820388316226
+     ],
+     "3": [
+      1.0847804816948114,
+      1.2308881149630018,
+      1.5787648128072576
+     ]
+    },
+    "mean": [
+     1.070667384777851,
+     1.3119617221437765,
+     1.5172052612153621
+    ]
+   },
+   "F4 pca": {
+    "safe": {
+     "scored": 100,
+     "correct": 96
+    },
+    "unsafe": {
+     "scored": 87,
+     "correct": 85
+    },
+    "between": 41,
+    "overall": 0.9679144385026738,
+    "verdict": "supported"
+   },
+   "D1 pca": {
+    "verdict": "contradicted",
+    "units": 12,
+    "as_predicted": 0,
+    "opposite": 12,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      -1.8260291689371755
+     ],
+     "1": [
+      -3.1761838926751658
+     ],
+     "2": [
+      -5.112908547563254
+     ],
+     "3": [
+      -3.5850338754153395
+     ]
+    },
+    "mean": [
+     -3.425038871147733
+    ]
+   },
+   "D2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      5.995432832879396,
+      8.126881228075925,
+      12.728975762335315
+     ],
+     "1": [
+      5.740335357446281,
+      7.452504320552673,
+      13.571335909749846
+     ],
+     "2": [
+      9.43193329965889,
+      11.360482312121553,
+      19.613567198352925
+     ],
+     "3": [
+      8.386335914799334,
+      10.359004046863184,
+      18.520339380063067
+     ]
+    },
+    "mean": [
+     7.388509351195975,
+     9.324717976903335,
+     16.10855456262529
+    ]
+   },
+   "G1a relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.05043811052459194
+     ],
+     "1": [
+      0.05892776429651447
+     ],
+     "2": [
+      0.048202962609993606
+     ],
+     "3": [
+      0.11657437066664718
+     ]
+    },
+    "mean": [
+     0.0685358020244368
+    ]
+   },
+   "G2 relu d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.5957952907901154,
+     0.757506427254799,
+     0.7440980633705284,
+     0.8043134281907695
+    ],
+    "mean": 0.725428302401553,
+    "reference": "all genes",
+    "AP_code": 0.1189204212578266,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.5578195259801556,
+     0.7651386655706216,
+     0.5093016193268428,
+     0.7515443794673985
+    ],
+    "mean": 0.6459510475862545,
+    "reference": "all genes",
+    "AP_code": 0.19839767607312506,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=25": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.24461311732641677,
+     0.4053326531804445,
+     0.10841768264712408,
+     0.3312821030138163
+    ],
+    "mean": 0.27241138904195045,
+    "reference": "all genes",
+    "AP_code": 0.5719373346174292,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=50": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.17468080731417382,
+     0.34773193739847197,
+     0.06176189135748844,
+     0.18408222892463177
+    ],
+    "mean": 0.1920642162486915,
+    "reference": "all genes",
+    "AP_code": 0.6522845074106881,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=100": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.16120329052888885,
+     0.28410265126356493,
+     0.05730661272685426,
+     0.1850903601859021
+    ],
+    "mean": 0.1719257286763025,
+    "reference": "all genes",
+    "AP_code": 0.6724229949830772,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=200": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 11,
+    "fold_means": [
+     0.13902690830745723,
+     0.2684756743689266,
+     0.05000466645955903,
+     0.22456421276776486
+    ],
+    "mean": 0.17051786547592696,
+    "reference": "all genes",
+    "AP_code": 0.6738308581834528,
+    "AP_reference": 0.8443487236593796
+   },
+   "F1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.961904761904762
+     ],
+     "1": [
+      0.961904761904762
+     ],
+     "2": [
+      0.980952380952381
+     ],
+     "3": [
+      1.0
+     ]
+    },
+    "mean": [
+     0.9761904761904763
+    ]
+   },
+   "F2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.0526409061348048,
+      1.2549988228045548,
+      1.9486435420573265
+     ],
+     "1": [
+      1.0677143450911544,
+      1.2862286675111796,
+      1.8344969909500246
+     ],
+     "2": [
+      0.9999868346013318,
+      1.2067679799607598,
+      1.602183138345849
+     ],
+     "3": [
+      1.0228738614683952,
+      1.1190332674412242,
+      1.939687238047002
+     ]
+    },
+    "mean": [
+     1.0358039868239215,
+     1.2167571844294296,
+     1.8312527273500505
+    ]
+   },
+   "F4 relu": {
+    "safe": {
+     "scored": 100,
+     "correct": 96
+    },
+    "unsafe": {
+     "scored": 87,
+     "correct": 87
+    },
+    "between": 41,
+    "overall": 0.9786096256684492,
+    "verdict": "supported"
+   },
+   "D1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 10,
+    "opposite": 2,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.2515940447637348
+     ],
+     "1": [
+      1.9648161837983835
+     ],
+     "2": [
+      17.4615083887272
+     ],
+     "3": [
+      16.661246675241888
+     ]
+    },
+    "mean": [
+     9.084791323132803
+    ]
+   },
+   "D2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      4.940087452587342,
+      8.613526561253652,
+      8.459527483910383
+     ],
+     "1": [
+      4.7045498885192885,
+      10.001452556397316,
+      8.495841884465143
+     ],
+     "2": [
+      8.136540263495696,
+      25.99677244775516,
+      12.89935715730744
+     ],
+     "3": [
+      6.416264619304505,
+      22.892484428190375,
+      10.491608531482354
+     ]
+    },
+    "mean": [
+     6.049360555976708,
+     16.876058998399127,
+     10.086583764291328
+    ]
+   }
+  },
+  "MAIT": {
+   "G1b pca": {
+    "verdict": "contradicted",
+    "units": 12,
+    "as_predicted": 1,
+    "opposite": 11,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      0.026866287016700612
+     ],
+     "1": [
+      0.0039913968987601205
+     ],
+     "2": [
+      0.005685393135794785
+     ],
+     "3": [
+      0.023006328253992774
+     ]
+    },
+    "mean": [
+     0.014887351326312073
+    ]
+   },
+   "G2 pca d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.6002165934615613,
+     0.4808647471014245,
+     0.2695723751471426,
+     0.4142715917415587
+    ],
+    "mean": 0.4412313268629218,
+    "reference": "all genes",
+    "AP_code": 0.40877800991818086,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.1425284389025715,
+     0.07076632810754051,
+     0.07253700635313658,
+     0.1579199463780423
+    ],
+    "mean": 0.1109379299353227,
+    "reference": "all genes",
+    "AP_code": 0.7390714068457799,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=25": {
+    "verdict": "unresolved",
+    "units": 12,
+    "above_margin": 4,
+    "fold_means": [
+     0.04387998088410716,
+     0.014130716424504364,
+     0.014235368618064181,
+     0.0639904032212818
+    ],
+    "mean": 0.03405911728698938,
+    "reference": "all genes",
+    "AP_code": 0.8159502194941134,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=50": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.009792837279991362,
+     0.0029105884429340887,
+     0.008165949939241135,
+     0.045654782100825186
+    ],
+    "mean": 0.011734620800752263,
+    "reference": "all genes",
+    "AP_code": 0.8382747159803506,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=100": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.009875771014626408,
+     0.0033155860120086533,
+     0.006688503295839994,
+     0.04330907891013832
+    ],
+    "mean": 0.01085934930084014,
+    "reference": "all genes",
+    "AP_code": 0.8391499874802624,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=200": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.007468604166633382,
+     0.007422790356369576,
+     0.0163153787107773,
+     0.04630252751321484
+    ],
+    "mean": 0.015643023103432085,
+    "reference": "all genes",
+    "AP_code": 0.8343663136776707,
+    "AP_reference": 0.8500093367811027
+   },
+   "F1 pca": {
+    "verdict": "unresolved",
+    "units": 12,
+    "as_predicted": 7,
+    "opposite": 0,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      0.7333333333333334
+     ],
+     "1": [
+      0.7714285714285715
+     ],
+     "2": [
+      0.8285714285714287
+     ],
+     "3": [
+      0.8285714285714287
+     ]
+    },
+    "mean": [
+     0.7904761904761907
+    ]
+   },
+   "F2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.0689491107241214,
+      1.2849794597152386,
+      1.3477228455957206
+     ],
+     "1": [
+      1.1380629395362194,
+      1.2528832162524164,
+      1.2879602689503655
+     ],
+     "2": [
+      1.1757123211194342,
+      1.2557304513450616,
+      1.2828149630220957
+     ],
+     "3": [
+      1.211017641911446,
+      1.327791276733648,
+      1.3975201479084873
+     ]
+    },
+    "mean": [
+     1.1484355033228053,
+     1.2803461010115913,
+     1.3290045563691673
+    ]
+   },
+   "F4 pca": {
+    "safe": {
+     "scored": 102,
+     "correct": 102
+    },
+    "unsafe": {
+     "scored": 84,
+     "correct": 84
+    },
+    "between": 42,
+    "overall": 1.0,
+    "verdict": "supported"
+   },
+   "D1 pca": {
+    "verdict": "contradicted",
+    "units": 12,
+    "as_predicted": 0,
+    "opposite": 12,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      -0.8608884581568516
+     ],
+     "1": [
+      -0.8096985671508348
+     ],
+     "2": [
+      -1.3214414287276377
+     ],
+     "3": [
+      -0.8795708241771596
+     ]
+    },
+    "mean": [
+     -0.967899819553121
+    ]
+   },
+   "D2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      4.807996811876412,
+      5.212373138826928,
+      6.4562874627522975
+     ],
+     "1": [
+      4.629678577804416,
+      4.753276338744521,
+      5.861773138432921
+     ],
+     "2": [
+      4.909239599213797,
+      5.239308341184451,
+      6.895208804705445
+     ],
+     "3": [
+      4.863659341561127,
+      5.127006988148185,
+      6.254470324063223
+     ]
+    },
+    "mean": [
+     4.802643582613938,
+     5.0829912017260215,
+     6.366934932488473
+    ]
+   },
+   "G1b relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -0.058330981916020486
+     ],
+     "1": [
+      -0.004265848762887603
+     ],
+     "2": [
+      -0.030993077444373
+     ],
+     "3": [
+      -0.022335496070243394
+     ]
+    },
+    "mean": [
+     -0.02898135104838112
+    ]
+   },
+   "G2 relu d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.625250433182194,
+     0.4688999232632216,
+     0.3057088958304179,
+     0.4204425002230388
+    ],
+    "mean": 0.455075438124718,
+    "reference": "all genes",
+    "AP_code": 0.39493389865638456,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.19659457585339943,
+     0.08075810548100837,
+     0.1384393945232687,
+     0.18451947945697425
+    ],
+    "mean": 0.1500778888286627,
+    "reference": "all genes",
+    "AP_code": 0.69993144795244,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=25": {
+    "verdict": "unresolved",
+    "units": 12,
+    "above_margin": 3,
+    "fold_means": [
+     -0.0343334670006226,
+     0.009831178359957504,
+     0.014715082364754162,
+     0.05453453385105511
+    ],
+    "mean": 0.011186831893786045,
+    "reference": "all genes",
+    "AP_code": 0.8388225048873167,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=50": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.05693808960531229,
+     0.001277672973751624,
+     0.001183476640186661,
+     0.028465206065933796
+    ],
+    "mean": -0.0065029334813600514,
+    "reference": "all genes",
+    "AP_code": 0.8565122702624627,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=100": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.04952143563039598,
+     0.0009479846263907854,
+     0.0013211222887687946,
+     0.03134837264844773
+    ],
+    "mean": -0.003975989016697166,
+    "reference": "all genes",
+    "AP_code": 0.8539853257977997,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=200": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.035578392279606054,
+     0.002858045890066404,
+     0.009397321738385811,
+     0.02619961589374283
+    ],
+    "mean": 0.0007191478106472471,
+    "reference": "all genes",
+    "AP_code": 0.8492901889704553,
+    "AP_reference": 0.8500093367811027
+   },
+   "F1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.942857142857143
+     ],
+     "1": [
+      0.961904761904762
+     ],
+     "2": [
+      0.942857142857143
+     ],
+     "3": [
+      0.942857142857143
+     ]
+    },
+    "mean": [
+     0.9476190476190478
+    ]
+   },
+   "F2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.042857518317607,
+      1.2406588144941413,
+      1.715262170995067
+     ],
+     "1": [
+      1.1017572203484616,
+      1.2342976886583974,
+      1.6249634951539338
+     ],
+     "2": [
+      1.1344064444798703,
+      1.2268135100733006,
+      1.6045677458462595
+     ],
+     "3": [
+      1.1315610137754346,
+      1.2360719302187348,
+      1.7645515186007301
+     ]
+    },
+    "mean": [
+     1.1026455492303433,
+     1.2344604858611434,
+     1.6773362326489973
+    ]
+   },
+   "F4 relu": {
+    "safe": {
+     "scored": 102,
+     "correct": 94
+    },
+    "unsafe": {
+     "scored": 84,
+     "correct": 84
+    },
+    "between": 42,
+    "overall": 0.956989247311828,
+    "verdict": "supported"
+   },
+   "D1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      3.8966319132545952
+     ],
+     "1": [
+      3.959558891870831
+     ],
+     "2": [
+      5.343214013646853
+     ],
+     "3": [
+      3.914831993617985
+     ]
+    },
+    "mean": [
+     4.278559203097566
+    ]
+   },
+   "D2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 11,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      4.273258656981976,
+      7.653185746060103,
+      4.395768100419606
+     ],
+     "1": [
+      4.2305523115937,
+      7.67849284913616,
+      4.346402877034518
+     ],
+     "2": [
+      4.188517815579948,
+      9.31512624887089,
+      4.451461589756068
+     ],
+     "3": [
+      4.307437186916303,
+      7.8410310404877395,
+      4.461685501635833
+     ]
+    },
+    "mean": [
+     4.249941492767982,
+     8.121958971138723,
+     4.413829517211506
+    ]
+   }
+  },
+  "framework claims (PCA in both populations)": {
+   "F1": "unresolved",
+   "F2": "supported",
+   "F3": "supported",
+   "F4": "supported"
+  },
+  "framework claims, ReLU model": {
+   "F1": "supported",
+   "F2": "supported",
+   "F3": "supported",
+   "F4": "supported"
+  }
+ },
+ "K2 gating genes removed (G1, G2 at d = 50)": {
+  "Vd2": {
+   "G1a pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.17877020042898786
+     ],
+     "1": [
+      0.36815222289920135
+     ],
+     "2": [
+      0.1686841863865478
+     ],
+     "3": [
+      0.4049142510247237
+     ]
+    },
+    "mean": [
+     0.2801302151848652
+    ]
+   },
+   "G2 pca d=50": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.2900594158425314,
+     0.6150697261226302,
+     0.21933157008597404,
+     0.48057230054868444
+    ],
+    "mean": 0.40125825314995495,
+    "reference": "all genes",
+    "AP_code": 0.4315423060233281,
+    "AP_reference": 0.8328005591732831
+   },
+   "G1a relu": {
+    "verdict": "unresolved",
+    "units": 12,
+    "as_predicted": 10,
+    "opposite": 2,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      0.052708776233912236
+     ],
+     "1": [
+      -0.021207115843879337
+     ],
+     "2": [
+      0.03587748422399591
+     ],
+     "3": [
+      0.11994677022825469
+     ]
+    },
+    "mean": [
+     0.04683147871057088
+    ]
+   },
+   "G2 relu d=50": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 11,
+    "fold_means": [
+     0.18052084429354787,
+     0.30814360846609873,
+     0.05312054595736878,
+     0.2203996959365506
+    ],
+    "mean": 0.19054617366339147,
+    "reference": "all genes",
+    "AP_code": 0.6422543855098918,
+    "AP_reference": 0.8328005591732831
+   }
+  },
+  "MAIT": {
+   "G1b pca": {
+    "verdict": "contradicted",
+    "units": 12,
+    "as_predicted": 1,
+    "opposite": 11,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      0.02925303539013339
+     ],
+     "1": [
+      0.007404244565200428
+     ],
+     "2": [
+      0.009363264476122716
+     ],
+     "3": [
+      0.02939636350046319
+     ]
+    },
+    "mean": [
+     0.018854226982979932
+    ]
+   },
+   "G2 pca d=50": {
+    "verdict": "unresolved",
+    "units": 12,
+    "above_margin": 3,
+    "fold_means": [
+     -0.008377384286054982,
+     0.007682793855988431,
+     0.008916343065799285,
+     0.055121639654360934
+    ],
+    "mean": 0.015835848072523417,
+    "reference": "all genes",
+    "AP_code": 0.8295711112334289,
+    "AP_reference": 0.8454069593059522
+   },
+   "G1b relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 11,
+    "opposite": 1,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -0.0533968087854985
+     ],
+     "1": [
+      -0.0026615392022769266
+     ],
+     "2": [
+      -0.02581336977819663
+     ],
+     "3": [
+      -0.01379668767054539
+     ]
+    },
+    "mean": [
+     -0.02391710135912936
+    ]
+   },
+   "G2 relu d=50": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.055055282288400176,
+     0.003110393472853542,
+     0.0017325950090651225,
+     0.03724250486233127
+    ],
+    "mean": -0.00324244723603756,
+    "reference": "all genes",
+    "AP_code": 0.8486494065419897,
+    "AP_reference": 0.8454069593059522
+   }
+  }
+ },
+ "K3 cells near a gate threshold dropped (G1, G2)": {
+  "Vd2": {
+   "G1a pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.18269555976696186
+     ],
+     "1": [
+      0.3825227379783094
+     ],
+     "2": [
+      0.16892347057440235
+     ],
+     "3": [
+      0.408014435014747
+     ]
+    },
+    "mean": [
+     0.28553905083360515
+    ]
+   },
+   "G2 pca d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.6106025886205465,
+     0.7531536775429188,
+     0.7271018860178834,
+     0.7971934901437278
+    ],
+    "mean": 0.722012910581269,
+    "reference": "all genes",
+    "AP_code": 0.1262544431636841,
+    "AP_reference": 0.8482673537449532
+   },
+   "G2 pca d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.5459683706346972,
+     0.7733634682925992,
+     0.5581725876075345,
+     0.7373489422521785
+    ],
+    "mean": 0.6537133421967524,
+    "reference": "all genes",
+    "AP_code": 0.19455401154820087,
+    "AP_reference": 0.8482673537449532
+   },
+   "G2 pca d=25": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.3530504691732909,
+     0.6682971559554013,
+     0.2676176551892173,
+     0.5411210961252583
+    ],
+    "mean": 0.45752159411079196,
+    "reference": "all genes",
+    "AP_code": 0.3907457596341611,
+    "AP_reference": 0.8482673537449532
+   },
+   "G2 pca d=50": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.29591047565943357,
+     0.6399940746989289,
+     0.2132089239133769,
+     0.48790491796546176
+    ],
+    "mean": 0.40925459805930026,
+    "reference": "all genes",
+    "AP_code": 0.43901275568565296,
+    "AP_reference": 0.8482673537449532
+   },
+   "G2 pca d=100": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.2915390947305809,
+     0.6256428543962228,
+     0.20521306030043515,
+     0.48239248284146236
+    ],
+    "mean": 0.40119687306717533,
+    "reference": "all genes",
+    "AP_code": 0.4470704806777778,
+    "AP_reference": 0.8482673537449532
+   },
+   "G2 pca d=200": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.2748934332201582,
+     0.590246206573503,
+     0.19790096799194692,
+     0.4798497269555129
+    ],
+    "mean": 0.3857225836852803,
+    "reference": "all genes",
+    "AP_code": 0.462544770059673,
+    "AP_reference": 0.8482673537449532
+   },
+   "F1 pca": {
+    "verdict": "unresolved",
+    "units": 12,
+    "as_predicted": 4,
+    "opposite": 0,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      0.7904761904761904
+     ],
+     "1": [
+      0.8285714285714287
+     ],
+     "2": [
+      0.6
+     ],
+     "3": [
+      0.6
+     ]
+    },
+    "mean": [
+     0.7047619047619048
+    ]
+   },
+   "F2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.049896955719108,
+      1.3389751282917857,
+      1.5221392586291607
+     ],
+     "1": [
+      1.074648135594647,
+      1.3872091777998177,
+      1.4730965851088051
+     ],
+     "2": [
+      1.073343966102838,
+      1.2907744675204997,
+      1.494820388316226
+     ],
+     "3": [
+      1.0847804816948114,
+      1.2308881149630018,
+      1.5787648128072576
+     ]
+    },
+    "mean": [
+     1.070667384777851,
+     1.3119617221437765,
+     1.5172052612153621
+    ]
+   },
+   "F4 pca": {
+    "safe": {
+     "scored": 100,
+     "correct": 96
+    },
+    "unsafe": {
+     "scored": 87,
+     "correct": 85
+    },
+    "between": 41,
+    "overall": 0.9679144385026738,
+    "verdict": "supported"
+   },
+   "D1 pca": {
+    "verdict": "contradicted",
+    "units": 12,
+    "as_predicted": 0,
+    "opposite": 12,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      -1.8260291689371755
+     ],
+     "1": [
+      -3.1761838926751658
+     ],
+     "2": [
+      -5.112908547563254
+     ],
+     "3": [
+      -3.5850338754153395
+     ]
+    },
+    "mean": [
+     -3.425038871147733
+    ]
+   },
+   "D2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      5.995432832879396,
+      8.126881228075925,
+      12.728975762335315
+     ],
+     "1": [
+      5.740335357446281,
+      7.452504320552673,
+      13.571335909749846
+     ],
+     "2": [
+      9.43193329965889,
+      11.360482312121553,
+      19.613567198352925
+     ],
+     "3": [
+      8.386335914799334,
+      10.359004046863184,
+      18.520339380063067
+     ]
+    },
+    "mean": [
+     7.388509351195975,
+     9.324717976903335,
+     16.10855456262529
+    ]
+   },
+   "G1a relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.05351183128169782
+     ],
+     "1": [
+      0.05892776429651447
+     ],
+     "2": [
+      0.04810700333716814
+     ],
+     "3": [
+      0.11688428059074008
+     ]
+    },
+    "mean": [
+     0.06935771987653012
+    ]
+   },
+   "G2 relu d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.605633529793565,
+     0.757506427254799,
+     0.7447506287734792,
+     0.8091597331107462
+    ],
+    "mean": 0.7292625797331472,
+    "reference": "all genes",
+    "AP_code": 0.11900477401180586,
+    "AP_reference": 0.8482673537449532
+   },
+   "G2 relu d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.5673395641525696,
+     0.7651386655706216,
+     0.5097348012656431,
+     0.7561107380428934
+    ],
+    "mean": 0.649580942257932,
+    "reference": "all genes",
+    "AP_code": 0.1986864114870213,
+    "AP_reference": 0.8482673537449532
+   },
+   "G2 relu d=25": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.2524516449734722,
+     0.4053326531804445,
+     0.1084930997541292,
+     0.33322050967083433
+    ],
+    "mean": 0.27487447689472005,
+    "reference": "all genes",
+    "AP_code": 0.573392876850233,
+    "AP_reference": 0.8482673537449532
+   },
+   "G2 relu d=50": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.1799256159069433,
+     0.34773193739847197,
+     0.061775221770893785,
+     0.18504993722267926
+    ],
+    "mean": 0.19362067807474706,
+    "reference": "all genes",
+    "AP_code": 0.6546466756702061,
+    "AP_reference": 0.8482673537449532
+   },
+   "G2 relu d=100": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.16768701750009254,
+     0.28410265126356493,
+     0.05730782646623992,
+     0.18607085318188202
+    ],
+    "mean": 0.1737920871029449,
+    "reference": "all genes",
+    "AP_code": 0.6744752666420083,
+    "AP_reference": 0.8482673537449532
+   },
+   "G2 relu d=200": {
+    "verdict": "unresolved",
+    "units": 12,
+    "above_margin": 11,
+    "fold_means": [
+     0.14259699871584733,
+     0.2684756743689266,
+     0.049988435526329957,
+     0.22581173300409504
+    ],
+    "mean": 0.17171821040379975,
+    "reference": "all genes",
+    "AP_code": 0.6765491433411533,
+    "AP_reference": 0.8482673537449532
+   },
+   "F1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.961904761904762
+     ],
+     "1": [
+      0.961904761904762
+     ],
+     "2": [
+      0.980952380952381
+     ],
+     "3": [
+      1.0
+     ]
+    },
+    "mean": [
+     0.9761904761904763
+    ]
+   },
+   "F2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.0526409061348048,
+      1.2549988228045548,
+      1.9486435420573265
+     ],
+     "1": [
+      1.0677143450911544,
+      1.2862286675111796,
+      1.8344969909500246
+     ],
+     "2": [
+      0.9999868346013318,
+      1.2067679799607598,
+      1.602183138345849
+     ],
+     "3": [
+      1.0228738614683952,
+      1.1190332674412242,
+      1.939687238047002
+     ]
+    },
+    "mean": [
+     1.0358039868239215,
+     1.2167571844294296,
+     1.8312527273500505
+    ]
+   },
+   "F4 relu": {
+    "safe": {
+     "scored": 100,
+     "correct": 96
+    },
+    "unsafe": {
+     "scored": 87,
+     "correct": 87
+    },
+    "between": 41,
+    "overall": 0.9786096256684492,
+    "verdict": "supported"
+   },
+   "D1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 10,
+    "opposite": 2,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.2515940447637348
+     ],
+     "1": [
+      1.9648161837983835
+     ],
+     "2": [
+      17.4615083887272
+     ],
+     "3": [
+      16.661246675241888
+     ]
+    },
+    "mean": [
+     9.084791323132803
+    ]
+   },
+   "D2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      4.940087452587342,
+      8.613526561253652,
+      8.459527483910383
+     ],
+     "1": [
+      4.7045498885192885,
+      10.001452556397316,
+      8.495841884465143
+     ],
+     "2": [
+      8.136540263495696,
+      25.99677244775516,
+      12.89935715730744
+     ],
+     "3": [
+      6.416264619304505,
+      22.892484428190375,
+      10.491608531482354
+     ]
+    },
+    "mean": [
+     6.049360555976708,
+     16.876058998399127,
+     10.086583764291328
+    ]
+   }
+  },
+  "MAIT": {
+   "G1b pca": {
+    "verdict": "contradicted",
+    "units": 12,
+    "as_predicted": 2,
+    "opposite": 10,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      0.01547879858026339
+     ],
+     "1": [
+      0.0038398185502245274
+     ],
+     "2": [
+      0.004869360993688472
+     ],
+     "3": [
+      0.02841109494129231
+     ]
+    },
+    "mean": [
+     0.013149768266367176
+    ]
+   },
+   "G2 pca d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.6012709636495726,
+     0.49604981640154994,
+     0.28252058493197146,
+     0.4458785361017345
+    ],
+    "mean": 0.45642997527120716,
+    "reference": "all genes",
+    "AP_code": 0.40974153318007883,
+    "AP_reference": 0.8661715084512861
+   },
+   "G2 pca d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.13636132197312034,
+     0.07447516342915243,
+     0.07474597981286175,
+     0.16717594255389098
+    ],
+    "mean": 0.11318960194225637,
+    "reference": "all genes",
+    "AP_code": 0.7529819065090296,
+    "AP_reference": 0.8661715084512861
+   },
+   "G2 pca d=25": {
+    "verdict": "unresolved",
+    "units": 12,
+    "above_margin": 4,
+    "fold_means": [
+     0.038407254066020226,
+     0.017698272991932162,
+     0.016146060622745557,
+     0.06939537345007223
+    ],
+    "mean": 0.03541174028269254,
+    "reference": "all genes",
+    "AP_code": 0.8307597681685932,
+    "AP_reference": 0.8661715084512861
+   },
+   "G2 pca d=50": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 1,
+    "fold_means": [
+     -0.022088183561366253,
+     0.006365196038595977,
+     0.009274871791392192,
+     0.048694716720147246
+    ],
+    "mean": 0.010561650247192291,
+    "reference": "all genes",
+    "AP_code": 0.8556098582040937,
+    "AP_reference": 0.8661715084512861
+   },
+   "G2 pca d=100": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.0190648503865161,
+     0.007198437403132862,
+     0.00719172600688367,
+     0.04571627494425601
+    ],
+    "mean": 0.01026039699193911,
+    "reference": "all genes",
+    "AP_code": 0.855911111459347,
+    "AP_reference": 0.8661715084512861
+   },
+   "G2 pca d=200": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 1,
+    "fold_means": [
+     -0.021128048879881806,
+     0.011033448718618147,
+     0.016319944780845013,
+     0.04841469343640089
+    ],
+    "mean": 0.01366000951399556,
+    "reference": "all genes",
+    "AP_code": 0.8525114989372903,
+    "AP_reference": 0.8661715084512861
+   },
+   "F1 pca": {
+    "verdict": "unresolved",
+    "units": 12,
+    "as_predicted": 7,
+    "opposite": 0,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      0.7333333333333334
+     ],
+     "1": [
+      0.7714285714285715
+     ],
+     "2": [
+      0.8285714285714287
+     ],
+     "3": [
+      0.8285714285714287
+     ]
+    },
+    "mean": [
+     0.7904761904761907
+    ]
+   },
+   "F2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.0689491107241214,
+      1.2849794597152386,
+      1.3477228455957206
+     ],
+     "1": [
+      1.1380629395362194,
+      1.2528832162524164,
+      1.2879602689503655
+     ],
+     "2": [
+      1.1757123211194342,
+      1.2557304513450616,
+      1.2828149630220957
+     ],
+     "3": [
+      1.211017641911446,
+      1.327791276733648,
+      1.3975201479084873
+     ]
+    },
+    "mean": [
+     1.1484355033228053,
+     1.2803461010115913,
+     1.3290045563691673
+    ]
+   },
+   "F4 pca": {
+    "safe": {
+     "scored": 102,
+     "correct": 102
+    },
+    "unsafe": {
+     "scored": 84,
+     "correct": 84
+    },
+    "between": 42,
+    "overall": 1.0,
+    "verdict": "supported"
+   },
+   "D1 pca": {
+    "verdict": "contradicted",
+    "units": 12,
+    "as_predicted": 0,
+    "opposite": 12,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      -0.8608884581568516
+     ],
+     "1": [
+      -0.8096985671508348
+     ],
+     "2": [
+      -1.3214414287276377
+     ],
+     "3": [
+      -0.8795708241771596
+     ]
+    },
+    "mean": [
+     -0.967899819553121
+    ]
+   },
+   "D2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      4.807996811876412,
+      5.212373138826928,
+      6.4562874627522975
+     ],
+     "1": [
+      4.629678577804416,
+      4.753276338744521,
+      5.861773138432921
+     ],
+     "2": [
+      4.909239599213797,
+      5.239308341184451,
+      6.895208804705445
+     ],
+     "3": [
+      4.863659341561127,
+      5.127006988148185,
+      6.254470324063223
+     ]
+    },
+    "mean": [
+     4.802643582613938,
+     5.0829912017260215,
+     6.366934932488473
+    ]
+   },
+   "G1b relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -0.07777284938581012
+     ],
+     "1": [
+      -0.0025167187556120276
+     ],
+     "2": [
+      -0.03326282288169091
+     ],
+     "3": [
+      -0.0225595161610103
+     ]
+    },
+    "mean": [
+     -0.03402797679603084
+    ]
+   },
+   "G2 relu d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.6266115412556308,
+     0.4838121932904569,
+     0.32189565817069005,
+     0.4522847394408603
+    ],
+    "mean": 0.47115103303940953,
+    "reference": "all genes",
+    "AP_code": 0.3950204754118764,
+    "AP_reference": 0.8661715084512861
+   },
+   "G2 relu d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.19587677659655678,
+     0.08392931455468637,
+     0.14481805224525227,
+     0.1941803260098586
+    ],
+    "mean": 0.1547011173515885,
+    "reference": "all genes",
+    "AP_code": 0.7114703910996975,
+    "AP_reference": 0.8661715084512861
+   },
+   "G2 relu d=25": {
+    "verdict": "unresolved",
+    "units": 12,
+    "above_margin": 3,
+    "fold_means": [
+     -0.04523324447145697,
+     0.012704270004247861,
+     0.015258760996982831,
+     0.05755138220974887
+    ],
+    "mean": 0.010070292184880647,
+    "reference": "all genes",
+    "AP_code": 0.8561012162664053,
+    "AP_reference": 0.8661715084512861
+   },
+   "G2 relu d=50": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.07680729565322027,
+     0.005101132294332326,
+     0.002322589688304714,
+     0.030465427851484983
+    ],
+    "mean": -0.009729536454774562,
+    "reference": "all genes",
+    "AP_code": 0.8759010449060605,
+    "AP_reference": 0.8661715084512861
+   },
+   "G2 relu d=100": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.06794063033951359,
+     0.0050189106851655785,
+     0.001681036902344224,
+     0.03246298950435974
+    ],
+    "mean": -0.007194423311911012,
+    "reference": "all genes",
+    "AP_code": 0.8733659317631967,
+    "AP_reference": 0.8661715084512861
+   },
+   "G2 relu d=200": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.05284678193245651,
+     0.006443553908173638,
+     0.0073574214233073825,
+     0.027577829736606496
+    ],
+    "mean": -0.002866994216092248,
+    "reference": "all genes",
+    "AP_code": 0.8690385026673781,
+    "AP_reference": 0.8661715084512861
+   },
+   "F1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.942857142857143
+     ],
+     "1": [
+      0.961904761904762
+     ],
+     "2": [
+      0.942857142857143
+     ],
+     "3": [
+      0.942857142857143
+     ]
+    },
+    "mean": [
+     0.9476190476190478
+    ]
+   },
+   "F2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.042857518317607,
+      1.2406588144941413,
+      1.715262170995067
+     ],
+     "1": [
+      1.1017572203484616,
+      1.2342976886583974,
+      1.6249634951539338
+     ],
+     "2": [
+      1.1344064444798703,
+      1.2268135100733006,
+      1.6045677458462595
+     ],
+     "3": [
+      1.1315610137754346,
+      1.2360719302187348,
+      1.7645515186007301
+     ]
+    },
+    "mean": [
+     1.1026455492303433,
+     1.2344604858611434,
+     1.6773362326489973
+    ]
+   },
+   "F4 relu": {
+    "safe": {
+     "scored": 102,
+     "correct": 94
+    },
+    "unsafe": {
+     "scored": 84,
+     "correct": 84
+    },
+    "between": 42,
+    "overall": 0.956989247311828,
+    "verdict": "supported"
+   },
+   "D1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      3.8966319132545952
+     ],
+     "1": [
+      3.959558891870831
+     ],
+     "2": [
+      5.343214013646853
+     ],
+     "3": [
+      3.914831993617985
+     ]
+    },
+    "mean": [
+     4.278559203097566
+    ]
+   },
+   "D2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 11,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      4.273258656981976,
+      7.653185746060103,
+      4.395768100419606
+     ],
+     "1": [
+      4.2305523115937,
+      7.67849284913616,
+      4.346402877034518
+     ],
+     "2": [
+      4.188517815579948,
+      9.31512624887089,
+      4.451461589756068
+     ],
+     "3": [
+      4.307437186916303,
+      7.8410310404877395,
+      4.461685501635833
+     ]
+    },
+    "mean": [
+     4.249941492767982,
+     8.121958971138723,
+     4.413829517211506
+    ]
+   }
+  },
+  "framework claims (PCA in both populations)": {
+   "F1": "unresolved",
+   "F2": "supported",
+   "F3": "supported",
+   "F4": "supported"
+  },
+  "framework claims, ReLU model": {
+   "F1": "supported",
+   "F2": "supported",
+   "F3": "supported",
+   "F4": "supported"
+  }
+ },
+ "K4 400-epoch ReLU checkpoint where it exists (F4)": {
+  "Vd2": {
+   "G1a pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.1781957584399859
+     ],
+     "1": [
+      0.3825227379783094
+     ],
+     "2": [
+      0.16877163814265958
+     ],
+     "3": [
+      0.40575941848189734
+     ]
+    },
+    "mean": [
+     0.2838123882607131
+    ]
+   },
+   "G2 pca d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.6007641537355175,
+     0.7531536775429188,
+     0.726442235962264,
+     0.7924163081032444
+    ],
+    "mean": 0.7181940938359862,
+    "reference": "all genes",
+    "AP_code": 0.12615462982339348,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.5372717550048675,
+     0.7733634682925992,
+     0.5577309804657137,
+     0.7328988512681759
+    ],
+    "mean": 0.6503162637578391,
+    "reference": "all genes",
+    "AP_code": 0.19403245990154064,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=25": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.34500784331146006,
+     0.6682971559554013,
+     0.26742868694468,
+     0.5379626011792181
+    ],
+    "mean": 0.45467407184769,
+    "reference": "all genes",
+    "AP_code": 0.38967465181168975,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=50": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.288795520360621,
+     0.6399940746989289,
+     0.21307033716154086,
+     0.4851188311325679
+    ],
+    "mean": 0.40674469083841464,
+    "reference": "all genes",
+    "AP_code": 0.4376040328209651,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=100": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.2842803698010852,
+     0.6256428543962228,
+     0.20509172641407045,
+     0.47957594783874513
+    ],
+    "mean": 0.3986477246125309,
+    "reference": "all genes",
+    "AP_code": 0.44570099904684873,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=200": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.268187529979347,
+     0.590246206573503,
+     0.19779352625662247,
+     0.4771635023667396
+    ],
+    "mean": 0.38334769129405305,
+    "reference": "all genes",
+    "AP_code": 0.46100103236532664,
+    "AP_reference": 0.8443487236593796
+   },
+   "F1 pca": {
+    "verdict": "unresolved",
+    "units": 12,
+    "as_predicted": 4,
+    "opposite": 0,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      0.7904761904761904
+     ],
+     "1": [
+      0.8285714285714287
+     ],
+     "2": [
+      0.6
+     ],
+     "3": [
+      0.6
+     ]
+    },
+    "mean": [
+     0.7047619047619048
+    ]
+   },
+   "F2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.049896955719108,
+      1.3389751282917857,
+      1.5221392586291607
+     ],
+     "1": [
+      1.074648135594647,
+      1.3872091777998177,
+      1.4730965851088051
+     ],
+     "2": [
+      1.073343966102838,
+      1.2907744675204997,
+      1.494820388316226
+     ],
+     "3": [
+      1.0847804816948114,
+      1.2308881149630018,
+      1.5787648128072576
+     ]
+    },
+    "mean": [
+     1.070667384777851,
+     1.3119617221437765,
+     1.5172052612153621
+    ]
+   },
+   "F4 pca": {
+    "safe": {
+     "scored": 100,
+     "correct": 96
+    },
+    "unsafe": {
+     "scored": 87,
+     "correct": 85
+    },
+    "between": 41,
+    "overall": 0.9679144385026738,
+    "verdict": "supported"
+   },
+   "D1 pca": {
+    "verdict": "contradicted",
+    "units": 12,
+    "as_predicted": 0,
+    "opposite": 12,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      -1.8260291689371755
+     ],
+     "1": [
+      -3.1761838926751658
+     ],
+     "2": [
+      -5.112908547563254
+     ],
+     "3": [
+      -3.5850338754153395
+     ]
+    },
+    "mean": [
+     -3.425038871147733
+    ]
+   },
+   "D2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      5.995432832879396,
+      8.126881228075925,
+      12.728975762335315
+     ],
+     "1": [
+      5.740335357446281,
+      7.452504320552673,
+      13.571335909749846
+     ],
+     "2": [
+      9.43193329965889,
+      11.360482312121553,
+      19.613567198352925
+     ],
+     "3": [
+      8.386335914799334,
+      10.359004046863184,
+      18.520339380063067
+     ]
+    },
+    "mean": [
+     7.388509351195975,
+     9.324717976903335,
+     16.10855456262529
+    ]
+   },
+   "G1a relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.05043811052459194
+     ],
+     "1": [
+      0.05892776429651447
+     ],
+     "2": [
+      0.048202962609993606
+     ],
+     "3": [
+      0.11657437066664718
+     ]
+    },
+    "mean": [
+     0.0685358020244368
+    ]
+   },
+   "G2 relu d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.5957952907901154,
+     0.757506427254799,
+     0.7440980633705284,
+     0.8043134281907695
+    ],
+    "mean": 0.725428302401553,
+    "reference": "all genes",
+    "AP_code": 0.1189204212578266,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.5578195259801556,
+     0.7651386655706216,
+     0.5093016193268428,
+     0.7515443794673985
+    ],
+    "mean": 0.6459510475862545,
+    "reference": "all genes",
+    "AP_code": 0.19839767607312506,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=25": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.24461311732641677,
+     0.4053326531804445,
+     0.10841768264712408,
+     0.3312821030138163
+    ],
+    "mean": 0.27241138904195045,
+    "reference": "all genes",
+    "AP_code": 0.5719373346174292,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=50": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.17468080731417382,
+     0.34773193739847197,
+     0.06176189135748844,
+     0.18408222892463177
+    ],
+    "mean": 0.1920642162486915,
+    "reference": "all genes",
+    "AP_code": 0.6522845074106881,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=100": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.16120329052888885,
+     0.28410265126356493,
+     0.05730661272685426,
+     0.1850903601859021
+    ],
+    "mean": 0.1719257286763025,
+    "reference": "all genes",
+    "AP_code": 0.6724229949830772,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=200": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 11,
+    "fold_means": [
+     0.13902690830745723,
+     0.2684756743689266,
+     0.05000466645955903,
+     0.22456421276776486
+    ],
+    "mean": 0.17051786547592696,
+    "reference": "all genes",
+    "AP_code": 0.6738308581834528,
+    "AP_reference": 0.8443487236593796
+   },
+   "F1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.961904761904762
+     ],
+     "1": [
+      0.961904761904762
+     ],
+     "2": [
+      0.980952380952381
+     ],
+     "3": [
+      1.0
+     ]
+    },
+    "mean": [
+     0.9761904761904763
+    ]
+   },
+   "F2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.0526409061348048,
+      1.2549988228045548,
+      1.9486435420573265
+     ],
+     "1": [
+      1.0677143450911544,
+      1.2862286675111796,
+      1.8344969909500246
+     ],
+     "2": [
+      0.9999868346013318,
+      1.2067679799607598,
+      1.602183138345849
+     ],
+     "3": [
+      1.0228738614683952,
+      1.1190332674412242,
+      1.939687238047002
+     ]
+    },
+    "mean": [
+     1.0358039868239215,
+     1.2167571844294296,
+     1.8312527273500505
+    ]
+   },
+   "F4 relu": {
+    "safe": {
+     "scored": 100,
+     "correct": 96
+    },
+    "unsafe": {
+     "scored": 87,
+     "correct": 87
+    },
+    "between": 41,
+    "overall": 0.9786096256684492,
+    "verdict": "supported"
+   },
+   "D1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 10,
+    "opposite": 2,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.2515940447637348
+     ],
+     "1": [
+      1.9648161837983835
+     ],
+     "2": [
+      17.4615083887272
+     ],
+     "3": [
+      16.661246675241888
+     ]
+    },
+    "mean": [
+     9.084791323132803
+    ]
+   },
+   "D2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      4.940087452587342,
+      8.613526561253652,
+      8.459527483910383
+     ],
+     "1": [
+      4.7045498885192885,
+      10.001452556397316,
+      8.495841884465143
+     ],
+     "2": [
+      8.136540263495696,
+      25.99677244775516,
+      12.89935715730744
+     ],
+     "3": [
+      6.416264619304505,
+      22.892484428190375,
+      10.491608531482354
+     ]
+    },
+    "mean": [
+     6.049360555976708,
+     16.876058998399127,
+     10.086583764291328
+    ]
+   }
+  },
+  "MAIT": {
+   "G1b pca": {
+    "verdict": "contradicted",
+    "units": 12,
+    "as_predicted": 1,
+    "opposite": 11,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      0.026866287016700612
+     ],
+     "1": [
+      0.0039913968987601205
+     ],
+     "2": [
+      0.005685393135794785
+     ],
+     "3": [
+      0.023006328253992774
+     ]
+    },
+    "mean": [
+     0.014887351326312073
+    ]
+   },
+   "G2 pca d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.6002165934615613,
+     0.4808647471014245,
+     0.2695723751471426,
+     0.4142715917415587
+    ],
+    "mean": 0.4412313268629218,
+    "reference": "all genes",
+    "AP_code": 0.40877800991818086,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.1425284389025715,
+     0.07076632810754051,
+     0.07253700635313658,
+     0.1579199463780423
+    ],
+    "mean": 0.1109379299353227,
+    "reference": "all genes",
+    "AP_code": 0.7390714068457799,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=25": {
+    "verdict": "unresolved",
+    "units": 12,
+    "above_margin": 4,
+    "fold_means": [
+     0.04387998088410716,
+     0.014130716424504364,
+     0.014235368618064181,
+     0.0639904032212818
+    ],
+    "mean": 0.03405911728698938,
+    "reference": "all genes",
+    "AP_code": 0.8159502194941134,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=50": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.009792837279991362,
+     0.0029105884429340887,
+     0.008165949939241135,
+     0.045654782100825186
+    ],
+    "mean": 0.011734620800752263,
+    "reference": "all genes",
+    "AP_code": 0.8382747159803506,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=100": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.009875771014626408,
+     0.0033155860120086533,
+     0.006688503295839994,
+     0.04330907891013832
+    ],
+    "mean": 0.01085934930084014,
+    "reference": "all genes",
+    "AP_code": 0.8391499874802624,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=200": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.007468604166633382,
+     0.007422790356369576,
+     0.0163153787107773,
+     0.04630252751321484
+    ],
+    "mean": 0.015643023103432085,
+    "reference": "all genes",
+    "AP_code": 0.8343663136776707,
+    "AP_reference": 0.8500093367811027
+   },
+   "F1 pca": {
+    "verdict": "unresolved",
+    "units": 12,
+    "as_predicted": 7,
+    "opposite": 0,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      0.7333333333333334
+     ],
+     "1": [
+      0.7714285714285715
+     ],
+     "2": [
+      0.8285714285714287
+     ],
+     "3": [
+      0.8285714285714287
+     ]
+    },
+    "mean": [
+     0.7904761904761907
+    ]
+   },
+   "F2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.0689491107241214,
+      1.2849794597152386,
+      1.3477228455957206
+     ],
+     "1": [
+      1.1380629395362194,
+      1.2528832162524164,
+      1.2879602689503655
+     ],
+     "2": [
+      1.1757123211194342,
+      1.2557304513450616,
+      1.2828149630220957
+     ],
+     "3": [
+      1.211017641911446,
+      1.327791276733648,
+      1.3975201479084873
+     ]
+    },
+    "mean": [
+     1.1484355033228053,
+     1.2803461010115913,
+     1.3290045563691673
+    ]
+   },
+   "F4 pca": {
+    "safe": {
+     "scored": 102,
+     "correct": 102
+    },
+    "unsafe": {
+     "scored": 84,
+     "correct": 84
+    },
+    "between": 42,
+    "overall": 1.0,
+    "verdict": "supported"
+   },
+   "D1 pca": {
+    "verdict": "contradicted",
+    "units": 12,
+    "as_predicted": 0,
+    "opposite": 12,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      -0.8608884581568516
+     ],
+     "1": [
+      -0.8096985671508348
+     ],
+     "2": [
+      -1.3214414287276377
+     ],
+     "3": [
+      -0.8795708241771596
+     ]
+    },
+    "mean": [
+     -0.967899819553121
+    ]
+   },
+   "D2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      4.807996811876412,
+      5.212373138826928,
+      6.4562874627522975
+     ],
+     "1": [
+      4.629678577804416,
+      4.753276338744521,
+      5.861773138432921
+     ],
+     "2": [
+      4.909239599213797,
+      5.239308341184451,
+      6.895208804705445
+     ],
+     "3": [
+      4.863659341561127,
+      5.127006988148185,
+      6.254470324063223
+     ]
+    },
+    "mean": [
+     4.802643582613938,
+     5.0829912017260215,
+     6.366934932488473
+    ]
+   },
+   "G1b relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -0.058330981916020486
+     ],
+     "1": [
+      -0.004265848762887603
+     ],
+     "2": [
+      -0.030993077444373
+     ],
+     "3": [
+      -0.022335496070243394
+     ]
+    },
+    "mean": [
+     -0.02898135104838112
+    ]
+   },
+   "G2 relu d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.625250433182194,
+     0.4688999232632216,
+     0.3057088958304179,
+     0.4204425002230388
+    ],
+    "mean": 0.455075438124718,
+    "reference": "all genes",
+    "AP_code": 0.39493389865638456,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.19659457585339943,
+     0.08075810548100837,
+     0.1384393945232687,
+     0.18451947945697425
+    ],
+    "mean": 0.1500778888286627,
+    "reference": "all genes",
+    "AP_code": 0.69993144795244,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=25": {
+    "verdict": "unresolved",
+    "units": 12,
+    "above_margin": 3,
+    "fold_means": [
+     -0.0343334670006226,
+     0.009831178359957504,
+     0.014715082364754162,
+     0.05453453385105511
+    ],
+    "mean": 0.011186831893786045,
+    "reference": "all genes",
+    "AP_code": 0.8388225048873167,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=50": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.05693808960531229,
+     0.001277672973751624,
+     0.001183476640186661,
+     0.028465206065933796
+    ],
+    "mean": -0.0065029334813600514,
+    "reference": "all genes",
+    "AP_code": 0.8565122702624627,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=100": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.04952143563039598,
+     0.0009479846263907854,
+     0.0013211222887687946,
+     0.03134837264844773
+    ],
+    "mean": -0.003975989016697166,
+    "reference": "all genes",
+    "AP_code": 0.8539853257977997,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=200": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.035578392279606054,
+     0.002858045890066404,
+     0.009397321738385811,
+     0.02619961589374283
+    ],
+    "mean": 0.0007191478106472471,
+    "reference": "all genes",
+    "AP_code": 0.8492901889704553,
+    "AP_reference": 0.8500093367811027
+   },
+   "F1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.942857142857143
+     ],
+     "1": [
+      0.961904761904762
+     ],
+     "2": [
+      0.942857142857143
+     ],
+     "3": [
+      0.942857142857143
+     ]
+    },
+    "mean": [
+     0.9476190476190478
+    ]
+   },
+   "F2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.042857518317607,
+      1.2406588144941413,
+      1.715262170995067
+     ],
+     "1": [
+      1.1017572203484616,
+      1.2342976886583974,
+      1.6249634951539338
+     ],
+     "2": [
+      1.1344064444798703,
+      1.2268135100733006,
+      1.6045677458462595
+     ],
+     "3": [
+      1.1315610137754346,
+      1.2360719302187348,
+      1.7645515186007301
+     ]
+    },
+    "mean": [
+     1.1026455492303433,
+     1.2344604858611434,
+     1.6773362326489973
+    ]
+   },
+   "F4 relu": {
+    "safe": {
+     "scored": 102,
+     "correct": 94
+    },
+    "unsafe": {
+     "scored": 84,
+     "correct": 84
+    },
+    "between": 42,
+    "overall": 0.956989247311828,
+    "verdict": "supported"
+   },
+   "D1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      3.8966319132545952
+     ],
+     "1": [
+      3.959558891870831
+     ],
+     "2": [
+      5.343214013646853
+     ],
+     "3": [
+      3.914831993617985
+     ]
+    },
+    "mean": [
+     4.278559203097566
+    ]
+   },
+   "D2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 11,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      4.273258656981976,
+      7.653185746060103,
+      4.395768100419606
+     ],
+     "1": [
+      4.2305523115937,
+      7.67849284913616,
+      4.346402877034518
+     ],
+     "2": [
+      4.188517815579948,
+      9.31512624887089,
+      4.451461589756068
+     ],
+     "3": [
+      4.307437186916303,
+      7.8410310404877395,
+      4.461685501635833
+     ]
+    },
+    "mean": [
+     4.249941492767982,
+     8.121958971138723,
+     4.413829517211506
+    ]
+   }
+  },
+  "framework claims (PCA in both populations)": {
+   "F1": "unresolved",
+   "F2": "supported",
+   "F3": "supported",
+   "F4": "supported"
+  },
+  "framework claims, ReLU model": {
+   "F1": "supported",
+   "F2": "supported",
+   "F3": "supported",
+   "F4": "supported"
+  }
+ },
+ "K5 ridge readout clipped at zero (D1)": {
+  "Vd2": {
+   "G1a pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.1781957584399859
+     ],
+     "1": [
+      0.3825227379783094
+     ],
+     "2": [
+      0.16877163814265958
+     ],
+     "3": [
+      0.40575941848189734
+     ]
+    },
+    "mean": [
+     0.2838123882607131
+    ]
+   },
+   "G2 pca d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.6007641537355175,
+     0.7531536775429188,
+     0.726442235962264,
+     0.7924163081032444
+    ],
+    "mean": 0.7181940938359862,
+    "reference": "all genes",
+    "AP_code": 0.12615462982339348,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.5372717550048675,
+     0.7733634682925992,
+     0.5577309804657137,
+     0.7328988512681759
+    ],
+    "mean": 0.6503162637578391,
+    "reference": "all genes",
+    "AP_code": 0.19403245990154064,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=25": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.34500784331146006,
+     0.6682971559554013,
+     0.26742868694468,
+     0.5379626011792181
+    ],
+    "mean": 0.45467407184769,
+    "reference": "all genes",
+    "AP_code": 0.38967465181168975,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=50": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.288795520360621,
+     0.6399940746989289,
+     0.21307033716154086,
+     0.4851188311325679
+    ],
+    "mean": 0.40674469083841464,
+    "reference": "all genes",
+    "AP_code": 0.4376040328209651,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=100": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.2842803698010852,
+     0.6256428543962228,
+     0.20509172641407045,
+     0.47957594783874513
+    ],
+    "mean": 0.3986477246125309,
+    "reference": "all genes",
+    "AP_code": 0.44570099904684873,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=200": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.268187529979347,
+     0.590246206573503,
+     0.19779352625662247,
+     0.4771635023667396
+    ],
+    "mean": 0.38334769129405305,
+    "reference": "all genes",
+    "AP_code": 0.46100103236532664,
+    "AP_reference": 0.8443487236593796
+   },
+   "F1 pca": {
+    "verdict": "unresolved",
+    "units": 12,
+    "as_predicted": 4,
+    "opposite": 0,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      0.7904761904761904
+     ],
+     "1": [
+      0.8285714285714287
+     ],
+     "2": [
+      0.6
+     ],
+     "3": [
+      0.6
+     ]
+    },
+    "mean": [
+     0.7047619047619048
+    ]
+   },
+   "F2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.049896955719108,
+      1.3389751282917857,
+      1.5221392586291607
+     ],
+     "1": [
+      1.074648135594647,
+      1.3872091777998177,
+      1.4730965851088051
+     ],
+     "2": [
+      1.073343966102838,
+      1.2907744675204997,
+      1.494820388316226
+     ],
+     "3": [
+      1.0847804816948114,
+      1.2308881149630018,
+      1.5787648128072576
+     ]
+    },
+    "mean": [
+     1.070667384777851,
+     1.3119617221437765,
+     1.5172052612153621
+    ]
+   },
+   "F4 pca": {
+    "safe": {
+     "scored": 100,
+     "correct": 96
+    },
+    "unsafe": {
+     "scored": 87,
+     "correct": 85
+    },
+    "between": 41,
+    "overall": 0.9679144385026738,
+    "verdict": "supported"
+   },
+   "D1 pca": {
+    "verdict": "contradicted",
+    "units": 12,
+    "as_predicted": 0,
+    "opposite": 12,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      -1.8258665110534327
+     ],
+     "1": [
+      -3.176183921746356
+     ],
+     "2": [
+      -5.112880166137356
+     ],
+     "3": [
+      -3.585028604094457
+     ]
+    },
+    "mean": [
+     -3.4249898007579005
+    ]
+   },
+   "D2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      5.995432832879396,
+      8.126881228075925,
+      12.728975762335315
+     ],
+     "1": [
+      5.740335357446281,
+      7.452504320552673,
+      13.571335909749846
+     ],
+     "2": [
+      9.43193329965889,
+      11.360482312121553,
+      19.613567198352925
+     ],
+     "3": [
+      8.386335914799334,
+      10.359004046863184,
+      18.520339380063067
+     ]
+    },
+    "mean": [
+     7.388509351195975,
+     9.324717976903335,
+     16.10855456262529
+    ]
+   },
+   "G1a relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.05043811052459194
+     ],
+     "1": [
+      0.05892776429651447
+     ],
+     "2": [
+      0.048202962609993606
+     ],
+     "3": [
+      0.11657437066664718
+     ]
+    },
+    "mean": [
+     0.0685358020244368
+    ]
+   },
+   "G2 relu d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.5957952907901154,
+     0.757506427254799,
+     0.7440980633705284,
+     0.8043134281907695
+    ],
+    "mean": 0.725428302401553,
+    "reference": "all genes",
+    "AP_code": 0.1189204212578266,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.5578195259801556,
+     0.7651386655706216,
+     0.5093016193268428,
+     0.7515443794673985
+    ],
+    "mean": 0.6459510475862545,
+    "reference": "all genes",
+    "AP_code": 0.19839767607312506,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=25": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.24461311732641677,
+     0.4053326531804445,
+     0.10841768264712408,
+     0.3312821030138163
+    ],
+    "mean": 0.27241138904195045,
+    "reference": "all genes",
+    "AP_code": 0.5719373346174292,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=50": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.17468080731417382,
+     0.34773193739847197,
+     0.06176189135748844,
+     0.18408222892463177
+    ],
+    "mean": 0.1920642162486915,
+    "reference": "all genes",
+    "AP_code": 0.6522845074106881,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=100": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.16120329052888885,
+     0.28410265126356493,
+     0.05730661272685426,
+     0.1850903601859021
+    ],
+    "mean": 0.1719257286763025,
+    "reference": "all genes",
+    "AP_code": 0.6724229949830772,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=200": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 11,
+    "fold_means": [
+     0.13902690830745723,
+     0.2684756743689266,
+     0.05000466645955903,
+     0.22456421276776486
+    ],
+    "mean": 0.17051786547592696,
+    "reference": "all genes",
+    "AP_code": 0.6738308581834528,
+    "AP_reference": 0.8443487236593796
+   },
+   "F1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.961904761904762
+     ],
+     "1": [
+      0.961904761904762
+     ],
+     "2": [
+      0.980952380952381
+     ],
+     "3": [
+      1.0
+     ]
+    },
+    "mean": [
+     0.9761904761904763
+    ]
+   },
+   "F2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.0526409061348048,
+      1.2549988228045548,
+      1.9486435420573265
+     ],
+     "1": [
+      1.0677143450911544,
+      1.2862286675111796,
+      1.8344969909500246
+     ],
+     "2": [
+      0.9999868346013318,
+      1.2067679799607598,
+      1.602183138345849
+     ],
+     "3": [
+      1.0228738614683952,
+      1.1190332674412242,
+      1.939687238047002
+     ]
+    },
+    "mean": [
+     1.0358039868239215,
+     1.2167571844294296,
+     1.8312527273500505
+    ]
+   },
+   "F4 relu": {
+    "safe": {
+     "scored": 100,
+     "correct": 96
+    },
+    "unsafe": {
+     "scored": 87,
+     "correct": 87
+    },
+    "between": 41,
+    "overall": 0.9786096256684492,
+    "verdict": "supported"
+   },
+   "D1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 10,
+    "opposite": 2,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.2519752031106763
+     ],
+     "1": [
+      1.9648196962185362
+     ],
+     "2": [
+      17.485464511824617
+     ],
+     "3": [
+      16.66124667414981
+     ]
+    },
+    "mean": [
+     9.09087652132591
+    ]
+   },
+   "D2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      4.940087452587342,
+      8.613526561253652,
+      8.459527483910383
+     ],
+     "1": [
+      4.7045498885192885,
+      10.001452556397316,
+      8.495841884465143
+     ],
+     "2": [
+      8.136540263495696,
+      25.99677244775516,
+      12.89935715730744
+     ],
+     "3": [
+      6.416264619304505,
+      22.892484428190375,
+      10.491608531482354
+     ]
+    },
+    "mean": [
+     6.049360555976708,
+     16.876058998399127,
+     10.086583764291328
+    ]
+   }
+  },
+  "MAIT": {
+   "G1b pca": {
+    "verdict": "contradicted",
+    "units": 12,
+    "as_predicted": 1,
+    "opposite": 11,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      0.026866287016700612
+     ],
+     "1": [
+      0.0039913968987601205
+     ],
+     "2": [
+      0.005685393135794785
+     ],
+     "3": [
+      0.023006328253992774
+     ]
+    },
+    "mean": [
+     0.014887351326312073
+    ]
+   },
+   "G2 pca d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.6002165934615613,
+     0.4808647471014245,
+     0.2695723751471426,
+     0.4142715917415587
+    ],
+    "mean": 0.4412313268629218,
+    "reference": "all genes",
+    "AP_code": 0.40877800991818086,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.1425284389025715,
+     0.07076632810754051,
+     0.07253700635313658,
+     0.1579199463780423
+    ],
+    "mean": 0.1109379299353227,
+    "reference": "all genes",
+    "AP_code": 0.7390714068457799,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=25": {
+    "verdict": "unresolved",
+    "units": 12,
+    "above_margin": 4,
+    "fold_means": [
+     0.04387998088410716,
+     0.014130716424504364,
+     0.014235368618064181,
+     0.0639904032212818
+    ],
+    "mean": 0.03405911728698938,
+    "reference": "all genes",
+    "AP_code": 0.8159502194941134,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=50": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.009792837279991362,
+     0.0029105884429340887,
+     0.008165949939241135,
+     0.045654782100825186
+    ],
+    "mean": 0.011734620800752263,
+    "reference": "all genes",
+    "AP_code": 0.8382747159803506,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=100": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.009875771014626408,
+     0.0033155860120086533,
+     0.006688503295839994,
+     0.04330907891013832
+    ],
+    "mean": 0.01085934930084014,
+    "reference": "all genes",
+    "AP_code": 0.8391499874802624,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=200": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.007468604166633382,
+     0.007422790356369576,
+     0.0163153787107773,
+     0.04630252751321484
+    ],
+    "mean": 0.015643023103432085,
+    "reference": "all genes",
+    "AP_code": 0.8343663136776707,
+    "AP_reference": 0.8500093367811027
+   },
+   "F1 pca": {
+    "verdict": "unresolved",
+    "units": 12,
+    "as_predicted": 7,
+    "opposite": 0,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      0.7333333333333334
+     ],
+     "1": [
+      0.7714285714285715
+     ],
+     "2": [
+      0.8285714285714287
+     ],
+     "3": [
+      0.8285714285714287
+     ]
+    },
+    "mean": [
+     0.7904761904761907
+    ]
+   },
+   "F2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.0689491107241214,
+      1.2849794597152386,
+      1.3477228455957206
+     ],
+     "1": [
+      1.1380629395362194,
+      1.2528832162524164,
+      1.2879602689503655
+     ],
+     "2": [
+      1.1757123211194342,
+      1.2557304513450616,
+      1.2828149630220957
+     ],
+     "3": [
+      1.211017641911446,
+      1.327791276733648,
+      1.3975201479084873
+     ]
+    },
+    "mean": [
+     1.1484355033228053,
+     1.2803461010115913,
+     1.3290045563691673
+    ]
+   },
+   "F4 pca": {
+    "safe": {
+     "scored": 102,
+     "correct": 102
+    },
+    "unsafe": {
+     "scored": 84,
+     "correct": 84
+    },
+    "between": 42,
+    "overall": 1.0,
+    "verdict": "supported"
+   },
+   "D1 pca": {
+    "verdict": "contradicted",
+    "units": 12,
+    "as_predicted": 0,
+    "opposite": 12,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      -0.860879706461804
+     ],
+     "1": [
+      -0.8096385905364301
+     ],
+     "2": [
+      -1.321475919560723
+     ],
+     "3": [
+      -0.879052275436132
+     ]
+    },
+    "mean": [
+     -0.9677616229987723
+    ]
+   },
+   "D2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      4.807996811876412,
+      5.212373138826928,
+      6.4562874627522975
+     ],
+     "1": [
+      4.629678577804416,
+      4.753276338744521,
+      5.861773138432921
+     ],
+     "2": [
+      4.909239599213797,
+      5.239308341184451,
+      6.895208804705445
+     ],
+     "3": [
+      4.863659341561127,
+      5.127006988148185,
+      6.254470324063223
+     ]
+    },
+    "mean": [
+     4.802643582613938,
+     5.0829912017260215,
+     6.366934932488473
+    ]
+   },
+   "G1b relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -0.058330981916020486
+     ],
+     "1": [
+      -0.004265848762887603
+     ],
+     "2": [
+      -0.030993077444373
+     ],
+     "3": [
+      -0.022335496070243394
+     ]
+    },
+    "mean": [
+     -0.02898135104838112
+    ]
+   },
+   "G2 relu d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.625250433182194,
+     0.4688999232632216,
+     0.3057088958304179,
+     0.4204425002230388
+    ],
+    "mean": 0.455075438124718,
+    "reference": "all genes",
+    "AP_code": 0.39493389865638456,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.19659457585339943,
+     0.08075810548100837,
+     0.1384393945232687,
+     0.18451947945697425
+    ],
+    "mean": 0.1500778888286627,
+    "reference": "all genes",
+    "AP_code": 0.69993144795244,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=25": {
+    "verdict": "unresolved",
+    "units": 12,
+    "above_margin": 3,
+    "fold_means": [
+     -0.0343334670006226,
+     0.009831178359957504,
+     0.014715082364754162,
+     0.05453453385105511
+    ],
+    "mean": 0.011186831893786045,
+    "reference": "all genes",
+    "AP_code": 0.8388225048873167,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=50": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.05693808960531229,
+     0.001277672973751624,
+     0.001183476640186661,
+     0.028465206065933796
+    ],
+    "mean": -0.0065029334813600514,
+    "reference": "all genes",
+    "AP_code": 0.8565122702624627,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=100": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.04952143563039598,
+     0.0009479846263907854,
+     0.0013211222887687946,
+     0.03134837264844773
+    ],
+    "mean": -0.003975989016697166,
+    "reference": "all genes",
+    "AP_code": 0.8539853257977997,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=200": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.035578392279606054,
+     0.002858045890066404,
+     0.009397321738385811,
+     0.02619961589374283
+    ],
+    "mean": 0.0007191478106472471,
+    "reference": "all genes",
+    "AP_code": 0.8492901889704553,
+    "AP_reference": 0.8500093367811027
+   },
+   "F1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.942857142857143
+     ],
+     "1": [
+      0.961904761904762
+     ],
+     "2": [
+      0.942857142857143
+     ],
+     "3": [
+      0.942857142857143
+     ]
+    },
+    "mean": [
+     0.9476190476190478
+    ]
+   },
+   "F2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.042857518317607,
+      1.2406588144941413,
+      1.715262170995067
+     ],
+     "1": [
+      1.1017572203484616,
+      1.2342976886583974,
+      1.6249634951539338
+     ],
+     "2": [
+      1.1344064444798703,
+      1.2268135100733006,
+      1.6045677458462595
+     ],
+     "3": [
+      1.1315610137754346,
+      1.2360719302187348,
+      1.7645515186007301
+     ]
+    },
+    "mean": [
+     1.1026455492303433,
+     1.2344604858611434,
+     1.6773362326489973
+    ]
+   },
+   "F4 relu": {
+    "safe": {
+     "scored": 102,
+     "correct": 94
+    },
+    "unsafe": {
+     "scored": 84,
+     "correct": 84
+    },
+    "between": 42,
+    "overall": 0.956989247311828,
+    "verdict": "supported"
+   },
+   "D1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      3.8966191304293285
+     ],
+     "1": [
+      3.959635464260535
+     ],
+     "2": [
+      5.347402761842883
+     ],
+     "3": [
+      3.914995577062483
+     ]
+    },
+    "mean": [
+     4.279663233398808
+    ]
+   },
+   "D2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 11,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      4.273258656981976,
+      7.653185746060103,
+      4.395768100419606
+     ],
+     "1": [
+      4.2305523115937,
+      7.67849284913616,
+      4.346402877034518
+     ],
+     "2": [
+      4.188517815579948,
+      9.31512624887089,
+      4.451461589756068
+     ],
+     "3": [
+      4.307437186916303,
+      7.8410310404877395,
+      4.461685501635833
+     ]
+    },
+    "mean": [
+     4.249941492767982,
+     8.121958971138723,
+     4.413829517211506
+    ]
+   }
+  },
+  "framework claims (PCA in both populations)": {
+   "F1": "unresolved",
+   "F2": "supported",
+   "F3": "supported",
+   "F4": "supported"
+  },
+  "framework claims, ReLU model": {
+   "F1": "supported",
+   "F2": "supported",
+   "F3": "supported",
+   "F4": "supported"
+  }
+ },
+ "K6 gap against validation donors (F1 to F4)": {
+  "Vd2": {
+   "G1a pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.1781957584399859
+     ],
+     "1": [
+      0.3825227379783094
+     ],
+     "2": [
+      0.16877163814265958
+     ],
+     "3": [
+      0.40575941848189734
+     ]
+    },
+    "mean": [
+     0.2838123882607131
+    ]
+   },
+   "G2 pca d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.6007641537355175,
+     0.7531536775429188,
+     0.726442235962264,
+     0.7924163081032444
+    ],
+    "mean": 0.7181940938359862,
+    "reference": "all genes",
+    "AP_code": 0.12615462982339348,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.5372717550048675,
+     0.7733634682925992,
+     0.5577309804657137,
+     0.7328988512681759
+    ],
+    "mean": 0.6503162637578391,
+    "reference": "all genes",
+    "AP_code": 0.19403245990154064,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=25": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.34500784331146006,
+     0.6682971559554013,
+     0.26742868694468,
+     0.5379626011792181
+    ],
+    "mean": 0.45467407184769,
+    "reference": "all genes",
+    "AP_code": 0.38967465181168975,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=50": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.288795520360621,
+     0.6399940746989289,
+     0.21307033716154086,
+     0.4851188311325679
+    ],
+    "mean": 0.40674469083841464,
+    "reference": "all genes",
+    "AP_code": 0.4376040328209651,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=100": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.2842803698010852,
+     0.6256428543962228,
+     0.20509172641407045,
+     0.47957594783874513
+    ],
+    "mean": 0.3986477246125309,
+    "reference": "all genes",
+    "AP_code": 0.44570099904684873,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 pca d=200": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.268187529979347,
+     0.590246206573503,
+     0.19779352625662247,
+     0.4771635023667396
+    ],
+    "mean": 0.38334769129405305,
+    "reference": "all genes",
+    "AP_code": 0.46100103236532664,
+    "AP_reference": 0.8443487236593796
+   },
+   "F1 pca": {
+    "verdict": "unresolved",
+    "units": 12,
+    "as_predicted": 6,
+    "opposite": 0,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      1.0
+     ],
+     "1": [
+      0.904761904761905
+     ],
+     "2": [
+      0.6
+     ],
+     "3": [
+      0.561904761904762
+     ]
+    },
+    "mean": [
+     0.7666666666666666
+    ]
+   },
+   "F2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 pca": {
+    "verdict": "unresolved",
+    "units": 12,
+    "as_predicted": 6,
+    "opposite": 0,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      1.1049441049397795,
+      1.9729401050086677,
+      1.8132907929249802
+     ],
+     "1": [
+      1.069658402339381,
+      1.8003194747458622,
+      1.467234084670232
+     ],
+     "2": [
+      1.0530623888775876,
+      1.4228659905274414,
+      1.7173372533895932
+     ],
+     "3": [
+      1.0655560801389952,
+      1.2726348284880127,
+      2.0463073848433595
+     ]
+    },
+    "mean": [
+     1.073305244073936,
+     1.6171900996924962,
+     1.7610423789570409
+    ]
+   },
+   "F4 pca": {
+    "safe": {
+     "scored": 100,
+     "correct": 61
+    },
+    "unsafe": {
+     "scored": 87,
+     "correct": 87
+    },
+    "between": 41,
+    "overall": 0.7914438502673797,
+    "verdict": "unresolved"
+   },
+   "D1 pca": {
+    "verdict": "contradicted",
+    "units": 12,
+    "as_predicted": 0,
+    "opposite": 12,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      -1.8260291689371755
+     ],
+     "1": [
+      -3.1761838926751658
+     ],
+     "2": [
+      -5.112908547563254
+     ],
+     "3": [
+      -3.5850338754153395
+     ]
+    },
+    "mean": [
+     -3.425038871147733
+    ]
+   },
+   "D2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      5.995432832879396,
+      8.126881228075925,
+      12.728975762335315
+     ],
+     "1": [
+      5.740335357446281,
+      7.452504320552673,
+      13.571335909749846
+     ],
+     "2": [
+      9.43193329965889,
+      11.360482312121553,
+      19.613567198352925
+     ],
+     "3": [
+      8.386335914799334,
+      10.359004046863184,
+      18.520339380063067
+     ]
+    },
+    "mean": [
+     7.388509351195975,
+     9.324717976903335,
+     16.10855456262529
+    ]
+   },
+   "G1a relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.05043811052459194
+     ],
+     "1": [
+      0.05892776429651447
+     ],
+     "2": [
+      0.048202962609993606
+     ],
+     "3": [
+      0.11657437066664718
+     ]
+    },
+    "mean": [
+     0.0685358020244368
+    ]
+   },
+   "G2 relu d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.5957952907901154,
+     0.757506427254799,
+     0.7440980633705284,
+     0.8043134281907695
+    ],
+    "mean": 0.725428302401553,
+    "reference": "all genes",
+    "AP_code": 0.1189204212578266,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.5578195259801556,
+     0.7651386655706216,
+     0.5093016193268428,
+     0.7515443794673985
+    ],
+    "mean": 0.6459510475862545,
+    "reference": "all genes",
+    "AP_code": 0.19839767607312506,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=25": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.24461311732641677,
+     0.4053326531804445,
+     0.10841768264712408,
+     0.3312821030138163
+    ],
+    "mean": 0.27241138904195045,
+    "reference": "all genes",
+    "AP_code": 0.5719373346174292,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=50": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.17468080731417382,
+     0.34773193739847197,
+     0.06176189135748844,
+     0.18408222892463177
+    ],
+    "mean": 0.1920642162486915,
+    "reference": "all genes",
+    "AP_code": 0.6522845074106881,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=100": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.16120329052888885,
+     0.28410265126356493,
+     0.05730661272685426,
+     0.1850903601859021
+    ],
+    "mean": 0.1719257286763025,
+    "reference": "all genes",
+    "AP_code": 0.6724229949830772,
+    "AP_reference": 0.8443487236593796
+   },
+   "G2 relu d=200": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 11,
+    "fold_means": [
+     0.13902690830745723,
+     0.2684756743689266,
+     0.05000466645955903,
+     0.22456421276776486
+    ],
+    "mean": 0.17051786547592696,
+    "reference": "all genes",
+    "AP_code": 0.6738308581834528,
+    "AP_reference": 0.8443487236593796
+   },
+   "F1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.8666666666666668
+     ],
+     "1": [
+      1.0
+     ],
+     "2": [
+      0.961904761904762
+     ],
+     "3": [
+      0.980952380952381
+     ]
+    },
+    "mean": [
+     0.9523809523809524
+    ]
+   },
+   "F2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.1187771526002195,
+      1.9727971961133068,
+      2.3288833903181967
+     ],
+     "1": [
+      1.0750291716393277,
+      1.5426331372384376,
+      1.7268336447275987
+     ],
+     "2": [
+      0.9725411555736958,
+      1.3196558336104725,
+      1.9199724783263104
+     ],
+     "3": [
+      1.0203472220970224,
+      1.1788786712727752,
+      2.25220588566502
+     ]
+    },
+    "mean": [
+     1.0466736754775663,
+     1.5034912095587478,
+     2.0569738497592813
+    ]
+   },
+   "F4 relu": {
+    "safe": {
+     "scored": 100,
+     "correct": 74
+    },
+    "unsafe": {
+     "scored": 87,
+     "correct": 87
+    },
+    "between": 41,
+    "overall": 0.8609625668449198,
+    "verdict": "unresolved"
+   },
+   "D1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 10,
+    "opposite": 2,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.2515940447637348
+     ],
+     "1": [
+      1.9648161837983835
+     ],
+     "2": [
+      17.4615083887272
+     ],
+     "3": [
+      16.661246675241888
+     ]
+    },
+    "mean": [
+     9.084791323132803
+    ]
+   },
+   "D2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      4.940087452587342,
+      8.613526561253652,
+      8.459527483910383
+     ],
+     "1": [
+      4.7045498885192885,
+      10.001452556397316,
+      8.495841884465143
+     ],
+     "2": [
+      8.136540263495696,
+      25.99677244775516,
+      12.89935715730744
+     ],
+     "3": [
+      6.416264619304505,
+      22.892484428190375,
+      10.491608531482354
+     ]
+    },
+    "mean": [
+     6.049360555976708,
+     16.876058998399127,
+     10.086583764291328
+    ]
+   }
+  },
+  "MAIT": {
+   "G1b pca": {
+    "verdict": "contradicted",
+    "units": 12,
+    "as_predicted": 1,
+    "opposite": 11,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      0.026866287016700612
+     ],
+     "1": [
+      0.0039913968987601205
+     ],
+     "2": [
+      0.005685393135794785
+     ],
+     "3": [
+      0.023006328253992774
+     ]
+    },
+    "mean": [
+     0.014887351326312073
+    ]
+   },
+   "G2 pca d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.6002165934615613,
+     0.4808647471014245,
+     0.2695723751471426,
+     0.4142715917415587
+    ],
+    "mean": 0.4412313268629218,
+    "reference": "all genes",
+    "AP_code": 0.40877800991818086,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.1425284389025715,
+     0.07076632810754051,
+     0.07253700635313658,
+     0.1579199463780423
+    ],
+    "mean": 0.1109379299353227,
+    "reference": "all genes",
+    "AP_code": 0.7390714068457799,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=25": {
+    "verdict": "unresolved",
+    "units": 12,
+    "above_margin": 4,
+    "fold_means": [
+     0.04387998088410716,
+     0.014130716424504364,
+     0.014235368618064181,
+     0.0639904032212818
+    ],
+    "mean": 0.03405911728698938,
+    "reference": "all genes",
+    "AP_code": 0.8159502194941134,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=50": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.009792837279991362,
+     0.0029105884429340887,
+     0.008165949939241135,
+     0.045654782100825186
+    ],
+    "mean": 0.011734620800752263,
+    "reference": "all genes",
+    "AP_code": 0.8382747159803506,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=100": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.009875771014626408,
+     0.0033155860120086533,
+     0.006688503295839994,
+     0.04330907891013832
+    ],
+    "mean": 0.01085934930084014,
+    "reference": "all genes",
+    "AP_code": 0.8391499874802624,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 pca d=200": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.007468604166633382,
+     0.007422790356369576,
+     0.0163153787107773,
+     0.04630252751321484
+    ],
+    "mean": 0.015643023103432085,
+    "reference": "all genes",
+    "AP_code": 0.8343663136776707,
+    "AP_reference": 0.8500093367811027
+   },
+   "F1 pca": {
+    "verdict": "unresolved",
+    "units": 12,
+    "as_predicted": 5,
+    "opposite": 0,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      0.7904761904761904
+     ],
+     "1": [
+      0.7904761904761904
+     ],
+     "2": [
+      0.8285714285714287
+     ],
+     "3": [
+      0.7142857142857143
+     ]
+    },
+    "mean": [
+     0.7809523809523812
+    ]
+   },
+   "F2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 pca": {
+    "verdict": "unresolved",
+    "units": 12,
+    "as_predicted": 10,
+    "opposite": 0,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      1.1379949140901304,
+      1.306846661167935,
+      1.4671145993752603
+     ],
+     "1": [
+      1.0710786384081343,
+      1.3196319809294024,
+      1.2813463376552603
+     ],
+     "2": [
+      1.1987712322219344,
+      1.3181959691988359,
+      1.33701355869613
+     ],
+     "3": [
+      1.182274328183656,
+      1.3574889482343575,
+      1.4255673267406836
+     ]
+    },
+    "mean": [
+     1.147529778225964,
+     1.3255408898826326,
+     1.3777604556168335
+    ]
+   },
+   "F4 pca": {
+    "safe": {
+     "scored": 102,
+     "correct": 97
+    },
+    "unsafe": {
+     "scored": 84,
+     "correct": 82
+    },
+    "between": 42,
+    "overall": 0.9623655913978495,
+    "verdict": "supported"
+   },
+   "D1 pca": {
+    "verdict": "contradicted",
+    "units": 12,
+    "as_predicted": 0,
+    "opposite": 12,
+    "all_fold_means_as_predicted": false,
+    "fold_means": {
+     "0": [
+      -0.8608884581568516
+     ],
+     "1": [
+      -0.8096985671508348
+     ],
+     "2": [
+      -1.3214414287276377
+     ],
+     "3": [
+      -0.8795708241771596
+     ]
+    },
+    "mean": [
+     -0.967899819553121
+    ]
+   },
+   "D2 pca": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      4.807996811876412,
+      5.212373138826928,
+      6.4562874627522975
+     ],
+     "1": [
+      4.629678577804416,
+      4.753276338744521,
+      5.861773138432921
+     ],
+     "2": [
+      4.909239599213797,
+      5.239308341184451,
+      6.895208804705445
+     ],
+     "3": [
+      4.863659341561127,
+      5.127006988148185,
+      6.254470324063223
+     ]
+    },
+    "mean": [
+     4.802643582613938,
+     5.0829912017260215,
+     6.366934932488473
+    ]
+   },
+   "G1b relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -0.058330981916020486
+     ],
+     "1": [
+      -0.004265848762887603
+     ],
+     "2": [
+      -0.030993077444373
+     ],
+     "3": [
+      -0.022335496070243394
+     ]
+    },
+    "mean": [
+     -0.02898135104838112
+    ]
+   },
+   "G2 relu d=5": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.625250433182194,
+     0.4688999232632216,
+     0.3057088958304179,
+     0.4204425002230388
+    ],
+    "mean": 0.455075438124718,
+    "reference": "all genes",
+    "AP_code": 0.39493389865638456,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=10": {
+    "verdict": "obscured",
+    "units": 12,
+    "above_margin": 12,
+    "fold_means": [
+     0.19659457585339943,
+     0.08075810548100837,
+     0.1384393945232687,
+     0.18451947945697425
+    ],
+    "mean": 0.1500778888286627,
+    "reference": "all genes",
+    "AP_code": 0.69993144795244,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=25": {
+    "verdict": "unresolved",
+    "units": 12,
+    "above_margin": 3,
+    "fold_means": [
+     -0.0343334670006226,
+     0.009831178359957504,
+     0.014715082364754162,
+     0.05453453385105511
+    ],
+    "mean": 0.011186831893786045,
+    "reference": "all genes",
+    "AP_code": 0.8388225048873167,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=50": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.05693808960531229,
+     0.001277672973751624,
+     0.001183476640186661,
+     0.028465206065933796
+    ],
+    "mean": -0.0065029334813600514,
+    "reference": "all genes",
+    "AP_code": 0.8565122702624627,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=100": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.04952143563039598,
+     0.0009479846263907854,
+     0.0013211222887687946,
+     0.03134837264844773
+    ],
+    "mean": -0.003975989016697166,
+    "reference": "all genes",
+    "AP_code": 0.8539853257977997,
+    "AP_reference": 0.8500093367811027
+   },
+   "G2 relu d=200": {
+    "verdict": "retained",
+    "units": 12,
+    "above_margin": 0,
+    "fold_means": [
+     -0.035578392279606054,
+     0.002858045890066404,
+     0.009397321738385811,
+     0.02619961589374283
+    ],
+    "mean": 0.0007191478106472471,
+    "reference": "all genes",
+    "AP_code": 0.8492901889704553,
+    "AP_reference": 0.8500093367811027
+   },
+   "F1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      0.942857142857143
+     ],
+     "1": [
+      0.961904761904762
+     ],
+     "2": [
+      0.942857142857143
+     ],
+     "3": [
+      0.961904761904762
+     ]
+    },
+    "mean": [
+     0.9523809523809526
+    ]
+   },
+   "F2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      -1.0
+     ],
+     "1": [
+      -1.0
+     ],
+     "2": [
+      -1.0
+     ],
+     "3": [
+      -1.0
+     ]
+    },
+    "mean": [
+     -1.0
+    ]
+   },
+   "F3 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      1.1573537295599492,
+      1.2511768550639586,
+      1.7989535924666236
+     ],
+     "1": [
+      1.0579605100557725,
+      1.2739634911770803,
+      1.6012623022757069
+     ],
+     "2": [
+      1.1520620733648679,
+      1.301649651716649,
+      1.7988469704039485
+     ],
+     "3": [
+      1.1339618192593508,
+      1.2791697444462435,
+      1.8129468992019067
+     ]
+    },
+    "mean": [
+     1.125334533059985,
+     1.276489935600983,
+     1.7530024410870464
+    ]
+   },
+   "F4 relu": {
+    "safe": {
+     "scored": 102,
+     "correct": 96
+    },
+    "unsafe": {
+     "scored": 84,
+     "correct": 84
+    },
+    "between": 42,
+    "overall": 0.967741935483871,
+    "verdict": "supported"
+   },
+   "D1 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 12,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      3.8966319132545952
+     ],
+     "1": [
+      3.959558891870831
+     ],
+     "2": [
+      5.343214013646853
+     ],
+     "3": [
+      3.914831993617985
+     ]
+    },
+    "mean": [
+     4.278559203097566
+    ]
+   },
+   "D2 relu": {
+    "verdict": "supported",
+    "units": 12,
+    "as_predicted": 11,
+    "opposite": 0,
+    "all_fold_means_as_predicted": true,
+    "fold_means": {
+     "0": [
+      4.273258656981976,
+      7.653185746060103,
+      4.395768100419606
+     ],
+     "1": [
+      4.2305523115937,
+      7.67849284913616,
+      4.346402877034518
+     ],
+     "2": [
+      4.188517815579948,
+      9.31512624887089,
+      4.451461589756068
+     ],
+     "3": [
+      4.307437186916303,
+      7.8410310404877395,
+      4.461685501635833
+     ]
+    },
+    "mean": [
+     4.249941492767982,
+     8.121958971138723,
+     4.413829517211506
+    ]
+   }
+  },
+  "framework claims (PCA in both populations)": {
+   "F1": "unresolved",
+   "F2": "supported",
+   "F3": "unresolved",
+   "F4": "unresolved"
+  },
+  "framework claims, ReLU model": {
+   "F1": "supported",
+   "F2": "supported",
+   "F3": "supported",
+   "F4": "unresolved"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-18T19:13:44.230770+00:00",
+  "hashes": {
+    "run_reproduction.py": "afa4e50f4e7d377561936552a26b498c990441785d64c1364b0d4e584a9cbcb5",
+    "EXECUTABLE_SPEC.md": "d2c4d84c73a9e3acbb80728c4d5cfb27b1e3f8598bd9df6f6c4fd443e9387f01",
+    "PLAN.md": "1004b998ca320e43720868bcb6fb855832009ac0182dd2bb88e9fcf8c0ddc9f3",
+    "output/subset.npz": "cba666c7abb38e8ff3bbc244191c0f5e90616f02a29ef3695e776eb1cda44737"
+  },
+  "versions": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "scanpy": "1.11.5",
+    "anndata": "0.11.4",
+    "igraph": "0.11.9",
+    "leidenalg": "0.10.2"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "implementation_tests": "passed"
+}

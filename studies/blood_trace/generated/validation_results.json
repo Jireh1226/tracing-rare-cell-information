@@ -1,0 +1,291 @@
+{
+  "A": {
+    "high": {
+      "mean": 0.004837250294040536,
+      "ci95": [
+        0.004709140889697998,
+        0.004965359698383074
+      ]
+    },
+    "low": {
+      "mean": 0.004916432115705827,
+      "ci95": [
+        0.004795146210054043,
+        0.005037718021357611
+      ]
+    },
+    "weighted": {
+      "mean": 0.004489399739448587,
+      "ci95": [
+        0.0043615987493422015,
+        0.004617200729554973
+      ]
+    }
+  },
+  "H1": {
+    "mean": 7.918182166529037e-05,
+    "ci95": [
+      -4.053406320411829e-05,
+      0.00019889770653469904
+    ]
+  },
+  "H2": {
+    "mean": -0.0004270323762572398,
+    "ci95": [
+      -0.000568921966188615,
+      -0.0002851427863258646
+    ]
+  },
+  "identification": {
+    "linear": {
+      "high": {
+        "mean": 0.9756445990878373,
+        "ci95": [
+          0.9749023537198334,
+          0.9763868444558412
+        ]
+      },
+      "low": {
+        "mean": 0.9743659781717262,
+        "ci95": [
+          0.9733683264233538,
+          0.9753636299200986
+        ]
+      },
+      "delta": {
+        "mean": -0.001278620916111084,
+        "ci95": [
+          -0.002290509165793077,
+          -0.00026673266642909116
+        ]
+      },
+      "pearson": 0.3024887513907136,
+      "spearman": 0.3219512195121952
+    },
+    "mlp": {
+      "high": {
+        "mean": 0.9820935061963934,
+        "ci95": [
+          0.9817874121257869,
+          0.9823996002669998
+        ]
+      },
+      "low": {
+        "mean": 0.9809796391555231,
+        "ci95": [
+          0.9805551427285991,
+          0.9814041355824471
+        ]
+      },
+      "delta": {
+        "mean": -0.0011138670408703422,
+        "ci95": [
+          -0.0015257408419299923,
+          -0.0007019932398106921
+        ]
+      },
+      "pearson": 0.3932593713806936,
+      "spearman": 0.3666041275797374
+    }
+  },
+  "percent_change": {
+    "H1": 1.63691801854541,
+    "H2": -8.685818622270004
+  },
+  "table_cells_checked_against_json": 72,
+  "gaussian_log_rows": [
+    {
+      "data": "blood Vd2",
+      "d": 5,
+      "D_fit": 1.72,
+      "D_held": 2.04,
+      "D_implied": 1.31,
+      "precision_fit": 0.08,
+      "precision_held": 0.149,
+      "precision_observed": 0.032
+    },
+    {
+      "data": "blood Vd2",
+      "d": 50,
+      "D_fit": 3.25,
+      "D_held": 3.26,
+      "D_implied": 2.33,
+      "precision_fit": 0.793,
+      "precision_held": 0.783,
+      "precision_observed": 0.231
+    },
+    {
+      "data": "blood MAIT",
+      "d": 5,
+      "D_fit": 1.96,
+      "D_held": 2.17,
+      "D_implied": 1.94,
+      "precision_fit": 0.119,
+      "precision_held": 0.22,
+      "precision_observed": 0.113
+    },
+    {
+      "data": "blood MAIT",
+      "d": 50,
+      "D_fit": 4.53,
+      "D_held": 4.57,
+      "D_implied": 2.99,
+      "precision_fit": 0.998,
+      "precision_held": 0.995,
+      "precision_observed": 0.626
+    },
+    {
+      "data": "marrow cDC2",
+      "d": 5,
+      "D_fit": 1.76,
+      "D_held": 1.75,
+      "D_implied": 1.87,
+      "precision_fit": 0.106,
+      "precision_held": 0.1,
+      "precision_observed": 0.121
+    },
+    {
+      "data": "marrow cDC2",
+      "d": 50,
+      "D_fit": 7.44,
+      "D_held": 7.46,
+      "D_implied": 3.14,
+      "precision_fit": 1.0,
+      "precision_held": 1.0,
+      "precision_observed": 0.707
+    },
+    {
+      "data": "kidney sections",
+      "d": 5,
+      "D_fit": 1.29,
+      "D_held": 1.72,
+      "D_implied": 1.39,
+      "precision_fit": 0.028,
+      "precision_held": 0.106,
+      "precision_observed": 0.054
+    },
+    {
+      "data": "kidney sections",
+      "d": 50,
+      "D_fit": 3.97,
+      "D_held": 3.79,
+      "D_implied": 2.09,
+      "precision_fit": 0.975,
+      "precision_held": 0.923,
+      "precision_observed": 0.143
+    }
+  ],
+  "atlas_primary": {
+    "metric": "D = [decoder marker MSE weighted - uniform] - [ridge marker MSE weighted - uniform], ReLU model, test-donor target cells",
+    "development_value": 7.73,
+    "by_block": [
+      16.562680584914986,
+      28.89499667914653,
+      12.039048257303335,
+      10.13155873905271,
+      16.770671740582685,
+      11.401843294943458,
+      11.280783792024259,
+      12.450642839700896
+    ],
+    "mean": 14.941528240958608,
+    "sd_between_blocks": 6.145478111174472,
+    "t_interval_95": [
+      9.802963557510436,
+      20.080092924406777
+    ],
+    "blocks_positive": 8,
+    "blocks_negative": 0,
+    "sign_test_one_sided_p_positive": 0.00390625,
+    "sign_test_one_sided_p_negative": 1.0,
+    "verdict": "replicated"
+  },
+  "table_and_figure_fields_checked_against_log": 64,
+  "frozen_source_checks": {
+    "2": {
+      "matched": 20,
+      "paths": [
+        "framework_groundtruth_2026-12-04/SPEC_frozen_91ca9769a120.md",
+        "framework_groundtruth_2026-12-04/scripts/fw.py",
+        "framework_groundtruth_2026-12-04/scripts/s1_calibrate.py",
+        "framework_groundtruth_2026-12-04/scripts/s2_eval.py",
+        "framework_groundtruth_2026-12-04/scripts/s2_fit.py",
+        "framework_groundtruth_2026-12-04/scripts/s2_freeze.py",
+        "framework_groundtruth_2026-12-04/scripts/s2_prepare.py",
+        "framework_groundtruth_2026-12-04/scripts/s2_reference.py",
+        "framework_groundtruth_2026-12-04/scripts/s2_spectra.py",
+        "framework_groundtruth_2026-12-04/scripts/verdicts.py",
+        "framework_groundtruth_2026-12-04/scripts/eval_after.sh",
+        "framework_groundtruth_2026-12-04/scripts/launch_stage2.sh",
+        "framework_groundtruth_2026-12-04/scripts/queue.sh",
+        "framework_groundtruth_2026-12-04/scripts/run.sh",
+        "claude_review_2026-11-18/scripts/common.py",
+        "claude_review_2026-11-18/scripts/d_readouts.py",
+        "claude_review_2026-11-18/scripts/f_weighted_large.py",
+        "robustness_extension_2026-11-19/scripts/s1_marker_input.py",
+        "robustness_extension_2026-11-19/scripts/s2_rarity_grid.py",
+        "framework_groundtruth_2026-12-04/stage2/FROZEN_VALUES.json"
+      ],
+      "scope": "locally available code/specification/frozen-values subset; excludes raw data and sample arrays"
+    },
+    "3": {
+      "matched": 22,
+      "paths": [
+        "framework_groundtruth_2026-12-04/scripts/s3_common.py",
+        "framework_groundtruth_2026-12-04/scripts/s3_eval.py",
+        "framework_groundtruth_2026-12-04/scripts/s3_fit.py",
+        "framework_groundtruth_2026-12-04/scripts/s3_freeze.py",
+        "framework_groundtruth_2026-12-04/scripts/s3_prepare.py",
+        "framework_groundtruth_2026-12-04/scripts/s3_spectra.py",
+        "framework_groundtruth_2026-12-04/scripts/s3_verdicts.py",
+        "framework_groundtruth_2026-12-04/scripts/s3_eval_after.sh",
+        "framework_groundtruth_2026-12-04/scripts/launch_stage3.sh",
+        "framework_groundtruth_2026-12-04/scripts/chain_stage3.sh",
+        "framework_groundtruth_2026-12-04/scripts/fw.py",
+        "framework_groundtruth_2026-12-04/scripts/s2_fit.py",
+        "framework_groundtruth_2026-12-04/scripts/s2_eval.py",
+        "framework_groundtruth_2026-12-04/scripts/run.sh",
+        "framework_groundtruth_2026-12-04/scripts/queue.sh",
+        "claude_review_2026-11-18/scripts/common.py",
+        "claude_review_2026-11-18/scripts/d_readouts.py",
+        "claude_review_2026-11-18/scripts/f_weighted_large.py",
+        "robustness_extension_2026-11-19/scripts/s1_marker_input.py",
+        "robustness_extension_2026-11-19/scripts/s2_rarity_grid.py",
+        "framework_groundtruth_2026-12-04/stage3/ADDENDUM.md",
+        "framework_groundtruth_2026-12-04/stage2/FROZEN_VALUES.json"
+      ],
+      "scope": "locally available code/specification/frozen-values subset; excludes raw data and sample arrays"
+    },
+    "4": {
+      "matched": 20,
+      "paths": [
+        "framework_groundtruth_2026-12-04/scripts/s4_common.py",
+        "framework_groundtruth_2026-12-04/scripts/s4_eval.py",
+        "framework_groundtruth_2026-12-04/scripts/s4_fit.py",
+        "framework_groundtruth_2026-12-04/scripts/s4_freeze.py",
+        "framework_groundtruth_2026-12-04/scripts/s4_prepare.py",
+        "framework_groundtruth_2026-12-04/scripts/s4_report.py",
+        "framework_groundtruth_2026-12-04/scripts/s4_spectra.py",
+        "framework_groundtruth_2026-12-04/scripts/s4_eval_after.sh",
+        "framework_groundtruth_2026-12-04/scripts/launch_stage4.sh",
+        "framework_groundtruth_2026-12-04/scripts/chain_stage4.sh",
+        "framework_groundtruth_2026-12-04/scripts/fw.py",
+        "framework_groundtruth_2026-12-04/scripts/s2_fit.py",
+        "framework_groundtruth_2026-12-04/scripts/s2_eval.py",
+        "framework_groundtruth_2026-12-04/scripts/run.sh",
+        "framework_groundtruth_2026-12-04/scripts/queue.sh",
+        "claude_review_2026-11-18/scripts/common.py",
+        "claude_review_2026-11-18/scripts/d_readouts.py",
+        "robustness_extension_2026-11-19/scripts/s2_rarity_grid.py",
+        "framework_groundtruth_2026-12-04/stage4/ADDENDUM.md",
+        "framework_groundtruth_2026-12-04/stage2/FROZEN_VALUES.json"
+      ],
+      "scope": "locally available code/specification/frozen-values subset; excludes raw data and sample arrays"
+    }
+  },
+  "run_checks": {
+    "blood": true,
+    "marrow": true,
+    "spatial": true
+  }
+}

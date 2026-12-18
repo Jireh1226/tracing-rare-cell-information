@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "expression_sha256": "1dfcc7017bf3400c0b75e9ff34e579fe95d5dc0117492746a366fce0562d4c87",
+  "annotations_sha256": "087a58cbe7dd6a716fd4af4786d35f38d9540a9faf2a028333336eb7b847831f",
+  "subset_sha256": "cba666c7abb38e8ff3bbc244191c0f5e90616f02a29ef3695e776eb1cda44737",
+  "source_bytes": 242990936,
+  "source_cell_count": 3129,
+  "annotation_count": 3129,
+  "subset_cells": 307,
+  "genes": 38630,
+  "expressed_genes": 17641,
+  "subset_rule": "original clusterName exactly 'Cytotoxic T cells'",
+  "annotation_columns": [
+    "cellID",
+    "clusterID",
+    "clusterName",
+    "UMAP_1",
+    "UMAP_2"
+  ],
+  "marker_mapping": {
+    "TRGV9": "ENSG00000211695",
+    "TRDV2": "ENSG00000211821",
+    "TRDC": "ENSG00000211829",
+    "SLC4A10": "ENSG00000144290",
+    "TRAV1-2": "ENSG00000256553",
+    "LTK": "ENSG00000062524",
+    "CD8A": "ENSG00000153563",
+    "CD4": "ENSG00000010610"
+  },
+  "marker_positive_cells": {
+    "TRGV9": 102,
+    "TRDV2": 84,
+    "TRDC": 79,
+    "SLC4A10": 27,
+    "TRAV1-2": 45,
+    "LTK": 24,
+    "CD8A": 149,
+    "CD4": 29
+  },
+  "label_counts": {
+    "gamma_delta": 88,
+    "MAIT": 32,
+    "CD8": 149,
+    "CD4": 29
+  },
+  "labels_are_exclusive": false,
+  "normalization": "log1p(UMI counts / per-cell all-gene UMI total * 1e6)",
+  "limitations": [
+    "No donor identifier in supplied annotation; this stage is transductive.",
+    "UMI matrix chosen before outcomes; paper says log TPM without naming count file.",
+    "Expression-derived labels are not independent cell-type measurements.",
+    "Zero-positive-count expression threshold is an explicit interpretation of expressed.",
+    "Original annotations define subset; no target label informs gene selection or fits."
+  ]
+}

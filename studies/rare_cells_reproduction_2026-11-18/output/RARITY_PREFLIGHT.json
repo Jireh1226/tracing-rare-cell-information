@@ -1,0 +1,125 @@
+{
+  "status": "passed",
+  "rows": [
+    {
+      "fold": 0,
+      "seed": 0,
+      "eligible": 36291,
+      "eligible_target": 2485,
+      "genes": 21522,
+      "high_target": 500,
+      "low_target": 50,
+      "weighted_target_share": 0.05
+    },
+    {
+      "fold": 0,
+      "seed": 1,
+      "eligible": 36291,
+      "eligible_target": 2485,
+      "genes": 21522,
+      "high_target": 500,
+      "low_target": 50,
+      "weighted_target_share": 0.049999996948242184
+    },
+    {
+      "fold": 0,
+      "seed": 2,
+      "eligible": 36291,
+      "eligible_target": 2485,
+      "genes": 21522,
+      "high_target": 500,
+      "low_target": 50,
+      "weighted_target_share": 0.05
+    },
+    {
+      "fold": 1,
+      "seed": 0,
+      "eligible": 42279,
+      "eligible_target": 2223,
+      "genes": 21310,
+      "high_target": 500,
+      "low_target": 50,
+      "weighted_target_share": 0.049999996948242184
+    },
+    {
+      "fold": 1,
+      "seed": 1,
+      "eligible": 42279,
+      "eligible_target": 2223,
+      "genes": 21310,
+      "high_target": 500,
+      "low_target": 50,
+      "weighted_target_share": 0.049999996948242184
+    },
+    {
+      "fold": 1,
+      "seed": 2,
+      "eligible": 42279,
+      "eligible_target": 2223,
+      "genes": 21310,
+      "high_target": 500,
+      "low_target": 50,
+      "weighted_target_share": 0.05
+    },
+    {
+      "fold": 2,
+      "seed": 0,
+      "eligible": 35968,
+      "eligible_target": 964,
+      "genes": 19975,
+      "high_target": 500,
+      "low_target": 50,
+      "weighted_target_share": 0.05
+    },
+    {
+      "fold": 2,
+      "seed": 1,
+      "eligible": 35968,
+      "eligible_target": 964,
+      "genes": 19975,
+      "high_target": 500,
+      "low_target": 50,
+      "weighted_target_share": 0.05
+    },
+    {
+      "fold": 2,
+      "seed": 2,
+      "eligible": 35968,
+      "eligible_target": 964,
+      "genes": 19975,
+      "high_target": 500,
+      "low_target": 50,
+      "weighted_target_share": 0.05
+    },
+    {
+      "fold": 3,
+      "seed": 0,
+      "eligible": 29980,
+      "eligible_target": 1226,
+      "genes": 20480,
+      "high_target": 500,
+      "low_target": 50,
+      "weighted_target_share": 0.05
+    },
+    {
+      "fold": 3,
+      "seed": 1,
+      "eligible": 29980,
+      "eligible_target": 1226,
+      "genes": 20480,
+      "high_target": 500,
+      "low_target": 50,
+      "weighted_target_share": 0.05
+    },
+    {
+      "fold": 3,
+      "seed": 2,
+      "eligible": 29980,
+      "eligible_target": 1226,
+      "genes": 20480,
+      "high_target": 500,
+      "low_target": 50,
+      "weighted_target_share": 0.05
+    }
+  ]
+}

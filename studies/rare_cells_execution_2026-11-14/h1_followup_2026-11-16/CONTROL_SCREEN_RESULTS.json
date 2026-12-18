@@ -1,0 +1,7847 @@
+{
+  "status": "complete",
+  "scope": "historical development only; no H1 inference",
+  "source_hashes": {
+    "h1_followup_2026-11-16/CONTROL_SCREEN_SPEC.md": "314c5d32c0926d3768b396a0ddcfcf734909a0cc1ab29aaf7344728560839019",
+    "h1_followup_2026-11-16/screen_control.py": "51f31c122c265c521cbf8613444abd2883ac5daa41c75f71114590ef43205120",
+    "primary_resolution_2026-11-15/LOCK.json": "a5158777364f51a5991aa8578dbfcdf99b2abe250ce6cfeafecf7a864d29fcd7",
+    "primary_resolution_2026-11-15/analysis/RESULTS.json": "424035c083b5677681dcaf4e01ae09439b24b4097d9c7b85a1e77d60c9847cd0",
+    "scripts/study_core.py": "648f6569b49d45af842a96b9652ceb10b646d0d4f7b72469e5a1be3ec683286a",
+    "data/raw/hca_observations.csv.gz": "130a7c3faf71fbb46796341ececc84b153f92c885c3ec1ed2608b07db75e7033",
+    "data/processed/fold_0/manifest.json": "30a22973941dd47ffd25fc6bbdb4eb195eaa8092389eed726ad05bb48d2eba2b",
+    "data/processed/fold_0/partitions.npz": "4c3bb088c591e382516e76ec4aa419ce18f257b92e77ea73a54a7f150a7e1f58",
+    "data/processed/fold_0/expression_log1p.npz": "dc04aeeae65555130dd0a2da7dc424b0cd681e8bb5ba1cb82686deaa70733ad9",
+    "primary_resolution_2026-11-15/samples/f0_s10000.npz": "5779fde1240aa6d7f0f323c66d5acafc23e4eb6b5924e55187d7f3b5d201b372",
+    "primary_resolution_2026-11-15/samples/f0_s10001.npz": "6c6882955c9e140e3338ebabc4e928a3e5da1a9640c2afcea8598043884830b1",
+    "primary_resolution_2026-11-15/samples/f0_s10002.npz": "d65ec9f5c3b0470e8a535b772534375120a80d2ab0b25da88766da4ba7668e3f",
+    "primary_resolution_2026-11-15/samples/f0_s10003.npz": "2e09a5b94c502314f028fd85255291ab15070f744f18c931e20104cd0e88070e",
+    "primary_resolution_2026-11-15/samples/f0_s10004.npz": "fafbaebe8f7588d6235f599eab71db484d4cbc39c902691ee02b7c46a67fdb95",
+    "primary_resolution_2026-11-15/samples/f0_s10005.npz": "69c4e2175a04d74bf34fd2a06e4367a520d56b42d1e333a39c57caf04ff866f9",
+    "primary_resolution_2026-11-15/samples/f0_s10006.npz": "bb783662dcf7e9120c9549fbaca0437d79f9645e2bc8b044e9c45a10fd561312",
+    "primary_resolution_2026-11-15/samples/f0_s10007.npz": "fb91b2e36e7a715e14f1ab73e2fbfe3b04296e7a261622c2a93f5d954298c5db",
+    "primary_resolution_2026-11-15/samples/f0_s10008.npz": "f07ff2075c3bb8599cebee4db4bf771570c69d1b51a844e31cf0b1b1961b2808",
+    "primary_resolution_2026-11-15/samples/f0_s10009.npz": "48185c3a2f070f466499e2d1aa444ee215680e129aed070d9186e240bc336e11",
+    "primary_resolution_2026-11-15/samples/f0_s10010.npz": "a668736f72eea8f70050fd08dfe5d679eaf6893caf04dc5a42536c683d15273e",
+    "primary_resolution_2026-11-15/samples/f0_s10011.npz": "f38c4ad5681b0234a7ccd4990481a554e05e111da188e5c94e1559224df536a2",
+    "primary_resolution_2026-11-15/samples/f0_s10012.npz": "9ca92bd17798d46793c7188bb9d8b8bac08d7149902e1372b9dc21edb1459c80",
+    "primary_resolution_2026-11-15/samples/f0_s10013.npz": "3f8ef1876a69d5c3ba39ff7672baafab4cb80ea5985be511e9945090dc39ed7b",
+    "primary_resolution_2026-11-15/samples/f0_s10014.npz": "f3c495d7f8c07133f257f64519b6043e2e0d9a38222be9ea9b63a2c24d7168a7",
+    "primary_resolution_2026-11-15/samples/f0_s10015.npz": "6eb24f556c0e07aed51c0a4ac249f6ee362e06854af4587ecec8d4e214828b62",
+    "primary_resolution_2026-11-15/samples/f0_s10016.npz": "19b0b0481dc00f70dc845552784fec45364574a64d0d220fffb4a321e3ce94ca",
+    "primary_resolution_2026-11-15/samples/f0_s10017.npz": "7dcdb1f40486781ec0d8f017fed433961703e14de415c048634dc77fe37fe125",
+    "primary_resolution_2026-11-15/samples/f0_s10018.npz": "14116281286600fd215e191ec5e0d06fd0b607a19d1dcc7f752593a4b57d6c1b",
+    "primary_resolution_2026-11-15/samples/f0_s10019.npz": "71968bfe9d1641e5a33ac1de5bab5c9a304ca2f6216bbaa55ffc3e3bf4884e6a",
+    "primary_resolution_2026-11-15/samples/f0_s10020.npz": "7f6ec7c41a88add4c46d0186044cab4bf9af636bf7e92cd3a1091a0edac5c1c6",
+    "primary_resolution_2026-11-15/samples/f0_s10021.npz": "af755e8ac977ebb1360dcb948b263fa396c7102b2e49a49c23fd627c7415cb17",
+    "primary_resolution_2026-11-15/samples/f0_s10022.npz": "0769043959334b3804d935e4d2b29970156b7bd878678d366e923141198e3cdb",
+    "primary_resolution_2026-11-15/samples/f0_s10023.npz": "3886f95d4f4a256752f56cb5264771d1a9ca2c8f01436e53c47399d04e84e8ba",
+    "primary_resolution_2026-11-15/samples/f0_s10024.npz": "941aeb2c8ad2b025b93f51e8c79fb1a71ed0e0f71b1b32d89db3d5da29c84f51",
+    "primary_resolution_2026-11-15/samples/f0_s10025.npz": "f4788d24ab18215273c1940fee5983677b52aaadd42feb92405e9827b1222ce3",
+    "primary_resolution_2026-11-15/samples/f0_s10026.npz": "801fce748ac08df8a52915982409540f50befb01bab1c799e1f7df2d5492a5b1",
+    "primary_resolution_2026-11-15/samples/f0_s10027.npz": "9a3ac46c000e09e14a0310b3fd1b33817335993425d70b89d27a4e0148f412c5",
+    "primary_resolution_2026-11-15/samples/f0_s10028.npz": "3473d0aee5d79feb60cdad61058fdf202b970b76d4def0060474c7256a856e85",
+    "primary_resolution_2026-11-15/samples/f0_s10029.npz": "4b4c68d10b0fc30c20d765e2d1aefa4afee8dab7e4cc2a06b9febafa3e2a194e",
+    "primary_resolution_2026-11-15/samples/f0_s10030.npz": "43cdfdb72869942c41a1068e8a3a60b80b26c7e09d9f436707ae031c125f23d4",
+    "primary_resolution_2026-11-15/samples/f0_s10031.npz": "b2774c8c7eaa86f942332e71b83d7fcdc1d97df786f396f487b2b3e6f38d6e04",
+    "primary_resolution_2026-11-15/samples/f0_s10032.npz": "21f74460669f4d59e9686142c649c267b8af91e36e6902ae7a487fcde897efb2",
+    "primary_resolution_2026-11-15/samples/f0_s10033.npz": "d61b34e3e8ac7c6f298f71358daf35bcb7c4bb1eddb4a8b6b3676a0c55a047c3",
+    "primary_resolution_2026-11-15/samples/f0_s10034.npz": "77c795146699597ac94b44bd7c33d929aaefbaf70fbaad688438bf1a3e3b2e35",
+    "primary_resolution_2026-11-15/samples/f0_s10035.npz": "93a38c8d9382e71442f18f9d1bb1e8fcf84c0e38967493698136f54da1c01da0",
+    "primary_resolution_2026-11-15/samples/f0_s10036.npz": "0ab79c3d4f312ae244eb19846976a7a2872c4ce5534572ea6b2e612321ddc705",
+    "primary_resolution_2026-11-15/samples/f0_s10037.npz": "1886a1827829c25029ff82d6241ecb7a47dae01cd252a84ee587870c219a0cc2",
+    "primary_resolution_2026-11-15/samples/f0_s10038.npz": "fb008d92979391831579111b889ad555d8a384331640dcc1633b67a5fe3be0bf",
+    "primary_resolution_2026-11-15/samples/f0_s10039.npz": "bd029e63d99afc6ae35b9658f83417366f0fa20c33b5498ef63f7644c932425f",
+    "data/processed/fold_1/manifest.json": "ed1f9cb8df051d1c41ade2b1b7a9bc233274e5ff8465fcbe604e11711fdfec2c",
+    "data/processed/fold_1/partitions.npz": "63d6442f4109e676240249a2dc2745bd4f4760018177668076c6d6ee602e3698",
+    "data/processed/fold_1/expression_log1p.npz": "410677c037b9418a25295e5b2b72d74fdc7b08a199d9ba3acb40bae8e656b5d9",
+    "primary_resolution_2026-11-15/samples/f1_s10000.npz": "f9c014b075e3f3f86f7052400cf94af7e4da285ec207eb46b7ee1e3d4f6fb27b",
+    "primary_resolution_2026-11-15/samples/f1_s10001.npz": "278e34bcfb1e9e00ad67e3bc35f52868d8a82f1a10d7bbedef5d006df024394e",
+    "primary_resolution_2026-11-15/samples/f1_s10002.npz": "2b93e0d7d14cad14308599f1efcecce9f1ec563bb7f1e3c2e129ae4cbffb51fc",
+    "primary_resolution_2026-11-15/samples/f1_s10003.npz": "ab05ea71ae362031504a293314dad4ab5cb13edbfa28e40f325144fab64d9084",
+    "primary_resolution_2026-11-15/samples/f1_s10004.npz": "100fafe6158e89f2154b6c51513b2a3e68695644fa50558b6106a1ec9f9f9574",
+    "primary_resolution_2026-11-15/samples/f1_s10005.npz": "3bfe6b7140e52ab625d9b25334f99525e22b81cfb5b5cc0da352437f2bc0a2b6",
+    "primary_resolution_2026-11-15/samples/f1_s10006.npz": "970e6bcdf55ba3d9aa924984566e24c85f75b18d3ac25558853c3aca5eba86c7",
+    "primary_resolution_2026-11-15/samples/f1_s10007.npz": "878ac12e6037065fdbb2904b09c3e197e9216f8572c1507fc03c7288688062bf",
+    "primary_resolution_2026-11-15/samples/f1_s10008.npz": "b9596ad7e4b1c1718ea7bf6b6c8b30bcf1b0df72e9c4a493a751f059c4b1fa58",
+    "primary_resolution_2026-11-15/samples/f1_s10009.npz": "5a271a246335516281011c1456601ed3fab22b33205cfc882083d48ae6e24c87",
+    "primary_resolution_2026-11-15/samples/f1_s10010.npz": "d00688a952ddd2e0f2b297899993c31ab9dcdca62e5c13d4ecf1b8c9a4d2453e",
+    "primary_resolution_2026-11-15/samples/f1_s10011.npz": "e3c114d6a9f8e4011c35f59eeaa535d564f81b361825fc7d8ea631b8cd8839de",
+    "primary_resolution_2026-11-15/samples/f1_s10012.npz": "cdd0db9e62c6b8ec93eee2b2c4fcb5216c398aa088ddf2351956964481e295ce",
+    "primary_resolution_2026-11-15/samples/f1_s10013.npz": "b76b27939444c2c8e4e9f640de7be00078f4f80ceafdcf35f9bf4969be28196c",
+    "primary_resolution_2026-11-15/samples/f1_s10014.npz": "3b049a31739f356b98395737dac880116f65d1e0c0ce285e46e933ce774f2b27",
+    "primary_resolution_2026-11-15/samples/f1_s10015.npz": "fb73c37112a8e0ea8fe8926db413e22ec9f066c4fc0fe87380844331b53ff178",
+    "primary_resolution_2026-11-15/samples/f1_s10016.npz": "0ce08b4fa5e5d9b6a5505f9ea58ac6aecee03fba5bdfc1f6d5929648ef8cfa7a",
+    "primary_resolution_2026-11-15/samples/f1_s10017.npz": "9e332aa542a4291d877f569fe3b09a38267a60459cb4440770761e7c73d9f178",
+    "primary_resolution_2026-11-15/samples/f1_s10018.npz": "5ba79f9bfb3799b0c2448d291c2d5e60a4b56f5ebca32460f3a9d92651ff49c0",
+    "primary_resolution_2026-11-15/samples/f1_s10019.npz": "b14a75f555133d7f8765e98b53bf761d38f71c7ffffca8154b585de8a4a6aa53",
+    "primary_resolution_2026-11-15/samples/f1_s10020.npz": "5a8c7b74f686c60e26586d4ee98e199bef37e59be286ac57599e35694c4d9d8c",
+    "primary_resolution_2026-11-15/samples/f1_s10021.npz": "1235b9c3d484ab6109ff8e88db21b335540183a3ad835e28d130e45488f3f5ed",
+    "primary_resolution_2026-11-15/samples/f1_s10022.npz": "97588a08ddeda2df19ce72c3068a86a385aa8054ef5e9955590ab143333e768b",
+    "primary_resolution_2026-11-15/samples/f1_s10023.npz": "be6f47e075474252f36f55a17898c9ec1a4ce26f943481577a39dbbf24fd0c20",
+    "primary_resolution_2026-11-15/samples/f1_s10024.npz": "d26721549aae1f97612baa9a1da66263d1f60a15ebdba0c9e5e8a64961d17505",
+    "primary_resolution_2026-11-15/samples/f1_s10025.npz": "e7001c02e2aaa9595873a9ec681f039d4879e0d863e5fef38d39d4213985c6ef",
+    "primary_resolution_2026-11-15/samples/f1_s10026.npz": "4fca3fd3668645492322fbf11e84407ddc79b4f502ae999494fce332b8a4abf0",
+    "primary_resolution_2026-11-15/samples/f1_s10027.npz": "33bb37de0479de3524ac9f4931fde25effe24e64e18d5486fcdeee7f7a97726d",
+    "primary_resolution_2026-11-15/samples/f1_s10028.npz": "fc03dc7472b81d3302731df9870d4acd68a2b7bdb325419f246eae074430ea57",
+    "primary_resolution_2026-11-15/samples/f1_s10029.npz": "bc20212ebacb65e5d2ab8a98218bfc2568c93855b035fd4d3ebe618d5d007a17",
+    "primary_resolution_2026-11-15/samples/f1_s10030.npz": "ac91ece59c09aedc63487ed09df911e1c4f342fba62f713ac148e2d78a93cf17",
+    "primary_resolution_2026-11-15/samples/f1_s10031.npz": "368eedde8cec46765eeb9801aa75ae58e522a919f016c4c73cf4ae44b4075ae8",
+    "primary_resolution_2026-11-15/samples/f1_s10032.npz": "2c2f99974e1885fab6b0012e7af4179a145e9a6bf073c711018f5eae2e5e1a00",
+    "primary_resolution_2026-11-15/samples/f1_s10033.npz": "71ec722deed0bb460a2556b4fbb8591cc924fe9b0cb15fc559af61a360a7ca70",
+    "primary_resolution_2026-11-15/samples/f1_s10034.npz": "238c7ae6c3dbe1b693fc2066cf786f87951e1377b084a8dae675d283e2569b88",
+    "primary_resolution_2026-11-15/samples/f1_s10035.npz": "e49310a30cf4311ff3805327d0da400d8506801f7f8aab833187ef3a6ed11257",
+    "primary_resolution_2026-11-15/samples/f1_s10036.npz": "f19cdb040675c6f05666cbb81194acd8db3cd89faf3685a331524156b90a22c9",
+    "primary_resolution_2026-11-15/samples/f1_s10037.npz": "88d704bd56522d04ef9fb2c94c3a4c801c2794e1ea814940bc1600f57d760907",
+    "primary_resolution_2026-11-15/samples/f1_s10038.npz": "e60359bbde93a564d1a2fa725722f2a5d5e16155e3b36239aed03952ee5e6726",
+    "primary_resolution_2026-11-15/samples/f1_s10039.npz": "e8a94ee35880f34467a3856ee63fcd6344174a3a72514fc46d1ffcd776cf31b5",
+    "data/processed/fold_2/manifest.json": "500546976e5e37b73d1638394f14ea4e74bdfa33f83b29531f21ce98268c0724",
+    "data/processed/fold_2/partitions.npz": "c510d2d3ecf29c9258e9d42dbc32460f63068f7dc899de23f53d5cfe973a9f60",
+    "data/processed/fold_2/expression_log1p.npz": "6b5014d90a52b1a7d6d695695f652ffd552c1405dce7c6a15da29f655da68e9c",
+    "primary_resolution_2026-11-15/samples/f2_s10000.npz": "ad6ba3983c566832fd71f262e45ab6d1f743e8cd9d7137a168158f794c3923bb",
+    "primary_resolution_2026-11-15/samples/f2_s10001.npz": "0cd5bf3f89e5ea7034e4127f90c0eb7090a6c4cc90cf7071348d4d0e5e47d21c",
+    "primary_resolution_2026-11-15/samples/f2_s10002.npz": "bc30f7689e5bcb86a4eed1431efbe316166f793b888935769212ecec4d608488",
+    "primary_resolution_2026-11-15/samples/f2_s10003.npz": "0642fe6b0ebf91a0859c3df7cbc5004e0db3855ee96a57fdac361a213f2beaac",
+    "primary_resolution_2026-11-15/samples/f2_s10004.npz": "f680e7d012361bbdf850ff03802b88747d72ea156bf894ca38e14272ce2d26a1",
+    "primary_resolution_2026-11-15/samples/f2_s10005.npz": "d1593bfb13c4723682e6761d5582bc442d53ace7b0b3c8bb1fe470010cc790d2",
+    "primary_resolution_2026-11-15/samples/f2_s10006.npz": "e5c3e2eaf452738832adef71619e87c1beccd1afc6a3317439bf46f25b551aa4",
+    "primary_resolution_2026-11-15/samples/f2_s10007.npz": "9c96f5c6a9929dd61c7732c5f85a868c1ef88148cd2cf3b0d645687cc4b3ac0c",
+    "primary_resolution_2026-11-15/samples/f2_s10008.npz": "f7b2ddc2670be4cbfdbed7edeba4a14c8b0717df9490a910e1ff651c0fbca078",
+    "primary_resolution_2026-11-15/samples/f2_s10009.npz": "060ea03795b32da1959569d8c582a01fce57a1c6adffd5e7a03ac64073665452",
+    "primary_resolution_2026-11-15/samples/f2_s10010.npz": "947536baaca918a88165e629618e44146abc11d8d858bdb7aa870df1ae89be1c",
+    "primary_resolution_2026-11-15/samples/f2_s10011.npz": "76d4535c37fed526b0e4cd42e079ff993f2d017dec4b42578ae8464f543382d0",
+    "primary_resolution_2026-11-15/samples/f2_s10012.npz": "ec002c59a7b9239483568be39cd727df3a56ad47e11f621f1bf516b145d262ba",
+    "primary_resolution_2026-11-15/samples/f2_s10013.npz": "90ae872994ce53c2299d52f4f7002c4e6a5b6539ad4d1cbbf160ff24feb2f417",
+    "primary_resolution_2026-11-15/samples/f2_s10014.npz": "2b5b36ef6de8465b229002d2aaf8a988fade30e10e2aa24d9618306b83dbb659",
+    "primary_resolution_2026-11-15/samples/f2_s10015.npz": "a541d22622c111fc64575c94d420ee50e3faef6771d3aa389e3f87653587c1a1",
+    "primary_resolution_2026-11-15/samples/f2_s10016.npz": "b84404979dc81602e354518de69098a66c2955e1e1b9098d895c5138bca7b801",
+    "primary_resolution_2026-11-15/samples/f2_s10017.npz": "b2e45f26de8cd91af3ea2c2216a1a08bb75d628de3a2692f3e0eaf2943c12272",
+    "primary_resolution_2026-11-15/samples/f2_s10018.npz": "08cdd41517169011359417739504db30eb1f832e1cbbfa1fcb714e4f35928b84",
+    "primary_resolution_2026-11-15/samples/f2_s10019.npz": "f7a866afdcd2e797a69d48a725fc3607a5c239052ac1418a44380c15cbc603b8",
+    "primary_resolution_2026-11-15/samples/f2_s10020.npz": "c8c0f67b8b552930c3c66eaab4cbd597cd431d61af2647d38358ac3021f99801",
+    "primary_resolution_2026-11-15/samples/f2_s10021.npz": "ed6de0b814adb57fa375fd89a2a5f7205d75adfc3ca000cb7587fb2715ee0e9e",
+    "primary_resolution_2026-11-15/samples/f2_s10022.npz": "835b0c6e6ff347b6e96088eed5ec85d41211c9dc07b365c0ac2ef0fda4deb3a9",
+    "primary_resolution_2026-11-15/samples/f2_s10023.npz": "b65635e125e4a912a0e3327feacfffebeb0e882105c91751f63c5834308ae2e3",
+    "primary_resolution_2026-11-15/samples/f2_s10024.npz": "250c9e3e2d1c24f4356fdc1dae59efd0cf573f6883e39f76fc27cbc793cdb711",
+    "primary_resolution_2026-11-15/samples/f2_s10025.npz": "4077eda29954a5d82b8fe52b0eefc91c29ffbb1411e91d9b96b74df25780ef9c",
+    "primary_resolution_2026-11-15/samples/f2_s10026.npz": "28fc687df4fc9fca01f6c15355aea5b601b449ad20acd2b79f90f8cefc3ecb72",
+    "primary_resolution_2026-11-15/samples/f2_s10027.npz": "87f97828e4bc102db44d5ca5b8ad556c8342bfb2abe08d92a462726910bf18e2",
+    "primary_resolution_2026-11-15/samples/f2_s10028.npz": "0bbd7d3b76dc6c46a3679ad7a20eb525fe10588bf2bcf6eff9c56ad68378b911",
+    "primary_resolution_2026-11-15/samples/f2_s10029.npz": "dbc63a2027d30644f427b88d1b4018baec0e3dddbde318f2357c80ed6ec6e320",
+    "primary_resolution_2026-11-15/samples/f2_s10030.npz": "e56512b610836096169a92c3b855d1854ebd123dc6689941d00ef5e106b27a85",
+    "primary_resolution_2026-11-15/samples/f2_s10031.npz": "4f32951eb765746da13a0139e2a0e23124af692ebce2366f5164e284244c270c",
+    "primary_resolution_2026-11-15/samples/f2_s10032.npz": "8d0eddbdeb0b44908881ff91b1597b72062170cd0272ab6487ce9b8b0c2dbf10",
+    "primary_resolution_2026-11-15/samples/f2_s10033.npz": "a79ad6fc81344c6ced2c4ab24dbde815be678282364385e2a90054363ebcedd7",
+    "primary_resolution_2026-11-15/samples/f2_s10034.npz": "55e62e9521ef237b7b7bd168bb3f1740b7389af6bd7b3fbc47a778e76c13e9e8",
+    "primary_resolution_2026-11-15/samples/f2_s10035.npz": "54671b397219e4d1e2c2161d46df13abfd8d1a17b232a347f557daf31b85cdab",
+    "primary_resolution_2026-11-15/samples/f2_s10036.npz": "4e111e0026ebec2048f940f1be0c385e4489389ab7966daaae4cd73a7f14788b",
+    "primary_resolution_2026-11-15/samples/f2_s10037.npz": "422372853244acce9c29b9a00a18fa92d7fdec99b9d2e1277c20b319527678d2",
+    "primary_resolution_2026-11-15/samples/f2_s10038.npz": "7af7471eb1eac683d03fd221d28895b9c49ff665aed249fa1eeb208258a1e15b",
+    "primary_resolution_2026-11-15/samples/f2_s10039.npz": "a7fa8633b1de1f01132e220bd32619bb6a54f27f84cdd97f0a7870835bc3a282"
+  },
+  "new_fits": 0,
+  "seed_units": 40,
+  "rows": [
+    {
+      "fold": 0,
+      "seed": 10000,
+      "Y": 0.0009460360960177943,
+      "Z": 0.00012144949158309828,
+      "direct_Z": 0.00012144949158338081,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10001,
+      "Y": -0.0002141211707138149,
+      "Z": 9.826965523280933e-05,
+      "direct_Z": 9.826965523301867e-05,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10002,
+      "Y": 0.0004925786462760956,
+      "Z": 0.0015095962099920485,
+      "direct_Z": 0.0015095962099918592,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10003,
+      "Y": 0.0003244671642394768,
+      "Z": 0.000979921613973255,
+      "direct_Z": 0.0009799216139730338,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10004,
+      "Y": 0.00041750440469365616,
+      "Z": -0.002163948201163555,
+      "direct_Z": -0.002163948201164334,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10005,
+      "Y": 0.0006022862555431331,
+      "Z": 0.0014645204097688805,
+      "direct_Z": 0.0014645204097687992,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10006,
+      "Y": 6.83584635359797e-05,
+      "Z": -0.00010724046476590275,
+      "direct_Z": -0.00010724046476545679,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10007,
+      "Y": 0.0005849633125026253,
+      "Z": -0.00015331398988256524,
+      "direct_Z": -0.00015331398988277511,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10008,
+      "Y": -8.954016346810964e-05,
+      "Z": 0.0010000395032819483,
+      "direct_Z": 0.0010000395032821463,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10009,
+      "Y": -0.0018944530950932579,
+      "Z": 0.0005139291600977174,
+      "direct_Z": 0.0005139291600977924,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10010,
+      "Y": -0.00020988104811625044,
+      "Z": -5.3706557646887635e-05,
+      "direct_Z": -5.3706557647081876e-05,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10011,
+      "Y": 0.0010960581835296702,
+      "Z": 0.0007038451628681174,
+      "direct_Z": 0.0007038451628680886,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10012,
+      "Y": -0.00046476232340528396,
+      "Z": -0.00011324700284856135,
+      "direct_Z": -0.00011324700284881528,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10013,
+      "Y": 0.0008188862657023408,
+      "Z": 0.0010399972190072106,
+      "direct_Z": 0.00103999721900766,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10014,
+      "Y": -0.00012464092245775046,
+      "Z": -0.00010349051642509721,
+      "direct_Z": -0.00010349051642516427,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10015,
+      "Y": 0.0003904972631114745,
+      "Z": 0.0014430304650636231,
+      "direct_Z": 0.0014430304650632775,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10016,
+      "Y": -0.000614011017830993,
+      "Z": 0.00023449676968109544,
+      "direct_Z": 0.00023449676968151367,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10017,
+      "Y": -6.135251877405646e-05,
+      "Z": -0.0007548114676348802,
+      "direct_Z": -0.0007548114676351747,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10018,
+      "Y": 7.762115893713249e-05,
+      "Z": 0.001189965261469979,
+      "direct_Z": 0.0011899652614698053,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10019,
+      "Y": -0.0003104368955412734,
+      "Z": -0.0004097165933169606,
+      "direct_Z": -0.0004097165933167335,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10020,
+      "Y": 0.0005462811250858427,
+      "Z": -0.00012235511067561902,
+      "direct_Z": -0.0001223551106754317,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10021,
+      "Y": 0.0003438277719096045,
+      "Z": 0.0001981340783229939,
+      "direct_Z": 0.00019813407832308672,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10022,
+      "Y": -0.0004026275939309444,
+      "Z": 2.5822322777816e-05,
+      "direct_Z": 2.5822322777646622e-05,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10023,
+      "Y": -0.00027132532476013566,
+      "Z": -0.0018815103337151925,
+      "direct_Z": -0.0018815103337154748,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10024,
+      "Y": 7.242569873291884e-05,
+      "Z": 0.0004558327680925117,
+      "direct_Z": 0.0004558327680930785,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10025,
+      "Y": 0.00023325948839184258,
+      "Z": -0.0011437799799718846,
+      "direct_Z": -0.001143779979972226,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10026,
+      "Y": 0.00175945404860241,
+      "Z": 0.0005873595848527031,
+      "direct_Z": 0.0005873595848522872,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10027,
+      "Y": 9.637270974242277e-05,
+      "Z": 0.0008291846815728491,
+      "direct_Z": 0.0008291846815725035,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10028,
+      "Y": -0.0008613536726763136,
+      "Z": -0.0008419668761929188,
+      "direct_Z": -0.0008419668761924792,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10029,
+      "Y": 0.00029911502365116346,
+      "Z": -0.0005842160319641664,
+      "direct_Z": -0.0005842160319639578,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10030,
+      "Y": -0.0009640615830084718,
+      "Z": 0.0010114487158427437,
+      "direct_Z": 0.0010114487158430774,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10031,
+      "Y": -0.0008455373152264712,
+      "Z": 0.0004699693514038017,
+      "direct_Z": 0.00046996935140369844,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10032,
+      "Y": 0.0003976927162073736,
+      "Z": 0.0005237052107583281,
+      "direct_Z": 0.0005237052107587847,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10033,
+      "Y": -0.00039531395052548775,
+      "Z": -0.0018946975668964455,
+      "direct_Z": -0.001894697566896475,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10034,
+      "Y": -0.00040530771022489597,
+      "Z": -0.0007792184807464138,
+      "direct_Z": -0.0007792184807466351,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10035,
+      "Y": -0.0013853270989940955,
+      "Z": 0.0005686489444656388,
+      "direct_Z": 0.0005686489444650111,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10036,
+      "Y": 0.00021031741910830775,
+      "Z": -0.0009508111304648594,
+      "direct_Z": -0.0009508111304651901,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10037,
+      "Y": 0.0011196922238264212,
+      "Z": -0.00042674554661197136,
+      "direct_Z": -0.000426745546611762,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10038,
+      "Y": 0.0008215900987575842,
+      "Z": 0.0010941930455829038,
+      "direct_Z": 0.0010941930455826143,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 0,
+      "seed": 10039,
+      "Y": -0.00010406031706926538,
+      "Z": 0.0005527404876308765,
+      "direct_Z": 0.0005527404876304876,
+      "exact_expected_raw_contrast": -0.2064473607473814
+    },
+    {
+      "fold": 1,
+      "seed": 10000,
+      "Y": 0.0001884460484916639,
+      "Z": -9.758512252801666e-05,
+      "direct_Z": -9.75851225280544e-05,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10001,
+      "Y": -0.0005690119150701459,
+      "Z": -0.0009306692420933245,
+      "direct_Z": -0.0009306692420932294,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10002,
+      "Y": -0.00010736917886829123,
+      "Z": 0.00011476155042149685,
+      "direct_Z": 0.00011476155042172698,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10003,
+      "Y": 2.1516252540154657e-05,
+      "Z": 0.0003981139944631309,
+      "direct_Z": 0.00039811399446326723,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10004,
+      "Y": 0.0006683080311009398,
+      "Z": -0.00036829582584275614,
+      "direct_Z": -0.00036829582584246845,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10005,
+      "Y": -0.0005417735953532204,
+      "Z": -0.0011838364287442688,
+      "direct_Z": -0.0011838364287447,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10006,
+      "Y": -0.0007999845835664973,
+      "Z": 0.0004659224539653906,
+      "direct_Z": 0.0004659224539648732,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10007,
+      "Y": 0.00026000849244670055,
+      "Z": 0.0005253303022681393,
+      "direct_Z": 0.0005253303022682565,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10008,
+      "Y": -0.0008393088621030699,
+      "Z": 0.0015059098869459717,
+      "direct_Z": 0.0015059098869456,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10009,
+      "Y": 0.002538791284495857,
+      "Z": 0.0001516347598154539,
+      "direct_Z": 0.00015163475981466723,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10010,
+      "Y": -0.0006318405219099144,
+      "Z": 0.0003144435828397377,
+      "direct_Z": 0.0003144435828401071,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10011,
+      "Y": -0.001201167733165055,
+      "Z": 0.0032466135202295844,
+      "direct_Z": 0.0032466135202295354,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10012,
+      "Y": -0.00035250221063204065,
+      "Z": -0.0005066781493213284,
+      "direct_Z": -0.0005066781493213157,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10013,
+      "Y": 0.001062983661930506,
+      "Z": -0.0024215357088212385,
+      "direct_Z": -0.002421535708821365,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10014,
+      "Y": 0.0016562220024374892,
+      "Z": 0.002148851412427507,
+      "direct_Z": 0.0021488514124276548,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10015,
+      "Y": 0.0008412209047224169,
+      "Z": 0.002019625284756364,
+      "direct_Z": 0.0020196252847561325,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10016,
+      "Y": 0.0012782532638996305,
+      "Z": 0.00022097313714492656,
+      "direct_Z": 0.00022097313714514177,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10017,
+      "Y": 0.0005958198824357781,
+      "Z": 0.0005333812584213774,
+      "direct_Z": 0.0005333812584220055,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10018,
+      "Y": -5.274718353617206e-05,
+      "Z": -0.0019039715828503177,
+      "direct_Z": -0.0019039715828497727,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10019,
+      "Y": -0.002157121576151463,
+      "Z": 0.0008626128642398385,
+      "direct_Z": 0.0008626128642403308,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10020,
+      "Y": 0.00015871407718041387,
+      "Z": -0.00034660649332745377,
+      "direct_Z": -0.00034660649332712845,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10021,
+      "Y": 0.0004897689325824928,
+      "Z": 0.000516210353060319,
+      "direct_Z": 0.0005162103530604312,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10022,
+      "Y": 2.137186573849658e-05,
+      "Z": -0.0016616944995646121,
+      "direct_Z": -0.0016616944995649363,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10023,
+      "Y": -0.0016092033244952926,
+      "Z": -0.0028251154648018884,
+      "direct_Z": -0.002825115464801853,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10024,
+      "Y": 0.00224172181110327,
+      "Z": 0.0004487043025562002,
+      "direct_Z": 0.0004487043025562243,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10025,
+      "Y": 0.0005895632224496693,
+      "Z": 0.002201746975228218,
+      "direct_Z": 0.0022017469752286245,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10026,
+      "Y": 0.0002586657869296932,
+      "Z": 0.0001897148171647018,
+      "direct_Z": 0.00018971481716517635,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10027,
+      "Y": 0.0002268035255323271,
+      "Z": 0.0010342889225932708,
+      "direct_Z": 0.0010342889225931073,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10028,
+      "Y": 0.00021091856256296934,
+      "Z": -0.001583919357333059,
+      "direct_Z": -0.0015839193573330967,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10029,
+      "Y": 0.0013244419501071674,
+      "Z": -0.0013203298456013386,
+      "direct_Z": -0.001320329845600432,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10030,
+      "Y": 5.2152928903571004e-05,
+      "Z": -0.0022974954186519084,
+      "direct_Z": -0.0022974954186523733,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10031,
+      "Y": -0.0006821176673959071,
+      "Z": 0.0021286066176467782,
+      "direct_Z": 0.0021286066176470775,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10032,
+      "Y": 0.0005858830859406762,
+      "Z": -0.00024145206475916439,
+      "direct_Z": -0.0002414520647589513,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10033,
+      "Y": 0.00027311066663381154,
+      "Z": -0.003960610674471604,
+      "direct_Z": -0.00396061067447212,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10034,
+      "Y": -0.0008736789735619057,
+      "Z": -0.0014636022521650944,
+      "direct_Z": -0.0014636022521648528,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10035,
+      "Y": 5.7086219341767434e-05,
+      "Z": 0.001756451119667338,
+      "direct_Z": 0.0017564511196676569,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10036,
+      "Y": 0.0007099794799446729,
+      "Z": -0.0034776064296813047,
+      "direct_Z": -0.003477606429681368,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10037,
+      "Y": 0.0005923140765659767,
+      "Z": -0.002371177578362369,
+      "direct_Z": -0.0023711775783619715,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10038,
+      "Y": 0.00038201446616452535,
+      "Z": 0.001172516537191234,
+      "direct_Z": 0.0011725165371915813,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 1,
+      "seed": 10039,
+      "Y": 1.113585412079298e-05,
+      "Z": 0.0004937029915250491,
+      "direct_Z": 0.0004937029915250135,
+      "exact_expected_raw_contrast": -0.19960593464191184
+    },
+    {
+      "fold": 2,
+      "seed": 10000,
+      "Y": -0.0018395926930761374,
+      "Z": 0.0006947242153983893,
+      "direct_Z": 0.0006947242153990951,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10001,
+      "Y": 0.00115432617077424,
+      "Z": 0.0005427821054087417,
+      "direct_Z": 0.00054278210540884,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10002,
+      "Y": -0.00026870170022244176,
+      "Z": 0.0015628926589354591,
+      "direct_Z": 0.0015628926589360825,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10003,
+      "Y": 0.00029591857515790833,
+      "Z": 0.001142204944132186,
+      "direct_Z": 0.0011422049441326687,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10004,
+      "Y": -0.00019848869588363644,
+      "Z": -0.00016074606856032004,
+      "direct_Z": -0.00016074606856028573,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10005,
+      "Y": -0.0008030079986372897,
+      "Z": -0.002147478392707933,
+      "direct_Z": -0.0021474783927074304,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10006,
+      "Y": -0.00021518831608419858,
+      "Z": -0.0014411711776795414,
+      "direct_Z": -0.0014411711776796954,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10007,
+      "Y": -0.000108148451588185,
+      "Z": -0.000362340254042806,
+      "direct_Z": -0.00036234025404255354,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10008,
+      "Y": 0.0010564547225818482,
+      "Z": 0.0006207885333934314,
+      "direct_Z": 0.0006207885333934515,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10009,
+      "Y": -0.00029613263777751066,
+      "Z": 0.0006591374683155777,
+      "direct_Z": 0.0006591374683161677,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10010,
+      "Y": -0.0007230666911968364,
+      "Z": -0.000900316251914262,
+      "direct_Z": -0.000900316251913974,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10011,
+      "Y": 0.00030687261337337176,
+      "Z": -0.0026631657321839614,
+      "direct_Z": -0.002663165732184364,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10012,
+      "Y": 6.125344233707001e-05,
+      "Z": -0.0002131733525501545,
+      "direct_Z": -0.00021317335255086056,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10013,
+      "Y": -0.0001056681056514925,
+      "Z": -0.0012246578133527464,
+      "direct_Z": -0.0012246578133526531,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10014,
+      "Y": -0.00024572770501040016,
+      "Z": -0.0010648527919488629,
+      "direct_Z": -0.0010648527919497608,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10015,
+      "Y": -0.0012640541608232112,
+      "Z": -0.000339895883293218,
+      "direct_Z": -0.00033989588329305653,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10016,
+      "Y": -0.0013936410197903882,
+      "Z": -0.0007416909482932056,
+      "direct_Z": -0.000741690948293211,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10017,
+      "Y": -0.00019116184892380714,
+      "Z": 0.0005227809825825829,
+      "direct_Z": 0.0005227809825828766,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10018,
+      "Y": 0.0008157895542705261,
+      "Z": 1.550929165166508e-05,
+      "direct_Z": 1.550929165153314e-05,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10019,
+      "Y": -0.0002477381893778302,
+      "Z": 0.00019058874567779184,
+      "direct_Z": 0.00019058874567759454,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10020,
+      "Y": 0.001763723818950914,
+      "Z": -0.00043469914021185334,
+      "direct_Z": -0.0004346991402116307,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10021,
+      "Y": 0.0007755533102490339,
+      "Z": 0.0003088168777136275,
+      "direct_Z": 0.0003088168777131417,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10022,
+      "Y": -0.00020079546482684122,
+      "Z": -0.0008915948326503781,
+      "direct_Z": -0.0008915948326503054,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10023,
+      "Y": 0.0011684724560987615,
+      "Z": -0.002023974993016907,
+      "direct_Z": -0.00202397499301718,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10024,
+      "Y": -0.0004016073577173913,
+      "Z": 3.0484617440856708e-05,
+      "direct_Z": 3.0484617440734718e-05,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10025,
+      "Y": -0.0007525976141354021,
+      "Z": 0.0030124585550971345,
+      "direct_Z": 0.0030124585550971583,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10026,
+      "Y": -0.00024217118431571222,
+      "Z": -0.0004215626442283792,
+      "direct_Z": -0.0004215626442277409,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10027,
+      "Y": -0.0005056454374781586,
+      "Z": 0.0005533402131790809,
+      "direct_Z": 0.0005533402131786824,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10028,
+      "Y": -0.0003481966923751783,
+      "Z": -0.0013794778069313451,
+      "direct_Z": -0.0013794778069312341,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10029,
+      "Y": 0.00015786682223332092,
+      "Z": -0.0017324766592953325,
+      "direct_Z": -0.0017324766592946295,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10030,
+      "Y": 0.0005175032933627068,
+      "Z": -0.0011386895738203407,
+      "direct_Z": -0.001138689573820656,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10031,
+      "Y": 0.000529204255471395,
+      "Z": -0.00031668107056661936,
+      "direct_Z": -0.0003166810705666767,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10032,
+      "Y": 0.000398927464397081,
+      "Z": -0.0006929023365505032,
+      "direct_Z": -0.0006929023365505882,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10033,
+      "Y": 0.000610336299244332,
+      "Z": -0.002708363609140622,
+      "direct_Z": -0.0027083636091405905,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10034,
+      "Y": 0.0004250882754026535,
+      "Z": -0.0016666170475839067,
+      "direct_Z": -0.001666617047584168,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10035,
+      "Y": 0.0011553224588731863,
+      "Z": -2.5457757270703495e-05,
+      "direct_Z": -2.5457757270558323e-05,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10036,
+      "Y": -0.00039875456642919204,
+      "Z": -0.0014499566990370113,
+      "direct_Z": -0.001449956699036331,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10037,
+      "Y": -0.000343466168209473,
+      "Z": 0.004596096219742787,
+      "direct_Z": 0.004596096219742801,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10038,
+      "Y": 0.0007737492318035662,
+      "Z": -0.0011864130860082013,
+      "direct_Z": -0.0011864130860089472,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    },
+    {
+      "fold": 2,
+      "seed": 10039,
+      "Y": -0.0003515522919992041,
+      "Z": -0.0014034761858110073,
+      "direct_Z": -0.001403476185810909,
+      "exact_expected_raw_contrast": -0.20165810099547757
+    }
+  ],
+  "seed_rows": [
+    {
+      "seed": 10000,
+      "Y": -0.0002350368495222264,
+      "Z": 0.00023952952815115697
+    },
+    {
+      "seed": 10001,
+      "Y": 0.0001237310283300931,
+      "Z": -9.653916048392448e-05
+    },
+    {
+      "seed": 10002,
+      "Y": 3.883592239512087e-05,
+      "Z": 0.0010624168064496682
+    },
+    {
+      "seed": 10003,
+      "Y": 0.00021396733064584658,
+      "Z": 0.0008400801841895239
+    },
+    {
+      "seed": 10004,
+      "Y": 0.0002957745799703198,
+      "Z": -0.000897663365188877
+    },
+    {
+      "seed": 10005,
+      "Y": -0.0002474984461491257,
+      "Z": -0.0006222648038944405
+    },
+    {
+      "seed": 10006,
+      "Y": -0.0003156048120382387,
+      "Z": -0.00036082972949335115
+    },
+    {
+      "seed": 10007,
+      "Y": 0.00024560778445371364,
+      "Z": 3.2253527809226945e-06
+    },
+    {
+      "seed": 10008,
+      "Y": 4.253523233688954e-05,
+      "Z": 0.0010422459745404505
+    },
+    {
+      "seed": 10009,
+      "Y": 0.00011606851720836278,
+      "Z": 0.000441567129409583
+    },
+    {
+      "seed": 10010,
+      "Y": -0.0005215960870743338,
+      "Z": -0.000213193075573804
+    },
+    {
+      "seed": 10011,
+      "Y": 6.725435457932896e-05,
+      "Z": 0.00042909765030458023
+    },
+    {
+      "seed": 10012,
+      "Y": -0.0002520036972334182,
+      "Z": -0.0002776995015733481
+    },
+    {
+      "seed": 10013,
+      "Y": 0.0005920672739937847,
+      "Z": -0.0008687321010555915
+    },
+    {
+      "seed": 10014,
+      "Y": 0.0004286177916564462,
+      "Z": 0.0003268360346845157
+    },
+    {
+      "seed": 10015,
+      "Y": -1.0778664329773256e-05,
+      "Z": 0.001040919955508923
+    },
+    {
+      "seed": 10016,
+      "Y": -0.00024313292457391693,
+      "Z": -9.540701382239454e-05
+    },
+    {
+      "seed": 10017,
+      "Y": 0.00011443517157930484,
+      "Z": 0.00010045025778969336
+    },
+    {
+      "seed": 10018,
+      "Y": 0.00028022117655716216,
+      "Z": -0.0002328323432428912
+    },
+    {
+      "seed": 10019,
+      "Y": -0.0009050988870235222,
+      "Z": 0.00021449500553355656
+    },
+    {
+      "seed": 10020,
+      "Y": 0.0008229063404057236,
+      "Z": -0.00030122024807164205
+    },
+    {
+      "seed": 10021,
+      "Y": 0.0005363833382470437,
+      "Z": 0.00034105376969898013
+    },
+    {
+      "seed": 10022,
+      "Y": -0.000194017064339763,
+      "Z": -0.0008424890031457248
+    },
+    {
+      "seed": 10023,
+      "Y": -0.00023735206438555562,
+      "Z": -0.002243533597177996
+    },
+    {
+      "seed": 10024,
+      "Y": 0.0006375133840395992,
+      "Z": 0.0003116738960298562
+    },
+    {
+      "seed": 10025,
+      "Y": 2.3408365568703283e-05,
+      "Z": 0.0013568085167844895
+    },
+    {
+      "seed": 10026,
+      "Y": 0.000591982883738797,
+      "Z": 0.00011850391926300858
+    },
+    {
+      "seed": 10027,
+      "Y": -6.0823067401136244e-05,
+      "Z": 0.0008056046057817336
+    },
+    {
+      "seed": 10028,
+      "Y": -0.00033287726749617417,
+      "Z": -0.001268454680152441
+    },
+    {
+      "seed": 10029,
+      "Y": 0.0005938079319972173,
+      "Z": -0.001212340845620279
+    },
+    {
+      "seed": 10030,
+      "Y": -0.0001314684535807313,
+      "Z": -0.0008082454255431684
+    },
+    {
+      "seed": 10031,
+      "Y": -0.00033281690905032774,
+      "Z": 0.0007606316328279868
+    },
+    {
+      "seed": 10032,
+      "Y": 0.00046083442218171025,
+      "Z": -0.00013688306351711317
+    },
+    {
+      "seed": 10033,
+      "Y": 0.00016271100511755193,
+      "Z": -0.0028545572835028906
+    },
+    {
+      "seed": 10034,
+      "Y": -0.00028463280279471606,
+      "Z": -0.001303145926831805
+    },
+    {
+      "seed": 10035,
+      "Y": -5.7639473593047254e-05,
+      "Z": 0.0007665474356207577
+    },
+    {
+      "seed": 10036,
+      "Y": 0.00017384744420792953,
+      "Z": -0.001959458086394392
+    },
+    {
+      "seed": 10037,
+      "Y": 0.00045618004406097496,
+      "Z": 0.0005993910315894822
+    },
+    {
+      "seed": 10038,
+      "Y": 0.0006591179322418919,
+      "Z": 0.0003600988322553121
+    },
+    {
+      "seed": 10039,
+      "Y": -0.00014815891831589217,
+      "Z": -0.00011901090221836054
+    }
+  ],
+  "quota_accounting": [
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "ASDC",
+      "capacity": 19,
+      "low_quota": 8,
+      "high_quota": 8,
+      "mean_h": 4.503053816722307
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "BFU-E",
+      "capacity": 101,
+      "low_quota": 41,
+      "high_quota": 39,
+      "mean_h": 1.0475047479289474
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Basophilic Erythroblast",
+      "capacity": 528,
+      "low_quota": 213,
+      "high_quota": 203,
+      "mean_h": 1.0305308081416304
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "CD14 Mono",
+      "capacity": 1056,
+      "low_quota": 426,
+      "high_quota": 407,
+      "mean_h": 5.586764674336817
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "CD16 Mono",
+      "capacity": 147,
+      "low_quota": 59,
+      "high_quota": 56,
+      "mean_h": 7.54360556131804
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "CD4 Central Memory",
+      "capacity": 1062,
+      "low_quota": 428,
+      "high_quota": 409,
+      "mean_h": 1.8671693088483494
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "CD4 Effector Memory",
+      "capacity": 576,
+      "low_quota": 232,
+      "high_quota": 221,
+      "mean_h": 1.6243216004463075
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "CD4 Naive",
+      "capacity": 1824,
+      "low_quota": 735,
+      "high_quota": 702,
+      "mean_h": 1.388250918358625
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "CD4 Regulatory",
+      "capacity": 112,
+      "low_quota": 45,
+      "high_quota": 43,
+      "mean_h": 2.217640390972491
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "CD8 Central Memory",
+      "capacity": 201,
+      "low_quota": 81,
+      "high_quota": 77,
+      "mean_h": 1.7270094772229958
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "CD8 Effector Memory 1",
+      "capacity": 353,
+      "low_quota": 142,
+      "high_quota": 136,
+      "mean_h": 1.8106668991750363
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "CD8 Effector Memory 2",
+      "capacity": 409,
+      "low_quota": 165,
+      "high_quota": 158,
+      "mean_h": 1.7171495435580562
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "CD8 Naive",
+      "capacity": 531,
+      "low_quota": 214,
+      "high_quota": 204,
+      "mean_h": 1.1595578366835486
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "CD8 Tissue Resident Memory",
+      "capacity": 94,
+      "low_quota": 38,
+      "high_quota": 36,
+      "mean_h": 1.5518953616723576
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "CFU-E",
+      "capacity": 203,
+      "low_quota": 82,
+      "high_quota": 78,
+      "mean_h": 0.9634526939466482
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "CLP",
+      "capacity": 25,
+      "low_quota": 10,
+      "high_quota": 10,
+      "mean_h": 1.784080938581991
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Cycling Progenitor",
+      "capacity": 86,
+      "low_quota": 35,
+      "high_quota": 33,
+      "mean_h": 1.3600121489976837
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Early GMP",
+      "capacity": 97,
+      "low_quota": 39,
+      "high_quota": 37,
+      "mean_h": 1.2332395471739208
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Early ProMono",
+      "capacity": 453,
+      "low_quota": 183,
+      "high_quota": 175,
+      "mean_h": 2.4015940443703094
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "EoBasoMast Precursor",
+      "capacity": 13,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 1.090351461641986
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "GMP-Cycle",
+      "capacity": 38,
+      "low_quota": 15,
+      "high_quota": 14,
+      "mean_h": 0.7732599193406277
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "GMP-Mono",
+      "capacity": 175,
+      "low_quota": 71,
+      "high_quota": 68,
+      "mean_h": 1.5129257969573313
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "GMP-Neut",
+      "capacity": 77,
+      "low_quota": 31,
+      "high_quota": 30,
+      "mean_h": 0.6388048274330352
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "HSC",
+      "capacity": 101,
+      "low_quota": 41,
+      "high_quota": 39,
+      "mean_h": 2.192978285915401
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Immature B",
+      "capacity": 118,
+      "low_quota": 48,
+      "high_quota": 46,
+      "mean_h": 3.6295504934873404
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "LMPP",
+      "capacity": 47,
+      "low_quota": 19,
+      "high_quota": 18,
+      "mean_h": 1.6202637805953022
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Large Pre-B",
+      "capacity": 493,
+      "low_quota": 199,
+      "high_quota": 190,
+      "mean_h": 2.045219611225183
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Late ProMono",
+      "capacity": 177,
+      "low_quota": 71,
+      "high_quota": 68,
+      "mean_h": 3.1806069819483254
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "MEP",
+      "capacity": 34,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 1.3781818970047102
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "MLP",
+      "capacity": 18,
+      "low_quota": 7,
+      "high_quota": 7,
+      "mean_h": 1.702607425280798
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "MLP-II",
+      "capacity": 6,
+      "low_quota": 2,
+      "high_quota": 2,
+      "mean_h": 2.017330273156151
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "MPP-MkEry",
+      "capacity": 26,
+      "low_quota": 10,
+      "high_quota": 10,
+      "mean_h": 1.6943706628668147
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "MPP-MyLy",
+      "capacity": 28,
+      "low_quota": 11,
+      "high_quota": 10,
+      "mean_h": 1.817996140523976
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Mature B",
+      "capacity": 371,
+      "low_quota": 150,
+      "high_quota": 143,
+      "mean_h": 3.9341935037307976
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Megakaryocyte",
+      "capacity": 8,
+      "low_quota": 3,
+      "high_quota": 3,
+      "mean_h": 2.2884651633554762
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Megakaryocyte Precursor",
+      "capacity": 67,
+      "low_quota": 27,
+      "high_quota": 26,
+      "mean_h": 0.8736270079149787
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "NK",
+      "capacity": 235,
+      "low_quota": 95,
+      "high_quota": 91,
+      "mean_h": 1.7364621336893802
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "NK CD56high",
+      "capacity": 118,
+      "low_quota": 48,
+      "high_quota": 46,
+      "mean_h": 1.5805116601457765
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "NK Proliferating",
+      "capacity": 19,
+      "low_quota": 8,
+      "high_quota": 8,
+      "mean_h": 1.4320091046891947
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Orthochromatic Erythroblast",
+      "capacity": 42,
+      "low_quota": 17,
+      "high_quota": 16,
+      "mean_h": 1.0271912055583834
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Plasma Cell",
+      "capacity": 263,
+      "low_quota": 106,
+      "high_quota": 101,
+      "mean_h": 0.6545380092614727
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Polychromatic Erythroblast",
+      "capacity": 213,
+      "low_quota": 86,
+      "high_quota": 82,
+      "mean_h": 0.9858641242709446
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Pre-ProB",
+      "capacity": 25,
+      "low_quota": 10,
+      "high_quota": 10,
+      "mean_h": 1.7955189321845701
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Pre-cDC",
+      "capacity": 147,
+      "low_quota": 59,
+      "high_quota": 56,
+      "mean_h": 3.940807750867782
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Pre-pDC",
+      "capacity": 25,
+      "low_quota": 10,
+      "high_quota": 10,
+      "mean_h": 1.752270910378979
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Pre-pDC Cycling",
+      "capacity": 38,
+      "low_quota": 15,
+      "high_quota": 14,
+      "mean_h": 2.3876894453947157
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Pro-B Cycling",
+      "capacity": 94,
+      "low_quota": 38,
+      "high_quota": 36,
+      "mean_h": 1.824193685527745
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Pro-B VDJ",
+      "capacity": 168,
+      "low_quota": 68,
+      "high_quota": 65,
+      "mean_h": 2.6220875244364317
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Pro-Erythroblast",
+      "capacity": 380,
+      "low_quota": 153,
+      "high_quota": 146,
+      "mean_h": 1.0384325467154656
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Small Pre-B",
+      "capacity": 223,
+      "low_quota": 90,
+      "high_quota": 86,
+      "mean_h": 2.9633612312574797
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "Stromal",
+      "capacity": 49,
+      "low_quota": 20,
+      "high_quota": 19,
+      "mean_h": 3.6822598603223993
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "T Proliferating",
+      "capacity": 16,
+      "low_quota": 6,
+      "high_quota": 6,
+      "mean_h": 1.9969214194266098
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "cDC1",
+      "capacity": 54,
+      "low_quota": 22,
+      "high_quota": 21,
+      "mean_h": 6.8243420315748216
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "cDC2",
+      "capacity": 155,
+      "low_quota": 15,
+      "high_quota": 147,
+      "mean_h": 6.960334071099943
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM1",
+      "label": "pDC",
+      "capacity": 174,
+      "low_quota": 70,
+      "high_quota": 67,
+      "mean_h": 3.347887998315421
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "ASDC",
+      "capacity": 14,
+      "low_quota": 6,
+      "high_quota": 6,
+      "mean_h": 5.3336226840803045
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "BFU-E",
+      "capacity": 23,
+      "low_quota": 9,
+      "high_quota": 9,
+      "mean_h": 0.9986804227370641
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Basophilic Erythroblast",
+      "capacity": 191,
+      "low_quota": 77,
+      "high_quota": 73,
+      "mean_h": 1.0401034423477924
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "CD14 Mono",
+      "capacity": 2059,
+      "low_quota": 830,
+      "high_quota": 792,
+      "mean_h": 6.41056013588232
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "CD16 Mono",
+      "capacity": 817,
+      "low_quota": 329,
+      "high_quota": 314,
+      "mean_h": 7.45882427847166
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "CD4 Central Memory",
+      "capacity": 1063,
+      "low_quota": 428,
+      "high_quota": 409,
+      "mean_h": 1.8259316771363456
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "CD4 Effector Memory",
+      "capacity": 789,
+      "low_quota": 318,
+      "high_quota": 304,
+      "mean_h": 1.5583279524709213
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "CD4 Naive",
+      "capacity": 1835,
+      "low_quota": 740,
+      "high_quota": 707,
+      "mean_h": 1.5340846867018552
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "CD4 Regulatory",
+      "capacity": 163,
+      "low_quota": 66,
+      "high_quota": 63,
+      "mean_h": 2.279644675580134
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "CD8 Central Memory",
+      "capacity": 232,
+      "low_quota": 93,
+      "high_quota": 89,
+      "mean_h": 1.691636618287155
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "CD8 Effector Memory 1",
+      "capacity": 263,
+      "low_quota": 106,
+      "high_quota": 101,
+      "mean_h": 1.8516512001124128
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "CD8 Effector Memory 2",
+      "capacity": 1110,
+      "low_quota": 447,
+      "high_quota": 427,
+      "mean_h": 1.677349938061408
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "CD8 Naive",
+      "capacity": 427,
+      "low_quota": 172,
+      "high_quota": 164,
+      "mean_h": 1.198600222157479
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "CD8 Tissue Resident Memory",
+      "capacity": 98,
+      "low_quota": 39,
+      "high_quota": 37,
+      "mean_h": 1.5655809980111
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "CFU-E",
+      "capacity": 85,
+      "low_quota": 34,
+      "high_quota": 32,
+      "mean_h": 0.9645813888039492
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "CLP",
+      "capacity": 4,
+      "low_quota": 2,
+      "high_quota": 2,
+      "mean_h": 1.9157485068616362
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Cycling Progenitor",
+      "capacity": 16,
+      "low_quota": 6,
+      "high_quota": 6,
+      "mean_h": 1.5214589793869246
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Early GMP",
+      "capacity": 35,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 1.3173054959366635
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Early ProMono",
+      "capacity": 100,
+      "low_quota": 40,
+      "high_quota": 38,
+      "mean_h": 2.6678436594333514
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "EoBasoMast Precursor",
+      "capacity": 5,
+      "low_quota": 2,
+      "high_quota": 2,
+      "mean_h": 1.2054494277371188
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "GMP-Cycle",
+      "capacity": 10,
+      "low_quota": 4,
+      "high_quota": 4,
+      "mean_h": 0.9602006129123483
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "GMP-Mono",
+      "capacity": 36,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 1.8561517677705868
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "GMP-Neut",
+      "capacity": 15,
+      "low_quota": 6,
+      "high_quota": 6,
+      "mean_h": 1.20026289724113
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "HSC",
+      "capacity": 20,
+      "low_quota": 8,
+      "high_quota": 8,
+      "mean_h": 2.2665855799839134
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Immature B",
+      "capacity": 337,
+      "low_quota": 136,
+      "high_quota": 130,
+      "mean_h": 4.184582072340243
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "LMPP",
+      "capacity": 15,
+      "low_quota": 6,
+      "high_quota": 6,
+      "mean_h": 1.6309737459804414
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Large Pre-B",
+      "capacity": 190,
+      "low_quota": 77,
+      "high_quota": 73,
+      "mean_h": 1.8434811387653207
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Late ProMono",
+      "capacity": 144,
+      "low_quota": 58,
+      "high_quota": 55,
+      "mean_h": 3.9165383708619683
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "MEP",
+      "capacity": 12,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 1.1889194609061546
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "MLP",
+      "capacity": 23,
+      "low_quota": 9,
+      "high_quota": 9,
+      "mean_h": 1.9623540397229668
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "MLP-II",
+      "capacity": 3,
+      "low_quota": 1,
+      "high_quota": 1,
+      "mean_h": 2.4786138989204356
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "MPP-MkEry",
+      "capacity": 6,
+      "low_quota": 2,
+      "high_quota": 2,
+      "mean_h": 1.5400614652040534
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "MPP-MyLy",
+      "capacity": 5,
+      "low_quota": 2,
+      "high_quota": 2,
+      "mean_h": 1.6606904542807324
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Mature B",
+      "capacity": 726,
+      "low_quota": 293,
+      "high_quota": 280,
+      "mean_h": 4.1236642356136555
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Megakaryocyte",
+      "capacity": 13,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 2.145147512719829
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Megakaryocyte Precursor",
+      "capacity": 9,
+      "low_quota": 4,
+      "high_quota": 4,
+      "mean_h": 0.748427594729895
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "NK",
+      "capacity": 1204,
+      "low_quota": 485,
+      "high_quota": 463,
+      "mean_h": 1.684130774833503
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "NK CD56high",
+      "capacity": 379,
+      "low_quota": 153,
+      "high_quota": 146,
+      "mean_h": 1.6852832596404896
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "NK Proliferating",
+      "capacity": 31,
+      "low_quota": 12,
+      "high_quota": 11,
+      "mean_h": 1.4774561769184722
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Orthochromatic Erythroblast",
+      "capacity": 16,
+      "low_quota": 6,
+      "high_quota": 6,
+      "mean_h": 0.9974789175487062
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Plasma Cell",
+      "capacity": 237,
+      "low_quota": 96,
+      "high_quota": 92,
+      "mean_h": 0.6960167036561075
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Polychromatic Erythroblast",
+      "capacity": 152,
+      "low_quota": 61,
+      "high_quota": 58,
+      "mean_h": 0.9991256302905384
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Pre-ProB",
+      "capacity": 20,
+      "low_quota": 8,
+      "high_quota": 8,
+      "mean_h": 1.8712600111685824
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Pre-cDC",
+      "capacity": 35,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 4.614596627149175
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Pre-pDC",
+      "capacity": 2,
+      "low_quota": 1,
+      "high_quota": 1,
+      "mean_h": 2.144553742721393
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Pre-pDC Cycling",
+      "capacity": 9,
+      "low_quota": 4,
+      "high_quota": 4,
+      "mean_h": 2.4599721626136626
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Pro-B Cycling",
+      "capacity": 89,
+      "low_quota": 36,
+      "high_quota": 34,
+      "mean_h": 1.9251563569090357
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Pro-B VDJ",
+      "capacity": 169,
+      "low_quota": 68,
+      "high_quota": 65,
+      "mean_h": 2.883512508264691
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Pro-Erythroblast",
+      "capacity": 84,
+      "low_quota": 34,
+      "high_quota": 32,
+      "mean_h": 1.0281415805328697
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Small Pre-B",
+      "capacity": 119,
+      "low_quota": 48,
+      "high_quota": 46,
+      "mean_h": 2.760490977486948
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "Stromal",
+      "capacity": 9,
+      "low_quota": 4,
+      "high_quota": 4,
+      "mean_h": 3.3117518932273033
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "T Proliferating",
+      "capacity": 44,
+      "low_quota": 18,
+      "high_quota": 17,
+      "mean_h": 1.9553996966519926
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "cDC1",
+      "capacity": 25,
+      "low_quota": 10,
+      "high_quota": 10,
+      "mean_h": 7.502135203148429
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "cDC2",
+      "capacity": 172,
+      "low_quota": 16,
+      "high_quota": 163,
+      "mean_h": 8.00676018772805
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM2",
+      "label": "pDC",
+      "capacity": 91,
+      "low_quota": 37,
+      "high_quota": 35,
+      "mean_h": 3.5182097712048184
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "ASDC",
+      "capacity": 45,
+      "low_quota": 18,
+      "high_quota": 17,
+      "mean_h": 4.5711197245025454
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "BFU-E",
+      "capacity": 162,
+      "low_quota": 65,
+      "high_quota": 62,
+      "mean_h": 1.2191076324008003
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Basophilic Erythroblast",
+      "capacity": 513,
+      "low_quota": 207,
+      "high_quota": 198,
+      "mean_h": 1.0049548523298937
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "CD14 Mono",
+      "capacity": 2762,
+      "low_quota": 1113,
+      "high_quota": 1063,
+      "mean_h": 6.158494371971824
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "CD16 Mono",
+      "capacity": 789,
+      "low_quota": 318,
+      "high_quota": 304,
+      "mean_h": 7.584188495804695
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "CD4 Central Memory",
+      "capacity": 357,
+      "low_quota": 144,
+      "high_quota": 137,
+      "mean_h": 2.0889005900133726
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "CD4 Effector Memory",
+      "capacity": 266,
+      "low_quota": 107,
+      "high_quota": 102,
+      "mean_h": 1.8089534600002632
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "CD4 Naive",
+      "capacity": 529,
+      "low_quota": 213,
+      "high_quota": 203,
+      "mean_h": 1.6942765075707416
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "CD4 Regulatory",
+      "capacity": 81,
+      "low_quota": 33,
+      "high_quota": 31,
+      "mean_h": 2.345145183400559
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "CD8 Central Memory",
+      "capacity": 80,
+      "low_quota": 32,
+      "high_quota": 31,
+      "mean_h": 1.9072368851392008
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "CD8 Effector Memory 1",
+      "capacity": 170,
+      "low_quota": 68,
+      "high_quota": 65,
+      "mean_h": 2.5682908489972656
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "CD8 Effector Memory 2",
+      "capacity": 232,
+      "low_quota": 93,
+      "high_quota": 89,
+      "mean_h": 2.0522246914082856
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "CD8 Naive",
+      "capacity": 238,
+      "low_quota": 96,
+      "high_quota": 92,
+      "mean_h": 1.2674206502047665
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "CD8 Tissue Resident Memory",
+      "capacity": 26,
+      "low_quota": 10,
+      "high_quota": 10,
+      "mean_h": 1.7696256898957818
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "CFU-E",
+      "capacity": 309,
+      "low_quota": 125,
+      "high_quota": 119,
+      "mean_h": 0.9748619669868533
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "CLP",
+      "capacity": 64,
+      "low_quota": 26,
+      "high_quota": 25,
+      "mean_h": 1.856277661596693
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Cycling Progenitor",
+      "capacity": 159,
+      "low_quota": 64,
+      "high_quota": 61,
+      "mean_h": 1.5285804682743225
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Early GMP",
+      "capacity": 227,
+      "low_quota": 91,
+      "high_quota": 87,
+      "mean_h": 1.3985957494201755
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Early ProMono",
+      "capacity": 454,
+      "low_quota": 183,
+      "high_quota": 175,
+      "mean_h": 2.676012286733083
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "EoBasoMast Precursor",
+      "capacity": 13,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 1.3483564817909188
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "GMP-Cycle",
+      "capacity": 41,
+      "low_quota": 17,
+      "high_quota": 16,
+      "mean_h": 1.0331936809634406
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "GMP-Mono",
+      "capacity": 221,
+      "low_quota": 89,
+      "high_quota": 85,
+      "mean_h": 1.7546226072535873
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "GMP-Neut",
+      "capacity": 76,
+      "low_quota": 31,
+      "high_quota": 30,
+      "mean_h": 0.9437762035874124
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "HSC",
+      "capacity": 121,
+      "low_quota": 49,
+      "high_quota": 47,
+      "mean_h": 2.199450256760724
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Immature B",
+      "capacity": 54,
+      "low_quota": 22,
+      "high_quota": 21,
+      "mean_h": 3.996667168287431
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "LMPP",
+      "capacity": 96,
+      "low_quota": 39,
+      "high_quota": 37,
+      "mean_h": 1.7236776896254622
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Large Pre-B",
+      "capacity": 257,
+      "low_quota": 104,
+      "high_quota": 99,
+      "mean_h": 1.8107537357458479
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Late ProMono",
+      "capacity": 295,
+      "low_quota": 119,
+      "high_quota": 114,
+      "mean_h": 3.7298646984179866
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "MEP",
+      "capacity": 56,
+      "low_quota": 23,
+      "high_quota": 22,
+      "mean_h": 1.5198174290142963
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "MLP",
+      "capacity": 37,
+      "low_quota": 15,
+      "high_quota": 14,
+      "mean_h": 2.069328212752674
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "MLP-II",
+      "capacity": 13,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 2.547229475139142
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "MPP-MkEry",
+      "capacity": 61,
+      "low_quota": 25,
+      "high_quota": 24,
+      "mean_h": 1.7135750098567926
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "MPP-MyLy",
+      "capacity": 76,
+      "low_quota": 31,
+      "high_quota": 30,
+      "mean_h": 1.8375699507020569
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Mature B",
+      "capacity": 263,
+      "low_quota": 106,
+      "high_quota": 101,
+      "mean_h": 4.633381656278145
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Megakaryocyte",
+      "capacity": 2,
+      "low_quota": 1,
+      "high_quota": 1,
+      "mean_h": 2.168338405007627
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Megakaryocyte Precursor",
+      "capacity": 43,
+      "low_quota": 17,
+      "high_quota": 16,
+      "mean_h": 0.7667091499084709
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "NK",
+      "capacity": 347,
+      "low_quota": 140,
+      "high_quota": 134,
+      "mean_h": 1.793553028778591
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "NK CD56high",
+      "capacity": 118,
+      "low_quota": 48,
+      "high_quota": 46,
+      "mean_h": 1.8872381370311395
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "NK Proliferating",
+      "capacity": 19,
+      "low_quota": 8,
+      "high_quota": 8,
+      "mean_h": 1.428696647622537
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Orthochromatic Erythroblast",
+      "capacity": 37,
+      "low_quota": 15,
+      "high_quota": 14,
+      "mean_h": 1.0146967560267506
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Plasma Cell",
+      "capacity": 170,
+      "low_quota": 68,
+      "high_quota": 65,
+      "mean_h": 0.7716821426151335
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Polychromatic Erythroblast",
+      "capacity": 370,
+      "low_quota": 149,
+      "high_quota": 142,
+      "mean_h": 0.9187738492241593
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Pre-ProB",
+      "capacity": 70,
+      "low_quota": 28,
+      "high_quota": 27,
+      "mean_h": 1.8141488898394187
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Pre-cDC",
+      "capacity": 277,
+      "low_quota": 112,
+      "high_quota": 107,
+      "mean_h": 4.196054569863916
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Pre-pDC",
+      "capacity": 51,
+      "low_quota": 21,
+      "high_quota": 20,
+      "mean_h": 2.197586509144858
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Pre-pDC Cycling",
+      "capacity": 58,
+      "low_quota": 23,
+      "high_quota": 22,
+      "mean_h": 2.6774724473417164
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Pro-B Cycling",
+      "capacity": 213,
+      "low_quota": 86,
+      "high_quota": 82,
+      "mean_h": 1.8911242930655552
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Pro-B VDJ",
+      "capacity": 272,
+      "low_quota": 110,
+      "high_quota": 105,
+      "mean_h": 2.566465882299986
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Pro-Erythroblast",
+      "capacity": 503,
+      "low_quota": 203,
+      "high_quota": 194,
+      "mean_h": 1.0017597496655533
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Small Pre-B",
+      "capacity": 34,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 2.385312632164524
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "Stromal",
+      "capacity": 29,
+      "low_quota": 12,
+      "high_quota": 11,
+      "mean_h": 3.165022796552396
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "T Proliferating",
+      "capacity": 155,
+      "low_quota": 62,
+      "high_quota": 59,
+      "mean_h": 2.198890419697992
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "cDC1",
+      "capacity": 43,
+      "low_quota": 17,
+      "high_quota": 16,
+      "mean_h": 6.496864224544482
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "cDC2",
+      "capacity": 389,
+      "low_quota": 37,
+      "high_quota": 368,
+      "mean_h": 7.2587806058969795
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM4",
+      "label": "pDC",
+      "capacity": 469,
+      "low_quota": 189,
+      "high_quota": 180,
+      "mean_h": 3.8697698123021693
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "ASDC",
+      "capacity": 45,
+      "low_quota": 18,
+      "high_quota": 17,
+      "mean_h": 4.821871858322779
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "BFU-E",
+      "capacity": 251,
+      "low_quota": 101,
+      "high_quota": 96,
+      "mean_h": 1.2837313846312537
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Basophilic Erythroblast",
+      "capacity": 1311,
+      "low_quota": 528,
+      "high_quota": 504,
+      "mean_h": 0.995346843500472
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "CD14 Mono",
+      "capacity": 1449,
+      "low_quota": 584,
+      "high_quota": 558,
+      "mean_h": 5.684523853518138
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "CD16 Mono",
+      "capacity": 352,
+      "low_quota": 142,
+      "high_quota": 136,
+      "mean_h": 7.736327834035773
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "CD4 Central Memory",
+      "capacity": 366,
+      "low_quota": 147,
+      "high_quota": 140,
+      "mean_h": 1.735219408914522
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "CD4 Effector Memory",
+      "capacity": 288,
+      "low_quota": 116,
+      "high_quota": 111,
+      "mean_h": 1.460380227444334
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "CD4 Naive",
+      "capacity": 430,
+      "low_quota": 173,
+      "high_quota": 165,
+      "mean_h": 1.414507274077319
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "CD4 Regulatory",
+      "capacity": 42,
+      "low_quota": 17,
+      "high_quota": 16,
+      "mean_h": 2.2085046404064648
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "CD8 Central Memory",
+      "capacity": 63,
+      "low_quota": 25,
+      "high_quota": 24,
+      "mean_h": 1.5759626558503177
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "CD8 Effector Memory 1",
+      "capacity": 46,
+      "low_quota": 19,
+      "high_quota": 18,
+      "mean_h": 1.6552327023084497
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "CD8 Effector Memory 2",
+      "capacity": 135,
+      "low_quota": 54,
+      "high_quota": 52,
+      "mean_h": 1.9926614776656555
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "CD8 Naive",
+      "capacity": 376,
+      "low_quota": 152,
+      "high_quota": 145,
+      "mean_h": 1.171047684836429
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "CD8 Tissue Resident Memory",
+      "capacity": 13,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 1.5990107305918928
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "CFU-E",
+      "capacity": 623,
+      "low_quota": 251,
+      "high_quota": 240,
+      "mean_h": 0.9883336402807529
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "CLP",
+      "capacity": 39,
+      "low_quota": 16,
+      "high_quota": 15,
+      "mean_h": 1.8705451549444683
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Cycling Progenitor",
+      "capacity": 194,
+      "low_quota": 78,
+      "high_quota": 74,
+      "mean_h": 1.4399059234053777
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Early GMP",
+      "capacity": 196,
+      "low_quota": 79,
+      "high_quota": 75,
+      "mean_h": 1.3299007589241625
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Early ProMono",
+      "capacity": 514,
+      "low_quota": 207,
+      "high_quota": 198,
+      "mean_h": 2.4866611412947575
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "EoBasoMast Precursor",
+      "capacity": 41,
+      "low_quota": 17,
+      "high_quota": 16,
+      "mean_h": 1.279779058279873
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "GMP-Cycle",
+      "capacity": 43,
+      "low_quota": 17,
+      "high_quota": 16,
+      "mean_h": 0.9267497867181625
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "GMP-Mono",
+      "capacity": 260,
+      "low_quota": 105,
+      "high_quota": 100,
+      "mean_h": 1.6875731588697183
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "GMP-Neut",
+      "capacity": 84,
+      "low_quota": 34,
+      "high_quota": 32,
+      "mean_h": 0.8755444971392061
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "HSC",
+      "capacity": 111,
+      "low_quota": 45,
+      "high_quota": 43,
+      "mean_h": 2.5310162069778497
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Immature B",
+      "capacity": 46,
+      "low_quota": 19,
+      "high_quota": 18,
+      "mean_h": 4.221113077255851
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "LMPP",
+      "capacity": 81,
+      "low_quota": 33,
+      "high_quota": 31,
+      "mean_h": 1.7002348038788775
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Large Pre-B",
+      "capacity": 65,
+      "low_quota": 26,
+      "high_quota": 25,
+      "mean_h": 1.9493734097351383
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Late ProMono",
+      "capacity": 202,
+      "low_quota": 81,
+      "high_quota": 77,
+      "mean_h": 3.2658644325419734
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "MEP",
+      "capacity": 87,
+      "low_quota": 35,
+      "high_quota": 33,
+      "mean_h": 1.5476532007594046
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "MLP",
+      "capacity": 25,
+      "low_quota": 10,
+      "high_quota": 10,
+      "mean_h": 1.8031956183800528
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "MLP-II",
+      "capacity": 13,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 2.614106400760768
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "MPP-MkEry",
+      "capacity": 54,
+      "low_quota": 22,
+      "high_quota": 21,
+      "mean_h": 1.8546408478302487
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "MPP-MyLy",
+      "capacity": 57,
+      "low_quota": 23,
+      "high_quota": 22,
+      "mean_h": 2.1134559224129412
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Mature B",
+      "capacity": 218,
+      "low_quota": 88,
+      "high_quota": 84,
+      "mean_h": 4.238045645334096
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Megakaryocyte",
+      "capacity": 1,
+      "low_quota": 0,
+      "high_quota": 0,
+      "mean_h": 2.3348452801318067
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Megakaryocyte Precursor",
+      "capacity": 47,
+      "low_quota": 19,
+      "high_quota": 18,
+      "mean_h": 0.81138602652755
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "NK",
+      "capacity": 78,
+      "low_quota": 31,
+      "high_quota": 30,
+      "mean_h": 2.0392793757103984
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "NK CD56high",
+      "capacity": 57,
+      "low_quota": 23,
+      "high_quota": 22,
+      "mean_h": 1.879214415158517
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "NK Proliferating",
+      "capacity": 4,
+      "low_quota": 2,
+      "high_quota": 2,
+      "mean_h": 1.542188751185574
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Orthochromatic Erythroblast",
+      "capacity": 91,
+      "low_quota": 37,
+      "high_quota": 35,
+      "mean_h": 0.9393520986558779
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Plasma Cell",
+      "capacity": 411,
+      "low_quota": 166,
+      "high_quota": 158,
+      "mean_h": 0.5938861486813738
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Polychromatic Erythroblast",
+      "capacity": 561,
+      "low_quota": 226,
+      "high_quota": 216,
+      "mean_h": 0.9506483023537525
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Pre-ProB",
+      "capacity": 22,
+      "low_quota": 9,
+      "high_quota": 9,
+      "mean_h": 1.779059356998735
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Pre-cDC",
+      "capacity": 289,
+      "low_quota": 116,
+      "high_quota": 111,
+      "mean_h": 4.254796119258397
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Pre-pDC",
+      "capacity": 60,
+      "low_quota": 24,
+      "high_quota": 23,
+      "mean_h": 1.7564951951984944
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Pre-pDC Cycling",
+      "capacity": 67,
+      "low_quota": 27,
+      "high_quota": 26,
+      "mean_h": 2.447871812149616
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Pro-B Cycling",
+      "capacity": 39,
+      "low_quota": 16,
+      "high_quota": 15,
+      "mean_h": 1.8284435221603337
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Pro-B VDJ",
+      "capacity": 87,
+      "low_quota": 35,
+      "high_quota": 33,
+      "mean_h": 2.364652402701163
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Pro-Erythroblast",
+      "capacity": 1091,
+      "low_quota": 440,
+      "high_quota": 420,
+      "mean_h": 1.0108175980431493
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Small Pre-B",
+      "capacity": 14,
+      "low_quota": 6,
+      "high_quota": 6,
+      "mean_h": 2.081276962258072
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "Stromal",
+      "capacity": 28,
+      "low_quota": 11,
+      "high_quota": 10,
+      "mean_h": 3.5814136827589738
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "T Proliferating",
+      "capacity": 14,
+      "low_quota": 6,
+      "high_quota": 6,
+      "mean_h": 1.819372954892772
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "cDC1",
+      "capacity": 36,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 7.002433104853244
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "cDC2",
+      "capacity": 341,
+      "low_quota": 32,
+      "high_quota": 322,
+      "mean_h": 7.204200790260029
+    },
+    {
+      "fold": 0,
+      "donor": "HCA_BM_BM5",
+      "label": "pDC",
+      "capacity": 266,
+      "low_quota": 107,
+      "high_quota": 102,
+      "mean_h": 3.9201951129814803
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "ASDC",
+      "capacity": 14,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 5.2419964859883015
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "BFU-E",
+      "capacity": 23,
+      "low_quota": 8,
+      "high_quota": 8,
+      "mean_h": 0.8895587016676972
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Basophilic Erythroblast",
+      "capacity": 191,
+      "low_quota": 65,
+      "high_quota": 62,
+      "mean_h": 1.014631939303125
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "CD14 Mono",
+      "capacity": 2061,
+      "low_quota": 696,
+      "high_quota": 664,
+      "mean_h": 6.081678938254831
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "CD16 Mono",
+      "capacity": 818,
+      "low_quota": 276,
+      "high_quota": 263,
+      "mean_h": 6.891419935686066
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "CD4 Central Memory",
+      "capacity": 1064,
+      "low_quota": 359,
+      "high_quota": 343,
+      "mean_h": 1.7540288876163306
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "CD4 Effector Memory",
+      "capacity": 790,
+      "low_quota": 267,
+      "high_quota": 255,
+      "mean_h": 1.4779665708870537
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "CD4 Naive",
+      "capacity": 1836,
+      "low_quota": 620,
+      "high_quota": 592,
+      "mean_h": 1.4751843335661126
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "CD4 Regulatory",
+      "capacity": 163,
+      "low_quota": 55,
+      "high_quota": 52,
+      "mean_h": 2.1156538421554325
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "CD8 Central Memory",
+      "capacity": 233,
+      "low_quota": 79,
+      "high_quota": 75,
+      "mean_h": 1.6065113387431917
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "CD8 Effector Memory 1",
+      "capacity": 264,
+      "low_quota": 89,
+      "high_quota": 85,
+      "mean_h": 1.767294226198927
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "CD8 Effector Memory 2",
+      "capacity": 1111,
+      "low_quota": 375,
+      "high_quota": 358,
+      "mean_h": 1.5807273210090542
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "CD8 Naive",
+      "capacity": 428,
+      "low_quota": 145,
+      "high_quota": 138,
+      "mean_h": 1.1408455606162353
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "CD8 Tissue Resident Memory",
+      "capacity": 98,
+      "low_quota": 33,
+      "high_quota": 31,
+      "mean_h": 1.5065380217828335
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "CFU-E",
+      "capacity": 85,
+      "low_quota": 29,
+      "high_quota": 28,
+      "mean_h": 0.9034963834459233
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "CLP",
+      "capacity": 4,
+      "low_quota": 1,
+      "high_quota": 1,
+      "mean_h": 1.826855752542945
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Cycling Progenitor",
+      "capacity": 16,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 1.3718351168306424
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Early GMP",
+      "capacity": 35,
+      "low_quota": 12,
+      "high_quota": 11,
+      "mean_h": 1.1746701194523261
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Early ProMono",
+      "capacity": 100,
+      "low_quota": 34,
+      "high_quota": 32,
+      "mean_h": 2.449694119600361
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "EoBasoMast Precursor",
+      "capacity": 5,
+      "low_quota": 2,
+      "high_quota": 2,
+      "mean_h": 1.1270959732172467
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "GMP-Cycle",
+      "capacity": 10,
+      "low_quota": 3,
+      "high_quota": 3,
+      "mean_h": 0.878275092385177
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "GMP-Mono",
+      "capacity": 36,
+      "low_quota": 12,
+      "high_quota": 11,
+      "mean_h": 1.7501889916354338
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "GMP-Neut",
+      "capacity": 15,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 1.077292106197712
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "HSC",
+      "capacity": 20,
+      "low_quota": 7,
+      "high_quota": 7,
+      "mean_h": 2.054588369592148
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Immature B",
+      "capacity": 337,
+      "low_quota": 114,
+      "high_quota": 109,
+      "mean_h": 4.146352672872102
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "LMPP",
+      "capacity": 15,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 1.4648956125599548
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Large Pre-B",
+      "capacity": 190,
+      "low_quota": 64,
+      "high_quota": 61,
+      "mean_h": 1.8312148658429772
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Late ProMono",
+      "capacity": 144,
+      "low_quota": 49,
+      "high_quota": 47,
+      "mean_h": 3.6577363593012837
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "MEP",
+      "capacity": 12,
+      "low_quota": 4,
+      "high_quota": 4,
+      "mean_h": 1.066957898136266
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "MLP",
+      "capacity": 23,
+      "low_quota": 8,
+      "high_quota": 8,
+      "mean_h": 1.8418302835199856
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "MLP-II",
+      "capacity": 3,
+      "low_quota": 1,
+      "high_quota": 1,
+      "mean_h": 2.4886877141240444
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "MPP-MkEry",
+      "capacity": 6,
+      "low_quota": 2,
+      "high_quota": 2,
+      "mean_h": 1.3431518710358843
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "MPP-MyLy",
+      "capacity": 5,
+      "low_quota": 2,
+      "high_quota": 2,
+      "mean_h": 1.4601194373981008
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Mature B",
+      "capacity": 727,
+      "low_quota": 246,
+      "high_quota": 235,
+      "mean_h": 4.050600083983987
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Megakaryocyte",
+      "capacity": 13,
+      "low_quota": 4,
+      "high_quota": 4,
+      "mean_h": 2.0158200205828214
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Megakaryocyte Precursor",
+      "capacity": 9,
+      "low_quota": 3,
+      "high_quota": 3,
+      "mean_h": 0.6013186946906995
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "NK",
+      "capacity": 1206,
+      "low_quota": 407,
+      "high_quota": 389,
+      "mean_h": 1.4453844287966455
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "NK CD56high",
+      "capacity": 379,
+      "low_quota": 128,
+      "high_quota": 122,
+      "mean_h": 1.4023342265777476
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "NK Proliferating",
+      "capacity": 31,
+      "low_quota": 10,
+      "high_quota": 10,
+      "mean_h": 1.2710840180278564
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Orthochromatic Erythroblast",
+      "capacity": 16,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 0.9776320481666091
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Plasma Cell",
+      "capacity": 238,
+      "low_quota": 80,
+      "high_quota": 76,
+      "mean_h": 0.6280115542274347
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Polychromatic Erythroblast",
+      "capacity": 152,
+      "low_quota": 51,
+      "high_quota": 49,
+      "mean_h": 0.9614729388075162
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Pre-ProB",
+      "capacity": 20,
+      "low_quota": 7,
+      "high_quota": 7,
+      "mean_h": 1.7824957808095547
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Pre-cDC",
+      "capacity": 36,
+      "low_quota": 12,
+      "high_quota": 11,
+      "mean_h": 4.449416534032675
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Pre-pDC",
+      "capacity": 2,
+      "low_quota": 1,
+      "high_quota": 1,
+      "mean_h": 2.144553742721393
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Pre-pDC Cycling",
+      "capacity": 9,
+      "low_quota": 3,
+      "high_quota": 3,
+      "mean_h": 2.45071274684154
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Pro-B Cycling",
+      "capacity": 89,
+      "low_quota": 30,
+      "high_quota": 29,
+      "mean_h": 1.857802715257464
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Pro-B VDJ",
+      "capacity": 169,
+      "low_quota": 57,
+      "high_quota": 54,
+      "mean_h": 2.736934063077332
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Pro-Erythroblast",
+      "capacity": 84,
+      "low_quota": 28,
+      "high_quota": 27,
+      "mean_h": 0.9769864142083551
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Small Pre-B",
+      "capacity": 119,
+      "low_quota": 40,
+      "high_quota": 38,
+      "mean_h": 2.7216220587804103
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "Stromal",
+      "capacity": 9,
+      "low_quota": 3,
+      "high_quota": 3,
+      "mean_h": 2.3235585612316405
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "T Proliferating",
+      "capacity": 44,
+      "low_quota": 15,
+      "high_quota": 14,
+      "mean_h": 1.8755885956733032
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "cDC1",
+      "capacity": 25,
+      "low_quota": 8,
+      "high_quota": 8,
+      "mean_h": 7.476672529569521
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "cDC2",
+      "capacity": 177,
+      "low_quota": 11,
+      "high_quota": 109,
+      "mean_h": 7.75617335464658
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM2",
+      "label": "pDC",
+      "capacity": 91,
+      "low_quota": 31,
+      "high_quota": 30,
+      "mean_h": 3.4878440261547157
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "ASDC",
+      "capacity": 32,
+      "low_quota": 11,
+      "high_quota": 10,
+      "mean_h": 5.018550245637545
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "BFU-E",
+      "capacity": 90,
+      "low_quota": 30,
+      "high_quota": 29,
+      "mean_h": 1.0828239342789232
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Basophilic Erythroblast",
+      "capacity": 197,
+      "low_quota": 67,
+      "high_quota": 64,
+      "mean_h": 0.9486142770664748
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "CD14 Mono",
+      "capacity": 3710,
+      "low_quota": 1253,
+      "high_quota": 1196,
+      "mean_h": 6.447600206906913
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "CD16 Mono",
+      "capacity": 577,
+      "low_quota": 195,
+      "high_quota": 186,
+      "mean_h": 7.19319348110417
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "CD4 Central Memory",
+      "capacity": 742,
+      "low_quota": 251,
+      "high_quota": 240,
+      "mean_h": 1.919671933770017
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "CD4 Effector Memory",
+      "capacity": 431,
+      "low_quota": 146,
+      "high_quota": 139,
+      "mean_h": 1.583004080814408
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "CD4 Naive",
+      "capacity": 1083,
+      "low_quota": 366,
+      "high_quota": 349,
+      "mean_h": 1.5474275870073568
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "CD4 Regulatory",
+      "capacity": 102,
+      "low_quota": 34,
+      "high_quota": 32,
+      "mean_h": 2.1438287528472535
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "CD8 Central Memory",
+      "capacity": 172,
+      "low_quota": 58,
+      "high_quota": 55,
+      "mean_h": 1.8060251829105582
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "CD8 Effector Memory 1",
+      "capacity": 200,
+      "low_quota": 68,
+      "high_quota": 65,
+      "mean_h": 1.8590785877993563
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "CD8 Effector Memory 2",
+      "capacity": 624,
+      "low_quota": 211,
+      "high_quota": 201,
+      "mean_h": 1.676993244917732
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "CD8 Naive",
+      "capacity": 474,
+      "low_quota": 160,
+      "high_quota": 153,
+      "mean_h": 1.2546244938425388
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "CD8 Tissue Resident Memory",
+      "capacity": 69,
+      "low_quota": 23,
+      "high_quota": 22,
+      "mean_h": 1.6801854192480874
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "CFU-E",
+      "capacity": 139,
+      "low_quota": 47,
+      "high_quota": 45,
+      "mean_h": 0.9430904322650374
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "CLP",
+      "capacity": 18,
+      "low_quota": 6,
+      "high_quota": 6,
+      "mean_h": 1.6415661947865219
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Cycling Progenitor",
+      "capacity": 31,
+      "low_quota": 10,
+      "high_quota": 10,
+      "mean_h": 1.2707701669101372
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Early GMP",
+      "capacity": 79,
+      "low_quota": 27,
+      "high_quota": 26,
+      "mean_h": 1.3567250391643306
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Early ProMono",
+      "capacity": 397,
+      "low_quota": 134,
+      "high_quota": 128,
+      "mean_h": 2.592767007399789
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "EoBasoMast Precursor",
+      "capacity": 7,
+      "low_quota": 2,
+      "high_quota": 2,
+      "mean_h": 1.4495746253748631
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "GMP-Cycle",
+      "capacity": 13,
+      "low_quota": 4,
+      "high_quota": 4,
+      "mean_h": 0.9159802657340845
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "GMP-Mono",
+      "capacity": 142,
+      "low_quota": 48,
+      "high_quota": 46,
+      "mean_h": 1.88525831429325
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "GMP-Neut",
+      "capacity": 36,
+      "low_quota": 12,
+      "high_quota": 11,
+      "mean_h": 0.9147653429681739
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "HSC",
+      "capacity": 65,
+      "low_quota": 22,
+      "high_quota": 21,
+      "mean_h": 2.496468531546959
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Immature B",
+      "capacity": 43,
+      "low_quota": 15,
+      "high_quota": 14,
+      "mean_h": 3.7407947681710327
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "LMPP",
+      "capacity": 42,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 1.5785322879325012
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Large Pre-B",
+      "capacity": 24,
+      "low_quota": 8,
+      "high_quota": 8,
+      "mean_h": 2.006886523140703
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Late ProMono",
+      "capacity": 406,
+      "low_quota": 137,
+      "high_quota": 131,
+      "mean_h": 3.528183126319338
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "MEP",
+      "capacity": 38,
+      "low_quota": 13,
+      "high_quota": 12,
+      "mean_h": 1.2787839677462618
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "MLP",
+      "capacity": 27,
+      "low_quota": 9,
+      "high_quota": 9,
+      "mean_h": 1.8984938770589415
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "MLP-II",
+      "capacity": 7,
+      "low_quota": 2,
+      "high_quota": 2,
+      "mean_h": 2.863317316419451
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "MPP-MkEry",
+      "capacity": 37,
+      "low_quota": 13,
+      "high_quota": 12,
+      "mean_h": 1.780639859545869
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "MPP-MyLy",
+      "capacity": 63,
+      "low_quota": 21,
+      "high_quota": 20,
+      "mean_h": 1.8681197418275002
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Mature B",
+      "capacity": 629,
+      "low_quota": 212,
+      "high_quota": 202,
+      "mean_h": 3.561335160799448
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Megakaryocyte",
+      "capacity": 6,
+      "low_quota": 2,
+      "high_quota": 2,
+      "mean_h": 2.052323590562976
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Megakaryocyte Precursor",
+      "capacity": 53,
+      "low_quota": 18,
+      "high_quota": 17,
+      "mean_h": 0.6917075968528396
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "NK",
+      "capacity": 277,
+      "low_quota": 94,
+      "high_quota": 90,
+      "mean_h": 1.6992392759333297
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "NK CD56high",
+      "capacity": 117,
+      "low_quota": 40,
+      "high_quota": 38,
+      "mean_h": 1.6276531938277328
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "NK Proliferating",
+      "capacity": 14,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 1.640993402465946
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Orthochromatic Erythroblast",
+      "capacity": 14,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 0.8960889723804001
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Plasma Cell",
+      "capacity": 339,
+      "low_quota": 114,
+      "high_quota": 109,
+      "mean_h": 0.445313193051793
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Polychromatic Erythroblast",
+      "capacity": 88,
+      "low_quota": 30,
+      "high_quota": 29,
+      "mean_h": 0.9096083078180968
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Pre-ProB",
+      "capacity": 12,
+      "low_quota": 4,
+      "high_quota": 4,
+      "mean_h": 1.674674991811166
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Pre-cDC",
+      "capacity": 229,
+      "low_quota": 77,
+      "high_quota": 73,
+      "mean_h": 4.70995877961312
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Pre-pDC",
+      "capacity": 20,
+      "low_quota": 7,
+      "high_quota": 7,
+      "mean_h": 2.000747937690998
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Pre-pDC Cycling",
+      "capacity": 21,
+      "low_quota": 7,
+      "high_quota": 7,
+      "mean_h": 2.6506567807815826
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Pro-B Cycling",
+      "capacity": 7,
+      "low_quota": 2,
+      "high_quota": 2,
+      "mean_h": 1.8238598237973511
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Pro-B VDJ",
+      "capacity": 11,
+      "low_quota": 4,
+      "high_quota": 4,
+      "mean_h": 2.2782372577390406
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Pro-Erythroblast",
+      "capacity": 207,
+      "low_quota": 70,
+      "high_quota": 67,
+      "mean_h": 0.9297535865493811
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Small Pre-B",
+      "capacity": 3,
+      "low_quota": 1,
+      "high_quota": 1,
+      "mean_h": 2.886416332690851
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "Stromal",
+      "capacity": 33,
+      "low_quota": 11,
+      "high_quota": 10,
+      "mean_h": 1.7163835156396783
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "T Proliferating",
+      "capacity": 63,
+      "low_quota": 21,
+      "high_quota": 20,
+      "mean_h": 2.0926882811606915
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "cDC1",
+      "capacity": 49,
+      "low_quota": 17,
+      "high_quota": 16,
+      "mean_h": 7.672722786203176
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "cDC2",
+      "capacity": 488,
+      "low_quota": 30,
+      "high_quota": 301,
+      "mean_h": 7.724127777172709
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM3",
+      "label": "pDC",
+      "capacity": 208,
+      "low_quota": 70,
+      "high_quota": 67,
+      "mean_h": 3.313240256836768
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "ASDC",
+      "capacity": 45,
+      "low_quota": 15,
+      "high_quota": 14,
+      "mean_h": 4.512928576390871
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "BFU-E",
+      "capacity": 162,
+      "low_quota": 55,
+      "high_quota": 52,
+      "mean_h": 1.146710507827914
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Basophilic Erythroblast",
+      "capacity": 513,
+      "low_quota": 173,
+      "high_quota": 165,
+      "mean_h": 0.9679816470406101
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "CD14 Mono",
+      "capacity": 2765,
+      "low_quota": 934,
+      "high_quota": 892,
+      "mean_h": 5.932009665199688
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "CD16 Mono",
+      "capacity": 790,
+      "low_quota": 267,
+      "high_quota": 255,
+      "mean_h": 7.240179459632195
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "CD4 Central Memory",
+      "capacity": 357,
+      "low_quota": 121,
+      "high_quota": 116,
+      "mean_h": 1.9923006510266876
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "CD4 Effector Memory",
+      "capacity": 267,
+      "low_quota": 90,
+      "high_quota": 86,
+      "mean_h": 1.717640526515809
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "CD4 Naive",
+      "capacity": 529,
+      "low_quota": 179,
+      "high_quota": 171,
+      "mean_h": 1.6248182724721265
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "CD4 Regulatory",
+      "capacity": 81,
+      "low_quota": 27,
+      "high_quota": 26,
+      "mean_h": 2.141285527268753
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "CD8 Central Memory",
+      "capacity": 80,
+      "low_quota": 27,
+      "high_quota": 26,
+      "mean_h": 1.797037016445008
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "CD8 Effector Memory 1",
+      "capacity": 170,
+      "low_quota": 57,
+      "high_quota": 54,
+      "mean_h": 2.4338576006999535
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "CD8 Effector Memory 2",
+      "capacity": 232,
+      "low_quota": 78,
+      "high_quota": 74,
+      "mean_h": 1.9132566952803316
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "CD8 Naive",
+      "capacity": 239,
+      "low_quota": 81,
+      "high_quota": 77,
+      "mean_h": 1.2094174417660006
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "CD8 Tissue Resident Memory",
+      "capacity": 26,
+      "low_quota": 9,
+      "high_quota": 9,
+      "mean_h": 1.6845142874863757
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "CFU-E",
+      "capacity": 309,
+      "low_quota": 104,
+      "high_quota": 99,
+      "mean_h": 0.9318915477660412
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "CLP",
+      "capacity": 64,
+      "low_quota": 22,
+      "high_quota": 21,
+      "mean_h": 1.7205983936663598
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Cycling Progenitor",
+      "capacity": 159,
+      "low_quota": 54,
+      "high_quota": 52,
+      "mean_h": 1.3885644344476227
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Early GMP",
+      "capacity": 227,
+      "low_quota": 77,
+      "high_quota": 73,
+      "mean_h": 1.2799643255044995
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Early ProMono",
+      "capacity": 455,
+      "low_quota": 154,
+      "high_quota": 147,
+      "mean_h": 2.495598462353479
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "EoBasoMast Precursor",
+      "capacity": 13,
+      "low_quota": 4,
+      "high_quota": 4,
+      "mean_h": 1.2224285470264067
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "GMP-Cycle",
+      "capacity": 41,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 0.9201426170330788
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "GMP-Mono",
+      "capacity": 221,
+      "low_quota": 75,
+      "high_quota": 72,
+      "mean_h": 1.6522942358223494
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "GMP-Neut",
+      "capacity": 77,
+      "low_quota": 26,
+      "high_quota": 25,
+      "mean_h": 0.8357954378741962
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "HSC",
+      "capacity": 121,
+      "low_quota": 41,
+      "high_quota": 39,
+      "mean_h": 2.0094297466271733
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Immature B",
+      "capacity": 54,
+      "low_quota": 18,
+      "high_quota": 17,
+      "mean_h": 3.940778212843998
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "LMPP",
+      "capacity": 96,
+      "low_quota": 32,
+      "high_quota": 31,
+      "mean_h": 1.5813356437623425
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Large Pre-B",
+      "capacity": 258,
+      "low_quota": 87,
+      "high_quota": 83,
+      "mean_h": 1.7782508818452032
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Late ProMono",
+      "capacity": 295,
+      "low_quota": 100,
+      "high_quota": 95,
+      "mean_h": 3.5286661321040516
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "MEP",
+      "capacity": 56,
+      "low_quota": 19,
+      "high_quota": 18,
+      "mean_h": 1.3912187829698068
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "MLP",
+      "capacity": 37,
+      "low_quota": 13,
+      "high_quota": 12,
+      "mean_h": 1.9479950863390243
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "MLP-II",
+      "capacity": 13,
+      "low_quota": 4,
+      "high_quota": 4,
+      "mean_h": 2.501942508881171
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "MPP-MkEry",
+      "capacity": 61,
+      "low_quota": 21,
+      "high_quota": 20,
+      "mean_h": 1.5751272925701238
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "MPP-MyLy",
+      "capacity": 77,
+      "low_quota": 26,
+      "high_quota": 25,
+      "mean_h": 1.6679973551274443
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Mature B",
+      "capacity": 264,
+      "low_quota": 89,
+      "high_quota": 85,
+      "mean_h": 4.513610268256338
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Megakaryocyte",
+      "capacity": 2,
+      "low_quota": 1,
+      "high_quota": 1,
+      "mean_h": 2.168338405007627
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Megakaryocyte Precursor",
+      "capacity": 43,
+      "low_quota": 15,
+      "high_quota": 14,
+      "mean_h": 0.6366085358224396
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "NK",
+      "capacity": 347,
+      "low_quota": 117,
+      "high_quota": 112,
+      "mean_h": 1.597663061894102
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "NK CD56high",
+      "capacity": 118,
+      "low_quota": 40,
+      "high_quota": 38,
+      "mean_h": 1.5994993997837639
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "NK Proliferating",
+      "capacity": 19,
+      "low_quota": 6,
+      "high_quota": 6,
+      "mean_h": 1.2795188324697049
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Orthochromatic Erythroblast",
+      "capacity": 37,
+      "low_quota": 12,
+      "high_quota": 11,
+      "mean_h": 0.9479967445201999
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Plasma Cell",
+      "capacity": 170,
+      "low_quota": 57,
+      "high_quota": 54,
+      "mean_h": 0.6552115036123968
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Polychromatic Erythroblast",
+      "capacity": 370,
+      "low_quota": 125,
+      "high_quota": 119,
+      "mean_h": 0.8671637190346004
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Pre-ProB",
+      "capacity": 70,
+      "low_quota": 24,
+      "high_quota": 23,
+      "mean_h": 1.672805370038054
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Pre-cDC",
+      "capacity": 285,
+      "low_quota": 96,
+      "high_quota": 92,
+      "mean_h": 4.152284041249186
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Pre-pDC",
+      "capacity": 51,
+      "low_quota": 17,
+      "high_quota": 16,
+      "mean_h": 2.159724712700282
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Pre-pDC Cycling",
+      "capacity": 58,
+      "low_quota": 20,
+      "high_quota": 19,
+      "mean_h": 2.65996400572022
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Pro-B Cycling",
+      "capacity": 213,
+      "low_quota": 72,
+      "high_quota": 69,
+      "mean_h": 1.7959985454367053
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Pro-B VDJ",
+      "capacity": 273,
+      "low_quota": 92,
+      "high_quota": 88,
+      "mean_h": 2.368821607262744
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Pro-Erythroblast",
+      "capacity": 503,
+      "low_quota": 170,
+      "high_quota": 162,
+      "mean_h": 0.9552745384102059
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Small Pre-B",
+      "capacity": 34,
+      "low_quota": 11,
+      "high_quota": 10,
+      "mean_h": 2.3350606382397427
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "Stromal",
+      "capacity": 29,
+      "low_quota": 10,
+      "high_quota": 10,
+      "mean_h": 2.1788837509001384
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "T Proliferating",
+      "capacity": 155,
+      "low_quota": 52,
+      "high_quota": 50,
+      "mean_h": 2.107288617107897
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "cDC1",
+      "capacity": 43,
+      "low_quota": 15,
+      "high_quota": 14,
+      "mean_h": 6.4292404776487615
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "cDC2",
+      "capacity": 401,
+      "low_quota": 25,
+      "high_quota": 247,
+      "mean_h": 7.1153303899941625
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM4",
+      "label": "pDC",
+      "capacity": 469,
+      "low_quota": 158,
+      "high_quota": 151,
+      "mean_h": 3.8407774156939642
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "ASDC",
+      "capacity": 45,
+      "low_quota": 15,
+      "high_quota": 14,
+      "mean_h": 4.674679011341111
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "BFU-E",
+      "capacity": 252,
+      "low_quota": 85,
+      "high_quota": 81,
+      "mean_h": 1.1813477803079593
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Basophilic Erythroblast",
+      "capacity": 1312,
+      "low_quota": 443,
+      "high_quota": 423,
+      "mean_h": 0.9514436758910896
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "CD14 Mono",
+      "capacity": 1450,
+      "low_quota": 490,
+      "high_quota": 468,
+      "mean_h": 5.260111229862157
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "CD16 Mono",
+      "capacity": 352,
+      "low_quota": 119,
+      "high_quota": 114,
+      "mean_h": 7.046347821656024
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "CD4 Central Memory",
+      "capacity": 366,
+      "low_quota": 124,
+      "high_quota": 118,
+      "mean_h": 1.6375068930601022
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "CD4 Effector Memory",
+      "capacity": 288,
+      "low_quota": 97,
+      "high_quota": 93,
+      "mean_h": 1.3611359503492055
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "CD4 Naive",
+      "capacity": 431,
+      "low_quota": 146,
+      "high_quota": 139,
+      "mean_h": 1.3273760360723224
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "CD4 Regulatory",
+      "capacity": 42,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 2.0083335350341334
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "CD8 Central Memory",
+      "capacity": 63,
+      "low_quota": 21,
+      "high_quota": 20,
+      "mean_h": 1.4697902562185483
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "CD8 Effector Memory 1",
+      "capacity": 46,
+      "low_quota": 16,
+      "high_quota": 15,
+      "mean_h": 1.5372908077760488
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "CD8 Effector Memory 2",
+      "capacity": 135,
+      "low_quota": 46,
+      "high_quota": 44,
+      "mean_h": 1.7992966637519843
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "CD8 Naive",
+      "capacity": 376,
+      "low_quota": 127,
+      "high_quota": 121,
+      "mean_h": 1.0885085601681104
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "CD8 Tissue Resident Memory",
+      "capacity": 13,
+      "low_quota": 4,
+      "high_quota": 4,
+      "mean_h": 1.4981770642943013
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "CFU-E",
+      "capacity": 624,
+      "low_quota": 211,
+      "high_quota": 201,
+      "mean_h": 0.9099765348773161
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "CLP",
+      "capacity": 39,
+      "low_quota": 13,
+      "high_quota": 12,
+      "mean_h": 1.7158807146833885
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Cycling Progenitor",
+      "capacity": 194,
+      "low_quota": 66,
+      "high_quota": 63,
+      "mean_h": 1.2531960963320512
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Early GMP",
+      "capacity": 196,
+      "low_quota": 66,
+      "high_quota": 63,
+      "mean_h": 1.1655720869935704
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Early ProMono",
+      "capacity": 514,
+      "low_quota": 174,
+      "high_quota": 166,
+      "mean_h": 2.189731771412116
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "EoBasoMast Precursor",
+      "capacity": 41,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 1.1464807641088894
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "GMP-Cycle",
+      "capacity": 43,
+      "low_quota": 15,
+      "high_quota": 14,
+      "mean_h": 0.7697771803037721
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "GMP-Mono",
+      "capacity": 261,
+      "low_quota": 88,
+      "high_quota": 84,
+      "mean_h": 1.5180951144310288
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "GMP-Neut",
+      "capacity": 84,
+      "low_quota": 28,
+      "high_quota": 27,
+      "mean_h": 0.7139572921844651
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "HSC",
+      "capacity": 111,
+      "low_quota": 37,
+      "high_quota": 35,
+      "mean_h": 2.2755341695043536
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Immature B",
+      "capacity": 46,
+      "low_quota": 16,
+      "high_quota": 15,
+      "mean_h": 4.15945426706741
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "LMPP",
+      "capacity": 81,
+      "low_quota": 27,
+      "high_quota": 26,
+      "mean_h": 1.5128774694356666
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Large Pre-B",
+      "capacity": 65,
+      "low_quota": 22,
+      "high_quota": 21,
+      "mean_h": 1.9254830169986652
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Late ProMono",
+      "capacity": 202,
+      "low_quota": 68,
+      "high_quota": 65,
+      "mean_h": 2.9347188934058166
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "MEP",
+      "capacity": 87,
+      "low_quota": 29,
+      "high_quota": 28,
+      "mean_h": 1.3983086508212685
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "MLP",
+      "capacity": 25,
+      "low_quota": 8,
+      "high_quota": 8,
+      "mean_h": 1.6555070404944001
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "MLP-II",
+      "capacity": 13,
+      "low_quota": 4,
+      "high_quota": 4,
+      "mean_h": 2.5675181967983365
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "MPP-MkEry",
+      "capacity": 54,
+      "low_quota": 18,
+      "high_quota": 17,
+      "mean_h": 1.6794880369048613
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "MPP-MyLy",
+      "capacity": 57,
+      "low_quota": 19,
+      "high_quota": 18,
+      "mean_h": 1.8906005179002696
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Mature B",
+      "capacity": 218,
+      "low_quota": 74,
+      "high_quota": 71,
+      "mean_h": 4.0994061703039675
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Megakaryocyte",
+      "capacity": 1,
+      "low_quota": 0,
+      "high_quota": 0,
+      "mean_h": 2.268216781024661
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Megakaryocyte Precursor",
+      "capacity": 47,
+      "low_quota": 16,
+      "high_quota": 15,
+      "mean_h": 0.639993304932056
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "NK",
+      "capacity": 79,
+      "low_quota": 27,
+      "high_quota": 26,
+      "mean_h": 1.7139589765090377
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "NK CD56high",
+      "capacity": 57,
+      "low_quota": 19,
+      "high_quota": 18,
+      "mean_h": 1.4992936550672464
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "NK Proliferating",
+      "capacity": 4,
+      "low_quota": 1,
+      "high_quota": 1,
+      "mean_h": 1.3562340968978137
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Orthochromatic Erythroblast",
+      "capacity": 91,
+      "low_quota": 31,
+      "high_quota": 30,
+      "mean_h": 0.8928336426428143
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Plasma Cell",
+      "capacity": 412,
+      "low_quota": 139,
+      "high_quota": 133,
+      "mean_h": 0.46650956653621045
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Polychromatic Erythroblast",
+      "capacity": 562,
+      "low_quota": 190,
+      "high_quota": 181,
+      "mean_h": 0.8959037507662094
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Pre-ProB",
+      "capacity": 22,
+      "low_quota": 7,
+      "high_quota": 7,
+      "mean_h": 1.6538130323953075
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Pre-cDC",
+      "capacity": 297,
+      "low_quota": 100,
+      "high_quota": 95,
+      "mean_h": 4.072237951143396
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Pre-pDC",
+      "capacity": 60,
+      "low_quota": 20,
+      "high_quota": 19,
+      "mean_h": 1.7011475743777333
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Pre-pDC Cycling",
+      "capacity": 67,
+      "low_quota": 23,
+      "high_quota": 22,
+      "mean_h": 2.4032346609387996
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Pro-B Cycling",
+      "capacity": 39,
+      "low_quota": 13,
+      "high_quota": 12,
+      "mean_h": 1.7515598144188584
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Pro-B VDJ",
+      "capacity": 87,
+      "low_quota": 29,
+      "high_quota": 28,
+      "mean_h": 2.1955994828123697
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Pro-Erythroblast",
+      "capacity": 1092,
+      "low_quota": 369,
+      "high_quota": 352,
+      "mean_h": 0.9366255657225946
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Small Pre-B",
+      "capacity": 14,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 2.0457555557397935
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "Stromal",
+      "capacity": 28,
+      "low_quota": 9,
+      "high_quota": 9,
+      "mean_h": 2.313891818086549
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "T Proliferating",
+      "capacity": 14,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 1.733681089985161
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "cDC1",
+      "capacity": 36,
+      "low_quota": 12,
+      "high_quota": 11,
+      "mean_h": 6.876485850404756
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "cDC2",
+      "capacity": 351,
+      "low_quota": 22,
+      "high_quota": 217,
+      "mean_h": 6.865386265975585
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM5",
+      "label": "pDC",
+      "capacity": 267,
+      "low_quota": 90,
+      "high_quota": 86,
+      "mean_h": 3.873174624522977
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "ASDC",
+      "capacity": 30,
+      "low_quota": 10,
+      "high_quota": 10,
+      "mean_h": 4.664290689758038
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "BFU-E",
+      "capacity": 87,
+      "low_quota": 29,
+      "high_quota": 28,
+      "mean_h": 0.864555094205764
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Basophilic Erythroblast",
+      "capacity": 323,
+      "low_quota": 109,
+      "high_quota": 104,
+      "mean_h": 0.9890098799172085
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "CD14 Mono",
+      "capacity": 1321,
+      "low_quota": 446,
+      "high_quota": 426,
+      "mean_h": 6.68084952419492
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "CD16 Mono",
+      "capacity": 370,
+      "low_quota": 125,
+      "high_quota": 119,
+      "mean_h": 8.056515271644273
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "CD4 Central Memory",
+      "capacity": 494,
+      "low_quota": 167,
+      "high_quota": 159,
+      "mean_h": 1.6429922237681398
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "CD4 Effector Memory",
+      "capacity": 318,
+      "low_quota": 107,
+      "high_quota": 102,
+      "mean_h": 1.4182495260687629
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "CD4 Naive",
+      "capacity": 627,
+      "low_quota": 212,
+      "high_quota": 202,
+      "mean_h": 1.2742414452410435
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "CD4 Regulatory",
+      "capacity": 85,
+      "low_quota": 29,
+      "high_quota": 28,
+      "mean_h": 1.9132531610785233
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "CD8 Central Memory",
+      "capacity": 141,
+      "low_quota": 48,
+      "high_quota": 46,
+      "mean_h": 1.4419371220800756
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "CD8 Effector Memory 1",
+      "capacity": 141,
+      "low_quota": 48,
+      "high_quota": 46,
+      "mean_h": 1.6012514071515491
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "CD8 Effector Memory 2",
+      "capacity": 412,
+      "low_quota": 139,
+      "high_quota": 133,
+      "mean_h": 1.6093531014974303
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "CD8 Naive",
+      "capacity": 320,
+      "low_quota": 108,
+      "high_quota": 103,
+      "mean_h": 0.9757375932486495
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "CD8 Tissue Resident Memory",
+      "capacity": 56,
+      "low_quota": 19,
+      "high_quota": 18,
+      "mean_h": 1.449719266197279
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "CFU-E",
+      "capacity": 155,
+      "low_quota": 52,
+      "high_quota": 50,
+      "mean_h": 0.8375425913189132
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "CLP",
+      "capacity": 22,
+      "low_quota": 7,
+      "high_quota": 7,
+      "mean_h": 1.6998562365320014
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Cycling Progenitor",
+      "capacity": 80,
+      "low_quota": 27,
+      "high_quota": 26,
+      "mean_h": 1.2620257405466493
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Early GMP",
+      "capacity": 101,
+      "low_quota": 34,
+      "high_quota": 32,
+      "mean_h": 1.1510201931052328
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Early ProMono",
+      "capacity": 95,
+      "low_quota": 32,
+      "high_quota": 31,
+      "mean_h": 2.345525467766528
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "EoBasoMast Precursor",
+      "capacity": 16,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 0.9346014970949148
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "GMP-Cycle",
+      "capacity": 15,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 0.7630843213565471
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "GMP-Mono",
+      "capacity": 72,
+      "low_quota": 24,
+      "high_quota": 23,
+      "mean_h": 1.7330952598734504
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "GMP-Neut",
+      "capacity": 34,
+      "low_quota": 11,
+      "high_quota": 10,
+      "mean_h": 0.7949172704772843
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "HSC",
+      "capacity": 77,
+      "low_quota": 26,
+      "high_quota": 25,
+      "mean_h": 2.0185896367049874
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Immature B",
+      "capacity": 109,
+      "low_quota": 37,
+      "high_quota": 35,
+      "mean_h": 4.140318030977398
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "LMPP",
+      "capacity": 54,
+      "low_quota": 18,
+      "high_quota": 17,
+      "mean_h": 1.577300287243149
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Large Pre-B",
+      "capacity": 546,
+      "low_quota": 184,
+      "high_quota": 176,
+      "mean_h": 2.0030100876717976
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Late ProMono",
+      "capacity": 78,
+      "low_quota": 26,
+      "high_quota": 25,
+      "mean_h": 4.013990584813496
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "MEP",
+      "capacity": 48,
+      "low_quota": 16,
+      "high_quota": 15,
+      "mean_h": 1.1134353206816343
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "MLP",
+      "capacity": 18,
+      "low_quota": 6,
+      "high_quota": 6,
+      "mean_h": 1.7316318257189565
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "MLP-II",
+      "capacity": 10,
+      "low_quota": 3,
+      "high_quota": 3,
+      "mean_h": 2.3758856803876847
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "MPP-MkEry",
+      "capacity": 42,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 1.5292141543373952
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "MPP-MyLy",
+      "capacity": 40,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 1.644448052090287
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Mature B",
+      "capacity": 615,
+      "low_quota": 208,
+      "high_quota": 199,
+      "mean_h": 3.972714129520266
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Megakaryocyte",
+      "capacity": 9,
+      "low_quota": 3,
+      "high_quota": 3,
+      "mean_h": 2.2502196590750474
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Megakaryocyte Precursor",
+      "capacity": 35,
+      "low_quota": 12,
+      "high_quota": 11,
+      "mean_h": 0.6391138500410489
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "NK",
+      "capacity": 289,
+      "low_quota": 98,
+      "high_quota": 94,
+      "mean_h": 1.5443426679146413
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "NK CD56high",
+      "capacity": 123,
+      "low_quota": 42,
+      "high_quota": 40,
+      "mean_h": 1.4693871702210237
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "NK Proliferating",
+      "capacity": 10,
+      "low_quota": 3,
+      "high_quota": 3,
+      "mean_h": 1.1462632801200425
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Orthochromatic Erythroblast",
+      "capacity": 26,
+      "low_quota": 9,
+      "high_quota": 9,
+      "mean_h": 0.9493241241239934
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Plasma Cell",
+      "capacity": 137,
+      "low_quota": 46,
+      "high_quota": 44,
+      "mean_h": 0.5492829167413326
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Polychromatic Erythroblast",
+      "capacity": 196,
+      "low_quota": 66,
+      "high_quota": 63,
+      "mean_h": 0.9188816098992569
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Pre-ProB",
+      "capacity": 29,
+      "low_quota": 10,
+      "high_quota": 10,
+      "mean_h": 1.7076917031852887
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Pre-cDC",
+      "capacity": 123,
+      "low_quota": 42,
+      "high_quota": 40,
+      "mean_h": 4.58654576670764
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Pre-pDC",
+      "capacity": 27,
+      "low_quota": 9,
+      "high_quota": 9,
+      "mean_h": 1.9993851479351794
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Pre-pDC Cycling",
+      "capacity": 20,
+      "low_quota": 7,
+      "high_quota": 7,
+      "mean_h": 2.7195771173560344
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Pro-B Cycling",
+      "capacity": 116,
+      "low_quota": 39,
+      "high_quota": 37,
+      "mean_h": 1.803857532065218
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Pro-B VDJ",
+      "capacity": 144,
+      "low_quota": 49,
+      "high_quota": 47,
+      "mean_h": 2.2955909220234583
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Pro-Erythroblast",
+      "capacity": 235,
+      "low_quota": 79,
+      "high_quota": 75,
+      "mean_h": 0.9571902340308619
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Small Pre-B",
+      "capacity": 144,
+      "low_quota": 49,
+      "high_quota": 47,
+      "mean_h": 2.6912211157111816
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "Stromal",
+      "capacity": 7,
+      "low_quota": 2,
+      "high_quota": 2,
+      "mean_h": 2.470135730926168
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "T Proliferating",
+      "capacity": 24,
+      "low_quota": 8,
+      "high_quota": 8,
+      "mean_h": 2.005873330446601
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "cDC1",
+      "capacity": 17,
+      "low_quota": 6,
+      "high_quota": 6,
+      "mean_h": 6.679613381213289
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "cDC2",
+      "capacity": 204,
+      "low_quota": 12,
+      "high_quota": 126,
+      "mean_h": 7.63825192152851
+    },
+    {
+      "fold": 1,
+      "donor": "HCA_BM_BM7",
+      "label": "pDC",
+      "capacity": 283,
+      "low_quota": 96,
+      "high_quota": 92,
+      "mean_h": 3.7820012676324017
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "ASDC",
+      "capacity": 32,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 5.113736007750406
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "BFU-E",
+      "capacity": 90,
+      "low_quota": 41,
+      "high_quota": 39,
+      "mean_h": 1.1062135204288301
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Basophilic Erythroblast",
+      "capacity": 197,
+      "low_quota": 89,
+      "high_quota": 85,
+      "mean_h": 0.9867103187501087
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "CD14 Mono",
+      "capacity": 3703,
+      "low_quota": 1673,
+      "high_quota": 1597,
+      "mean_h": 6.74033430912526
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "CD16 Mono",
+      "capacity": 576,
+      "low_quota": 260,
+      "high_quota": 248,
+      "mean_h": 6.896261617111435
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "CD4 Central Memory",
+      "capacity": 741,
+      "low_quota": 335,
+      "high_quota": 320,
+      "mean_h": 2.1708739089878963
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "CD4 Effector Memory",
+      "capacity": 430,
+      "low_quota": 194,
+      "high_quota": 185,
+      "mean_h": 1.8137412940270206
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "CD4 Naive",
+      "capacity": 1081,
+      "low_quota": 488,
+      "high_quota": 466,
+      "mean_h": 1.758722634525633
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "CD4 Regulatory",
+      "capacity": 102,
+      "low_quota": 46,
+      "high_quota": 44,
+      "mean_h": 2.2665500547865385
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "CD8 Central Memory",
+      "capacity": 172,
+      "low_quota": 78,
+      "high_quota": 74,
+      "mean_h": 2.1199563214278263
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "CD8 Effector Memory 1",
+      "capacity": 200,
+      "low_quota": 90,
+      "high_quota": 86,
+      "mean_h": 2.307862453948799
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "CD8 Effector Memory 2",
+      "capacity": 623,
+      "low_quota": 282,
+      "high_quota": 269,
+      "mean_h": 1.9638337983651621
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "CD8 Naive",
+      "capacity": 474,
+      "low_quota": 214,
+      "high_quota": 204,
+      "mean_h": 1.485018706685875
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "CD8 Tissue Resident Memory",
+      "capacity": 68,
+      "low_quota": 31,
+      "high_quota": 30,
+      "mean_h": 2.126084595751045
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "CFU-E",
+      "capacity": 139,
+      "low_quota": 63,
+      "high_quota": 60,
+      "mean_h": 0.9874741809246848
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "CLP",
+      "capacity": 18,
+      "low_quota": 8,
+      "high_quota": 8,
+      "mean_h": 1.7305811128464583
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Cycling Progenitor",
+      "capacity": 31,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 1.4558833355504632
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Early GMP",
+      "capacity": 78,
+      "low_quota": 35,
+      "high_quota": 33,
+      "mean_h": 1.433611368605308
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Early ProMono",
+      "capacity": 396,
+      "low_quota": 179,
+      "high_quota": 171,
+      "mean_h": 2.8224147073126575
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "EoBasoMast Precursor",
+      "capacity": 7,
+      "low_quota": 3,
+      "high_quota": 3,
+      "mean_h": 1.6768054515839448
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "GMP-Cycle",
+      "capacity": 13,
+      "low_quota": 6,
+      "high_quota": 6,
+      "mean_h": 1.0536556314883359
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "GMP-Mono",
+      "capacity": 142,
+      "low_quota": 64,
+      "high_quota": 61,
+      "mean_h": 2.032803514156031
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "GMP-Neut",
+      "capacity": 36,
+      "low_quota": 16,
+      "high_quota": 15,
+      "mean_h": 0.9844432160030858
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "HSC",
+      "capacity": 64,
+      "low_quota": 29,
+      "high_quota": 28,
+      "mean_h": 2.725587328988272
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Immature B",
+      "capacity": 43,
+      "low_quota": 19,
+      "high_quota": 18,
+      "mean_h": 3.968127195559781
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "LMPP",
+      "capacity": 42,
+      "low_quota": 19,
+      "high_quota": 18,
+      "mean_h": 1.715419565997104
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Large Pre-B",
+      "capacity": 24,
+      "low_quota": 11,
+      "high_quota": 11,
+      "mean_h": 2.199412368097477
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Late ProMono",
+      "capacity": 405,
+      "low_quota": 183,
+      "high_quota": 175,
+      "mean_h": 3.6988059080692213
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "MEP",
+      "capacity": 38,
+      "low_quota": 17,
+      "high_quota": 16,
+      "mean_h": 1.354980316561236
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "MLP",
+      "capacity": 27,
+      "low_quota": 12,
+      "high_quota": 11,
+      "mean_h": 2.0217389100571843
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "MLP-II",
+      "capacity": 7,
+      "low_quota": 3,
+      "high_quota": 3,
+      "mean_h": 2.9182798999764414
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "MPP-MkEry",
+      "capacity": 37,
+      "low_quota": 17,
+      "high_quota": 16,
+      "mean_h": 1.961171165862587
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "MPP-MyLy",
+      "capacity": 62,
+      "low_quota": 28,
+      "high_quota": 27,
+      "mean_h": 1.9960581366959784
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Mature B",
+      "capacity": 628,
+      "low_quota": 284,
+      "high_quota": 271,
+      "mean_h": 3.7351739542291957
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Megakaryocyte",
+      "capacity": 6,
+      "low_quota": 3,
+      "high_quota": 3,
+      "mean_h": 2.066420840208877
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Megakaryocyte Precursor",
+      "capacity": 53,
+      "low_quota": 24,
+      "high_quota": 23,
+      "mean_h": 0.6991988776648289
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "NK",
+      "capacity": 277,
+      "low_quota": 125,
+      "high_quota": 119,
+      "mean_h": 2.0577659542116016
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "NK CD56high",
+      "capacity": 117,
+      "low_quota": 53,
+      "high_quota": 51,
+      "mean_h": 2.0424407929644817
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "NK Proliferating",
+      "capacity": 14,
+      "low_quota": 6,
+      "high_quota": 6,
+      "mean_h": 1.9432230590639539
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Orthochromatic Erythroblast",
+      "capacity": 14,
+      "low_quota": 6,
+      "high_quota": 6,
+      "mean_h": 0.9325078854980525
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Plasma Cell",
+      "capacity": 339,
+      "low_quota": 153,
+      "high_quota": 146,
+      "mean_h": 0.542486094559621
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Polychromatic Erythroblast",
+      "capacity": 88,
+      "low_quota": 40,
+      "high_quota": 38,
+      "mean_h": 0.9501440900965228
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Pre-ProB",
+      "capacity": 12,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 1.7135769481413197
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Pre-cDC",
+      "capacity": 226,
+      "low_quota": 102,
+      "high_quota": 97,
+      "mean_h": 4.866831785327107
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Pre-pDC",
+      "capacity": 20,
+      "low_quota": 9,
+      "high_quota": 9,
+      "mean_h": 2.0709813485966766
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Pre-pDC Cycling",
+      "capacity": 21,
+      "low_quota": 9,
+      "high_quota": 9,
+      "mean_h": 2.7607634059124697
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Pro-B Cycling",
+      "capacity": 7,
+      "low_quota": 3,
+      "high_quota": 3,
+      "mean_h": 1.920606774300996
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Pro-B VDJ",
+      "capacity": 11,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 2.4645255146871836
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Pro-Erythroblast",
+      "capacity": 206,
+      "low_quota": 93,
+      "high_quota": 89,
+      "mean_h": 0.9712822631712613
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Small Pre-B",
+      "capacity": 3,
+      "low_quota": 1,
+      "high_quota": 1,
+      "mean_h": 3.087454122075726
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "Stromal",
+      "capacity": 33,
+      "low_quota": 15,
+      "high_quota": 14,
+      "mean_h": 2.552071753946976
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "T Proliferating",
+      "capacity": 62,
+      "low_quota": 28,
+      "high_quota": 27,
+      "mean_h": 2.258708754097639
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "cDC1",
+      "capacity": 49,
+      "low_quota": 22,
+      "high_quota": 21,
+      "mean_h": 7.9837226744323795
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "cDC2",
+      "capacity": 482,
+      "low_quota": 36,
+      "high_quota": 364,
+      "mean_h": 8.020138753886977
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM3",
+      "label": "pDC",
+      "capacity": 207,
+      "low_quota": 94,
+      "high_quota": 90,
+      "mean_h": 3.3890565207356107
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "ASDC",
+      "capacity": 32,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 4.798194593855273
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "BFU-E",
+      "capacity": 103,
+      "low_quota": 47,
+      "high_quota": 45,
+      "mean_h": 0.8889579283394091
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Basophilic Erythroblast",
+      "capacity": 434,
+      "low_quota": 196,
+      "high_quota": 187,
+      "mean_h": 0.9829890092682136
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "CD14 Mono",
+      "capacity": 1861,
+      "low_quota": 841,
+      "high_quota": 803,
+      "mean_h": 5.957651109805991
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "CD16 Mono",
+      "capacity": 127,
+      "low_quota": 57,
+      "high_quota": 54,
+      "mean_h": 6.930953544201435
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "CD4 Central Memory",
+      "capacity": 598,
+      "low_quota": 270,
+      "high_quota": 258,
+      "mean_h": 1.8514173478090101
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "CD4 Effector Memory",
+      "capacity": 362,
+      "low_quota": 164,
+      "high_quota": 157,
+      "mean_h": 1.7127974819061933
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "CD4 Naive",
+      "capacity": 1982,
+      "low_quota": 896,
+      "high_quota": 855,
+      "mean_h": 1.3812608055491096
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "CD4 Regulatory",
+      "capacity": 63,
+      "low_quota": 28,
+      "high_quota": 27,
+      "mean_h": 2.0922506377245935
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "CD8 Central Memory",
+      "capacity": 274,
+      "low_quota": 124,
+      "high_quota": 118,
+      "mean_h": 1.973153828483468
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "CD8 Effector Memory 1",
+      "capacity": 231,
+      "low_quota": 104,
+      "high_quota": 99,
+      "mean_h": 2.299860464390935
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "CD8 Effector Memory 2",
+      "capacity": 711,
+      "low_quota": 321,
+      "high_quota": 306,
+      "mean_h": 2.162755382738861
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "CD8 Naive",
+      "capacity": 1257,
+      "low_quota": 568,
+      "high_quota": 542,
+      "mean_h": 1.3212433774975085
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "CD8 Tissue Resident Memory",
+      "capacity": 196,
+      "low_quota": 89,
+      "high_quota": 85,
+      "mean_h": 1.8883294234083718
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "CFU-E",
+      "capacity": 240,
+      "low_quota": 108,
+      "high_quota": 103,
+      "mean_h": 0.838290845901837
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "CLP",
+      "capacity": 36,
+      "low_quota": 16,
+      "high_quota": 15,
+      "mean_h": 1.8123812555378056
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Cycling Progenitor",
+      "capacity": 115,
+      "low_quota": 52,
+      "high_quota": 50,
+      "mean_h": 1.3662346535112022
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Early GMP",
+      "capacity": 163,
+      "low_quota": 74,
+      "high_quota": 71,
+      "mean_h": 1.2246307621503127
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Early ProMono",
+      "capacity": 317,
+      "low_quota": 143,
+      "high_quota": 137,
+      "mean_h": 2.3591763443326785
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "EoBasoMast Precursor",
+      "capacity": 15,
+      "low_quota": 7,
+      "high_quota": 7,
+      "mean_h": 1.05566360422389
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "GMP-Cycle",
+      "capacity": 22,
+      "low_quota": 10,
+      "high_quota": 10,
+      "mean_h": 0.7828851102851181
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "GMP-Mono",
+      "capacity": 125,
+      "low_quota": 56,
+      "high_quota": 53,
+      "mean_h": 1.6873683339207313
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "GMP-Neut",
+      "capacity": 60,
+      "low_quota": 27,
+      "high_quota": 26,
+      "mean_h": 0.7032527153369882
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "HSC",
+      "capacity": 141,
+      "low_quota": 64,
+      "high_quota": 61,
+      "mean_h": 2.0602083756835725
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Immature B",
+      "capacity": 174,
+      "low_quota": 79,
+      "high_quota": 75,
+      "mean_h": 4.795528922268233
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "LMPP",
+      "capacity": 88,
+      "low_quota": 40,
+      "high_quota": 38,
+      "mean_h": 1.6448126617652858
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Large Pre-B",
+      "capacity": 102,
+      "low_quota": 46,
+      "high_quota": 44,
+      "mean_h": 2.1425654674895394
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Late ProMono",
+      "capacity": 275,
+      "low_quota": 124,
+      "high_quota": 118,
+      "mean_h": 3.5116806517516705
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "MEP",
+      "capacity": 50,
+      "low_quota": 23,
+      "high_quota": 22,
+      "mean_h": 1.084458636038307
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "MLP",
+      "capacity": 26,
+      "low_quota": 12,
+      "high_quota": 11,
+      "mean_h": 2.0381893738102517
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "MLP-II",
+      "capacity": 12,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 2.6163738321826786
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "MPP-MkEry",
+      "capacity": 70,
+      "low_quota": 32,
+      "high_quota": 31,
+      "mean_h": 1.5560947317210168
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "MPP-MyLy",
+      "capacity": 60,
+      "low_quota": 27,
+      "high_quota": 26,
+      "mean_h": 1.7355213151679256
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Mature B",
+      "capacity": 526,
+      "low_quota": 238,
+      "high_quota": 227,
+      "mean_h": 4.468144600557066
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Megakaryocyte Precursor",
+      "capacity": 47,
+      "low_quota": 21,
+      "high_quota": 20,
+      "mean_h": 0.6188787220352284
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "NK",
+      "capacity": 569,
+      "low_quota": 257,
+      "high_quota": 245,
+      "mean_h": 2.2518547633658113
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "NK CD56high",
+      "capacity": 178,
+      "low_quota": 80,
+      "high_quota": 76,
+      "mean_h": 2.220430727000526
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "NK Proliferating",
+      "capacity": 18,
+      "low_quota": 8,
+      "high_quota": 8,
+      "mean_h": 2.0229896904433002
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Orthochromatic Erythroblast",
+      "capacity": 33,
+      "low_quota": 15,
+      "high_quota": 14,
+      "mean_h": 0.9352121619135714
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Plasma Cell",
+      "capacity": 155,
+      "low_quota": 70,
+      "high_quota": 67,
+      "mean_h": 0.5907527177453447
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Polychromatic Erythroblast",
+      "capacity": 147,
+      "low_quota": 66,
+      "high_quota": 63,
+      "mean_h": 0.9546546400850213
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Pre-ProB",
+      "capacity": 30,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 1.9529944824904377
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Pre-cDC",
+      "capacity": 211,
+      "low_quota": 95,
+      "high_quota": 91,
+      "mean_h": 4.259060295975565
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Pre-pDC",
+      "capacity": 36,
+      "low_quota": 16,
+      "high_quota": 15,
+      "mean_h": 2.1863683117516075
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Pre-pDC Cycling",
+      "capacity": 31,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 2.6045672408856397
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Pro-B Cycling",
+      "capacity": 59,
+      "low_quota": 27,
+      "high_quota": 26,
+      "mean_h": 1.8400374872562548
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Pro-B VDJ",
+      "capacity": 107,
+      "low_quota": 48,
+      "high_quota": 46,
+      "mean_h": 2.6146447262544665
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Pro-Erythroblast",
+      "capacity": 355,
+      "low_quota": 160,
+      "high_quota": 153,
+      "mean_h": 0.94161030853977
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Small Pre-B",
+      "capacity": 52,
+      "low_quota": 24,
+      "high_quota": 23,
+      "mean_h": 3.19429246057265
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "Stromal",
+      "capacity": 19,
+      "low_quota": 9,
+      "high_quota": 9,
+      "mean_h": 2.6150153754098437
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "T Proliferating",
+      "capacity": 23,
+      "low_quota": 10,
+      "high_quota": 10,
+      "mean_h": 2.2448749036178817
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "cDC1",
+      "capacity": 19,
+      "low_quota": 9,
+      "high_quota": 9,
+      "mean_h": 6.965237445536188
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "cDC2",
+      "capacity": 273,
+      "low_quota": 21,
+      "high_quota": 206,
+      "mean_h": 7.544834360930107
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM6",
+      "label": "pDC",
+      "capacity": 164,
+      "low_quota": 74,
+      "high_quota": 71,
+      "mean_h": 3.745535951530984
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "ASDC",
+      "capacity": 30,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 4.690942533417252
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "BFU-E",
+      "capacity": 87,
+      "low_quota": 39,
+      "high_quota": 37,
+      "mean_h": 0.9005321377259533
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Basophilic Erythroblast",
+      "capacity": 323,
+      "low_quota": 146,
+      "high_quota": 139,
+      "mean_h": 1.008541422447186
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "CD14 Mono",
+      "capacity": 1319,
+      "low_quota": 596,
+      "high_quota": 569,
+      "mean_h": 6.621159505368031
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "CD16 Mono",
+      "capacity": 369,
+      "low_quota": 167,
+      "high_quota": 159,
+      "mean_h": 7.564835134456492
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "CD4 Central Memory",
+      "capacity": 494,
+      "low_quota": 223,
+      "high_quota": 213,
+      "mean_h": 1.7555059638047097
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "CD4 Effector Memory",
+      "capacity": 318,
+      "low_quota": 144,
+      "high_quota": 137,
+      "mean_h": 1.5397937805855217
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "CD4 Naive",
+      "capacity": 626,
+      "low_quota": 283,
+      "high_quota": 270,
+      "mean_h": 1.3662779897748079
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "CD4 Regulatory",
+      "capacity": 85,
+      "low_quota": 38,
+      "high_quota": 36,
+      "mean_h": 2.003739857393432
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "CD8 Central Memory",
+      "capacity": 141,
+      "low_quota": 64,
+      "high_quota": 61,
+      "mean_h": 1.6301563259717864
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "CD8 Effector Memory 1",
+      "capacity": 141,
+      "low_quota": 64,
+      "high_quota": 61,
+      "mean_h": 1.8378169107430604
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "CD8 Effector Memory 2",
+      "capacity": 411,
+      "low_quota": 186,
+      "high_quota": 178,
+      "mean_h": 1.795399505641327
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "CD8 Naive",
+      "capacity": 320,
+      "low_quota": 145,
+      "high_quota": 138,
+      "mean_h": 1.0747064638565844
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "CD8 Tissue Resident Memory",
+      "capacity": 56,
+      "low_quota": 25,
+      "high_quota": 24,
+      "mean_h": 1.716264075365298
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "CFU-E",
+      "capacity": 155,
+      "low_quota": 70,
+      "high_quota": 67,
+      "mean_h": 0.8635085663661287
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "CLP",
+      "capacity": 22,
+      "low_quota": 10,
+      "high_quota": 10,
+      "mean_h": 1.6222621331911702
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Cycling Progenitor",
+      "capacity": 79,
+      "low_quota": 36,
+      "high_quota": 34,
+      "mean_h": 1.3218151071372082
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Early GMP",
+      "capacity": 101,
+      "low_quota": 46,
+      "high_quota": 44,
+      "mean_h": 1.2379124319449273
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Early ProMono",
+      "capacity": 95,
+      "low_quota": 43,
+      "high_quota": 41,
+      "mean_h": 2.3399575571930815
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "EoBasoMast Precursor",
+      "capacity": 16,
+      "low_quota": 7,
+      "high_quota": 7,
+      "mean_h": 0.9819643368374379
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "GMP-Cycle",
+      "capacity": 15,
+      "low_quota": 7,
+      "high_quota": 7,
+      "mean_h": 0.8088149826040402
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "GMP-Mono",
+      "capacity": 71,
+      "low_quota": 32,
+      "high_quota": 31,
+      "mean_h": 1.7435558485284814
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "GMP-Neut",
+      "capacity": 34,
+      "low_quota": 15,
+      "high_quota": 14,
+      "mean_h": 0.8327021760681078
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "HSC",
+      "capacity": 76,
+      "low_quota": 34,
+      "high_quota": 32,
+      "mean_h": 2.1192788689616773
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Immature B",
+      "capacity": 109,
+      "low_quota": 49,
+      "high_quota": 47,
+      "mean_h": 4.27776466119893
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "LMPP",
+      "capacity": 54,
+      "low_quota": 24,
+      "high_quota": 23,
+      "mean_h": 1.6016776138830195
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Large Pre-B",
+      "capacity": 545,
+      "low_quota": 246,
+      "high_quota": 235,
+      "mean_h": 2.1482887927405
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Late ProMono",
+      "capacity": 77,
+      "low_quota": 35,
+      "high_quota": 33,
+      "mean_h": 3.964029424080217
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "MEP",
+      "capacity": 48,
+      "low_quota": 22,
+      "high_quota": 21,
+      "mean_h": 1.1643549426296407
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "MLP",
+      "capacity": 18,
+      "low_quota": 8,
+      "high_quota": 8,
+      "mean_h": 1.7553179843086741
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "MLP-II",
+      "capacity": 10,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 2.491127290722763
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "MPP-MkEry",
+      "capacity": 42,
+      "low_quota": 19,
+      "high_quota": 18,
+      "mean_h": 1.599232966550532
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "MPP-MyLy",
+      "capacity": 40,
+      "low_quota": 18,
+      "high_quota": 17,
+      "mean_h": 1.6842683497456796
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Mature B",
+      "capacity": 614,
+      "low_quota": 277,
+      "high_quota": 264,
+      "mean_h": 4.073386828585296
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Megakaryocyte",
+      "capacity": 9,
+      "low_quota": 4,
+      "high_quota": 4,
+      "mean_h": 2.256790101361521
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Megakaryocyte Precursor",
+      "capacity": 35,
+      "low_quota": 16,
+      "high_quota": 15,
+      "mean_h": 0.5985716865927113
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "NK",
+      "capacity": 289,
+      "low_quota": 131,
+      "high_quota": 125,
+      "mean_h": 1.8569517240213598
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "NK CD56high",
+      "capacity": 123,
+      "low_quota": 56,
+      "high_quota": 53,
+      "mean_h": 1.8491964736047442
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "NK Proliferating",
+      "capacity": 10,
+      "low_quota": 5,
+      "high_quota": 5,
+      "mean_h": 1.3611235073181915
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Orthochromatic Erythroblast",
+      "capacity": 26,
+      "low_quota": 12,
+      "high_quota": 11,
+      "mean_h": 0.9634758130240282
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Plasma Cell",
+      "capacity": 137,
+      "low_quota": 62,
+      "high_quota": 59,
+      "mean_h": 0.648725156285959
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Polychromatic Erythroblast",
+      "capacity": 196,
+      "low_quota": 89,
+      "high_quota": 85,
+      "mean_h": 0.9359594562556411
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Pre-ProB",
+      "capacity": 29,
+      "low_quota": 13,
+      "high_quota": 12,
+      "mean_h": 1.6439931116754796
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Pre-cDC",
+      "capacity": 121,
+      "low_quota": 55,
+      "high_quota": 53,
+      "mean_h": 4.668107527513053
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Pre-pDC",
+      "capacity": 27,
+      "low_quota": 12,
+      "high_quota": 11,
+      "mean_h": 2.0640171934488083
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Pre-pDC Cycling",
+      "capacity": 20,
+      "low_quota": 9,
+      "high_quota": 9,
+      "mean_h": 2.8087750858945992
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Pro-B Cycling",
+      "capacity": 116,
+      "low_quota": 52,
+      "high_quota": 50,
+      "mean_h": 1.8193033444820297
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Pro-B VDJ",
+      "capacity": 144,
+      "low_quota": 65,
+      "high_quota": 62,
+      "mean_h": 2.417191765888356
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Pro-Erythroblast",
+      "capacity": 234,
+      "low_quota": 106,
+      "high_quota": 101,
+      "mean_h": 0.9765552898864378
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Small Pre-B",
+      "capacity": 144,
+      "low_quota": 65,
+      "high_quota": 62,
+      "mean_h": 2.8522390677366283
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "Stromal",
+      "capacity": 7,
+      "low_quota": 3,
+      "high_quota": 3,
+      "mean_h": 3.690941336141794
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "T Proliferating",
+      "capacity": 24,
+      "low_quota": 11,
+      "high_quota": 11,
+      "mean_h": 2.169093766987719
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "cDC1",
+      "capacity": 17,
+      "low_quota": 8,
+      "high_quota": 8,
+      "mean_h": 6.850117960564092
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "cDC2",
+      "capacity": 201,
+      "low_quota": 15,
+      "high_quota": 152,
+      "mean_h": 7.591434982607982
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM7",
+      "label": "pDC",
+      "capacity": 283,
+      "low_quota": 128,
+      "high_quota": 122,
+      "mean_h": 3.8163170614594484
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "ASDC",
+      "capacity": 52,
+      "low_quota": 24,
+      "high_quota": 23,
+      "mean_h": 4.453162803653096
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "BFU-E",
+      "capacity": 156,
+      "low_quota": 70,
+      "high_quota": 67,
+      "mean_h": 0.9923218144883456
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Basophilic Erythroblast",
+      "capacity": 353,
+      "low_quota": 160,
+      "high_quota": 153,
+      "mean_h": 1.0206339963891071
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "CD14 Mono",
+      "capacity": 2021,
+      "low_quota": 913,
+      "high_quota": 872,
+      "mean_h": 5.884477104856292
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "CD16 Mono",
+      "capacity": 100,
+      "low_quota": 45,
+      "high_quota": 43,
+      "mean_h": 6.814022621830925
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "CD4 Central Memory",
+      "capacity": 461,
+      "low_quota": 208,
+      "high_quota": 199,
+      "mean_h": 2.415647599127166
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "CD4 Effector Memory",
+      "capacity": 347,
+      "low_quota": 157,
+      "high_quota": 150,
+      "mean_h": 2.1240688743473375
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "CD4 Naive",
+      "capacity": 598,
+      "low_quota": 270,
+      "high_quota": 258,
+      "mean_h": 2.122457911957811
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "CD4 Regulatory",
+      "capacity": 110,
+      "low_quota": 50,
+      "high_quota": 48,
+      "mean_h": 2.111750002765367
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "CD8 Central Memory",
+      "capacity": 155,
+      "low_quota": 70,
+      "high_quota": 67,
+      "mean_h": 2.3788683445797054
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "CD8 Effector Memory 1",
+      "capacity": 165,
+      "low_quota": 75,
+      "high_quota": 72,
+      "mean_h": 2.7311022266708576
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "CD8 Effector Memory 2",
+      "capacity": 398,
+      "low_quota": 180,
+      "high_quota": 172,
+      "mean_h": 2.2802177397809777
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "CD8 Naive",
+      "capacity": 272,
+      "low_quota": 123,
+      "high_quota": 117,
+      "mean_h": 1.7864766773163725
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "CD8 Tissue Resident Memory",
+      "capacity": 107,
+      "low_quota": 48,
+      "high_quota": 46,
+      "mean_h": 2.453969211814112
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "CFU-E",
+      "capacity": 208,
+      "low_quota": 94,
+      "high_quota": 90,
+      "mean_h": 0.9265866185287295
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "CLP",
+      "capacity": 20,
+      "low_quota": 9,
+      "high_quota": 9,
+      "mean_h": 1.4151633997806554
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Cycling Progenitor",
+      "capacity": 166,
+      "low_quota": 75,
+      "high_quota": 72,
+      "mean_h": 1.286887497209378
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Early GMP",
+      "capacity": 238,
+      "low_quota": 108,
+      "high_quota": 103,
+      "mean_h": 1.1038410771643414
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Early ProMono",
+      "capacity": 364,
+      "low_quota": 164,
+      "high_quota": 157,
+      "mean_h": 2.7309344004555935
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "EoBasoMast Precursor",
+      "capacity": 30,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 1.015207550450425
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "GMP-Cycle",
+      "capacity": 32,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 0.7554717209958282
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "GMP-Mono",
+      "capacity": 159,
+      "low_quota": 72,
+      "high_quota": 69,
+      "mean_h": 1.648587877667127
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "GMP-Neut",
+      "capacity": 82,
+      "low_quota": 37,
+      "high_quota": 35,
+      "mean_h": 0.7281272180648044
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "HSC",
+      "capacity": 143,
+      "low_quota": 65,
+      "high_quota": 62,
+      "mean_h": 1.9640394955312723
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Immature B",
+      "capacity": 28,
+      "low_quota": 13,
+      "high_quota": 12,
+      "mean_h": 4.307051889044554
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "LMPP",
+      "capacity": 102,
+      "low_quota": 46,
+      "high_quota": 44,
+      "mean_h": 1.4670062620920463
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Large Pre-B",
+      "capacity": 152,
+      "low_quota": 69,
+      "high_quota": 66,
+      "mean_h": 1.988276925855729
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Late ProMono",
+      "capacity": 301,
+      "low_quota": 136,
+      "high_quota": 130,
+      "mean_h": 3.627923620220831
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "MEP",
+      "capacity": 71,
+      "low_quota": 32,
+      "high_quota": 31,
+      "mean_h": 1.1627027496901394
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "MLP",
+      "capacity": 24,
+      "low_quota": 11,
+      "high_quota": 10,
+      "mean_h": 1.727266665147342
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "MLP-II",
+      "capacity": 20,
+      "low_quota": 9,
+      "high_quota": 9,
+      "mean_h": 2.4241389690624247
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "MPP-MkEry",
+      "capacity": 63,
+      "low_quota": 28,
+      "high_quota": 27,
+      "mean_h": 1.3976862625400097
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "MPP-MyLy",
+      "capacity": 79,
+      "low_quota": 36,
+      "high_quota": 34,
+      "mean_h": 1.5827684253807837
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Mature B",
+      "capacity": 198,
+      "low_quota": 89,
+      "high_quota": 85,
+      "mean_h": 4.220024658427703
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Megakaryocyte",
+      "capacity": 6,
+      "low_quota": 3,
+      "high_quota": 3,
+      "mean_h": 1.877603767267862
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Megakaryocyte Precursor",
+      "capacity": 50,
+      "low_quota": 23,
+      "high_quota": 22,
+      "mean_h": 0.6140206580796894
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "NK",
+      "capacity": 168,
+      "low_quota": 76,
+      "high_quota": 73,
+      "mean_h": 2.3446779630349184
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "NK CD56high",
+      "capacity": 62,
+      "low_quota": 28,
+      "high_quota": 27,
+      "mean_h": 2.32543125089558
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "NK Proliferating",
+      "capacity": 7,
+      "low_quota": 3,
+      "high_quota": 3,
+      "mean_h": 2.012049489050238
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Orthochromatic Erythroblast",
+      "capacity": 25,
+      "low_quota": 11,
+      "high_quota": 10,
+      "mean_h": 1.0356645154881992
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Plasma Cell",
+      "capacity": 118,
+      "low_quota": 53,
+      "high_quota": 51,
+      "mean_h": 0.7018980671954969
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Polychromatic Erythroblast",
+      "capacity": 185,
+      "low_quota": 84,
+      "high_quota": 80,
+      "mean_h": 0.9694879556195241
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Pre-ProB",
+      "capacity": 32,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 1.3537716359331953
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Pre-cDC",
+      "capacity": 265,
+      "low_quota": 120,
+      "high_quota": 115,
+      "mean_h": 4.293110097516323
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Pre-pDC",
+      "capacity": 32,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 1.7208570028526762
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Pre-pDC Cycling",
+      "capacity": 31,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 2.4674833158292104
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Pro-B Cycling",
+      "capacity": 42,
+      "low_quota": 19,
+      "high_quota": 18,
+      "mean_h": 1.605520736674197
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Pro-B VDJ",
+      "capacity": 61,
+      "low_quota": 28,
+      "high_quota": 27,
+      "mean_h": 2.0933301066332817
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Pro-Erythroblast",
+      "capacity": 275,
+      "low_quota": 124,
+      "high_quota": 118,
+      "mean_h": 1.0166521596259934
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Small Pre-B",
+      "capacity": 31,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 2.5620246719871123
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "Stromal",
+      "capacity": 9,
+      "low_quota": 4,
+      "high_quota": 4,
+      "mean_h": 3.3197896369138373
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "T Proliferating",
+      "capacity": 66,
+      "low_quota": 30,
+      "high_quota": 29,
+      "mean_h": 2.2409178134679864
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "cDC1",
+      "capacity": 30,
+      "low_quota": 14,
+      "high_quota": 13,
+      "mean_h": 6.407071118907326
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "cDC2",
+      "capacity": 367,
+      "low_quota": 28,
+      "high_quota": 278,
+      "mean_h": 6.9368884422369534
+    },
+    {
+      "fold": 2,
+      "donor": "HCA_BM_BM8",
+      "label": "pDC",
+      "capacity": 246,
+      "low_quota": 111,
+      "high_quota": 106,
+      "mean_h": 3.440201570793941
+    }
+  ],
+  "original_SD": 0.00037432794554982294,
+  "adjusted_SD": 0.0003788692606180132,
+  "variance_ratio": 1.0244110147170427,
+  "deleted_seed_ratios": [
+    1.0239994819417124,
+    1.0244327458675035,
+    1.024947187160146,
+    1.0256240072589624,
+    1.023822398934423,
+    1.025956521757159,
+    1.0258059181817085,
+    1.0246528185451191,
+    1.0249545836070433,
+    1.0246593959518024,
+    1.026688625081,
+    1.0244780796192208,
+    1.0253396959399088,
+    1.021168501307192,
+    1.0256781595977602,
+    1.0243790159419208,
+    1.0248955672041,
+    1.024451515891957,
+    1.0245114300957163,
+    1.0256482615333908,
+    1.0262090787198774,
+    1.0261738237853455,
+    1.026132131498467,
+    1.0245860830559204,
+    1.0266981264034576,
+    1.025211663695354,
+    1.026300260769085,
+    1.0238314424919097,
+    1.0260273297014706,
+    1.0169451348597771,
+    1.0258822968871109,
+    1.0208697073534447,
+    1.0251061937381991,
+    1.026528923904267,
+    1.0263527791770017,
+    1.0238753159151481,
+    1.0261038787827348,
+    1.0259258976039052,
+    1.0267827032872279,
+    1.0246858982308145
+  ],
+  "loo_coefficients": [
+    0.024930827833221033,
+    0.021154803237377836,
+    0.0237230313723524,
+    0.017718584829706077,
+    0.026670137248322137,
+    0.016530826317070185,
+    0.018576389082355593,
+    0.020505272329369335,
+    0.023522457217823922,
+    0.02077311172607216,
+    0.019857151827999416,
+    0.021628583265920175,
+    0.01982543215444269,
+    0.033118770100899274,
+    0.016375712115737205,
+    0.025513579195234726,
+    0.021637316398371322,
+    0.020991150143139337,
+    0.02179079592149427,
+    0.031896302271108075,
+    0.024899547508743528,
+    0.014648423220196287,
+    0.01560593412504389,
+    0.0011245513368181128,
+    0.013654188897020355,
+    0.025476037977824877,
+    0.017236888190923644,
+    0.025930150443150054,
+    0.007356270146156268,
+    0.03937129851724818,
+    0.017160924979075967,
+    0.033286128238777794,
+    0.02118828441481659,
+    0.036215361963661076,
+    0.008701558930803537,
+    0.02561164205120007,
+    0.029407517075509943,
+    0.01297133431499188,
+    0.01251589028356287,
+    0.021348036338523477
+  ],
+  "all_development_coefficient": 0.021210889502324342,
+  "correlation": 0.05272263426495995,
+  "gate_evaluable": true,
+  "gate_passed": false,
+  "fixtures": {
+    "status": "PASS",
+    "nested_expectation_checks": [
+      {
+        "permutations": 24,
+        "expectation": 1.1555555555555557
+      },
+      {
+        "permutations": 24,
+        "expectation": 1.6444444444444442
+      }
+    ],
+    "coefficient_checks": [
+      "known linear relation",
+      "zero control",
+      "zero outcome variance",
+      "constant 0.1 at lengths39 and40"
+    ]
+  },
+  "max_direct_stable_difference": 9.066098566323788e-16,
+  "seconds": 3.5177879769471474
+}

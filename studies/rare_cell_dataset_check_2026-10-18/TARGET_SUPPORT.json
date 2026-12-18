@@ -1,0 +1,389 @@
+[
+  {
+    "Study": "Ainciburu2022",
+    "Sorting": "CD34+CD64-CD19-CD10-CD3-CD36+CD61+",
+    "assay": "10x 3' v2",
+    "cells": 48095,
+    "donor_labels": 6,
+    "targets": {
+      "hematopoietic stem cell": {
+        "n": 7353,
+        "donor_labels_with_any": 6,
+        "with_20": 6,
+        "with_50": 6,
+        "with_100": 6,
+        "per_donor_label": {
+          "Ainciburu2022_elderly1": 1029,
+          "Ainciburu2022_elderly2": 5201,
+          "Ainciburu2022_young1": 124,
+          "Ainciburu2022_young2": 223,
+          "Ainciburu2022_young3": 247,
+          "Ainciburu2022_young4": 529
+        }
+      },
+      "hematopoietic multipotent progenitor cell": {
+        "n": 6332,
+        "donor_labels_with_any": 6,
+        "with_20": 6,
+        "with_50": 6,
+        "with_100": 6,
+        "per_donor_label": {
+          "Ainciburu2022_elderly1": 1171,
+          "Ainciburu2022_elderly2": 3740,
+          "Ainciburu2022_young1": 162,
+          "Ainciburu2022_young2": 238,
+          "Ainciburu2022_young3": 325,
+          "Ainciburu2022_young4": 696
+        }
+      },
+      "common myeloid progenitor": {
+        "n": 4069,
+        "donor_labels_with_any": 6,
+        "with_20": 6,
+        "with_50": 6,
+        "with_100": 6,
+        "per_donor_label": {
+          "Ainciburu2022_elderly1": 556,
+          "Ainciburu2022_elderly2": 1216,
+          "Ainciburu2022_young1": 178,
+          "Ainciburu2022_young2": 412,
+          "Ainciburu2022_young3": 666,
+          "Ainciburu2022_young4": 1041
+        }
+      }
+    }
+  },
+  {
+    "Study": "Granja2019",
+    "Sorting": "Bulk",
+    "assay": "10x 3' v3",
+    "cells": 12151,
+    "donor_labels": 2,
+    "targets": {
+      "hematopoietic stem cell": {
+        "n": 73,
+        "donor_labels_with_any": 2,
+        "with_20": 2,
+        "with_50": 0,
+        "with_100": 0,
+        "per_donor_label": {
+          "Granja2019_BMMC_D1T1": 34,
+          "Granja2019_BMMC_D1T2": 39
+        }
+      },
+      "hematopoietic multipotent progenitor cell": {
+        "n": 97,
+        "donor_labels_with_any": 2,
+        "with_20": 2,
+        "with_50": 1,
+        "with_100": 0,
+        "per_donor_label": {
+          "Granja2019_BMMC_D1T1": 42,
+          "Granja2019_BMMC_D1T2": 55
+        }
+      },
+      "common myeloid progenitor": {
+        "n": 76,
+        "donor_labels_with_any": 2,
+        "with_20": 2,
+        "with_50": 0,
+        "with_100": 0,
+        "per_donor_label": {
+          "Granja2019_BMMC_D1T1": 33,
+          "Granja2019_BMMC_D1T2": 43
+        }
+      }
+    }
+  },
+  {
+    "Study": "Granja2019",
+    "Sorting": "CD34+",
+    "assay": "10x 3' v2",
+    "cells": 8008,
+    "donor_labels": 2,
+    "targets": {
+      "hematopoietic stem cell": {
+        "n": 507,
+        "donor_labels_with_any": 2,
+        "with_20": 2,
+        "with_50": 2,
+        "with_100": 2,
+        "per_donor_label": {
+          "Granja2019_CD34_D2T1": 207,
+          "Granja2019_CD34_D3T1": 300
+        }
+      },
+      "hematopoietic multipotent progenitor cell": {
+        "n": 661,
+        "donor_labels_with_any": 2,
+        "with_20": 2,
+        "with_50": 2,
+        "with_100": 2,
+        "per_donor_label": {
+          "Granja2019_CD34_D2T1": 291,
+          "Granja2019_CD34_D3T1": 370
+        }
+      },
+      "common myeloid progenitor": {
+        "n": 690,
+        "donor_labels_with_any": 2,
+        "with_20": 2,
+        "with_50": 2,
+        "with_100": 2,
+        "per_donor_label": {
+          "Granja2019_CD34_D2T1": 180,
+          "Granja2019_CD34_D3T1": 510
+        }
+      }
+    }
+  },
+  {
+    "Study": "HCA_BM",
+    "Sorting": "Bulk",
+    "assay": "10x 3' v2",
+    "cells": 96791,
+    "donor_labels": 8,
+    "targets": {
+      "hematopoietic stem cell": {
+        "n": 784,
+        "donor_labels_with_any": 8,
+        "with_20": 8,
+        "with_50": 7,
+        "with_100": 5,
+        "per_donor_label": {
+          "HCA_BM_BM1": 102,
+          "HCA_BM_BM2": 20,
+          "HCA_BM_BM3": 65,
+          "HCA_BM_BM4": 122,
+          "HCA_BM_BM5": 112,
+          "HCA_BM_BM6": 142,
+          "HCA_BM_BM7": 77,
+          "HCA_BM_BM8": 144
+        }
+      },
+      "hematopoietic multipotent progenitor cell": {
+        "n": 771,
+        "donor_labels_with_any": 8,
+        "with_20": 7,
+        "with_50": 7,
+        "with_100": 5,
+        "per_donor_label": {
+          "HCA_BM_BM1": 54,
+          "HCA_BM_BM2": 11,
+          "HCA_BM_BM3": 100,
+          "HCA_BM_BM4": 138,
+          "HCA_BM_BM5": 111,
+          "HCA_BM_BM6": 131,
+          "HCA_BM_BM7": 82,
+          "HCA_BM_BM8": 144
+        }
+      },
+      "common myeloid progenitor": {
+        "n": 852,
+        "donor_labels_with_any": 8,
+        "with_20": 7,
+        "with_50": 6,
+        "with_100": 4,
+        "per_donor_label": {
+          "HCA_BM_BM1": 87,
+          "HCA_BM_BM2": 16,
+          "HCA_BM_BM3": 31,
+          "HCA_BM_BM4": 160,
+          "HCA_BM_BM5": 195,
+          "HCA_BM_BM6": 116,
+          "HCA_BM_BM7": 80,
+          "HCA_BM_BM8": 167
+        }
+      }
+    }
+  },
+  {
+    "Study": "Mende2022",
+    "Sorting": "CD34+CD19-",
+    "assay": "10x 3' v2",
+    "cells": 11246,
+    "donor_labels": 2,
+    "targets": {
+      "hematopoietic stem cell": {
+        "n": 2317,
+        "donor_labels_with_any": 2,
+        "with_20": 2,
+        "with_50": 2,
+        "with_100": 2,
+        "per_donor_label": {
+          "Mende2022_BM_DOD1": 1061,
+          "Mende2022_BM_DOD2": 1256
+        }
+      },
+      "hematopoietic multipotent progenitor cell": {
+        "n": 1629,
+        "donor_labels_with_any": 2,
+        "with_20": 2,
+        "with_50": 2,
+        "with_100": 2,
+        "per_donor_label": {
+          "Mende2022_BM_DOD1": 935,
+          "Mende2022_BM_DOD2": 694
+        }
+      },
+      "common myeloid progenitor": {
+        "n": 1253,
+        "donor_labels_with_any": 2,
+        "with_20": 2,
+        "with_50": 2,
+        "with_100": 2,
+        "per_donor_label": {
+          "Mende2022_BM_DOD1": 511,
+          "Mende2022_BM_DOD2": 742
+        }
+      }
+    }
+  },
+  {
+    "Study": "Oetjen2018",
+    "Sorting": "Bulk",
+    "assay": "10x 3' v2",
+    "cells": 64813,
+    "donor_labels": 22,
+    "targets": {
+      "hematopoietic stem cell": {
+        "n": 332,
+        "donor_labels_with_any": 22,
+        "with_20": 6,
+        "with_50": 0,
+        "with_100": 0,
+        "per_donor_label": {
+          "Oetjen2018_A": 48,
+          "Oetjen2018_B": 26,
+          "Oetjen2018_C": 33,
+          "Oetjen2018_Ck": 2,
+          "Oetjen2018_E": 17,
+          "Oetjen2018_F": 7,
+          "Oetjen2018_G": 21,
+          "Oetjen2018_H": 7,
+          "Oetjen2018_J": 13,
+          "Oetjen2018_K": 8,
+          "Oetjen2018_L": 18,
+          "Oetjen2018_M": 8,
+          "Oetjen2018_N": 5,
+          "Oetjen2018_O": 9,
+          "Oetjen2018_P": 43,
+          "Oetjen2018_Q": 5,
+          "Oetjen2018_R": 5,
+          "Oetjen2018_S": 21,
+          "Oetjen2018_Sk": 5,
+          "Oetjen2018_T": 8,
+          "Oetjen2018_U": 10,
+          "Oetjen2018_W": 13
+        }
+      },
+      "hematopoietic multipotent progenitor cell": {
+        "n": 314,
+        "donor_labels_with_any": 22,
+        "with_20": 5,
+        "with_50": 0,
+        "with_100": 0,
+        "per_donor_label": {
+          "Oetjen2018_A": 40,
+          "Oetjen2018_B": 32,
+          "Oetjen2018_C": 31,
+          "Oetjen2018_Ck": 2,
+          "Oetjen2018_E": 17,
+          "Oetjen2018_F": 7,
+          "Oetjen2018_G": 17,
+          "Oetjen2018_H": 6,
+          "Oetjen2018_J": 17,
+          "Oetjen2018_K": 7,
+          "Oetjen2018_L": 10,
+          "Oetjen2018_M": 5,
+          "Oetjen2018_N": 2,
+          "Oetjen2018_O": 13,
+          "Oetjen2018_P": 36,
+          "Oetjen2018_Q": 1,
+          "Oetjen2018_R": 5,
+          "Oetjen2018_S": 23,
+          "Oetjen2018_Sk": 7,
+          "Oetjen2018_T": 13,
+          "Oetjen2018_U": 13,
+          "Oetjen2018_W": 10
+        }
+      },
+      "common myeloid progenitor": {
+        "n": 268,
+        "donor_labels_with_any": 22,
+        "with_20": 5,
+        "with_50": 0,
+        "with_100": 0,
+        "per_donor_label": {
+          "Oetjen2018_A": 31,
+          "Oetjen2018_B": 20,
+          "Oetjen2018_C": 22,
+          "Oetjen2018_Ck": 1,
+          "Oetjen2018_E": 7,
+          "Oetjen2018_F": 5,
+          "Oetjen2018_G": 11,
+          "Oetjen2018_H": 8,
+          "Oetjen2018_J": 19,
+          "Oetjen2018_K": 5,
+          "Oetjen2018_L": 8,
+          "Oetjen2018_M": 12,
+          "Oetjen2018_N": 4,
+          "Oetjen2018_O": 13,
+          "Oetjen2018_P": 27,
+          "Oetjen2018_Q": 1,
+          "Oetjen2018_R": 6,
+          "Oetjen2018_S": 20,
+          "Oetjen2018_Sk": 5,
+          "Oetjen2018_T": 17,
+          "Oetjen2018_U": 18,
+          "Oetjen2018_W": 8
+        }
+      }
+    }
+  },
+  {
+    "Study": "Setty2019",
+    "Sorting": "CD34+",
+    "assay": "10x 3' v2",
+    "cells": 22055,
+    "donor_labels": 3,
+    "targets": {
+      "hematopoietic stem cell": {
+        "n": 1275,
+        "donor_labels_with_any": 3,
+        "with_20": 3,
+        "with_50": 3,
+        "with_100": 3,
+        "per_donor_label": {
+          "Setty2019_BM1": 315,
+          "Setty2019_BM2": 396,
+          "Setty2019_BM3": 564
+        }
+      },
+      "hematopoietic multipotent progenitor cell": {
+        "n": 1558,
+        "donor_labels_with_any": 3,
+        "with_20": 3,
+        "with_50": 3,
+        "with_100": 3,
+        "per_donor_label": {
+          "Setty2019_BM1": 417,
+          "Setty2019_BM2": 490,
+          "Setty2019_BM3": 651
+        }
+      },
+      "common myeloid progenitor": {
+        "n": 2158,
+        "donor_labels_with_any": 3,
+        "with_20": 3,
+        "with_50": 3,
+        "with_100": 3,
+        "per_donor_label": {
+          "Setty2019_BM1": 522,
+          "Setty2019_BM2": 492,
+          "Setty2019_BM3": 1144
+        }
+      }
+    }
+  }
+]

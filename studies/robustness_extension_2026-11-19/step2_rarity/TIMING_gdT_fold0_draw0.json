@@ -1,0 +1,21 @@
+{
+ "rows": [
+  {
+   "condition": "B",
+   "cells": 2800,
+   "epochs": 4000,
+   "pca_seconds": 1.0652227620594203,
+   "relu_seconds": 35.22472445399035,
+   "pca_residual": 1.457922287800858e-15
+  },
+  {
+   "condition": "C",
+   "cells": 10000,
+   "epochs": 1120,
+   "pca_seconds": 8.932096769916825,
+   "relu_seconds": 35.86833516310435,
+   "pca_residual": 2.3242157218493074e-15
+  }
+ ],
+ "note": "fits only; no held-out quantity was computed"
+}

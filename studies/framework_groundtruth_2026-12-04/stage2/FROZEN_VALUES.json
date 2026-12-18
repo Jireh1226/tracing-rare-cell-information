@@ -1,0 +1,8 @@
+{
+ "m_safe": 0.4,
+ "m_unsafe": 0.9,
+ "gap_threshold": 1.25,
+ "ap_margin": 0.05,
+ "gap_ratio": "relative to condition A of the same unit, dimension and model",
+ "frozen_utc": "2026-12-05T08:07:35.361591+00:00"
+}

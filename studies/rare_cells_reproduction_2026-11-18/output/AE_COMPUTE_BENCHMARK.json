@@ -1,0 +1,64 @@
+{
+  "scope": "Compute benchmark; fitting cells only; no validation or test outcomes",
+  "shape": [
+    36291,
+    21522
+  ],
+  "width": 20,
+  "epochs": 10,
+  "curve": [
+    {
+      "epoch": 1,
+      "train_mse": 1.6915250652396325,
+      "elapsed_seconds": 0.3054473480442539
+    },
+    {
+      "epoch": 2,
+      "train_mse": 1.5222855481186686,
+      "elapsed_seconds": 0.4397649260936305
+    },
+    {
+      "epoch": 3,
+      "train_mse": 1.4996899370878984,
+      "elapsed_seconds": 0.5697194210952148
+    },
+    {
+      "epoch": 4,
+      "train_mse": 1.4861205325911457,
+      "elapsed_seconds": 0.6990024180850014
+    },
+    {
+      "epoch": 5,
+      "train_mse": 1.4753152725896346,
+      "elapsed_seconds": 0.8282032610150054
+    },
+    {
+      "epoch": 6,
+      "train_mse": 1.4671700910098797,
+      "elapsed_seconds": 0.9565141240600497
+    },
+    {
+      "epoch": 7,
+      "train_mse": 1.461158998385501,
+      "elapsed_seconds": 1.085432082065381
+    },
+    {
+      "epoch": 8,
+      "train_mse": 1.457369400162613,
+      "elapsed_seconds": 1.2147209510440007
+    },
+    {
+      "epoch": 9,
+      "train_mse": 1.4548227971821621,
+      "elapsed_seconds": 1.3437817390076816
+    },
+    {
+      "epoch": 10,
+      "train_mse": 1.4527228075561025,
+      "elapsed_seconds": 1.4725881170015782
+    }
+  ],
+  "seconds_per_epoch": 0.14726019630907103,
+  "maximum_gpu_bytes": 3814743040,
+  "gpu": "NVIDIA RTX 6000 Ada Generation"
+}

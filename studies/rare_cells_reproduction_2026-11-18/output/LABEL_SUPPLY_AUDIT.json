@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "models": 40,
+  "converged_candidates": 266,
+  "failed_candidates": 0,
+  "boundary_selections": 12,
+  "model_replays": 40,
+  "checks": [
+    "upstream audits",
+    "source/protocol hashes",
+    "exact fitting-cell union and held-out donors",
+    "scores and model replay",
+    "validation-only optimum among converged candidates",
+    "gradient tolerance"
+  ]
+}

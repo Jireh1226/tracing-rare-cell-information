@@ -1,0 +1,867 @@
+{
+  "means": [
+    {
+      "representation": "expression",
+      "target": "MAIT",
+      "metric": "AP",
+      "full_labels_donor_mean": 0.915192018927331,
+      "labels500_seed0_donor_mean": 0.8542163621485883,
+      "full_labels_by_donor": {
+        "P1": 0.8475159766417483,
+        "P2": 0.9058850756196046,
+        "P3": 0.9814481294925627,
+        "P4": 0.9935410385007603,
+        "P5": 0.8769210008816735,
+        "P6": 0.9837009965499937,
+        "P7": 0.9684715369585031,
+        "P8": 0.7640523967738021
+      }
+    },
+    {
+      "representation": "PCA20",
+      "target": "MAIT",
+      "metric": "AP",
+      "full_labels_donor_mean": 0.9037650647035158,
+      "labels500_seed0_donor_mean": 0.8244485317220973,
+      "full_labels_by_donor": {
+        "P1": 0.8631677670153639,
+        "P2": 0.8613855782489973,
+        "P3": 0.9711695425038368,
+        "P4": 0.9851828252658372,
+        "P5": 0.890409875308519,
+        "P6": 0.9742419097583388,
+        "P7": 0.9571074852928487,
+        "P8": 0.7274555342343842
+      }
+    },
+    {
+      "representation": "PCA50",
+      "target": "MAIT",
+      "metric": "AP",
+      "full_labels_donor_mean": 0.9150607428432512,
+      "labels500_seed0_donor_mean": 0.8199720652406671,
+      "full_labels_by_donor": {
+        "P1": 0.8473245506123217,
+        "P2": 0.9236053479377807,
+        "P3": 0.9853020094679471,
+        "P4": 0.9852764303495531,
+        "P5": 0.9052970227457906,
+        "P6": 0.9763574844918825,
+        "P7": 0.9602421943153555,
+        "P8": 0.7370809028253781
+      }
+    },
+    {
+      "representation": "AE20",
+      "target": "MAIT",
+      "metric": "AP",
+      "full_labels_donor_mean": 0.9125244654957232,
+      "labels500_seed0_donor_mean": 0.852090637796931,
+      "full_labels_by_donor": {
+        "P1": 0.865481047959068,
+        "P2": 0.9187098359666837,
+        "P3": 0.9770774769047539,
+        "P4": 0.9819669796352509,
+        "P5": 0.8857530098342428,
+        "P6": 0.9741820920338469,
+        "P7": 0.9661152775804853,
+        "P8": 0.7309100040514542
+      }
+    },
+    {
+      "representation": "AE50",
+      "target": "MAIT",
+      "metric": "AP",
+      "full_labels_donor_mean": 0.9263420816006624,
+      "labels500_seed0_donor_mean": 0.831670287970504,
+      "full_labels_by_donor": {
+        "P1": 0.8586894036430038,
+        "P2": 0.9531322881078149,
+        "P3": 0.9901516723886524,
+        "P4": 0.9853763881622234,
+        "P5": 0.920022133794737,
+        "P6": 0.981992762115195,
+        "P7": 0.9635250738414403,
+        "P8": 0.7578469307522331
+      }
+    },
+    {
+      "representation": "expression",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "full_labels_donor_mean": 0.03760606476743137,
+      "labels500_seed0_donor_mean": 0.09390738797688084,
+      "full_labels_by_donor": {
+        "P1": 0.006571766861700847,
+        "P2": 0.017959488558620142,
+        "P3": 0.048333337376033236,
+        "P4": 0.15080300378016878,
+        "P5": 0.02289136664617825,
+        "P6": 0.019958716088557423,
+        "P7": 0.013171246008728155,
+        "P8": 0.021159592819464126
+      }
+    },
+    {
+      "representation": "PCA20",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "full_labels_donor_mean": 0.031211420305591098,
+      "labels500_seed0_donor_mean": 0.048226536013162305,
+      "full_labels_by_donor": {
+        "P1": 0.005787997743408176,
+        "P2": 0.02236032970107178,
+        "P3": 0.03387704768619729,
+        "P4": 0.10565144979624423,
+        "P5": 0.022680689290581472,
+        "P6": 0.02332456956621133,
+        "P7": 0.014509112026058379,
+        "P8": 0.021500166634956148
+      }
+    },
+    {
+      "representation": "PCA50",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "full_labels_donor_mean": 0.03126179247970536,
+      "labels500_seed0_donor_mean": 0.05031766920354931,
+      "full_labels_by_donor": {
+        "P1": 0.0060713885339786205,
+        "P2": 0.016174120862380115,
+        "P3": 0.028165008790065036,
+        "P4": 0.12146949707564518,
+        "P5": 0.02172720055858312,
+        "P6": 0.021826694846699985,
+        "P7": 0.013626858364390489,
+        "P8": 0.021033570805900344
+      }
+    },
+    {
+      "representation": "AE20",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "full_labels_donor_mean": 0.032245340887104845,
+      "labels500_seed0_donor_mean": 0.049975886144266124,
+      "full_labels_by_donor": {
+        "P1": 0.005790952324256078,
+        "P2": 0.017228177745301384,
+        "P3": 0.030823333300256498,
+        "P4": 0.11994703687505136,
+        "P5": 0.025044716876608007,
+        "P6": 0.023445515826788207,
+        "P7": 0.01318752868740612,
+        "P8": 0.0224954654611711
+      }
+    },
+    {
+      "representation": "AE50",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "full_labels_donor_mean": 0.030711795669454173,
+      "labels500_seed0_donor_mean": 0.048662295395834713,
+      "full_labels_by_donor": {
+        "P1": 0.0059499528386064374,
+        "P2": 0.013232571828648078,
+        "P3": 0.023797110564078565,
+        "P4": 0.1270672527583538,
+        "P5": 0.02111550743743797,
+        "P6": 0.02195877137006577,
+        "P7": 0.01310945611618207,
+        "P8": 0.01946374244226072
+      }
+    },
+    {
+      "representation": "expression",
+      "target": "gdT",
+      "metric": "AP",
+      "full_labels_donor_mean": 0.8643634622119002,
+      "labels500_seed0_donor_mean": 0.2515719396677244,
+      "full_labels_by_donor": {
+        "P1": 0.8243271739026536,
+        "P2": 0.975467367283182,
+        "P3": 0.7577786928442232,
+        "P4": 0.8350715057058545,
+        "P5": 0.9443254777271766,
+        "P6": 0.9288363741571977,
+        "P7": 0.7518145791429847,
+        "P8": 0.8972865269319296
+      }
+    },
+    {
+      "representation": "PCA20",
+      "target": "gdT",
+      "metric": "AP",
+      "full_labels_donor_mean": 0.44467230157149085,
+      "labels500_seed0_donor_mean": 0.38951762676048773,
+      "full_labels_by_donor": {
+        "P1": 0.23525141460677793,
+        "P2": 0.8208362746804635,
+        "P3": 0.1652555418250174,
+        "P4": 0.33735490414708635,
+        "P5": 0.6758188048803038,
+        "P6": 0.6003103731080377,
+        "P7": 0.21163241081408685,
+        "P8": 0.5109186885101534
+      }
+    },
+    {
+      "representation": "PCA50",
+      "target": "gdT",
+      "metric": "AP",
+      "full_labels_donor_mean": 0.5882624436728898,
+      "labels500_seed0_donor_mean": 0.49786739127686774,
+      "full_labels_by_donor": {
+        "P1": 0.5584649423852858,
+        "P2": 0.9433755818572838,
+        "P3": 0.2965519699196731,
+        "P4": 0.43792469974006215,
+        "P5": 0.725809919714168,
+        "P6": 0.7287243713423531,
+        "P7": 0.38463639485341805,
+        "P8": 0.6306116695708747
+      }
+    },
+    {
+      "representation": "AE20",
+      "target": "gdT",
+      "metric": "AP",
+      "full_labels_donor_mean": 0.6307423232059113,
+      "labels500_seed0_donor_mean": 0.5781184615835588,
+      "full_labels_by_donor": {
+        "P1": 0.46327262017015797,
+        "P2": 0.9199197593754221,
+        "P3": 0.3708138958836965,
+        "P4": 0.5441802667702801,
+        "P5": 0.8472050047732265,
+        "P6": 0.7647169210931207,
+        "P7": 0.36950206211601994,
+        "P8": 0.7663280554653668
+      }
+    },
+    {
+      "representation": "AE50",
+      "target": "gdT",
+      "metric": "AP",
+      "full_labels_donor_mean": 0.7320029013186811,
+      "labels500_seed0_donor_mean": 0.6595372400873232,
+      "full_labels_by_donor": {
+        "P1": 0.6435470263608403,
+        "P2": 0.9564509636580389,
+        "P3": 0.5607414482873464,
+        "P4": 0.6425396840712959,
+        "P5": 0.8889425143849408,
+        "P6": 0.8613724703041788,
+        "P7": 0.5092376893356957,
+        "P8": 0.7931914141471115
+      }
+    },
+    {
+      "representation": "expression",
+      "target": "gdT",
+      "metric": "log_loss",
+      "full_labels_donor_mean": 0.053826963720687876,
+      "labels500_seed0_donor_mean": 0.1540522665266712,
+      "full_labels_by_donor": {
+        "P1": 0.024803002957186515,
+        "P2": 0.0491311823165022,
+        "P3": 0.013625417293361593,
+        "P4": 0.025483191560246775,
+        "P5": 0.0883600495356767,
+        "P6": 0.03705395566717144,
+        "P7": 0.08321474267535661,
+        "P8": 0.1089441677600012
+      }
+    },
+    {
+      "representation": "PCA20",
+      "target": "gdT",
+      "metric": "log_loss",
+      "full_labels_donor_mean": 0.11268866779522405,
+      "labels500_seed0_donor_mean": 0.14298927617277943,
+      "full_labels_by_donor": {
+        "P1": 0.047241992735754065,
+        "P2": 0.12292601698589722,
+        "P3": 0.03760732660844328,
+        "P4": 0.064672831608268,
+        "P5": 0.19284161838195926,
+        "P6": 0.08388729528561158,
+        "P7": 0.1760066266464414,
+        "P8": 0.17632563410941757
+      }
+    },
+    {
+      "representation": "PCA50",
+      "target": "gdT",
+      "metric": "log_loss",
+      "full_labels_donor_mean": 0.09004244451008907,
+      "labels500_seed0_donor_mean": 0.12548899153916832,
+      "full_labels_by_donor": {
+        "P1": 0.03201181217071044,
+        "P2": 0.05364216575199786,
+        "P3": 0.028571142352115803,
+        "P4": 0.05777931010956297,
+        "P5": 0.16860674740739,
+        "P6": 0.07205125193640537,
+        "P7": 0.1414604509363645,
+        "P8": 0.16621667541616555
+      }
+    },
+    {
+      "representation": "AE20",
+      "target": "gdT",
+      "metric": "log_loss",
+      "full_labels_donor_mean": 0.08332947756195919,
+      "labels500_seed0_donor_mean": 0.09905562206135164,
+      "full_labels_by_donor": {
+        "P1": 0.03782984595408232,
+        "P2": 0.07795654188178516,
+        "P3": 0.028441375578206297,
+        "P4": 0.05014258893963587,
+        "P5": 0.1431073588008013,
+        "P6": 0.0664381703844192,
+        "P7": 0.1477013583323509,
+        "P8": 0.11501858062439242
+      }
+    },
+    {
+      "representation": "AE50",
+      "target": "gdT",
+      "metric": "log_loss",
+      "full_labels_donor_mean": 0.06777311481155147,
+      "labels500_seed0_donor_mean": 0.09693137161237138,
+      "full_labels_by_donor": {
+        "P1": 0.028359855191171682,
+        "P2": 0.04779171778595332,
+        "P3": 0.021001740688056707,
+        "P4": 0.04537398349725413,
+        "P5": 0.10730123485168694,
+        "P6": 0.050838289587890675,
+        "P7": 0.12368828109885223,
+        "P8": 0.1178298157915461
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "comparison": "expression: full labels minus 500 labels",
+      "target": "MAIT",
+      "metric": "AP",
+      "difference": 0.060975656778742685,
+      "paired_donor_bootstrap_95": [
+        0.029136749765714797,
+        0.0973424709924832
+      ]
+    },
+    {
+      "comparison": "PCA20: full labels minus 500 labels",
+      "target": "MAIT",
+      "metric": "AP",
+      "difference": 0.07931653298141844,
+      "paired_donor_bootstrap_95": [
+        0.043467687600025236,
+        0.1200044506228611
+      ]
+    },
+    {
+      "comparison": "PCA20 minus expression, full labels",
+      "target": "MAIT",
+      "metric": "AP",
+      "difference": -0.011426954223815261,
+      "paired_donor_bootstrap_95": [
+        -0.025391124793074465,
+        0.0020823093716492713
+      ]
+    },
+    {
+      "comparison": "PCA20: change in compression gap with full labels",
+      "target": "MAIT",
+      "metric": "AP",
+      "difference": 0.018340876202675757,
+      "paired_donor_bootstrap_95": [
+        0.007060527918047648,
+        0.030063619217891507
+      ]
+    },
+    {
+      "comparison": "PCA50: full labels minus 500 labels",
+      "target": "MAIT",
+      "metric": "AP",
+      "difference": 0.09508867760258406,
+      "paired_donor_bootstrap_95": [
+        0.047267177891519484,
+        0.14965992308123022
+      ]
+    },
+    {
+      "comparison": "PCA50 minus expression, full labels",
+      "target": "MAIT",
+      "metric": "AP",
+      "difference": -0.00013127608407983993,
+      "paired_donor_bootstrap_95": [
+        -0.011238053456479113,
+        0.011584483416591785
+      ]
+    },
+    {
+      "comparison": "PCA50: change in compression gap with full labels",
+      "target": "MAIT",
+      "metric": "AP",
+      "difference": 0.03411302082384138,
+      "paired_donor_bootstrap_95": [
+        0.007516138555659601,
+        0.06255702828073885
+      ]
+    },
+    {
+      "comparison": "AE20: full labels minus 500 labels",
+      "target": "MAIT",
+      "metric": "AP",
+      "difference": 0.06043382769879224,
+      "paired_donor_bootstrap_95": [
+        0.02756580194188818,
+        0.10224356840835075
+      ]
+    },
+    {
+      "comparison": "AE20 minus expression, full labels",
+      "target": "MAIT",
+      "metric": "AP",
+      "difference": -0.002667553431607808,
+      "paired_donor_bootstrap_95": [
+        -0.013794357843243793,
+        0.0072688332794757365
+      ]
+    },
+    {
+      "comparison": "AE20: change in compression gap with full labels",
+      "target": "MAIT",
+      "metric": "AP",
+      "difference": -0.0005418290799504427,
+      "paired_donor_bootstrap_95": [
+        -0.013461856541743936,
+        0.011058312768484546
+      ]
+    },
+    {
+      "comparison": "AE50: full labels minus 500 labels",
+      "target": "MAIT",
+      "metric": "AP",
+      "difference": 0.09467179363015849,
+      "paired_donor_bootstrap_95": [
+        0.03743829635219225,
+        0.16622210113726127
+      ]
+    },
+    {
+      "comparison": "AE50 minus expression, full labels",
+      "target": "MAIT",
+      "metric": "AP",
+      "difference": 0.011150062673331476,
+      "paired_donor_bootstrap_95": [
+        -0.002248543189551676,
+        0.02667707353304978
+      ]
+    },
+    {
+      "comparison": "AE50: change in compression gap with full labels",
+      "target": "MAIT",
+      "metric": "AP",
+      "difference": 0.03369613685141581,
+      "paired_donor_bootstrap_95": [
+        -0.002876574928738884,
+        0.07429414131887836
+      ]
+    },
+    {
+      "comparison": "expression: full labels minus 500 labels",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "difference": -0.05630132320944947,
+      "paired_donor_bootstrap_95": [
+        -0.10670097476761055,
+        -0.024226547123803163
+      ]
+    },
+    {
+      "comparison": "PCA20: full labels minus 500 labels",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "difference": -0.017015115707571207,
+      "paired_donor_bootstrap_95": [
+        -0.027135087383925522,
+        -0.008922637309429793
+      ]
+    },
+    {
+      "comparison": "PCA20 minus expression, full labels",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "difference": -0.00639464446184027,
+      "paired_donor_bootstrap_95": [
+        -0.019067717196757313,
+        0.001850115980604515
+      ]
+    },
+    {
+      "comparison": "PCA20: change in compression gap with full labels",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "difference": 0.039286207501878265,
+      "paired_donor_bootstrap_95": [
+        0.00949739727281586,
+        0.08853569553651006
+      ]
+    },
+    {
+      "comparison": "PCA50: full labels minus 500 labels",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "difference": -0.019055876723843956,
+      "paired_donor_bootstrap_95": [
+        -0.02865204540621454,
+        -0.012238098817015514
+      ]
+    },
+    {
+      "comparison": "PCA50 minus expression, full labels",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "difference": -0.0063442722877260094,
+      "paired_donor_bootstrap_95": [
+        -0.014937306635706749,
+        7.737353659406746e-05
+      ]
+    },
+    {
+      "comparison": "PCA50: change in compression gap with full labels",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "difference": 0.03724544648560552,
+      "paired_donor_bootstrap_95": [
+        0.005106833449236049,
+        0.09066797837718557
+      ]
+    },
+    {
+      "comparison": "AE20: full labels minus 500 labels",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "difference": -0.017730545257161275,
+      "paired_donor_bootstrap_95": [
+        -0.03114813525180627,
+        -0.007233404586611281
+      ]
+    },
+    {
+      "comparison": "AE20 minus expression, full labels",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "difference": -0.0053607238803265265,
+      "paired_donor_bootstrap_95": [
+        -0.014656129990018373,
+        0.0012966353629456334
+      ]
+    },
+    {
+      "comparison": "AE20: change in compression gap with full labels",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "difference": 0.0385707779522882,
+      "paired_donor_bootstrap_95": [
+        0.007968975910570225,
+        0.08562194520585945
+      ]
+    },
+    {
+      "comparison": "AE50: full labels minus 500 labels",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "difference": -0.017950499726380534,
+      "paired_donor_bootstrap_95": [
+        -0.029287098539905337,
+        -0.007452769214675542
+      ]
+    },
+    {
+      "comparison": "AE50 minus expression, full labels",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "difference": -0.0068942690979771955,
+      "paired_donor_bootstrap_95": [
+        -0.015074664476017973,
+        -0.000646371849743178
+      ]
+    },
+    {
+      "comparison": "AE50: change in compression gap with full labels",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "difference": 0.03835082348306894,
+      "paired_donor_bootstrap_95": [
+        0.0024369802350599043,
+        0.09714831465720632
+      ]
+    },
+    {
+      "comparison": "expression: full labels minus 500 labels",
+      "target": "gdT",
+      "metric": "AP",
+      "difference": 0.6127915225441758,
+      "paired_donor_bootstrap_95": [
+        0.5455418841666693,
+        0.6836297542685219
+      ]
+    },
+    {
+      "comparison": "PCA20: full labels minus 500 labels",
+      "target": "gdT",
+      "metric": "AP",
+      "difference": 0.055154674811003127,
+      "paired_donor_bootstrap_95": [
+        -0.04098842545056291,
+        0.14266699012478068
+      ]
+    },
+    {
+      "comparison": "PCA20 minus expression, full labels",
+      "target": "gdT",
+      "metric": "AP",
+      "difference": -0.41969116064040934,
+      "paired_donor_bootstrap_95": [
+        -0.520618114631867,
+        -0.31015087183536016
+      ]
+    },
+    {
+      "comparison": "PCA20: change in compression gap with full labels",
+      "target": "gdT",
+      "metric": "AP",
+      "difference": -0.5576368477331727,
+      "paired_donor_bootstrap_95": [
+        -0.6602887170228239,
+        -0.45409556885071123
+      ]
+    },
+    {
+      "comparison": "PCA50: full labels minus 500 labels",
+      "target": "gdT",
+      "metric": "AP",
+      "difference": 0.09039505239602202,
+      "paired_donor_bootstrap_95": [
+        0.016717069706535196,
+        0.151170525718867
+      ]
+    },
+    {
+      "comparison": "PCA50 minus expression, full labels",
+      "target": "gdT",
+      "metric": "AP",
+      "difference": -0.2761010185390104,
+      "paired_donor_bootstrap_95": [
+        -0.3600843207960461,
+        -0.18398884629023834
+      ]
+    },
+    {
+      "comparison": "PCA50: change in compression gap with full labels",
+      "target": "gdT",
+      "metric": "AP",
+      "difference": -0.5223964701481537,
+      "paired_donor_bootstrap_95": [
+        -0.5990671569861254,
+        -0.4391651255205687
+      ]
+    },
+    {
+      "comparison": "AE20: full labels minus 500 labels",
+      "target": "gdT",
+      "metric": "AP",
+      "difference": 0.05262386162235249,
+      "paired_donor_bootstrap_95": [
+        -0.00732751908127619,
+        0.09629053276107276
+      ]
+    },
+    {
+      "comparison": "AE20 minus expression, full labels",
+      "target": "gdT",
+      "metric": "AP",
+      "difference": -0.2336211390059889,
+      "paired_donor_bootstrap_95": [
+        -0.32173248157487694,
+        -0.1440121073658889
+      ]
+    },
+    {
+      "comparison": "AE20: change in compression gap with full labels",
+      "target": "gdT",
+      "metric": "AP",
+      "difference": -0.5601676609218234,
+      "paired_donor_bootstrap_95": [
+        -0.6350739733051471,
+        -0.48132382825446907
+      ]
+    },
+    {
+      "comparison": "AE50: full labels minus 500 labels",
+      "target": "gdT",
+      "metric": "AP",
+      "difference": 0.07246566123135784,
+      "paired_donor_bootstrap_95": [
+        0.021278428076244235,
+        0.11487898468894554
+      ]
+    },
+    {
+      "comparison": "AE50 minus expression, full labels",
+      "target": "gdT",
+      "metric": "AP",
+      "difference": -0.13236056089321918,
+      "paired_donor_bootstrap_95": [
+        -0.18484349902932673,
+        -0.07813826757358672
+      ]
+    },
+    {
+      "comparison": "AE50: change in compression gap with full labels",
+      "target": "gdT",
+      "metric": "AP",
+      "difference": -0.5403258613128179,
+      "paired_donor_bootstrap_95": [
+        -0.608415398387441,
+        -0.46908563007460996
+      ]
+    },
+    {
+      "comparison": "expression: full labels minus 500 labels",
+      "target": "gdT",
+      "metric": "log_loss",
+      "difference": -0.10022530280598331,
+      "paired_donor_bootstrap_95": [
+        -0.1467061893651466,
+        -0.05782316549892741
+      ]
+    },
+    {
+      "comparison": "PCA20: full labels minus 500 labels",
+      "target": "gdT",
+      "metric": "log_loss",
+      "difference": -0.030300608377555372,
+      "paired_donor_bootstrap_95": [
+        -0.053421217058078334,
+        -0.0075860231547643
+      ]
+    },
+    {
+      "comparison": "PCA20 minus expression, full labels",
+      "target": "gdT",
+      "metric": "log_loss",
+      "difference": 0.05886170407453617,
+      "paired_donor_bootstrap_95": [
+        0.03920346381907407,
+        0.07952751596493683
+      ]
+    },
+    {
+      "comparison": "PCA20: change in compression gap with full labels",
+      "target": "gdT",
+      "metric": "log_loss",
+      "difference": 0.06992469442842794,
+      "paired_donor_bootstrap_95": [
+        0.0446403552531227,
+        0.10016431662423714
+      ]
+    },
+    {
+      "comparison": "PCA50: full labels minus 500 labels",
+      "target": "gdT",
+      "metric": "log_loss",
+      "difference": -0.03544654702907927,
+      "paired_donor_bootstrap_95": [
+        -0.06072599284256923,
+        -0.012907656891820498
+      ]
+    },
+    {
+      "comparison": "PCA50 minus expression, full labels",
+      "target": "gdT",
+      "metric": "log_loss",
+      "difference": 0.036215480789401185,
+      "paired_donor_bootstrap_95": [
+        0.01894871770115905,
+        0.05418306053625344
+      ]
+    },
+    {
+      "comparison": "PCA50: change in compression gap with full labels",
+      "target": "gdT",
+      "metric": "log_loss",
+      "difference": 0.06477875577690403,
+      "paired_donor_bootstrap_95": [
+        0.032719132211828254,
+        0.10213974722378284
+      ]
+    },
+    {
+      "comparison": "AE20: full labels minus 500 labels",
+      "target": "gdT",
+      "metric": "log_loss",
+      "difference": -0.015726144499392455,
+      "paired_donor_bootstrap_95": [
+        -0.026901534729985833,
+        -0.004599893471919819
+      ]
+    },
+    {
+      "comparison": "AE20 minus expression, full labels",
+      "target": "gdT",
+      "metric": "log_loss",
+      "difference": 0.029502513841271304,
+      "paired_donor_bootstrap_95": [
+        0.01732824825757554,
+        0.043563029253732136
+      ]
+    },
+    {
+      "comparison": "AE20: change in compression gap with full labels",
+      "target": "gdT",
+      "metric": "log_loss",
+      "difference": 0.08449915830659085,
+      "paired_donor_bootstrap_95": [
+        0.049960284577600246,
+        0.1246523534238945
+      ]
+    },
+    {
+      "comparison": "AE50: full labels minus 500 labels",
+      "target": "gdT",
+      "metric": "log_loss",
+      "difference": -0.0291582568008199,
+      "paired_donor_bootstrap_95": [
+        -0.051470456259251736,
+        -0.009169922030920383
+      ]
+    },
+    {
+      "comparison": "AE50 minus expression, full labels",
+      "target": "gdT",
+      "metric": "log_loss",
+      "difference": 0.013946151090863595,
+      "paired_donor_bootstrap_95": [
+        0.006232916192486135,
+        0.0233047330875727
+      ]
+    },
+    {
+      "comparison": "AE50: change in compression gap with full labels",
+      "target": "gdT",
+      "metric": "log_loss",
+      "difference": 0.0710670460051634,
+      "paired_donor_bootstrap_95": [
+        0.04012958770579514,
+        0.10712026010054707
+      ]
+    }
+  ],
+  "scope": "Exploratory seed-0 full-supervision sensitivity; eight donors; overlaps representation-training cells; no new independent confirmation."
+}

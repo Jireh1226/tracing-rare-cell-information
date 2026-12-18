@@ -1,0 +1,264 @@
+{
+  "cells": 1150345,
+  "donors": 108,
+  "labels_L2": {
+    "CD8aa": 5737,
+    "DN T cell": 2349,
+    "MAIT": 46143,
+    "Memory CD4 T cell": 321788,
+    "Memory CD8 T cell": 183096,
+    "Naive CD4 T cell": 378071,
+    "Naive CD8 T cell": 121167,
+    "Proliferating T cell": 2320,
+    "Treg": 39087,
+    "gdT": 50587
+  },
+  "gdT_L3": {
+    "GZMB+ Vd2 gdT": 15665,
+    "GZMK+ Vd2 gdT": 20049,
+    "KLRF1+ effector Vd1 gdT": 4955,
+    "KLRF1- effector Vd1 gdT": 4181,
+    "Naive Vd1 gdT": 4160,
+    "SOX4+ Vd1 gdT": 1577
+  },
+  "eligible_donors": 76,
+  "adults": 92,
+  "adults_with_100_gdT": 83,
+  "eligibility_rule": "adult, at least 100 gdT cells, at least 8,000 T cells",
+  "order_rule": "ascending sha256 of \"rare-cells-step3|\" + donor_id",
+  "blocks": [
+    {
+      "donors": [
+        "atlas-001",
+        "atlas-002",
+        "atlas-003",
+        "atlas-004",
+        "atlas-005",
+        "atlas-006",
+        "atlas-007",
+        "atlas-008"
+      ],
+      "fitting": [
+        "atlas-001",
+        "atlas-002",
+        "atlas-003",
+        "atlas-004"
+      ],
+      "validation": [
+        "atlas-005",
+        "atlas-006"
+      ],
+      "test": [
+        "atlas-007",
+        "atlas-008"
+      ],
+      "fitting_target_cells": 2781,
+      "fitting_other_cells": 43784,
+      "feasible": true
+    },
+    {
+      "donors": [
+        "atlas-009",
+        "atlas-010",
+        "atlas-011",
+        "atlas-012",
+        "atlas-013",
+        "atlas-014",
+        "atlas-015",
+        "atlas-016"
+      ],
+      "fitting": [
+        "atlas-009",
+        "atlas-010",
+        "atlas-011",
+        "atlas-012"
+      ],
+      "validation": [
+        "atlas-013",
+        "atlas-014"
+      ],
+      "test": [
+        "atlas-015",
+        "atlas-016"
+      ],
+      "fitting_target_cells": 1337,
+      "fitting_other_cells": 39215,
+      "feasible": true
+    },
+    {
+      "donors": [
+        "atlas-017",
+        "atlas-018",
+        "atlas-019",
+        "atlas-020",
+        "atlas-021",
+        "atlas-022",
+        "atlas-023",
+        "atlas-024"
+      ],
+      "fitting": [
+        "atlas-017",
+        "atlas-018",
+        "atlas-019",
+        "atlas-020"
+      ],
+      "validation": [
+        "atlas-021",
+        "atlas-022"
+      ],
+      "test": [
+        "atlas-023",
+        "atlas-024"
+      ],
+      "fitting_target_cells": 1477,
+      "fitting_other_cells": 41460,
+      "feasible": true
+    },
+    {
+      "donors": [
+        "atlas-025",
+        "atlas-026",
+        "atlas-027",
+        "atlas-028",
+        "atlas-029",
+        "atlas-030",
+        "atlas-031",
+        "atlas-032"
+      ],
+      "fitting": [
+        "atlas-025",
+        "atlas-026",
+        "atlas-027",
+        "atlas-028"
+      ],
+      "validation": [
+        "atlas-029",
+        "atlas-030"
+      ],
+      "test": [
+        "atlas-031",
+        "atlas-032"
+      ],
+      "fitting_target_cells": 1569,
+      "fitting_other_cells": 41691,
+      "feasible": true
+    },
+    {
+      "donors": [
+        "atlas-033",
+        "atlas-034",
+        "atlas-035",
+        "atlas-036",
+        "atlas-037",
+        "atlas-038",
+        "atlas-039",
+        "atlas-040"
+      ],
+      "fitting": [
+        "atlas-033",
+        "atlas-034",
+        "atlas-035",
+        "atlas-036"
+      ],
+      "validation": [
+        "atlas-037",
+        "atlas-038"
+      ],
+      "test": [
+        "atlas-039",
+        "atlas-040"
+      ],
+      "fitting_target_cells": 1313,
+      "fitting_other_cells": 37100,
+      "feasible": true
+    },
+    {
+      "donors": [
+        "atlas-041",
+        "atlas-042",
+        "atlas-043",
+        "atlas-044",
+        "atlas-045",
+        "atlas-046",
+        "atlas-047",
+        "atlas-048"
+      ],
+      "fitting": [
+        "atlas-041",
+        "atlas-042",
+        "atlas-043",
+        "atlas-044"
+      ],
+      "validation": [
+        "atlas-045",
+        "atlas-046"
+      ],
+      "test": [
+        "atlas-047",
+        "atlas-048"
+      ],
+      "fitting_target_cells": 3225,
+      "fitting_other_cells": 46530,
+      "feasible": true
+    },
+    {
+      "donors": [
+        "atlas-049",
+        "atlas-050",
+        "atlas-051",
+        "atlas-052",
+        "atlas-053",
+        "atlas-054",
+        "atlas-055",
+        "atlas-056"
+      ],
+      "fitting": [
+        "atlas-049",
+        "atlas-050",
+        "atlas-051",
+        "atlas-052"
+      ],
+      "validation": [
+        "atlas-053",
+        "atlas-054"
+      ],
+      "test": [
+        "atlas-055",
+        "atlas-056"
+      ],
+      "fitting_target_cells": 2343,
+      "fitting_other_cells": 43713,
+      "feasible": true
+    },
+    {
+      "donors": [
+        "atlas-057",
+        "atlas-058",
+        "atlas-059",
+        "atlas-060",
+        "atlas-061",
+        "atlas-062",
+        "atlas-063",
+        "atlas-064"
+      ],
+      "fitting": [
+        "atlas-057",
+        "atlas-058",
+        "atlas-059",
+        "atlas-060"
+      ],
+      "validation": [
+        "atlas-061",
+        "atlas-062"
+      ],
+      "test": [
+        "atlas-063",
+        "atlas-064"
+      ],
+      "fitting_target_cells": 2403,
+      "fitting_other_cells": 39802,
+      "feasible": true
+    }
+  ],
+  "skipped_groups": []
+}

@@ -1,0 +1,131 @@
+CS 6362 — COMPLETING THE TWO UNPERFORMED INSTRUCTOR COMPARISONS
+5 December 2026. Follow-up to the final report, not a revision of its old hypotheses.
+
+Authorization: Jireh asked, "is there something we didnt test that is worth testing
+we need to to that". This authorizes the two comparisons identified in the report.
+All writes go to this new dated folder, locally and on Jarvis. Frozen experiments
+are inputs only. No other process or global/server setting is changed.
+
+KNOWN BEFORE THIS FOLLOW-UP
+H1 was not supported, H2 contradicted, and H3 supported in its atlas test. Final
+blood/marrow tied ReLU weighting increased decoder-versus-ridge error contrast.
+The cohort/test results have already been examined. This is a result-informed
+architecture ablation and operational evaluation on existing splits, not a new
+independent cohort. No result of the new untied models or new threshold counts
+has been examined when this protocol was written. Existing decisions stay intact.
+
+A. MATCHED JOINTLY TRAINED UNTIED AUTOENCODER
+Question: Does the weighting-associated decoder penalty persist when encoder and
+decoder can adapt independently under the same training conditions?
+Datasets: final protein-defined blood Vd2 and MAIT, and protein-defined marrow cDC2.
+Use all four original folds/sites and all three original draws (12 units each).
+Dimension: 50. Conditions: uniform A/N and the same sample weighted to 5% AW/W.
+72 new untied fits; no architecture or optimizer search. No spatial-cell claim.
+
+Keep the same genes, transforms, sample IDs, weights, seed, optimizer (Adam 3e-4),
+batch size 1024, and 11.2m presentations (400 blood / 560 marrow epochs).
+Initialize encoder E and decoder matrix D as separate copies of the saved exact
+PCA components; b = mean - E.T @ (E @ mean). The initial predictions equal those
+of the original tied initialization. Train z = x @ E.T, output = ReLU(z @ D + b).
+Both E and D are optimized jointly; no hidden activation or additional layer.
+Untying doubles the matrix parameter count at fixed code dimension, an inherent
+part of removing this constraint. It does not isolate parameter count from tying.
+
+Primary quantities on original test donors/batches, equal weight per donor:
+- decoder three-marker MSE and validation-selected joint ridge MSE from its code;
+- E_arch = MSE_decoder - MSE_ridge;
+- T_arch = E_arch(weighted) - E_arch(uniform);
+- B = T_tied - T_untied: positive values mean untying reduces the weighting penalty.
+Also record AP, measured-expression means/variation, training loss and raw marker
+MSE changes. MSE concerns transformed measurements, not latent biological truth.
+
+Prespecify separate interpretations, per population:
+1. T_untied > 0 consistently: the discrepancy persists without weight tying;
+   tying is not necessary for that discrepancy under this protocol.
+2. B > 0 consistently: untying reduces the discrepancy in this matched comparison.
+   If T_untied remains positive, report attenuation and persistence together.
+3. If T_untied is nonpositive consistently: the positive weighting contrast is
+   absent in the untied model at these conditions. Do not call this equivalence
+   to zero or claim tying is the sole mechanism.
+4. Otherwise report the observed signs, magnitudes, and fold variation directly;
+   do not change the model/seed budget until a preferred direction appears.
+Blood consistency: >=10/12 unit signs and all four fold means have that sign.
+Marrow consistency: all four site means have that sign; report all unit counts.
+No significance test treating draws as independent biological replicates.
+ReLU output nonlinearity, optimization and the effect of adding parameters are
+not separated by this experiment; conclusions are intervention-specific.
+
+Controls: replay the original tied training for draw 0, fold 0, both conditions
+in each population (6 control fits); check saved weights/predictions against the
+original checkpoint. Check equal initial predictions, equal batch-order hashes,
+nonaliasing of untied parameters, finite losses/gradients and matching steps.
+Evaluate the same markers and use the existing training/validation readout rules.
+No test-driven checkpoint, regularization, seed, or condition selection.
+
+B. DETECTED AND MISSED CELLS AT A VALIDATION-SELECTED THRESHOLD
+Question: At a fixed validation false-positive budget, how many actual target
+cells are detected or missed by full expression and compressed representations?
+Primary FPR budget: 1% of validation negatives; sensitivity: 0.1%. These two
+levels are fixed before the new counts are read. The low-prevalence sensitivity
+shows the effect of demanding fewer false positives; it is not a second chance
+to select a favorable primary result.
+
+Fit the same standardized logistic readout on original training-donor cells.
+Use its original validation-log-loss tuning rule and penalty grid. For references
+with a recorded selected C, refitting that selected classifier is sufficient;
+compare reconstructed AP/validation loss with stored values where available.
+Retain training, validation and test scores/labels/IDs for numerical replay.
+
+Choose the lowest threshold whose empirical validation-negative FPR is <= budget.
+Sort negative scores; permit floor(budget * N_negative) false positives. Select
+just above the next excluded score using nextafter so ties cannot violate the
+budget. Prediction uses score >= threshold. The threshold sees validation
+scores/labels only, and is then held fixed on test donors. This is empirical
+validation control, not a distribution-free guarantee for new donors. Report
+observed test FPR even if it exceeds the budget; never retune on test labels.
+
+Comparators:
+- full expression, once per population/fold;
+- saved uniform PCA and tied ReLU at every originally tested dimension
+  (blood 5/10/25/50/100/200; marrow 5/10/50/200);
+- saved weighted PCA and tied ReLU at d=50;
+- saved 500-target weighted blood PCA/ReLU at d=50;
+- new untied uniform/weighted models at d=50.
+No encoder retraining is needed for the saved representation comparators.
+
+Report per test donor/batch and per fold: TP / actual positives, FN / actual
+positives, FP / actual negatives, TN, recall, precision, FPR and AP. Provide
+paired additional misses relative to the same fold's full-expression reference.
+For each draw, each test donor contributes once across folds. Pool integer
+counts across folds separately for each draw, then show the three draw-specific
+totals and their range; do not sum repeated draws as if they were distinct cells.
+Report the single all-gene total only once. Preserve individual-cell indicators
+for an independent aggregation replay. AP and threshold counts remain separate.
+
+VALIDATION AND EXECUTION
+Implement and test threshold/tie handling on artificial scores before biological
+scoring. Unit-test counts and comparisons; independently recompute counts and
+MSE from saved predictions. Hash the protocol and code before final fits/scoring.
+Keep every failed run in the log; correct implementation faults without replacing
+an unfavorable scientific result. No deletion/overwrite of original evidence.
+Use only idle GPU(s), at most one training process per GPU, four CPU-library
+threads per process, and at most four evaluation processes. GPU 1 is currently
+occupied by unrelated work and will not be used unless it becomes idle.
+Budget: up to 3 GPU-hours for 72 untied fits plus six replay controls; timing
+checked on the first control. This is a bounded follow-up, not a broad search.
+
+Sources checked for design:
+- Existing frozen training/evaluation scripts and the instructor's feedback.
+- scikit-learn official decision-threshold guidance: classification thresholds
+  must be tuned separately from classifier fitting and evaluated on held-out data.
+  https://scikit-learn.org/stable/modules/classification_threshold.html
+- Kunin et al. 2019, linear-autoencoder/PCA theory (existing report reference).
+  https://proceedings.mlr.press/v97/kunin19a.html
+We use the project's implementation and standard libraries, not released paper
+experiment code. The held-out cohort has been reused from the earlier study;
+this is disclosed when interpreting the new comparisons.
+
+REPORT UPDATE
+After checks, replace the two "not performed" statements with the actual results,
+include the integer missed-cell table and tied/untied comparison, retain H1/H2/H3
+history, and rebuild the eight-page report plus appendix and validation package.

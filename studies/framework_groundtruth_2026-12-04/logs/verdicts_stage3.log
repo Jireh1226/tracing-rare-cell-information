@@ -1,0 +1,41 @@
+Units evaluated: 12 of 12 | all units pass True | frozen files unchanged True  | references 4 of 4, with frozen files True | GPU-hours 1.29
+   M1 pca         unresolved   sites as predicted 0, opposite 0 of 4 | site means 0.875 0.750 0.875 0.875 | units as predicted 0 of 12 | safe 72 of 72, unsafe 9 of 24, not scored 0
+   M2 pca d=5     obscured     sites as predicted 4, opposite 0 of 4 | site means 0.632 0.640 0.295 0.586 | units as predicted 12 of 12 | AP code 0.143, all genes 0.681
+   M2 pca d=10    obscured     sites as predicted 4, opposite 0 of 4 | site means 0.608 0.522 0.296 0.574 | units as predicted 12 of 12 | AP code 0.181, all genes 0.681
+   M2 pca d=50    unresolved   sites as predicted 1, opposite 3 of 4 | site means 0.006 -0.037 0.064 0.006 | units as predicted 2 of 12 | AP code 0.671, all genes 0.681
+   M2 pca d=200   unresolved   sites as predicted 1, opposite 3 of 4 | site means 0.006 -0.013 0.066 0.039 | units as predicted 2 of 12 | AP code 0.657, all genes 0.681
+   M3 pca         contradicted sites as predicted 0, opposite 4 of 4 | site means -2.236 -2.596 -3.850 -2.246 | units as predicted 0 of 12
+   M1 relu        unresolved   sites as predicted 2, opposite 0 of 4 | site means 1.000 0.750 0.833 0.917 | units as predicted 5 of 12 | safe 70 of 72, unsafe 14 of 24, not scored 0
+   M2 relu d=5    obscured     sites as predicted 4, opposite 0 of 4 | site means 0.623 0.639 0.305 0.533 | units as predicted 12 of 12 | AP code 0.156, all genes 0.681
+   M2 relu d=10   obscured     sites as predicted 4, opposite 0 of 4 | site means 0.254 0.435 0.171 0.352 | units as predicted 12 of 12 | AP code 0.378, all genes 0.681
+   M2 relu d=50   unresolved   sites as predicted 1, opposite 3 of 4 | site means 0.006 -0.043 0.062 0.025 | units as predicted 4 of 12 | AP code 0.669, all genes 0.681
+   M2 relu d=200  unresolved   sites as predicted 2, opposite 2 of 4 | site means 0.000 -0.002 0.068 0.082 | units as predicted 6 of 12 | AP code 0.644, all genes 0.681
+   M3 relu        supported    sites as predicted 4, opposite 0 of 4 | site means 26.059 1.382 4.927 18.827 | units as predicted 12 of 12
+
+Marrow cDC2, pca: means over units (n) | loss share | index, bands over units | relative G | AP | decoder / readout marker error
+  N     d=5   (12) | 0.0050 |  0.01 safe 12                |  1.00 | 0.143 | 29.033 / 29.016
+  N     d=10  (12) | 0.0050 |  0.03 safe 12                |  1.00 | 0.181 | 26.401 / 26.348
+  N     d=50  (12) | 0.0050 |  0.14 safe 12                |  1.00 | 0.671 | 10.019 /  9.422
+  N     d=200 (12) | 0.0050 |  0.17 safe 12                |  1.00 | 0.657 |  9.111 /  8.512
+  W     d=5   (12) | 0.0500 |  0.10 safe 12                |  1.01 | 0.198 | 21.566 / 28.573
+  W     d=10  (12) | 0.0500 |  0.26 safe 12                |  1.12 | 0.583 |  8.974 / 17.237
+  W     d=50  (12) | 0.0500 |  1.41 unsafe 12              |  1.20 | 0.685 |  5.581 /  7.716
+  W     d=200 (12) | 0.0500 |  1.69 unsafe 12              |  1.32 | 0.666 |  5.568 /  6.962
+  S5    d=5   (12) | 0.2085 |  0.40 safe 12                |  1.08 | 0.458 |  8.130 / 23.378
+  S10   d=10  (12) | 0.0793 |  0.40 safe 12                |  1.17 | 0.655 |  6.438 / 13.030
+  S50   d=50  (12) | 0.0142 |  0.40 safe 12                |  1.13 | 0.681 |  6.764 /  7.896
+  S200  d=200 (12) | 0.0119 |  0.40 safe 12                |  1.13 | 0.668 |  6.841 /  7.646
+
+Marrow cDC2, relu: means over units (n) | loss share | index, bands over units | relative G | AP | decoder / readout marker error
+  N     d=5   (12) | 0.0050 |  0.01 safe 12                |  1.00 | 0.156 | 27.440 / 28.670
+  N     d=10  (12) | 0.0050 |  0.03 safe 12                |  1.00 | 0.378 | 14.136 / 25.711
+  N     d=50  (12) | 0.0050 |  0.14 safe 12                |  1.00 | 0.669 |  5.329 /  9.747
+  N     d=200 (12) | 0.0050 |  0.17 safe 12                |  1.00 | 0.644 |  5.639 /  8.951
+  W     d=5   (12) | 0.0500 |  0.10 safe 12                |  1.01 | 0.367 | 10.720 / 27.304
+  W     d=10  (12) | 0.0500 |  0.26 safe 12                |  1.08 | 0.570 |  6.527 / 21.154
+  W     d=50  (12) | 0.0500 |  1.41 unsafe 12              |  1.28 | 0.668 | 15.659 /  7.278
+  W     d=200 (12) | 0.0500 |  1.69 unsafe 12              |  1.30 | 0.676 | 48.539 /  5.064
+  S5    d=5   (12) | 0.2085 |  0.40 safe 12                |  1.06 | 0.494 |  7.673 / 25.112
+  S10   d=10  (12) | 0.0793 |  0.40 safe 12                |  1.12 | 0.625 |  6.507 / 18.905
+  S50   d=50  (12) | 0.0142 |  0.40 safe 12                |  1.13 | 0.690 |  5.204 /  8.613
+  S200  d=200 (12) | 0.0119 |  0.40 safe 12                |  1.19 | 0.651 |  6.564 /  8.147

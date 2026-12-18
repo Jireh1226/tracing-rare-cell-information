@@ -1,0 +1,1158 @@
+{
+ "frozen_values": {
+  "m_safe": 0.4,
+  "m_unsafe": 0.9,
+  "gap_threshold": 1.25,
+  "ap_margin": 0.05,
+  "gap_ratio": "relative to condition A of the same unit, dimension and model",
+  "frozen_utc": "2026-12-05T08:07:35.361591+00:00"
+ },
+ "units_evaluated": 12,
+ "run_checks": {
+  "all_units_pass": true,
+  "frozen_files_unchanged": true,
+  "files_changed_since_freeze": [],
+  "references_complete": 4,
+  "references_fitted_with_frozen_files": true,
+  "gpu_hours_fits": 0.8417493937897962,
+  "units": [
+   {
+    "unit": "fold0_draw0",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 8.097216851587044e-15,
+    "gpu_seconds": 253.4869291819632,
+    "pca_residual_ok": true,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "fold0_draw1",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 5.898793066574399e-15,
+    "gpu_seconds": 252.76948421495035,
+    "pca_residual_ok": true,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "fold0_draw2",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 5.749949829873837e-15,
+    "gpu_seconds": 252.8763001030311,
+    "pca_residual_ok": true,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "fold1_draw0",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 5.514668164188508e-15,
+    "gpu_seconds": 252.2139577078633,
+    "pca_residual_ok": true,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "fold1_draw1",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 4.723627515844258e-15,
+    "gpu_seconds": 251.8209153022617,
+    "pca_residual_ok": true,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "fold1_draw2",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 7.964961234931324e-15,
+    "gpu_seconds": 251.71358261397108,
+    "pca_residual_ok": true,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "fold2_draw0",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 6.541602856801528e-15,
+    "gpu_seconds": 253.76328877126798,
+    "pca_residual_ok": true,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "fold2_draw1",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 5.450851430969617e-15,
+    "gpu_seconds": 252.61248756572604,
+    "pca_residual_ok": true,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "fold2_draw2",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 8.65556037844453e-15,
+    "gpu_seconds": 252.69926996715367,
+    "pca_residual_ok": true,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "fold3_draw0",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 7.837777000886952e-15,
+    "gpu_seconds": 252.9828242668882,
+    "pca_residual_ok": true,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "fold3_draw1",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 7.2065070860339e-15,
+    "gpu_seconds": 251.5965377180837,
+    "pca_residual_ok": true,
+    "evaluated_with_frozen_files": true
+   },
+   {
+    "unit": "fold3_draw2",
+    "fits_complete": true,
+    "evaluation_complete": true,
+    "fitted_after_freeze": true,
+    "fitted_with_frozen_files": true,
+    "largest_pca_residual": 6.4827376718088775e-15,
+    "gpu_seconds": 251.76224023010582,
+    "pca_residual_ok": true,
+    "evaluated_with_frozen_files": true
+   }
+  ]
+ },
+ "comparisons": {
+  "identification F pca d=5": {
+   "word": "obscured",
+   "reference_minus_code_AP_by_fold": {
+    "0": 0.2327270341977317,
+    "1": 0.21999208847438634,
+    "2": 0.06023991882510158,
+    "3": 0.16427381118179304
+   },
+   "AP_code": 0.25142346149206246,
+   "AP_reference": 0.42073167466181566
+  },
+  "identification A pca d=5": {
+   "word": "obscured",
+   "reference_minus_code_AP_by_fold": {
+    "0": 0.2547344064471549,
+    "1": 0.2292302130387155,
+    "2": 0.06472852507753697,
+    "3": 0.17883600443138234
+   },
+   "AP_code": 0.23884938741311815,
+   "AP_reference": 0.42073167466181566
+  },
+  "identification AW pca d=5": {
+   "word": "obscured",
+   "reference_minus_code_AP_by_fold": {
+    "0": 0.2134695197276667,
+    "1": 0.21001719270920471,
+    "2": 0.05318626407242877,
+    "3": 0.14533843306407257
+   },
+   "AP_code": 0.2652288222684724,
+   "AP_reference": 0.42073167466181566
+  },
+  "R1 retention pca d=5": {
+   "call": "consistent with the prediction",
+   "measured_ratio_by_fold": {
+    "0": 0.9696733800673324,
+    "1": 0.9857941701468597,
+    "2": 0.9979163739681983,
+    "3": 0.9758052675097786
+   },
+   "predicted_ratio_by_fold": {
+    "0": 0.9634386705496099,
+    "1": 0.9639893244866157,
+    "2": 0.9669101568533724,
+    "3": 0.9748813194956933
+   },
+   "folds_within_tolerance": 4,
+   "test_separation_by_condition": {
+    "F": 1.7486715736146374,
+    "A": 1.722966404926109,
+    "AW": 1.777086306540836
+   }
+  },
+  "R2 border F pca d=5": {
+   "call": "consistent with the prediction",
+   "recall_by_fold": {
+    "0": {
+     "interior": 0.25,
+     "border": 0.3764705882352941
+    },
+    "1": {
+     "interior": 0.5101449275362319,
+     "border": 0.2680652680652681
+    },
+    "2": {
+     "interior": 0.5818540433925049,
+     "border": 0.2505050505050505
+    },
+    "3": {
+     "interior": 0.2681704260651629,
+     "border": 0.20304568527918782
+    }
+   },
+   "folds_border_below_interior": 3
+  },
+  "R2 border A pca d=5": {
+   "call": "consistent with the prediction",
+   "recall_by_fold": {
+    "0": {
+     "interior": 0.25,
+     "border": 0.34705882352941175
+    },
+    "1": {
+     "interior": 0.5028985507246376,
+     "border": 0.25874125874125875
+    },
+    "2": {
+     "interior": 0.5818540433925049,
+     "border": 0.25252525252525254
+    },
+    "3": {
+     "interior": 0.24310776942355888,
+     "border": 0.19458544839255498
+    }
+   },
+   "folds_border_below_interior": 3
+  },
+  "R2 border AW pca d=5": {
+   "call": "consistent with the prediction",
+   "recall_by_fold": {
+    "0": {
+     "interior": 0.2619047619047619,
+     "border": 0.39215686274509803
+    },
+    "1": {
+     "interior": 0.5231884057971015,
+     "border": 0.26573426573426573
+    },
+    "2": {
+     "interior": 0.5897435897435898,
+     "border": 0.25656565656565655
+    },
+    "3": {
+     "interior": 0.3032581453634085,
+     "border": 0.2182741116751269
+    }
+   },
+   "folds_border_below_interior": 3
+  },
+  "R3 memorisation pca d=5": {
+   "call": "consistent with the prediction",
+   "relative_G_by_fold": {
+    "0": 1.035850927516985,
+    "1": 1.044569113408362,
+    "2": 1.0459221232035567,
+    "3": 1.0380845221298474
+   },
+   "band_by_fold": {
+    "0": [
+     "safe"
+    ],
+    "1": [
+     "safe"
+    ],
+    "2": [
+     "safe"
+    ],
+    "3": [
+     "safe"
+    ]
+   },
+   "folds_on_predicted_side": 4,
+   "index": 0.1172769614571484
+  },
+  "identification F pca d=10": {
+   "word": "mixed",
+   "reference_minus_code_AP_by_fold": {
+    "0": 0.054401707124107045,
+    "1": 0.098997779694687,
+    "2": -0.004902899193333292,
+    "3": -0.06579616115261146
+   },
+   "AP_code": 0.4000565680436033,
+   "AP_reference": 0.42073167466181566
+  },
+  "identification A pca d=10": {
+   "word": "mixed",
+   "reference_minus_code_AP_by_fold": {
+    "0": 0.10119479554556464,
+    "1": 0.17983104098379746,
+    "2": 0.00884870132642109,
+    "3": -0.032311530075344395
+   },
+   "AP_code": 0.356340922716706,
+   "AP_reference": 0.42073167466181566
+  },
+  "identification AW pca d=10": {
+   "word": "mixed",
+   "reference_minus_code_AP_by_fold": {
+    "0": 0.025632689327416042,
+    "1": 0.06077073411421877,
+    "2": -0.05895892941108605,
+    "3": -0.06019054072452471
+   },
+   "AP_code": 0.42891818633530954,
+   "AP_reference": 0.42073167466181566
+  },
+  "R1 retention pca d=10": {
+   "call": "consistent with the prediction",
+   "measured_ratio_by_fold": {
+    "0": 0.8818589444810249,
+    "1": 0.8721284303103567,
+    "2": 0.9486251109876074,
+    "3": 0.9212775425429585
+   },
+   "predicted_ratio_by_fold": {
+    "0": 0.7630768391309022,
+    "1": 0.8536964223405933,
+    "2": 0.8759717088954999,
+    "3": 0.882430180501418
+   },
+   "folds_within_tolerance": 4,
+   "test_separation_by_condition": {
+    "F": 2.524154638456535,
+    "A": 2.2931988314435796,
+    "AW": 2.8167385052300937
+   }
+  },
+  "R2 border F pca d=10": {
+   "call": "consistent with the prediction",
+   "recall_by_fold": {
+    "0": {
+     "interior": 0.3197278911564626,
+     "border": 0.3784313725490196
+    },
+    "1": {
+     "interior": 0.6173913043478261,
+     "border": 0.30536130536130535
+    },
+    "2": {
+     "interior": 0.6942800788954635,
+     "border": 0.301010101010101
+    },
+    "3": {
+     "interior": 0.518796992481203,
+     "border": 0.3688663282571912
+    }
+   },
+   "folds_border_below_interior": 3
+  },
+  "R2 border A pca d=10": {
+   "call": "consistent with the prediction",
+   "recall_by_fold": {
+    "0": {
+     "interior": 0.26700680272108845,
+     "border": 0.3352941176470588
+    },
+    "1": {
+     "interior": 0.5449275362318841,
+     "border": 0.2680652680652681
+    },
+    "2": {
+     "interior": 0.6804733727810651,
+     "border": 0.2868686868686869
+    },
+    "3": {
+     "interior": 0.47869674185463656,
+     "border": 0.34856175972927245
+    }
+   },
+   "folds_border_below_interior": 3
+  },
+  "R2 border AW pca d=10": {
+   "call": "consistent with the prediction",
+   "recall_by_fold": {
+    "0": {
+     "interior": 0.3554421768707483,
+     "border": 0.396078431372549
+    },
+    "1": {
+     "interior": 0.6434782608695652,
+     "border": 0.34498834498834496
+    },
+    "2": {
+     "interior": 0.7317554240631163,
+     "border": 0.33131313131313134
+    },
+    "3": {
+     "interior": 0.506265664160401,
+     "border": 0.36209813874788493
+    }
+   },
+   "folds_border_below_interior": 3
+  },
+  "R3 memorisation pca d=10": {
+   "call": "not scored: the band of 4 folds is between or differs between draws",
+   "relative_G_by_fold": {
+    "0": 1.2423277716780845,
+    "1": 1.2322019903282313,
+    "2": 1.2606715295972446,
+    "3": 1.214678905066484
+   },
+   "band_by_fold": {
+    "0": [
+     "between"
+    ],
+    "1": [
+     "between"
+    ],
+    "2": [
+     "between"
+    ],
+    "3": [
+     "between"
+    ]
+   },
+   "folds_on_predicted_side": 0,
+   "index": 0.5348154300028621
+  },
+  "identification F pca d=50": {
+   "word": "retained",
+   "reference_minus_code_AP_by_fold": {
+    "0": -0.03108231707183101,
+    "1": 0.004993868126900632,
+    "2": -0.030149649240138448,
+    "3": -0.10497631679550083
+   },
+   "AP_code": 0.461035278406958,
+   "AP_reference": 0.42073167466181566
+  },
+  "identification A pca d=50": {
+   "word": "retained",
+   "reference_minus_code_AP_by_fold": {
+    "0": -0.026803735993969163,
+    "1": 0.0008339638832447668,
+    "2": -0.0725655518366668,
+    "3": -0.10662271009869166
+   },
+   "AP_code": 0.4720211831733363,
+   "AP_reference": 0.42073167466181566
+  },
+  "identification AW pca d=50": {
+   "word": "mixed",
+   "reference_minus_code_AP_by_fold": {
+    "0": -0.011698388490562261,
+    "1": 0.05027086780413664,
+    "2": -0.016926789813112224,
+    "3": -0.08866599941266186
+   },
+   "AP_code": 0.4374867521398656,
+   "AP_reference": 0.42073167466181566
+  },
+  "R1 retention pca d=50": {
+   "call": "consistent with the prediction",
+   "measured_ratio_by_fold": {
+    "0": 0.9639339915629993,
+    "1": 0.9487189765368695,
+    "2": 0.9908968782552111,
+    "3": 0.9761700362174928
+   },
+   "predicted_ratio_by_fold": {
+    "0": 0.9273318907213721,
+    "1": 0.8908293563708551,
+    "2": 0.8097454053970193,
+    "3": 0.8553128907408026
+   },
+   "folds_within_tolerance": 3,
+   "test_separation_by_condition": {
+    "F": 3.9165202303833873,
+    "A": 3.7937259124302103,
+    "AW": 3.596779636667551
+   }
+  },
+  "R2 border F pca d=50": {
+   "call": "consistent with the prediction",
+   "recall_by_fold": {
+    "0": {
+     "interior": 0.5340136054421769,
+     "border": 0.4235294117647059
+    },
+    "1": {
+     "interior": 0.736231884057971,
+     "border": 0.41025641025641024
+    },
+    "2": {
+     "interior": 0.7416173570019724,
+     "border": 0.298989898989899
+    },
+    "3": {
+     "interior": 0.5639097744360902,
+     "border": 0.4230118443316413
+    }
+   },
+   "folds_border_below_interior": 4
+  },
+  "R2 border A pca d=50": {
+   "call": "consistent with the prediction",
+   "recall_by_fold": {
+    "0": {
+     "interior": 0.5272108843537415,
+     "border": 0.42549019607843136
+    },
+    "1": {
+     "interior": 0.7391304347826086,
+     "border": 0.3962703962703963
+    },
+    "2": {
+     "interior": 0.7652859960552268,
+     "border": 0.3393939393939394
+    },
+    "3": {
+     "interior": 0.5513784461152882,
+     "border": 0.4230118443316413
+    }
+   },
+   "folds_border_below_interior": 4
+  },
+  "R2 border AW pca d=50": {
+   "call": "consistent with the prediction",
+   "recall_by_fold": {
+    "0": {
+     "interior": 0.42857142857142855,
+     "border": 0.44313725490196076
+    },
+    "1": {
+     "interior": 0.6985507246376812,
+     "border": 0.372960372960373
+    },
+    "2": {
+     "interior": 0.7001972386587771,
+     "border": 0.32727272727272727
+    },
+    "3": {
+     "interior": 0.5363408521303258,
+     "border": 0.4077834179357022
+    }
+   },
+   "folds_border_below_interior": 3
+  },
+  "R3 memorisation pca d=50": {
+   "call": "consistent with the prediction",
+   "relative_G_by_fold": {
+    "0": 1.520312480803929,
+    "1": 1.6822903992936105,
+    "2": 1.8176589363920213,
+    "3": 1.575227049820249
+   },
+   "band_by_fold": {
+    "0": [
+     "unsafe"
+    ],
+    "1": [
+     "unsafe"
+    ],
+    "2": [
+     "unsafe"
+    ],
+    "3": [
+     "unsafe"
+    ]
+   },
+   "folds_on_predicted_side": 4,
+   "index": 2.265243983563767
+  },
+  "identification F relu d=5": {
+   "word": "mixed",
+   "reference_minus_code_AP_by_fold": {
+    "0": 0.21391900232862515,
+    "1": 0.14635453631518497,
+    "2": 0.03430845387822414,
+    "3": 0.16041212635514754
+   },
+   "AP_code": 0.28198314494252014,
+   "AP_reference": 0.42073167466181566
+  },
+  "identification A relu d=5": {
+   "word": "mixed",
+   "reference_minus_code_AP_by_fold": {
+    "0": 0.24834904888464518,
+    "1": 0.1572963378487361,
+    "2": 0.0396740592778023,
+    "3": 0.18109288133809917
+   },
+   "AP_code": 0.2641285928244949,
+   "AP_reference": 0.42073167466181566
+  },
+  "identification AW relu d=5": {
+   "word": "mixed",
+   "reference_minus_code_AP_by_fold": {
+    "0": 0.18810056353894233,
+    "1": 0.13876612484508016,
+    "2": 0.028044443620935538,
+    "3": 0.12572569360371325
+   },
+   "AP_code": 0.3005724682596478,
+   "AP_reference": 0.42073167466181566
+  },
+  "R1 retention relu d=5": {
+   "call": "consistent with the prediction",
+   "measured_ratio_by_fold": {
+    "0": 0.9533830564006829,
+    "1": 0.9726323745571719,
+    "2": 0.9980776156235263,
+    "3": 0.9499160887183219
+   },
+   "predicted_ratio_by_fold": {
+    "0": 0.9634386705496099,
+    "1": 0.9639893244866157,
+    "2": 0.9669101568533724,
+    "3": 0.9748813194956933
+   },
+   "folds_within_tolerance": 4,
+   "test_separation_by_condition": {
+    "F": 1.9032497634757768,
+    "A": 1.854190646708492,
+    "AW": 1.962238963192519
+   }
+  },
+  "R2 border F relu d=5": {
+   "call": "consistent with the prediction",
+   "recall_by_fold": {
+    "0": {
+     "interior": 0.2619047619047619,
+     "border": 0.37254901960784315
+    },
+    "1": {
+     "interior": 0.6057971014492753,
+     "border": 0.34032634032634035
+    },
+    "2": {
+     "interior": 0.5976331360946746,
+     "border": 0.25656565656565655
+    },
+    "3": {
+     "interior": 0.2706766917293233,
+     "border": 0.20304568527918782
+    }
+   },
+   "folds_border_below_interior": 3
+  },
+  "R2 border A relu d=5": {
+   "call": "consistent with the prediction",
+   "recall_by_fold": {
+    "0": {
+     "interior": 0.25510204081632654,
+     "border": 0.3352941176470588
+    },
+    "1": {
+     "interior": 0.5927536231884057,
+     "border": 0.34498834498834496
+    },
+    "2": {
+     "interior": 0.5779092702169625,
+     "border": 0.2545454545454545
+    },
+    "3": {
+     "interior": 0.23057644110275688,
+     "border": 0.1895093062605753
+    }
+   },
+   "folds_border_below_interior": 3
+  },
+  "R2 border AW relu d=5": {
+   "call": "consistent with the prediction",
+   "recall_by_fold": {
+    "0": {
+     "interior": 0.27380952380952384,
+     "border": 0.3941176470588235
+    },
+    "1": {
+     "interior": 0.6144927536231884,
+     "border": 0.34965034965034963
+    },
+    "2": {
+     "interior": 0.611439842209073,
+     "border": 0.26464646464646463
+    },
+    "3": {
+     "interior": 0.3107769423558897,
+     "border": 0.22504230118443316
+    }
+   },
+   "folds_border_below_interior": 3
+  },
+  "R3 memorisation relu d=5": {
+   "call": "consistent with the prediction",
+   "relative_G_by_fold": {
+    "0": 1.0290148027665045,
+    "1": 1.0291442724077677,
+    "2": 1.0222473591137242,
+    "3": 1.025543081857121
+   },
+   "band_by_fold": {
+    "0": [
+     "safe"
+    ],
+    "1": [
+     "safe"
+    ],
+    "2": [
+     "safe"
+    ],
+    "3": [
+     "safe"
+    ]
+   },
+   "folds_on_predicted_side": 4,
+   "index": 0.1172769614571484
+  },
+  "identification F relu d=50": {
+   "word": "retained",
+   "reference_minus_code_AP_by_fold": {
+    "0": -0.03039847242536194,
+    "1": 1.4043692374565708e-06,
+    "2": -0.009669664503837383,
+    "3": -0.09738559841600468
+   },
+   "AP_code": 0.4550947574058073,
+   "AP_reference": 0.42073167466181566
+  },
+  "identification A relu d=50": {
+   "word": "retained",
+   "reference_minus_code_AP_by_fold": {
+    "0": -0.03234614220250479,
+    "1": -0.007392861304141167,
+    "2": -0.0551057086093358,
+    "3": -0.10264417542924614
+   },
+   "AP_code": 0.47010389654812257,
+   "AP_reference": 0.42073167466181566
+  },
+  "identification AW relu d=50": {
+   "word": "mixed",
+   "reference_minus_code_AP_by_fold": {
+    "0": 0.00376641766899762,
+    "1": 0.06519767890188993,
+    "2": 0.11145480127184852,
+    "3": -0.08276303468734876
+   },
+   "AP_code": 0.3963177088729688,
+   "AP_reference": 0.42073167466181566
+  },
+  "R1 retention relu d=50": {
+   "call": "consistent with the prediction",
+   "measured_ratio_by_fold": {
+    "0": 0.9668549638044165,
+    "1": 0.9547479701505805,
+    "2": 0.9931793479965764,
+    "3": 0.9786101413352766
+   },
+   "predicted_ratio_by_fold": {
+    "0": 0.9273318907213721,
+    "1": 0.8908293563708551,
+    "2": 0.8097454053970193,
+    "3": 0.8553128907408026
+   },
+   "folds_within_tolerance": 3,
+   "test_separation_by_condition": {
+    "F": 3.9367290227486387,
+    "A": 3.827338120141525,
+    "AW": 3.5421789298167403
+   }
+  },
+  "R2 border F relu d=50": {
+   "call": "consistent with the prediction",
+   "recall_by_fold": {
+    "0": {
+     "interior": 0.5153061224489796,
+     "border": 0.42745098039215684
+    },
+    "1": {
+     "interior": 0.7304347826086957,
+     "border": 0.4172494172494173
+    },
+    "2": {
+     "interior": 0.7258382642998028,
+     "border": 0.2909090909090909
+    },
+    "3": {
+     "interior": 0.5413533834586466,
+     "border": 0.4263959390862944
+    }
+   },
+   "folds_border_below_interior": 4
+  },
+  "R2 border A relu d=50": {
+   "call": "consistent with the prediction",
+   "recall_by_fold": {
+    "0": {
+     "interior": 0.5204081632653061,
+     "border": 0.42549019607843136
+    },
+    "1": {
+     "interior": 0.736231884057971,
+     "border": 0.40792540792540793
+    },
+    "2": {
+     "interior": 0.7534516765285996,
+     "border": 0.33131313131313134
+    },
+    "3": {
+     "interior": 0.556390977443609,
+     "border": 0.43147208121827413
+    }
+   },
+   "folds_border_below_interior": 4
+  },
+  "R2 border AW relu d=50": {
+   "call": "consistent with the prediction",
+   "recall_by_fold": {
+    "0": {
+     "interior": 0.4387755102040816,
+     "border": 0.40588235294117647
+    },
+    "1": {
+     "interior": 0.6231884057971014,
+     "border": 0.31934731934731936
+    },
+    "2": {
+     "interior": 0.5877712031558185,
+     "border": 0.2727272727272727
+    },
+    "3": {
+     "interior": 0.5338345864661654,
+     "border": 0.3976311336717428
+    }
+   },
+   "folds_border_below_interior": 4
+  },
+  "R3 memorisation relu d=50": {
+   "call": "consistent with the prediction",
+   "relative_G_by_fold": {
+    "0": 1.806225456162254,
+    "1": 1.8567590256817539,
+    "2": 1.9536185243299438,
+    "3": 1.9089035137478465
+   },
+   "band_by_fold": {
+    "0": [
+     "unsafe"
+    ],
+    "1": [
+     "unsafe"
+    ],
+    "2": [
+     "unsafe"
+    ],
+    "3": [
+     "unsafe"
+    ]
+   },
+   "folds_on_predicted_side": 4,
+   "index": 2.265243983563767
+  }
+ },
+ "structures": [
+  {
+   "section": "ffpe_c_36",
+   "structure": 0,
+   "spots": 228,
+   "fold": 1,
+   "called_share": {
+    "all genes": 0.6798245614035088,
+    "A": 0.7046783625730995,
+    "AW": 0.6842105263157894,
+    "F": 0.7090643274853802
+   }
+  },
+  {
+   "section": "ffpe_c_3",
+   "structure": 1,
+   "spots": 160,
+   "fold": 0,
+   "called_share": {
+    "all genes": 0.05625,
+    "A": 0.29791666666666666,
+    "AW": 0.17708333333333334,
+    "F": 0.3083333333333333
+   }
+  },
+  {
+   "section": "ffpe_c_51",
+   "structure": 0,
+   "spots": 152,
+   "fold": 2,
+   "called_share": {
+    "all genes": 0.7039473684210527,
+    "A": 0.7675438596491229,
+    "AW": 0.6798245614035089,
+    "F": 0.7521929824561404
+   }
+  },
+  {
+   "section": "ffpe_c_20",
+   "structure": 0,
+   "spots": 101,
+   "fold": 1,
+   "called_share": {
+    "all genes": 0.5445544554455446,
+    "A": 0.5181518151815182,
+    "AW": 0.4587458745874587,
+    "F": 0.504950495049505
+   }
+  },
+  {
+   "section": "ffpe_c_4",
+   "structure": 1,
+   "spots": 95,
+   "fold": 3,
+   "called_share": {
+    "all genes": 0.3684210526315789,
+    "A": 0.487719298245614,
+    "AW": 0.4596491228070175,
+    "F": 0.487719298245614
+   }
+  },
+  {
+   "section": "ffpe_c_4",
+   "structure": 0,
+   "spots": 61,
+   "fold": 3,
+   "called_share": {
+    "all genes": 0.6229508196721312,
+    "A": 0.5245901639344263,
+    "AW": 0.5355191256830601,
+    "F": 0.5136612021857924
+   }
+  },
+  {
+   "section": "ffpe_c_7",
+   "structure": 0,
+   "spots": 59,
+   "fold": 2,
+   "called_share": {
+    "all genes": 0.576271186440678,
+    "A": 0.5819209039548022,
+    "AW": 0.6045197740112994,
+    "F": 0.5988700564971752
+   }
+  },
+  {
+   "section": "ffpe_c_3",
+   "structure": 2,
+   "spots": 57,
+   "fold": 0,
+   "called_share": {
+    "all genes": 0.7543859649122807,
+    "A": 0.7251461988304094,
+    "AW": 0.7192982456140351,
+    "F": 0.7251461988304094
+   }
+  },
+  {
+   "section": "ffpe_c_34",
+   "structure": 0,
+   "spots": 56,
+   "fold": 0,
+   "called_share": {
+    "all genes": 0.5,
+    "A": 0.5178571428571429,
+    "AW": 0.5119047619047619,
+    "F": 0.5119047619047619
+   }
+  },
+  {
+   "section": "ffpe_c_51",
+   "structure": 1,
+   "spots": 54,
+   "fold": 2,
+   "called_share": {
+    "all genes": 0.16666666666666666,
+    "A": 0.24074074074074073,
+    "AW": 0.2962962962962963,
+    "F": 0.1358024691358025
+   }
+  },
+  {
+   "section": "ffpe_c_2",
+   "structure": 2,
+   "spots": 48,
+   "fold": 3,
+   "called_share": {
+    "all genes": 0.0,
+    "A": 0.0,
+    "AW": 0.0,
+    "F": 0.0
+   }
+  },
+  {
+   "section": "ffpe_c_4",
+   "structure": 2,
+   "spots": 43,
+   "fold": 3,
+   "called_share": {
+    "all genes": 0.627906976744186,
+    "A": 0.627906976744186,
+    "AW": 0.6124031007751938,
+    "F": 0.6744186046511628
+   }
+  },
+  {
+   "section": "ffpe_c_3",
+   "structure": 0,
+   "spots": 40,
+   "fold": 0,
+   "called_share": {
+    "all genes": 0.85,
+    "A": 0.6916666666666668,
+    "AW": 0.7833333333333332,
+    "F": 0.6916666666666668
+   }
+  },
+  {
+   "section": "ffpe_c_2",
+   "structure": 0,
+   "spots": 40,
+   "fold": 3,
+   "called_share": {
+    "all genes": 0.3,
+    "A": 0.6916666666666668,
+    "AW": 0.6416666666666667,
+    "F": 0.7000000000000001
+   }
+  },
+  {
+   "section": "ffpe_c_7",
+   "structure": 2,
+   "spots": 35,
+   "fold": 2,
+   "called_share": {
+    "all genes": 0.34285714285714286,
+    "A": 0.4285714285714286,
+    "AW": 0.3904761904761905,
+    "F": 0.37142857142857144
+   }
+  },
+  {
+   "section": "ffpe_c_7",
+   "structure": 1,
+   "spots": 34,
+   "fold": 2,
+   "called_share": {
+    "all genes": 0.08823529411764706,
+    "A": 0.18627450980392157,
+    "AW": 0.10784313725490197,
+    "F": 0.1372549019607843
+   }
+  },
+  {
+   "section": "ffpe_c_34",
+   "structure": 1,
+   "spots": 32,
+   "fold": 0,
+   "called_share": {
+    "all genes": 0.6875,
+    "A": 0.7291666666666666,
+    "AW": 0.71875,
+    "F": 0.7291666666666666
+   }
+  },
+  {
+   "section": "ffpe_c_2",
+   "structure": 1,
+   "spots": 28,
+   "fold": 3,
+   "called_share": {
+    "all genes": 0.6071428571428571,
+    "A": 0.5833333333333333,
+    "AW": 0.6309523809523809,
+    "F": 0.5952380952380952
+   }
+  },
+  {
+   "section": "ffpe_c_36",
+   "structure": 1,
+   "spots": 27,
+   "fold": 1,
+   "called_share": {
+    "all genes": 0.3333333333333333,
+    "A": 0.4074074074074074,
+    "AW": 0.35802469135802467,
+    "F": 0.4444444444444444
+   }
+  },
+  {
+   "section": "ffpe_c_45",
+   "structure": 0,
+   "spots": 21,
+   "fold": 0,
+   "called_share": {
+    "all genes": 0.3333333333333333,
+    "A": 0.31746031746031744,
+    "AW": 0.3333333333333333,
+    "F": 0.30158730158730157
+   }
+  },
+  {
+   "section": "ffpe_c_39",
+   "structure": 0,
+   "spots": 16,
+   "fold": 1,
+   "called_share": {
+    "all genes": 0.125,
+    "A": 0.16666666666666666,
+    "AW": 0.125,
+    "F": 0.20833333333333334
+   }
+  },
+  {
+   "section": "ffpe_c_2",
+   "structure": 3,
+   "spots": 15,
+   "fold": 3,
+   "called_share": {
+    "all genes": 0.13333333333333333,
+    "A": 0.48888888888888893,
+    "AW": 0.37777777777777777,
+    "F": 0.4666666666666666
+   }
+  },
+  {
+   "section": "ffpe_c_20",
+   "structure": 1,
+   "spots": 1,
+   "fold": 1,
+   "called_share": {
+    "all genes": 0.0,
+    "A": 0.0,
+    "AW": 0.0,
+    "F": 0.0
+   }
+  }
+ ]
+}

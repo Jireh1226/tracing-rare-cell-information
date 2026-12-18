@@ -1,0 +1,7046 @@
+{
+  "hidden100": {
+    "mean": {
+      "means": [
+        0.243822,
+        0.26457,
+        0.246946
+      ],
+      "rarity": {
+        "change": 0.020747,
+        "fold": [
+          0.040593,
+          0.032431,
+          -0.006887
+        ],
+        "donor": [
+          0.035009,
+          0.038904,
+          0.047865,
+          0.022418,
+          0.042445,
+          0.002605,
+          -0.004129,
+          -0.019138
+        ],
+        "seed": [
+          -0.041536,
+          -0.011789,
+          0.088184,
+          0.009558,
+          0.059319
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 6,
+        "n_positive_rarity_or_negative_weighting_pairs": 21
+      },
+      "weighting": {
+        "change": -0.017624,
+        "fold": [
+          -0.063352,
+          0.002959,
+          0.014382
+        ],
+        "donor": [
+          -0.056165,
+          -0.070764,
+          -0.063128,
+          0.014907,
+          -0.008988,
+          0.00369,
+          0.02054,
+          0.018915
+        ],
+        "seed": [
+          -0.014712,
+          0.118349,
+          -0.129607,
+          0.006122,
+          -0.068272
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 4,
+        "n_positive_rarity_or_negative_weighting_pairs": 26
+      }
+    },
+    "mean_random": {
+      "means": [
+        0.326271,
+        0.332729,
+        0.328168
+      ],
+      "rarity": {
+        "change": 0.006458,
+        "fold": [
+          0.007858,
+          0.017791,
+          -0.002499
+        ],
+        "donor": [
+          -0.001925,
+          0.006427,
+          0.019073,
+          0.017855,
+          0.017728,
+          -0.000358,
+          -0.002508,
+          -0.004629
+        ],
+        "seed": [
+          -0.017976,
+          -0.054186,
+          0.06774,
+          0.028768,
+          0.007944
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 4,
+        "n_positive_rarity_or_negative_weighting_pairs": 24
+      },
+      "weighting": {
+        "change": -0.004561,
+        "fold": [
+          -0.008862,
+          0.006299,
+          -0.0075
+        ],
+        "donor": [
+          -0.00709,
+          -0.015186,
+          -0.004309,
+          0.014186,
+          -0.001589,
+          -0.013681,
+          -0.003251,
+          -0.005568
+        ],
+        "seed": [
+          -0.009229,
+          0.086321,
+          -0.097919,
+          -0.001578,
+          -0.0004
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 7,
+        "n_positive_rarity_or_negative_weighting_pairs": 23
+      }
+    },
+    "mean_excess": {
+      "means": [
+        -0.082449,
+        -0.06816,
+        -0.081223
+      ],
+      "rarity": {
+        "change": 0.014289,
+        "fold": [
+          0.032734,
+          0.01464,
+          -0.004389
+        ],
+        "donor": [
+          0.036934,
+          0.032477,
+          0.028792,
+          0.004563,
+          0.024716,
+          0.002963,
+          -0.001621,
+          -0.014509
+        ],
+        "seed": [
+          -0.023559,
+          0.042397,
+          0.020444,
+          -0.01921,
+          0.051376
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 6,
+        "n_positive_rarity_or_negative_weighting_pairs": 27
+      },
+      "weighting": {
+        "change": -0.013063,
+        "fold": [
+          -0.05449,
+          -0.00334,
+          0.021882
+        ],
+        "donor": [
+          -0.049074,
+          -0.055578,
+          -0.058819,
+          0.00072,
+          -0.007399,
+          0.017371,
+          0.02379,
+          0.024483
+        ],
+        "seed": [
+          -0.005483,
+          0.032027,
+          -0.031688,
+          0.0077,
+          -0.067872
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 4,
+        "n_positive_rarity_or_negative_weighting_pairs": 23
+      }
+    },
+    "zero": {
+      "means": [
+        0.268435,
+        0.285917,
+        0.274148
+      ],
+      "rarity": {
+        "change": 0.017482,
+        "fold": [
+          0.013881,
+          0.033628,
+          0.01032
+        ],
+        "donor": [
+          0.018321,
+          0.008893,
+          0.014429,
+          0.026636,
+          0.040621,
+          0.014898,
+          0.006977,
+          0.009084
+        ],
+        "seed": [
+          -0.037596,
+          -0.04988,
+          0.103161,
+          0.001485,
+          0.070242
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 26
+      },
+      "weighting": {
+        "change": -0.011769,
+        "fold": [
+          -0.009329,
+          -0.013756,
+          -0.012886
+        ],
+        "donor": [
+          -0.008017,
+          -0.01368,
+          -0.006289,
+          -0.004111,
+          -0.023401,
+          -0.016567,
+          -0.00872,
+          -0.013369
+        ],
+        "seed": [
+          -0.009529,
+          0.109049,
+          -0.102,
+          0.015671,
+          -0.072038
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 25
+      }
+    },
+    "zero_random": {
+      "means": [
+        0.293715,
+        0.281069,
+        0.285771
+      ],
+      "rarity": {
+        "change": -0.012646,
+        "fold": [
+          -0.029465,
+          0.003067,
+          -0.006302
+        ],
+        "donor": [
+          -0.030476,
+          -0.027963,
+          -0.029957,
+          0.002303,
+          0.003832,
+          -0.003365,
+          -0.007731,
+          -0.00781
+        ],
+        "seed": [
+          -0.020502,
+          -0.064703,
+          0.032828,
+          -0.000863,
+          -0.00999
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 16
+      },
+      "weighting": {
+        "change": 0.004701,
+        "fold": [
+          0.012204,
+          0.012363,
+          -0.007909
+        ],
+        "donor": [
+          0.01302,
+          0.006872,
+          0.016722,
+          0.014644,
+          0.010083,
+          -0.00975,
+          -0.007648,
+          -0.00633
+        ],
+        "seed": [
+          -0.002585,
+          0.054163,
+          -0.046578,
+          0.01284,
+          0.005667
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 18
+      }
+    },
+    "zero_excess": {
+      "means": [
+        -0.02528,
+        0.004848,
+        -0.011623
+      ],
+      "rarity": {
+        "change": 0.030128,
+        "fold": [
+          0.043346,
+          0.030561,
+          0.016622
+        ],
+        "donor": [
+          0.048798,
+          0.036855,
+          0.044386,
+          0.024333,
+          0.036789,
+          0.018262,
+          0.014708,
+          0.016895
+        ],
+        "seed": [
+          -0.017094,
+          0.014823,
+          0.070334,
+          0.002347,
+          0.080231
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 27
+      },
+      "weighting": {
+        "change": -0.016471,
+        "fold": [
+          -0.021533,
+          -0.026119,
+          -0.004976
+        ],
+        "donor": [
+          -0.021037,
+          -0.020551,
+          -0.02301,
+          -0.018755,
+          -0.033484,
+          -0.006817,
+          -0.001072,
+          -0.007039
+        ],
+        "seed": [
+          -0.006944,
+          0.054886,
+          -0.055421,
+          0.002831,
+          -0.077706
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 27
+      }
+    },
+    "n1": {
+      "means": [
+        4.325,
+        4.45,
+        4.475
+      ],
+      "rarity": {
+        "change": 0.125,
+        "fold": [
+          -0.066667,
+          0.3,
+          0.2
+        ],
+        "donor": [
+          0.2,
+          -0.4,
+          0.0,
+          0.2,
+          0.4,
+          0.0,
+          0.4,
+          0.2
+        ],
+        "seed": [
+          -0.25,
+          0.75,
+          0.5,
+          0.125,
+          -0.5
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 14
+      },
+      "weighting": {
+        "change": 0.025,
+        "fold": [
+          0.0,
+          0.0,
+          0.066667
+        ],
+        "donor": [
+          0.2,
+          0.0,
+          -0.2,
+          0.4,
+          -0.4,
+          0.2,
+          0.2,
+          -0.2
+        ],
+        "seed": [
+          0.625,
+          0.75,
+          -1.5,
+          0.0,
+          0.25
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 12
+      }
+    },
+    "abscommon": {
+      "means": [
+        0.162472,
+        0.185699,
+        0.174335
+      ],
+      "rarity": {
+        "change": 0.023228,
+        "fold": [
+          0.027749,
+          0.037871,
+          0.008944
+        ],
+        "donor": [
+          0.024222,
+          0.027172,
+          0.031853,
+          0.028192,
+          0.047551,
+          0.012328,
+          0.011014,
+          0.003489
+        ],
+        "seed": [
+          -1e-06,
+          0.007931,
+          0.030685,
+          0.018231,
+          0.059292
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 28
+      },
+      "weighting": {
+        "change": -0.011364,
+        "fold": [
+          -0.032304,
+          -0.01172,
+          0.009812
+        ],
+        "donor": [
+          -0.026239,
+          -0.040648,
+          -0.030027,
+          -0.00298,
+          -0.020459,
+          0.005727,
+          0.016045,
+          0.007666
+        ],
+        "seed": [
+          -0.006612,
+          0.060848,
+          -0.060706,
+          8.3e-05,
+          -0.050435
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 23
+      }
+    },
+    "damage0": {
+      "means": [
+        0.666999,
+        0.760154,
+        0.733668
+      ],
+      "rarity": {
+        "change": 0.093155,
+        "fold": [
+          0.084642,
+          0.105219,
+          0.093624
+        ],
+        "donor": [
+          0.070251,
+          0.085343,
+          0.098332,
+          0.098053,
+          0.112386,
+          0.087195,
+          0.108107,
+          0.08557
+        ],
+        "seed": [
+          0.081834,
+          0.21239,
+          -0.02762,
+          0.057402,
+          0.141767
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 33
+      },
+      "weighting": {
+        "change": -0.026486,
+        "fold": [
+          0.003827,
+          -0.068473,
+          -0.028807
+        ],
+        "donor": [
+          0.001193,
+          0.00385,
+          0.006437,
+          -0.06433,
+          -0.072616,
+          -0.032086,
+          -0.042393,
+          -0.011942
+        ],
+        "seed": [
+          -0.006502,
+          -0.085467,
+          0.019571,
+          -0.02332,
+          -0.036711
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 28
+      }
+    },
+    "damage1": {
+      "means": [
+        0.758609,
+        0.761825,
+        0.800182
+      ],
+      "rarity": {
+        "change": 0.003216,
+        "fold": [
+          -0.009278,
+          0.047183,
+          -0.013601
+        ],
+        "donor": [
+          -0.009267,
+          -0.018623,
+          5.6e-05,
+          0.065075,
+          0.02929,
+          -0.005581,
+          -0.026157,
+          -0.009066
+        ],
+        "seed": [
+          0.016295,
+          -0.011749,
+          -0.028322,
+          -0.005049,
+          0.044905
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 19
+      },
+      "weighting": {
+        "change": 0.038357,
+        "fold": [
+          0.037755,
+          -0.015692,
+          0.074991
+        ],
+        "donor": [
+          0.04055,
+          0.02756,
+          0.045157,
+          -0.052785,
+          0.021402,
+          0.0731,
+          0.077884,
+          0.073988
+        ],
+        "seed": [
+          0.022583,
+          -0.020058,
+          0.149413,
+          0.038371,
+          0.001475
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 1,
+        "n_positive_rarity_or_negative_weighting_pairs": 15
+      }
+    },
+    "skill0": {
+      "means": [
+        0.833788,
+        0.798211,
+        0.834189
+      ],
+      "rarity": {
+        "change": -0.035577,
+        "fold": [
+          -0.030706,
+          -0.041044,
+          -0.036804
+        ],
+        "donor": [
+          -0.035062,
+          -0.027471,
+          -0.029586,
+          -0.027223,
+          -0.054865,
+          -0.042687,
+          -0.036253,
+          -0.03147
+        ],
+        "seed": [
+          -0.042651,
+          -0.025688,
+          -0.045812,
+          -0.030605,
+          -0.03313
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.035979,
+        "fold": [
+          0.031149,
+          0.044767,
+          0.034949
+        ],
+        "donor": [
+          0.032167,
+          0.029735,
+          0.031545,
+          0.027757,
+          0.061777,
+          0.039227,
+          0.033228,
+          0.032393
+        ],
+        "seed": [
+          0.042607,
+          0.023723,
+          0.048107,
+          0.034983,
+          0.030473
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "skill1": {
+      "means": [
+        0.715494,
+        0.709275,
+        0.714513
+      ],
+      "rarity": {
+        "change": -0.006219,
+        "fold": [
+          -0.013932,
+          -0.000444,
+          -0.002357
+        ],
+        "donor": [
+          -0.022478,
+          -0.011602,
+          -0.007716,
+          -0.001263,
+          0.000374,
+          -0.007189,
+          0.002825,
+          -0.002706
+        ],
+        "seed": [
+          -0.008565,
+          -0.001588,
+          -0.008379,
+          -0.00145,
+          -0.011114
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 9
+      },
+      "weighting": {
+        "change": 0.005238,
+        "fold": [
+          0.011544,
+          0.000145,
+          0.002326
+        ],
+        "donor": [
+          0.017242,
+          0.011403,
+          0.005987,
+          0.004447,
+          -0.004156,
+          0.007438,
+          -0.001195,
+          0.000735
+        ],
+        "seed": [
+          0.002955,
+          0.002819,
+          0.005509,
+          0.003968,
+          0.010937
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 12
+      }
+    },
+    "ap": {
+      "means": [
+        0.973387,
+        0.971136,
+        0.974109
+      ],
+      "rarity": {
+        "change": -0.00225,
+        "fold": [
+          -0.001439,
+          -0.007134,
+          0.000194
+        ],
+        "donor": [
+          -0.000285,
+          0.003657,
+          -0.00769,
+          -0.007634,
+          -0.006634,
+          -0.00054,
+          -3.9e-05,
+          0.001162
+        ],
+        "seed": [
+          -0.003039,
+          -0.000922,
+          -0.007063,
+          0.003112,
+          -0.003341
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 13
+      },
+      "weighting": {
+        "change": 0.002972,
+        "fold": [
+          0.001254,
+          0.009374,
+          0.000423
+        ],
+        "donor": [
+          -3.4e-05,
+          -0.003036,
+          0.006833,
+          0.011678,
+          0.00707,
+          0.000116,
+          0.001094,
+          5.9e-05
+        ],
+        "seed": [
+          0.003631,
+          0.002724,
+          0.005516,
+          0.000597,
+          0.002394
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 14
+      }
+    },
+    "expression": {
+      "means": [
+        0.973806,
+        0.973806,
+        0.973806
+      ],
+      "rarity": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "pca": {
+      "means": [
+        0.976227,
+        0.972736,
+        0.976223
+      ],
+      "rarity": {
+        "change": -0.003491,
+        "fold": [
+          -0.001812,
+          -0.015837,
+          0.00306
+        ],
+        "donor": [
+          0.000301,
+          0.000308,
+          -0.006044,
+          -0.016862,
+          -0.014812,
+          0.006816,
+          0.001229,
+          0.001135
+        ],
+        "seed": [
+          -0.003771,
+          -0.003346,
+          -0.003502,
+          -0.003046,
+          -0.003791
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 22
+      },
+      "weighting": {
+        "change": 0.003487,
+        "fold": [
+          0.001803,
+          0.015956,
+          -0.003143
+        ],
+        "donor": [
+          -0.000213,
+          -0.00024,
+          0.005864,
+          0.017071,
+          0.014841,
+          -0.006969,
+          -0.001194,
+          -0.001266
+        ],
+        "seed": [
+          0.00362,
+          0.003111,
+          0.003679,
+          0.003054,
+          0.00397
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 24
+      }
+    },
+    "prevalence": {
+      "means": [
+        0.60594,
+        0.60594,
+        0.60594
+      ],
+      "rarity": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "coactive": {
+      "means": [
+        6.667452,
+        6.524085,
+        6.556639
+      ],
+      "rarity": {
+        "change": -0.143367,
+        "fold": [
+          -0.18845,
+          -0.004208,
+          -0.191056
+        ],
+        "donor": [
+          -0.178229,
+          -0.206359,
+          -0.180763,
+          -0.171053,
+          0.162637,
+          -0.153697,
+          -0.20064,
+          -0.218831
+        ],
+        "seed": [
+          0.061836,
+          -0.474232,
+          -0.038774,
+          -0.329226,
+          0.063563
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 1,
+        "n_positive_rarity_or_negative_weighting_pairs": 14
+      },
+      "weighting": {
+        "change": 0.032553,
+        "fold": [
+          0.083137,
+          -0.025655,
+          0.020775
+        ],
+        "donor": [
+          0.053376,
+          0.097603,
+          0.098432,
+          0.073054,
+          -0.124364,
+          -0.009309,
+          0.042318,
+          0.029315
+        ],
+        "seed": [
+          -0.005271,
+          0.185859,
+          -0.045896,
+          0.041088,
+          -0.013014
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 21
+      }
+    },
+    "on_c": {
+      "means": [
+        7.078334,
+        6.943923,
+        6.94698
+      ],
+      "rarity": {
+        "change": -0.13441,
+        "fold": [
+          -0.147021,
+          -0.028804,
+          -0.192205
+        ],
+        "donor": [
+          -0.12471,
+          -0.174074,
+          -0.142278,
+          -0.175294,
+          0.117687,
+          -0.173404,
+          -0.188732,
+          -0.214477
+        ],
+        "seed": [
+          0.003253,
+          -0.396348,
+          -0.109039,
+          -0.256288,
+          0.086369
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 1,
+        "n_positive_rarity_or_negative_weighting_pairs": 16
+      },
+      "weighting": {
+        "change": 0.003057,
+        "fold": [
+          0.046026,
+          -0.079852,
+          0.01536
+        ],
+        "donor": [
+          0.022008,
+          0.085185,
+          0.030886,
+          0.029412,
+          -0.189116,
+          0.004255,
+          0.003756,
+          0.03807
+        ],
+        "seed": [
+          0.042352,
+          0.094342,
+          -0.119534,
+          0.022345,
+          -0.024219
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 1,
+        "n_positive_rarity_or_negative_weighting_pairs": 25
+      }
+    },
+    "on_p": {
+      "means": [
+        7.333627,
+        7.229772,
+        7.22171
+      ],
+      "rarity": {
+        "change": -0.103855,
+        "fold": [
+          -0.150924,
+          -0.005258,
+          -0.122517
+        ],
+        "donor": [
+          -0.125692,
+          -0.189706,
+          -0.137374,
+          -0.141317,
+          0.130802,
+          -0.125,
+          -0.131847,
+          -0.110703
+        ],
+        "seed": [
+          0.005929,
+          -0.255381,
+          -0.029012,
+          -0.250159,
+          0.009349
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 1,
+        "n_positive_rarity_or_negative_weighting_pairs": 15
+      },
+      "weighting": {
+        "change": -0.008062,
+        "fold": [
+          -0.012219,
+          -0.024099,
+          0.006786
+        ],
+        "donor": [
+          -0.070356,
+          0.032353,
+          0.001347,
+          0.105389,
+          -0.153586,
+          0.03,
+          0.034395,
+          -0.044037
+        ],
+        "seed": [
+          -0.079026,
+          -0.069021,
+          0.005077,
+          0.107155,
+          -0.004495
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 23
+      }
+    },
+    "random_on": {
+      "means": [
+        6.505711,
+        6.288236,
+        6.289206
+      ],
+      "rarity": {
+        "change": -0.217475,
+        "fold": [
+          -0.278223,
+          -0.034168,
+          -0.278932
+        ],
+        "donor": [
+          -0.238015,
+          -0.33018,
+          -0.266473,
+          -0.265973,
+          0.197637,
+          -0.26111,
+          -0.28258,
+          -0.293107
+        ],
+        "seed": [
+          0.013155,
+          -0.584584,
+          -0.129843,
+          -0.479708,
+          0.093605
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 1,
+        "n_positive_rarity_or_negative_weighting_pairs": 16
+      },
+      "weighting": {
+        "change": 0.00097,
+        "fold": [
+          0.043028,
+          -0.08719,
+          0.017686
+        ],
+        "donor": [
+          -0.032882,
+          0.11487,
+          0.047095,
+          0.105907,
+          -0.280287,
+          0.025924,
+          0.031637,
+          -0.004504
+        ],
+        "seed": [
+          -0.02541,
+          0.023756,
+          -0.098142,
+          0.13435,
+          -0.029702
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 26
+      }
+    },
+    "excess_on": {
+      "means": [
+        0.161741,
+        0.235849,
+        0.267433
+      ],
+      "rarity": {
+        "change": 0.074108,
+        "fold": [
+          0.089773,
+          0.02996,
+          0.087876
+        ],
+        "donor": [
+          0.059787,
+          0.123821,
+          0.08571,
+          0.09492,
+          -0.035,
+          0.107414,
+          0.08194,
+          0.074276
+        ],
+        "seed": [
+          0.048681,
+          0.110352,
+          0.091069,
+          0.150482,
+          -0.030042
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 7,
+        "n_positive_rarity_or_negative_weighting_pairs": 23
+      },
+      "weighting": {
+        "change": 0.031583,
+        "fold": [
+          0.04011,
+          0.061535,
+          0.003089
+        ],
+        "donor": [
+          0.086258,
+          -0.017267,
+          0.051337,
+          -0.032853,
+          0.155924,
+          -0.035233,
+          0.010681,
+          0.033819
+        ],
+        "seed": [
+          0.02014,
+          0.162103,
+          0.052246,
+          -0.093261,
+          0.016688
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 18
+      }
+    },
+    "dead": {
+      "means": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rarity": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "always": {
+      "means": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rarity": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "threshold": {
+      "calls": [
+        {
+          "arm": "high",
+          "miss": [
+            913,
+            864,
+            631,
+            1095,
+            929
+          ],
+          "fp": [
+            26,
+            33,
+            64,
+            21,
+            30
+          ],
+          "fpr": [
+            1.468,
+            1.863,
+            3.614,
+            1.186,
+            1.694
+          ]
+        },
+        {
+          "arm": "low",
+          "miss": [
+            1034,
+            768,
+            977,
+            891,
+            999
+          ],
+          "fp": [
+            25,
+            36,
+            30,
+            33,
+            28
+          ],
+          "fpr": [
+            1.412,
+            2.033,
+            1.694,
+            1.863,
+            1.581
+          ]
+        },
+        {
+          "arm": "weighted",
+          "miss": [
+            906,
+            803,
+            716,
+            883,
+            978
+          ],
+          "fp": [
+            24,
+            39,
+            43,
+            34,
+            31
+          ],
+          "fpr": [
+            1.355,
+            2.202,
+            2.428,
+            1.92,
+            1.75
+          ]
+        }
+      ],
+      "full_calls": [
+        {
+          "arm": "high",
+          "miss": [
+            797,
+            797,
+            797,
+            797,
+            797
+          ],
+          "fp": [
+            48,
+            48,
+            48,
+            48,
+            48
+          ],
+          "fpr": [
+            2.71,
+            2.71,
+            2.71,
+            2.71,
+            2.71
+          ]
+        },
+        {
+          "arm": "low",
+          "miss": [
+            797,
+            797,
+            797,
+            797,
+            797
+          ],
+          "fp": [
+            48,
+            48,
+            48,
+            48,
+            48
+          ],
+          "fpr": [
+            2.71,
+            2.71,
+            2.71,
+            2.71,
+            2.71
+          ]
+        },
+        {
+          "arm": "weighted",
+          "miss": [
+            797,
+            797,
+            797,
+            797,
+            797
+          ],
+          "fp": [
+            48,
+            48,
+            48,
+            48,
+            48
+          ],
+          "fpr": [
+            2.71,
+            2.71,
+            2.71,
+            2.71,
+            2.71
+          ]
+        }
+      ],
+      "pca_calls": [
+        {
+          "arm": "high",
+          "miss": [
+            855,
+            863,
+            842,
+            859,
+            828
+          ],
+          "fp": [
+            52,
+            46,
+            53,
+            50,
+            53
+          ],
+          "fpr": [
+            2.936,
+            2.597,
+            2.993,
+            2.823,
+            2.993
+          ]
+        },
+        {
+          "arm": "low",
+          "miss": [
+            904,
+            888,
+            860,
+            889,
+            862
+          ],
+          "fp": [
+            38,
+            38,
+            43,
+            41,
+            42
+          ],
+          "fpr": [
+            2.146,
+            2.146,
+            2.428,
+            2.315,
+            2.372
+          ]
+        },
+        {
+          "arm": "weighted",
+          "miss": [
+            877,
+            866,
+            816,
+            850,
+            838
+          ],
+          "fp": [
+            48,
+            51,
+            64,
+            53,
+            51
+          ],
+          "fpr": [
+            2.71,
+            2.88,
+            3.614,
+            2.993,
+            2.88
+          ]
+        }
+      ]
+    }
+  },
+  "original100": {
+    "mean": {
+      "means": [
+        0.400363,
+        0.425005,
+        0.389584
+      ],
+      "rarity": {
+        "change": 0.024642,
+        "fold": [
+          0.006897,
+          0.022822,
+          0.043601
+        ],
+        "donor": [
+          -0.004841,
+          -0.009731,
+          0.035264,
+          0.031591,
+          0.014053,
+          0.040012,
+          0.055297,
+          0.035493
+        ],
+        "seed": [
+          -0.076566,
+          0.029345,
+          0.022239,
+          0.09628,
+          0.051914
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 6,
+        "n_positive_rarity_or_negative_weighting_pairs": 22
+      },
+      "weighting": {
+        "change": -0.035421,
+        "fold": [
+          -0.051754,
+          0.013821,
+          -0.051917
+        ],
+        "donor": [
+          -0.038671,
+          -0.049689,
+          -0.066902,
+          0.002863,
+          0.02478,
+          -0.040393,
+          -0.074586,
+          -0.040774
+        ],
+        "seed": [
+          0.045521,
+          -0.048913,
+          -0.042249,
+          -0.043022,
+          -0.088445
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 6,
+        "n_positive_rarity_or_negative_weighting_pairs": 28
+      }
+    },
+    "mean_random": {
+      "means": [
+        0.37055,
+        0.37302,
+        0.389175
+      ],
+      "rarity": {
+        "change": 0.00247,
+        "fold": [
+          0.011447,
+          0.005124,
+          -0.008276
+        ],
+        "donor": [
+          0.015784,
+          0.010432,
+          0.008125,
+          0.002232,
+          0.008016,
+          -0.007853,
+          -0.001117,
+          -0.01586
+        ],
+        "seed": [
+          0.047717,
+          0.014203,
+          -0.058534,
+          -0.00803,
+          0.016992
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 22
+      },
+      "weighting": {
+        "change": 0.016155,
+        "fold": [
+          -0.00349,
+          0.045191,
+          0.016443
+        ],
+        "donor": [
+          -0.006311,
+          -0.002131,
+          -0.002027,
+          0.048166,
+          0.042217,
+          0.01945,
+          0.011803,
+          0.018076
+        ],
+        "seed": [
+          0.0033,
+          -0.019864,
+          0.063749,
+          0.033377,
+          0.000215
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 17
+      }
+    },
+    "mean_excess": {
+      "means": [
+        0.029813,
+        0.051986,
+        0.000409
+      ],
+      "rarity": {
+        "change": 0.022172,
+        "fold": [
+          -0.00455,
+          0.017698,
+          0.051877
+        ],
+        "donor": [
+          -0.020625,
+          -0.020163,
+          0.02714,
+          0.029358,
+          0.006038,
+          0.047865,
+          0.056413,
+          0.051354
+        ],
+        "seed": [
+          -0.124284,
+          0.015141,
+          0.080773,
+          0.104309,
+          0.034922
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 6,
+        "n_positive_rarity_or_negative_weighting_pairs": 25
+      },
+      "weighting": {
+        "change": -0.051577,
+        "fold": [
+          -0.048264,
+          -0.03137,
+          -0.06836
+        ],
+        "donor": [
+          -0.03236,
+          -0.047558,
+          -0.064876,
+          -0.045303,
+          -0.017437,
+          -0.059843,
+          -0.086389,
+          -0.05885
+        ],
+        "seed": [
+          0.042221,
+          -0.029048,
+          -0.105998,
+          -0.076399,
+          -0.08866
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 30
+      }
+    },
+    "zero": {
+      "means": [
+        0.449301,
+        0.460996,
+        0.43724
+      ],
+      "rarity": {
+        "change": 0.011694,
+        "fold": [
+          -0.010099,
+          0.009221,
+          0.035136
+        ],
+        "donor": [
+          -0.007876,
+          -0.016745,
+          -0.005675,
+          0.017606,
+          0.000836,
+          0.041739,
+          0.031407,
+          0.032263
+        ],
+        "seed": [
+          -0.038914,
+          -0.016362,
+          0.019903,
+          0.087362,
+          0.006483
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 17
+      },
+      "weighting": {
+        "change": -0.023756,
+        "fold": [
+          -0.04756,
+          -0.001817,
+          -0.014578
+        ],
+        "donor": [
+          -0.050846,
+          -0.04962,
+          -0.042213,
+          -0.006735,
+          0.0031,
+          -0.00945,
+          -0.020153,
+          -0.014131
+        ],
+        "seed": [
+          -0.014045,
+          0.00807,
+          -0.015412,
+          -0.022783,
+          -0.074609
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 7,
+        "n_positive_rarity_or_negative_weighting_pairs": 26
+      }
+    },
+    "zero_random": {
+      "means": [
+        0.334047,
+        0.330366,
+        0.338044
+      ],
+      "rarity": {
+        "change": -0.003681,
+        "fold": [
+          0.015685,
+          -0.020227,
+          -0.012018
+        ],
+        "donor": [
+          0.016964,
+          0.01708,
+          0.013013,
+          -0.019357,
+          -0.021097,
+          -0.009377,
+          -0.012975,
+          -0.013703
+        ],
+        "seed": [
+          -0.004629,
+          0.024667,
+          -0.042035,
+          0.021148,
+          -0.017559
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 17
+      },
+      "weighting": {
+        "change": 0.007678,
+        "fold": [
+          -0.00107,
+          0.030411,
+          0.001271
+        ],
+        "donor": [
+          -0.003746,
+          -0.00112,
+          0.001655,
+          0.037557,
+          0.023266,
+          -0.000465,
+          0.002548,
+          0.00173
+        ],
+        "seed": [
+          -0.005501,
+          -0.022898,
+          0.04195,
+          0.027461,
+          -0.002622
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 22
+      }
+    },
+    "zero_excess": {
+      "means": [
+        0.115254,
+        0.13063,
+        0.099196
+      ],
+      "rarity": {
+        "change": 0.015376,
+        "fold": [
+          -0.025784,
+          0.029448,
+          0.047154
+        ],
+        "donor": [
+          -0.02484,
+          -0.033825,
+          -0.018688,
+          0.036964,
+          0.021932,
+          0.051115,
+          0.044382,
+          0.045966
+        ],
+        "seed": [
+          -0.034286,
+          -0.041028,
+          0.061938,
+          0.066213,
+          0.024042
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 26
+      },
+      "weighting": {
+        "change": -0.031434,
+        "fold": [
+          -0.04649,
+          -0.032229,
+          -0.015849
+        ],
+        "donor": [
+          -0.0471,
+          -0.0485,
+          -0.043869,
+          -0.044292,
+          -0.020166,
+          -0.008986,
+          -0.022701,
+          -0.01586
+        ],
+        "seed": [
+          -0.008545,
+          0.030968,
+          -0.057362,
+          -0.050245,
+          -0.071987
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 28
+      }
+    },
+    "n1": {
+      "means": [
+        4.75,
+        4.825,
+        5.05
+      ],
+      "rarity": {
+        "change": 0.075,
+        "fold": [
+          -0.8,
+          0.6,
+          0.6
+        ],
+        "donor": [
+          -0.4,
+          -1.0,
+          -1.0,
+          0.8,
+          0.4,
+          0.6,
+          0.6,
+          0.6
+        ],
+        "seed": [
+          -0.375,
+          1.125,
+          -0.75,
+          0.5,
+          -0.125
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 14
+      },
+      "weighting": {
+        "change": 0.225,
+        "fold": [
+          0.466667,
+          0.3,
+          -0.066667
+        ],
+        "donor": [
+          0.2,
+          0.4,
+          0.8,
+          0.0,
+          0.6,
+          -0.2,
+          0.4,
+          -0.4
+        ],
+        "seed": [
+          0.125,
+          -0.5,
+          0.375,
+          0.625,
+          0.5
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 10
+      }
+    },
+    "abscommon": {
+      "means": [
+        0.250938,
+        0.268652,
+        0.234034
+      ],
+      "rarity": {
+        "change": 0.017713,
+        "fold": [
+          0.002378,
+          0.005712,
+          0.04105
+        ],
+        "donor": [
+          0.011652,
+          -0.014743,
+          0.010224,
+          0.029304,
+          -0.01788,
+          0.039899,
+          0.043146,
+          0.040105
+        ],
+        "seed": [
+          -0.090834,
+          0.037455,
+          0.042443,
+          0.067159,
+          0.032344
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 6,
+        "n_positive_rarity_or_negative_weighting_pairs": 27
+      },
+      "weighting": {
+        "change": -0.034618,
+        "fold": [
+          -0.047527,
+          -0.017142,
+          -0.03336
+        ],
+        "donor": [
+          -0.038048,
+          -0.046492,
+          -0.058041,
+          -0.026108,
+          -0.008175,
+          -0.027674,
+          -0.040552,
+          -0.031853
+        ],
+        "seed": [
+          0.020431,
+          -0.031986,
+          -0.058619,
+          -0.037641,
+          -0.065275
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 29
+      }
+    },
+    "damage0": {
+      "means": [
+        0.562058,
+        0.671435,
+        0.621167
+      ],
+      "rarity": {
+        "change": 0.109378,
+        "fold": [
+          0.138434,
+          0.108056,
+          0.081203
+        ],
+        "donor": [
+          0.12479,
+          0.135555,
+          0.154956,
+          0.10222,
+          0.113891,
+          0.075425,
+          0.071856,
+          0.096329
+        ],
+        "seed": [
+          0.045195,
+          0.105529,
+          0.153102,
+          0.102354,
+          0.140709
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 39
+      },
+      "weighting": {
+        "change": -0.050268,
+        "fold": [
+          -0.051923,
+          -0.069982,
+          -0.035471
+        ],
+        "donor": [
+          -0.049088,
+          -0.055502,
+          -0.051178,
+          -0.069184,
+          -0.070781,
+          -0.026447,
+          -0.037121,
+          -0.042846
+        ],
+        "seed": [
+          -0.020724,
+          -0.066272,
+          -0.079107,
+          -0.064552,
+          -0.020686
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 35
+      }
+    },
+    "damage1": {
+      "means": [
+        0.709076,
+        0.659973,
+        0.658573
+      ],
+      "rarity": {
+        "change": -0.049103,
+        "fold": [
+          -0.121897,
+          -0.063674,
+          0.033406
+        ],
+        "donor": [
+          -0.085193,
+          -0.161706,
+          -0.118793,
+          -0.058725,
+          -0.068622,
+          0.036806,
+          0.033406,
+          0.030006
+        ],
+        "seed": [
+          -0.103542,
+          0.012503,
+          0.018944,
+          -0.119978,
+          -0.05344
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 17
+      },
+      "weighting": {
+        "change": -0.0014,
+        "fold": [
+          -0.004505,
+          0.009402,
+          -0.005498
+        ],
+        "donor": [
+          0.003364,
+          0.013596,
+          -0.030475,
+          0.008279,
+          0.010525,
+          -0.012987,
+          0.001984,
+          -0.00549
+        ],
+        "seed": [
+          0.02885,
+          0.092923,
+          -0.113086,
+          0.034886,
+          -0.050575
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 17
+      }
+    },
+    "skill0": {
+      "means": [
+        0.829814,
+        0.800391,
+        0.832319
+      ],
+      "rarity": {
+        "change": -0.029423,
+        "fold": [
+          -0.02784,
+          -0.027029,
+          -0.032602
+        ],
+        "donor": [
+          -0.025908,
+          -0.02643,
+          -0.031182,
+          -0.023309,
+          -0.030749,
+          -0.03699,
+          -0.030548,
+          -0.030269
+        ],
+        "seed": [
+          -0.035289,
+          -0.025215,
+          -0.028951,
+          -0.027552,
+          -0.030109
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.031928,
+        "fold": [
+          0.032322,
+          0.027235,
+          0.034662
+        ],
+        "donor": [
+          0.033441,
+          0.029666,
+          0.03386,
+          0.024938,
+          0.029532,
+          0.039481,
+          0.033931,
+          0.030573
+        ],
+        "seed": [
+          0.035147,
+          0.025251,
+          0.034767,
+          0.035735,
+          0.028739
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "skill1": {
+      "means": [
+        0.720479,
+        0.713777,
+        0.718519
+      ],
+      "rarity": {
+        "change": -0.006702,
+        "fold": [
+          -0.018119,
+          0.006196,
+          -0.003884
+        ],
+        "donor": [
+          -0.024264,
+          -0.023722,
+          -0.00637,
+          0.007795,
+          0.004597,
+          -0.007142,
+          -0.00014,
+          -0.00437
+        ],
+        "seed": [
+          -0.006065,
+          -0.000721,
+          -0.002477,
+          -0.007135,
+          -0.017112
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 14
+      },
+      "weighting": {
+        "change": 0.004742,
+        "fold": [
+          0.016248,
+          -0.006156,
+          0.0005
+        ],
+        "donor": [
+          0.021619,
+          0.019572,
+          0.007552,
+          -0.006002,
+          -0.006309,
+          0.003064,
+          -0.001199,
+          -0.000363
+        ],
+        "seed": [
+          0.00833,
+          0.003775,
+          -0.009626,
+          0.005791,
+          0.015438
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 4,
+        "n_positive_rarity_or_negative_weighting_pairs": 17
+      }
+    },
+    "ap": {
+      "means": [
+        0.972144,
+        0.970282,
+        0.971176
+      ],
+      "rarity": {
+        "change": -0.001862,
+        "fold": [
+          -0.002132,
+          -0.004021,
+          -0.000152
+        ],
+        "donor": [
+          -0.001034,
+          0.001028,
+          -0.006391,
+          -0.00623,
+          -0.001813,
+          -9.7e-05,
+          -0.001105,
+          0.000746
+        ],
+        "seed": [
+          -0.003506,
+          -0.00224,
+          -0.003625,
+          0.00077,
+          -0.000708
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 13
+      },
+      "weighting": {
+        "change": 0.000893,
+        "fold": [
+          0.001893,
+          0.001717,
+          -0.000655
+        ],
+        "donor": [
+          0.001167,
+          -0.002201,
+          0.006713,
+          0.002666,
+          0.000768,
+          -0.00019,
+          0.0021,
+          -0.003875
+        ],
+        "seed": [
+          0.000765,
+          0.00194,
+          0.003844,
+          -0.001095,
+          -0.000987
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 18
+      }
+    },
+    "expression": {
+      "means": [
+        0.973806,
+        0.973806,
+        0.973806
+      ],
+      "rarity": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "pca": {
+      "means": [
+        0.976227,
+        0.972736,
+        0.976223
+      ],
+      "rarity": {
+        "change": -0.003491,
+        "fold": [
+          -0.001812,
+          -0.015837,
+          0.00306
+        ],
+        "donor": [
+          0.000301,
+          0.000308,
+          -0.006044,
+          -0.016862,
+          -0.014812,
+          0.006816,
+          0.001229,
+          0.001135
+        ],
+        "seed": [
+          -0.003771,
+          -0.003346,
+          -0.003502,
+          -0.003046,
+          -0.003791
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 22
+      },
+      "weighting": {
+        "change": 0.003487,
+        "fold": [
+          0.001803,
+          0.015956,
+          -0.003143
+        ],
+        "donor": [
+          -0.000213,
+          -0.00024,
+          0.005864,
+          0.017071,
+          0.014841,
+          -0.006969,
+          -0.001194,
+          -0.001266
+        ],
+        "seed": [
+          0.00362,
+          0.003111,
+          0.003679,
+          0.003054,
+          0.00397
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 24
+      }
+    },
+    "prevalence": {
+      "means": [
+        0.60594,
+        0.60594,
+        0.60594
+      ],
+      "rarity": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "threshold": {
+      "calls": [
+        {
+          "arm": "high",
+          "miss": [
+            1065,
+            946,
+            993,
+            1127,
+            1142
+          ],
+          "fp": [
+            19,
+            44,
+            30,
+            22,
+            16
+          ],
+          "fpr": [
+            1.073,
+            2.484,
+            1.694,
+            1.242,
+            0.903
+          ]
+        },
+        {
+          "arm": "low",
+          "miss": [
+            1135,
+            946,
+            1095,
+            996,
+            1050
+          ],
+          "fp": [
+            20,
+            35,
+            23,
+            19,
+            25
+          ],
+          "fpr": [
+            1.129,
+            1.976,
+            1.299,
+            1.073,
+            1.412
+          ]
+        },
+        {
+          "arm": "weighted",
+          "miss": [
+            1115,
+            980,
+            953,
+            1114,
+            1036
+          ],
+          "fp": [
+            24,
+            29,
+            35,
+            21,
+            25
+          ],
+          "fpr": [
+            1.355,
+            1.637,
+            1.976,
+            1.186,
+            1.412
+          ]
+        }
+      ],
+      "full_calls": [
+        {
+          "arm": "high",
+          "miss": [
+            797,
+            797,
+            797,
+            797,
+            797
+          ],
+          "fp": [
+            48,
+            48,
+            48,
+            48,
+            48
+          ],
+          "fpr": [
+            2.71,
+            2.71,
+            2.71,
+            2.71,
+            2.71
+          ]
+        },
+        {
+          "arm": "low",
+          "miss": [
+            797,
+            797,
+            797,
+            797,
+            797
+          ],
+          "fp": [
+            48,
+            48,
+            48,
+            48,
+            48
+          ],
+          "fpr": [
+            2.71,
+            2.71,
+            2.71,
+            2.71,
+            2.71
+          ]
+        },
+        {
+          "arm": "weighted",
+          "miss": [
+            797,
+            797,
+            797,
+            797,
+            797
+          ],
+          "fp": [
+            48,
+            48,
+            48,
+            48,
+            48
+          ],
+          "fpr": [
+            2.71,
+            2.71,
+            2.71,
+            2.71,
+            2.71
+          ]
+        }
+      ],
+      "pca_calls": [
+        {
+          "arm": "high",
+          "miss": [
+            855,
+            863,
+            842,
+            859,
+            828
+          ],
+          "fp": [
+            52,
+            46,
+            53,
+            50,
+            53
+          ],
+          "fpr": [
+            2.936,
+            2.597,
+            2.993,
+            2.823,
+            2.993
+          ]
+        },
+        {
+          "arm": "low",
+          "miss": [
+            904,
+            888,
+            860,
+            889,
+            862
+          ],
+          "fp": [
+            38,
+            38,
+            43,
+            41,
+            42
+          ],
+          "fpr": [
+            2.146,
+            2.146,
+            2.428,
+            2.315,
+            2.372
+          ]
+        },
+        {
+          "arm": "weighted",
+          "miss": [
+            877,
+            866,
+            816,
+            850,
+            838
+          ],
+          "fp": [
+            48,
+            51,
+            64,
+            53,
+            51
+          ],
+          "fpr": [
+            2.71,
+            2.88,
+            3.614,
+            2.993,
+            2.88
+          ]
+        }
+      ]
+    }
+  },
+  "hidden25": {
+    "mean": {
+      "means": [
+        0.279932,
+        0.295804,
+        0.268336
+      ],
+      "rarity": {
+        "change": 0.015872,
+        "fold": [
+          -0.039004,
+          0.009591,
+          0.074936
+        ],
+        "donor": [
+          -0.035367,
+          -0.038548,
+          -0.043097,
+          2.8e-05,
+          0.019154,
+          0.078732,
+          0.081239,
+          0.064838
+        ],
+        "seed": [
+          0.039701,
+          0.048305,
+          -0.029212,
+          0.009491,
+          0.011076
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 23
+      },
+      "weighting": {
+        "change": -0.027469,
+        "fold": [
+          -0.023244,
+          -0.01386,
+          -0.040767
+        ],
+        "donor": [
+          -0.015549,
+          -0.018913,
+          -0.035268,
+          -0.008211,
+          -0.019509,
+          -0.036936,
+          -0.05077,
+          -0.034594
+        ],
+        "seed": [
+          0.002111,
+          -0.024921,
+          -0.077564,
+          -0.01577,
+          -0.021201
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 28
+      }
+    },
+    "mean_random": {
+      "means": [
+        0.357351,
+        0.360091,
+        0.357297
+      ],
+      "rarity": {
+        "change": 0.00274,
+        "fold": [
+          -0.004708,
+          -0.006033,
+          0.016037
+        ],
+        "donor": [
+          -0.002255,
+          -0.00507,
+          -0.006799,
+          -0.007148,
+          -0.004918,
+          0.021558,
+          0.0168,
+          0.009752
+        ],
+        "seed": [
+          -0.013878,
+          0.015419,
+          -0.020837,
+          0.05085,
+          -0.017853
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 18
+      },
+      "weighting": {
+        "change": -0.002795,
+        "fold": [
+          -0.014467,
+          0.001567,
+          0.00597
+        ],
+        "donor": [
+          -0.018373,
+          -0.012496,
+          -0.01253,
+          0.001138,
+          0.001996,
+          0.006185,
+          0.003443,
+          0.008281
+        ],
+        "seed": [
+          0.02819,
+          0.024417,
+          -0.031407,
+          -0.04416,
+          0.008988
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 21
+      }
+    },
+    "mean_excess": {
+      "means": [
+        -0.077419,
+        -0.064287,
+        -0.088961
+      ],
+      "rarity": {
+        "change": 0.013132,
+        "fold": [
+          -0.034296,
+          0.015624,
+          0.0589
+        ],
+        "donor": [
+          -0.033112,
+          -0.033478,
+          -0.036299,
+          0.007176,
+          0.024072,
+          0.057175,
+          0.064438,
+          0.055086
+        ],
+        "seed": [
+          0.053579,
+          0.032886,
+          -0.008375,
+          -0.041359,
+          0.02893
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 22
+      },
+      "weighting": {
+        "change": -0.024674,
+        "fold": [
+          -0.008777,
+          -0.015427,
+          -0.046737
+        ],
+        "donor": [
+          0.002824,
+          -0.006417,
+          -0.022738,
+          -0.009349,
+          -0.021505,
+          -0.043121,
+          -0.054213,
+          -0.042876
+        ],
+        "seed": [
+          -0.026079,
+          -0.049337,
+          -0.046157,
+          0.02839,
+          -0.030188
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 7,
+        "n_positive_rarity_or_negative_weighting_pairs": 22
+      }
+    },
+    "zero": {
+      "means": [
+        0.278448,
+        0.306247,
+        0.274877
+      ],
+      "rarity": {
+        "change": 0.027799,
+        "fold": [
+          -0.026577,
+          0.032611,
+          0.078969
+        ],
+        "donor": [
+          -0.028809,
+          -0.030147,
+          -0.020777,
+          0.031865,
+          0.033357,
+          0.083041,
+          0.081252,
+          0.072614
+        ],
+        "seed": [
+          0.049186,
+          0.0443,
+          -0.003999,
+          0.013418,
+          0.036092
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 30
+      },
+      "weighting": {
+        "change": -0.03137,
+        "fold": [
+          -0.026157,
+          -0.035763,
+          -0.033654
+        ],
+        "donor": [
+          -0.020256,
+          -0.025297,
+          -0.032918,
+          -0.035379,
+          -0.036146,
+          -0.032777,
+          -0.044706,
+          -0.02348
+        ],
+        "seed": [
+          -0.00745,
+          -0.016037,
+          -0.092407,
+          -0.013483,
+          -0.027472
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 29
+      }
+    },
+    "zero_random": {
+      "means": [
+        0.311686,
+        0.298844,
+        0.306036
+      ],
+      "rarity": {
+        "change": -0.012843,
+        "fold": [
+          -0.034369,
+          -0.009018,
+          0.006135
+        ],
+        "donor": [
+          -0.038167,
+          -0.032342,
+          -0.0326,
+          -0.00713,
+          -0.010907,
+          0.008645,
+          0.005742,
+          0.004018
+        ],
+        "seed": [
+          -0.011365,
+          -0.006845,
+          -0.013418,
+          -0.009636,
+          -0.02295
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 14
+      },
+      "weighting": {
+        "change": 0.007192,
+        "fold": [
+          0.009676,
+          0.005962,
+          0.005528
+        ],
+        "donor": [
+          0.012662,
+          0.006064,
+          0.010303,
+          0.004621,
+          0.007303,
+          0.006906,
+          0.001928,
+          0.007749
+        ],
+        "seed": [
+          0.024286,
+          0.014728,
+          -0.025906,
+          0.008917,
+          0.013935
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 11
+      }
+    },
+    "zero_excess": {
+      "means": [
+        -0.033238,
+        0.007404,
+        -0.031158
+      ],
+      "rarity": {
+        "change": 0.040642,
+        "fold": [
+          0.007792,
+          0.041629,
+          0.072834
+        ],
+        "donor": [
+          0.009358,
+          0.002195,
+          0.011823,
+          0.038994,
+          0.044264,
+          0.074396,
+          0.07551,
+          0.068596
+        ],
+        "seed": [
+          0.06055,
+          0.051145,
+          0.009419,
+          0.023054,
+          0.059042
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 32
+      },
+      "weighting": {
+        "change": -0.038562,
+        "fold": [
+          -0.035833,
+          -0.041725,
+          -0.039182
+        ],
+        "donor": [
+          -0.032919,
+          -0.03136,
+          -0.043221,
+          -0.04,
+          -0.04345,
+          -0.039683,
+          -0.046634,
+          -0.031229
+        ],
+        "seed": [
+          -0.031735,
+          -0.030766,
+          -0.066501,
+          -0.0224,
+          -0.041407
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 33
+      }
+    },
+    "n1": {
+      "means": [
+        4.45,
+        4.35,
+        4.4
+      ],
+      "rarity": {
+        "change": -0.1,
+        "fold": [
+          0.0,
+          0.0,
+          -0.266667
+        ],
+        "donor": [
+          0.2,
+          0.2,
+          -0.4,
+          -0.2,
+          0.2,
+          -0.2,
+          -0.2,
+          -0.4
+        ],
+        "seed": [
+          -0.5,
+          0.5,
+          -0.125,
+          -0.375,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 10
+      },
+      "weighting": {
+        "change": 0.05,
+        "fold": [
+          -0.133333,
+          -0.2,
+          0.4
+        ],
+        "donor": [
+          -0.4,
+          -0.4,
+          0.4,
+          0.2,
+          -0.6,
+          0.2,
+          0.4,
+          0.6
+        ],
+        "seed": [
+          0.625,
+          0.125,
+          -0.125,
+          -0.125,
+          -0.25
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 11
+      }
+    },
+    "abscommon": {
+      "means": [
+        0.168685,
+        0.192753,
+        0.172958
+      ],
+      "rarity": {
+        "change": 0.024069,
+        "fold": [
+          0.001144,
+          0.021929,
+          0.04842
+        ],
+        "donor": [
+          -0.007657,
+          0.000419,
+          0.010671,
+          0.017821,
+          0.026037,
+          0.050845,
+          0.053142,
+          0.041273
+        ],
+        "seed": [
+          0.026139,
+          0.043254,
+          0.006272,
+          0.020295,
+          0.024384
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 7,
+        "n_positive_rarity_or_negative_weighting_pairs": 29
+      },
+      "weighting": {
+        "change": -0.019796,
+        "fold": [
+          -0.017149,
+          -0.017666,
+          -0.023862
+        ],
+        "donor": [
+          -0.009772,
+          -0.015378,
+          -0.026297,
+          -0.016816,
+          -0.018516,
+          -0.019454,
+          -0.036843,
+          -0.015289
+        ],
+        "seed": [
+          0.002676,
+          -0.018761,
+          -0.045078,
+          -0.015439,
+          -0.022376
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 28
+      }
+    },
+    "damage0": {
+      "means": [
+        0.582889,
+        0.694002,
+        0.625324
+      ],
+      "rarity": {
+        "change": 0.111112,
+        "fold": [
+          0.145072,
+          0.104815,
+          0.08135
+        ],
+        "donor": [
+          0.132055,
+          0.142991,
+          0.160171,
+          0.116124,
+          0.093506,
+          0.080687,
+          0.092281,
+          0.071083
+        ],
+        "seed": [
+          0.091798,
+          0.118193,
+          0.083066,
+          0.139864,
+          0.12264
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 40
+      },
+      "weighting": {
+        "change": -0.068678,
+        "fold": [
+          -0.077217,
+          -0.063504,
+          -0.063588
+        ],
+        "donor": [
+          -0.077907,
+          -0.072845,
+          -0.080898,
+          -0.08276,
+          -0.044247,
+          -0.067556,
+          -0.070473,
+          -0.052734
+        ],
+        "seed": [
+          -0.05952,
+          -0.086306,
+          -0.034151,
+          -0.095538,
+          -0.067872
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 40
+      }
+    },
+    "damage1": {
+      "means": [
+        0.695161,
+        0.696477,
+        0.733823
+      ],
+      "rarity": {
+        "change": 0.001317,
+        "fold": [
+          -0.005487,
+          0.037806,
+          -0.016206
+        ],
+        "donor": [
+          -0.007857,
+          -0.015439,
+          0.006834,
+          0.040373,
+          0.035239,
+          -0.01479,
+          -0.021236,
+          -0.012593
+        ],
+        "seed": [
+          -0.002018,
+          -0.031516,
+          0.023495,
+          -0.029641,
+          0.046261
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 18
+      },
+      "weighting": {
+        "change": 0.037346,
+        "fold": [
+          0.040269,
+          0.017754,
+          0.047483
+        ],
+        "donor": [
+          0.041368,
+          0.046803,
+          0.032638,
+          0.016365,
+          0.019143,
+          0.051074,
+          0.046209,
+          0.045166
+        ],
+        "seed": [
+          0.017568,
+          0.039021,
+          0.073379,
+          0.044144,
+          0.012617
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 8
+      }
+    },
+    "skill0": {
+      "means": [
+        0.83164,
+        0.784931,
+        0.829503
+      ],
+      "rarity": {
+        "change": -0.046709,
+        "fold": [
+          -0.034034,
+          -0.060561,
+          -0.050149
+        ],
+        "donor": [
+          -0.030481,
+          -0.036564,
+          -0.035058,
+          -0.0461,
+          -0.075022,
+          -0.053742,
+          -0.045313,
+          -0.051393
+        ],
+        "seed": [
+          -0.053939,
+          -0.03164,
+          -0.044111,
+          -0.058711,
+          -0.045145
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.044573,
+        "fold": [
+          0.033184,
+          0.057976,
+          0.047027
+        ],
+        "donor": [
+          0.030031,
+          0.035844,
+          0.033676,
+          0.044292,
+          0.07166,
+          0.049482,
+          0.042943,
+          0.048655
+        ],
+        "seed": [
+          0.04747,
+          0.0315,
+          0.043295,
+          0.059547,
+          0.041052
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "skill1": {
+      "means": [
+        0.695204,
+        0.695073,
+        0.698977
+      ],
+      "rarity": {
+        "change": -0.000131,
+        "fold": [
+          -0.008485,
+          0.008909,
+          0.002197
+        ],
+        "donor": [
+          -0.017531,
+          -0.004194,
+          -0.00373,
+          0.009111,
+          0.008707,
+          -0.002604,
+          0.005761,
+          0.003436
+        ],
+        "seed": [
+          -0.001978,
+          -0.000741,
+          0.012351,
+          -0.004995,
+          -0.00529
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 4,
+        "n_positive_rarity_or_negative_weighting_pairs": 23
+      },
+      "weighting": {
+        "change": 0.003904,
+        "fold": [
+          0.012927,
+          -0.004922,
+          0.000766
+        ],
+        "donor": [
+          0.019989,
+          0.009727,
+          0.009064,
+          -0.004478,
+          -0.005365,
+          0.006698,
+          -0.002538,
+          -0.001864
+        ],
+        "seed": [
+          0.005574,
+          0.004353,
+          -0.006196,
+          0.009195,
+          0.006594
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 4,
+        "n_positive_rarity_or_negative_weighting_pairs": 20
+      }
+    },
+    "ap": {
+      "means": [
+        0.97373,
+        0.971058,
+        0.973712
+      ],
+      "rarity": {
+        "change": -0.002672,
+        "fold": [
+          0.000362,
+          -0.005898,
+          -0.003556
+        ],
+        "donor": [
+          0.001955,
+          0.003203,
+          -0.004071,
+          -0.009357,
+          -0.002438,
+          -0.000367,
+          -0.004987,
+          -0.005314
+        ],
+        "seed": [
+          -0.001917,
+          -0.000901,
+          -0.005514,
+          -0.000493,
+          -0.004535
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 13
+      },
+      "weighting": {
+        "change": 0.002653,
+        "fold": [
+          0.001494,
+          0.004514,
+          0.002572
+        ],
+        "donor": [
+          9.2e-05,
+          -0.00059,
+          0.004981,
+          0.008664,
+          0.000363,
+          -0.000641,
+          0.004082,
+          0.004276
+        ],
+        "seed": [
+          0.001202,
+          0.002583,
+          0.005098,
+          0.000428,
+          0.003955
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 16
+      }
+    },
+    "expression": {
+      "means": [
+        0.973806,
+        0.973806,
+        0.973806
+      ],
+      "rarity": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "pca": {
+      "means": [
+        0.976227,
+        0.972736,
+        0.976223
+      ],
+      "rarity": {
+        "change": -0.003491,
+        "fold": [
+          -0.001812,
+          -0.015837,
+          0.00306
+        ],
+        "donor": [
+          0.000301,
+          0.000308,
+          -0.006044,
+          -0.016862,
+          -0.014812,
+          0.006816,
+          0.001229,
+          0.001135
+        ],
+        "seed": [
+          -0.003771,
+          -0.003346,
+          -0.003502,
+          -0.003046,
+          -0.003791
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 22
+      },
+      "weighting": {
+        "change": 0.003487,
+        "fold": [
+          0.001803,
+          0.015956,
+          -0.003143
+        ],
+        "donor": [
+          -0.000213,
+          -0.00024,
+          0.005864,
+          0.017071,
+          0.014841,
+          -0.006969,
+          -0.001194,
+          -0.001266
+        ],
+        "seed": [
+          0.00362,
+          0.003111,
+          0.003679,
+          0.003054,
+          0.00397
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 24
+      }
+    },
+    "prevalence": {
+      "means": [
+        0.60594,
+        0.60594,
+        0.60594
+      ],
+      "rarity": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "coactive": {
+      "means": [
+        6.486336,
+        6.432968,
+        6.487664
+      ],
+      "rarity": {
+        "change": -0.053368,
+        "fold": [
+          -0.149202,
+          0.019675,
+          -0.006228
+        ],
+        "donor": [
+          -0.227679,
+          -0.078888,
+          -0.141041,
+          0.017541,
+          0.021809,
+          -0.030904,
+          -0.039392,
+          0.051612
+        ],
+        "seed": [
+          0.02466,
+          -0.250562,
+          0.087505,
+          -0.129263,
+          0.000822
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 18
+      },
+      "weighting": {
+        "change": 0.054695,
+        "fold": [
+          0.130173,
+          0.043448,
+          -0.013284
+        ],
+        "donor": [
+          0.136696,
+          0.094887,
+          0.158936,
+          0.025227,
+          0.061669,
+          -0.01375,
+          -0.016619,
+          -0.009484
+        ],
+        "seed": [
+          -0.028456,
+          0.075133,
+          0.015192,
+          0.174442,
+          0.037166
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 18
+      }
+    },
+    "on_c": {
+      "means": [
+        6.970537,
+        6.86998,
+        6.9305
+      ],
+      "rarity": {
+        "change": -0.100557,
+        "fold": [
+          -0.182576,
+          -0.148143,
+          0.013187
+        ],
+        "donor": [
+          -0.22973,
+          -0.124074,
+          -0.193924,
+          -0.197647,
+          -0.098639,
+          -0.017021,
+          0.020657,
+          0.035925
+        ],
+        "seed": [
+          -0.082234,
+          -0.255025,
+          -0.052166,
+          -0.116033,
+          0.002675
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 17
+      },
+      "weighting": {
+        "change": 0.06052,
+        "fold": [
+          0.135352,
+          0.059016,
+          -0.01331
+        ],
+        "donor": [
+          0.121622,
+          0.114815,
+          0.16962,
+          0.028235,
+          0.089796,
+          -0.005319,
+          -0.039437,
+          0.004826
+        ],
+        "seed": [
+          0.064306,
+          0.067971,
+          -0.017237,
+          0.190735,
+          -0.003177
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 17
+      }
+    },
+    "on_p": {
+      "means": [
+        7.121699,
+        7.115954,
+        7.147251
+      ],
+      "rarity": {
+        "change": -0.005746,
+        "fold": [
+          -0.069374,
+          0.031848,
+          0.03282
+        ],
+        "donor": [
+          -0.081423,
+          -0.041176,
+          -0.085522,
+          0.02994,
+          0.033755,
+          0.02,
+          0.019745,
+          0.058716
+        ],
+        "seed": [
+          0.029068,
+          -0.050761,
+          0.020674,
+          -0.100738,
+          0.073029
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 22
+      },
+      "weighting": {
+        "change": 0.031297,
+        "fold": [
+          0.01891,
+          0.039278,
+          0.038363
+        ],
+        "donor": [
+          -0.003162,
+          0.023529,
+          0.036364,
+          0.043114,
+          0.035443,
+          0.06,
+          0.031847,
+          0.023242
+        ],
+        "seed": [
+          -0.015046,
+          -0.027249,
+          0.064496,
+          0.133276,
+          0.001008
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 1,
+        "n_positive_rarity_or_negative_weighting_pairs": 21
+      }
+    },
+    "random_on": {
+      "means": [
+        6.221243,
+        6.130175,
+        6.206512
+      ],
+      "rarity": {
+        "change": -0.091068,
+        "fold": [
+          -0.220366,
+          -0.09974,
+          0.044011
+        ],
+        "donor": [
+          -0.286485,
+          -0.134304,
+          -0.240308,
+          -0.139015,
+          -0.060464,
+          0.00748,
+          0.034721,
+          0.089831
+        ],
+        "seed": [
+          -0.048553,
+          -0.267765,
+          -0.016596,
+          -0.19197,
+          0.069543
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 16
+      },
+      "weighting": {
+        "change": 0.076337,
+        "fold": [
+          0.136061,
+          0.078642,
+          0.015077
+        ],
+        "donor": [
+          0.111331,
+          0.115855,
+          0.180998,
+          0.056786,
+          0.100499,
+          0.038291,
+          -0.011619,
+          0.018559
+        ],
+        "seed": [
+          0.042,
+          0.029221,
+          0.041261,
+          0.276955,
+          -0.00775
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 1,
+        "n_positive_rarity_or_negative_weighting_pairs": 17
+      }
+    },
+    "excess_on": {
+      "means": [
+        0.265093,
+        0.302794,
+        0.281152
+      ],
+      "rarity": {
+        "change": 0.0377,
+        "fold": [
+          0.071163,
+          0.119415,
+          -0.050239
+        ],
+        "donor": [
+          0.058806,
+          0.055417,
+          0.099267,
+          0.156557,
+          0.082273,
+          -0.038384,
+          -0.074113,
+          -0.038218
+        ],
+        "seed": [
+          0.073213,
+          0.017203,
+          0.1041,
+          0.062707,
+          -0.068722
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 19
+      },
+      "weighting": {
+        "change": -0.021642,
+        "fold": [
+          -0.005888,
+          -0.035194,
+          -0.028361
+        ],
+        "donor": [
+          0.025365,
+          -0.020968,
+          -0.022062,
+          -0.031559,
+          -0.038829,
+          -0.052041,
+          -0.005,
+          -0.028043
+        ],
+        "seed": [
+          -0.070456,
+          0.045912,
+          -0.026069,
+          -0.102513,
+          0.044916
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 7,
+        "n_positive_rarity_or_negative_weighting_pairs": 20
+      }
+    },
+    "dead": {
+      "means": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rarity": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "always": {
+      "means": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rarity": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    }
+  },
+  "hidden50": {
+    "mean": {
+      "means": [
+        0.260385,
+        0.27902,
+        0.253148
+      ],
+      "rarity": {
+        "change": 0.018636,
+        "fold": [
+          -0.004399,
+          0.017456,
+          0.042457
+        ],
+        "donor": [
+          -0.005958,
+          -0.007246,
+          7e-06,
+          0.004231,
+          0.03068,
+          0.052811,
+          0.039462,
+          0.035097
+        ],
+        "seed": [
+          0.046571,
+          -0.006688,
+          -0.011592,
+          0.005732,
+          0.059155
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 6,
+        "n_positive_rarity_or_negative_weighting_pairs": 26
+      },
+      "weighting": {
+        "change": -0.025872,
+        "fold": [
+          -0.053567,
+          -0.011134,
+          -0.008004
+        ],
+        "donor": [
+          -0.048703,
+          -0.059425,
+          -0.052572,
+          -0.003771,
+          -0.018496,
+          -0.011511,
+          -0.000711,
+          -0.01179
+        ],
+        "seed": [
+          -0.023253,
+          0.063453,
+          -0.098101,
+          -0.008096,
+          -0.063365
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 26
+      }
+    },
+    "mean_random": {
+      "means": [
+        0.338846,
+        0.356406,
+        0.342091
+      ],
+      "rarity": {
+        "change": 0.017559,
+        "fold": [
+          0.01287,
+          0.015214,
+          0.023812
+        ],
+        "donor": [
+          0.003751,
+          0.010061,
+          0.024797,
+          0.011521,
+          0.018907,
+          0.03072,
+          0.020123,
+          0.020593
+        ],
+        "seed": [
+          0.015101,
+          0.001345,
+          0.014591,
+          0.041267,
+          0.015492
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 27
+      },
+      "weighting": {
+        "change": -0.014314,
+        "fold": [
+          -0.032079,
+          -0.009181,
+          2.8e-05
+        ],
+        "donor": [
+          -0.024882,
+          -0.035716,
+          -0.035639,
+          -0.005425,
+          -0.012936,
+          -0.002812,
+          0.006493,
+          -0.003597
+        ],
+        "seed": [
+          -0.004914,
+          0.040786,
+          -0.070846,
+          -0.031209,
+          -0.005389
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 7,
+        "n_positive_rarity_or_negative_weighting_pairs": 22
+      }
+    },
+    "mean_excess": {
+      "means": [
+        -0.078462,
+        -0.077385,
+        -0.088943
+      ],
+      "rarity": {
+        "change": 0.001076,
+        "fold": [
+          -0.017269,
+          0.002241,
+          0.018645
+        ],
+        "donor": [
+          -0.009709,
+          -0.017307,
+          -0.02479,
+          -0.007291,
+          0.011773,
+          0.022091,
+          0.01934,
+          0.014504
+        ],
+        "seed": [
+          0.03147,
+          -0.008033,
+          -0.026183,
+          -0.035535,
+          0.043663
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 4,
+        "n_positive_rarity_or_negative_weighting_pairs": 23
+      },
+      "weighting": {
+        "change": -0.011558,
+        "fold": [
+          -0.021488,
+          -0.001953,
+          -0.008032
+        ],
+        "donor": [
+          -0.023821,
+          -0.023709,
+          -0.016933,
+          0.001654,
+          -0.00556,
+          -0.008699,
+          -0.007204,
+          -0.008193
+        ],
+        "seed": [
+          -0.018339,
+          0.022667,
+          -0.027255,
+          0.023113,
+          -0.057976
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 7,
+        "n_positive_rarity_or_negative_weighting_pairs": 25
+      }
+    },
+    "zero": {
+      "means": [
+        0.267518,
+        0.293671,
+        0.266075
+      ],
+      "rarity": {
+        "change": 0.026153,
+        "fold": [
+          -0.003477,
+          0.040379,
+          0.046297
+        ],
+        "donor": [
+          0.003578,
+          -0.00716,
+          -0.006848,
+          0.036597,
+          0.044161,
+          0.049125,
+          0.039435,
+          0.050331
+        ],
+        "seed": [
+          0.022918,
+          -0.010825,
+          0.066482,
+          -0.001155,
+          0.053342
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 6,
+        "n_positive_rarity_or_negative_weighting_pairs": 26
+      },
+      "weighting": {
+        "change": -0.027596,
+        "fold": [
+          -0.031031,
+          -0.048511,
+          -0.010217
+        ],
+        "donor": [
+          -0.026785,
+          -0.037824,
+          -0.028484,
+          -0.044542,
+          -0.052481,
+          -0.00858,
+          -0.012268,
+          -0.009805
+        ],
+        "seed": [
+          -0.029528,
+          0.059302,
+          -0.11564,
+          -0.001614,
+          -0.0505
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 25
+      }
+    },
+    "zero_random": {
+      "means": [
+        0.298765,
+        0.287608,
+        0.290089
+      ],
+      "rarity": {
+        "change": -0.011157,
+        "fold": [
+          -0.035552,
+          -0.000352,
+          0.006036
+        ],
+        "donor": [
+          -0.036423,
+          -0.035992,
+          -0.034241,
+          -0.000713,
+          9e-06,
+          0.009651,
+          0.002486,
+          0.005972
+        ],
+        "seed": [
+          -0.003074,
+          -0.03379,
+          0.006606,
+          -0.013112,
+          -0.012413
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 4,
+        "n_positive_rarity_or_negative_weighting_pairs": 19
+      },
+      "weighting": {
+        "change": 0.002481,
+        "fold": [
+          0.005472,
+          0.002501,
+          -0.000522
+        ],
+        "donor": [
+          0.008642,
+          0.001635,
+          0.006138,
+          0.002735,
+          0.002267,
+          -0.00028,
+          -0.002962,
+          0.001676
+        ],
+        "seed": [
+          0.002875,
+          0.030811,
+          -0.040802,
+          0.010339,
+          0.009183
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 14
+      }
+    },
+    "zero_excess": {
+      "means": [
+        -0.031246,
+        0.006063,
+        -0.024015
+      ],
+      "rarity": {
+        "change": 0.037309,
+        "fold": [
+          0.032076,
+          0.040731,
+          0.040261
+        ],
+        "donor": [
+          0.040001,
+          0.028832,
+          0.027394,
+          0.037311,
+          0.044152,
+          0.039475,
+          0.036949,
+          0.04436
+        ],
+        "seed": [
+          0.025992,
+          0.022966,
+          0.059876,
+          0.011957,
+          0.065754
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 30
+      },
+      "weighting": {
+        "change": -0.030077,
+        "fold": [
+          -0.036503,
+          -0.051012,
+          -0.009695
+        ],
+        "donor": [
+          -0.035427,
+          -0.039459,
+          -0.034622,
+          -0.047276,
+          -0.054748,
+          -0.008299,
+          -0.009306,
+          -0.01148
+        ],
+        "seed": [
+          -0.032403,
+          0.028491,
+          -0.074838,
+          -0.011953,
+          -0.059682
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 32
+      }
+    },
+    "n1": {
+      "means": [
+        4.1,
+        4.625,
+        4.4
+      ],
+      "rarity": {
+        "change": 0.525,
+        "fold": [
+          0.733333,
+          0.7,
+          0.2
+        ],
+        "donor": [
+          1.0,
+          0.4,
+          0.8,
+          0.4,
+          1.0,
+          0.4,
+          0.0,
+          0.2
+        ],
+        "seed": [
+          1.0,
+          0.5,
+          0.5,
+          0.75,
+          -0.125
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 7,
+        "n_positive_rarity_or_negative_weighting_pairs": 19
+      },
+      "weighting": {
+        "change": -0.225,
+        "fold": [
+          -0.8,
+          -0.6,
+          0.6
+        ],
+        "donor": [
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.4,
+          -0.8,
+          0.6,
+          0.6,
+          0.6
+        ],
+        "seed": [
+          -0.875,
+          1.5,
+          -1.125,
+          -0.875,
+          0.25
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 16
+      }
+    },
+    "abscommon": {
+      "means": [
+        0.168233,
+        0.192832,
+        0.1741
+      ],
+      "rarity": {
+        "change": 0.024599,
+        "fold": [
+          0.009146,
+          0.022935,
+          0.041162
+        ],
+        "donor": [
+          0.005369,
+          0.00594,
+          0.016129,
+          0.014352,
+          0.031517,
+          0.048506,
+          0.037924,
+          0.037056
+        ],
+        "seed": [
+          0.040927,
+          0.014203,
+          -0.007652,
+          0.016672,
+          0.058846
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 30
+      },
+      "weighting": {
+        "change": -0.018733,
+        "fold": [
+          -0.028074,
+          -0.016495,
+          -0.010883
+        ],
+        "donor": [
+          -0.023336,
+          -0.031851,
+          -0.029037,
+          -0.01556,
+          -0.01743,
+          -0.015862,
+          -0.003114,
+          -0.013673
+        ],
+        "seed": [
+          -0.017226,
+          0.035116,
+          -0.054998,
+          -0.00654,
+          -0.050015
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 26
+      }
+    },
+    "damage0": {
+      "means": [
+        0.619158,
+        0.726629,
+        0.666625
+      ],
+      "rarity": {
+        "change": 0.107471,
+        "fold": [
+          0.120881,
+          0.106924,
+          0.094427
+        ],
+        "donor": [
+          0.095821,
+          0.124388,
+          0.142433,
+          0.111231,
+          0.102617,
+          0.092658,
+          0.105085,
+          0.085538
+        ],
+        "seed": [
+          0.080416,
+          0.152864,
+          0.037729,
+          0.130847,
+          0.1355
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 40
+      },
+      "weighting": {
+        "change": -0.060004,
+        "fold": [
+          -0.045954,
+          -0.102438,
+          -0.045766
+        ],
+        "donor": [
+          -0.040723,
+          -0.050381,
+          -0.046758,
+          -0.120158,
+          -0.084718,
+          -0.052966,
+          -0.04903,
+          -0.035301
+        ],
+        "seed": [
+          -0.060129,
+          -0.099103,
+          -0.016461,
+          -0.069468,
+          -0.05486
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 34
+      }
+    },
+    "damage1": {
+      "means": [
+        0.731055,
+        0.738895,
+        0.762043
+      ],
+      "rarity": {
+        "change": 0.00784,
+        "fold": [
+          0.005421,
+          0.032542,
+          -0.00621
+        ],
+        "donor": [
+          -0.002528,
+          -0.002193,
+          0.020985,
+          0.04479,
+          0.020294,
+          -0.004121,
+          -0.01571,
+          0.0012
+        ],
+        "seed": [
+          -0.021122,
+          -0.020924,
+          0.037479,
+          0.010815,
+          0.03295
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 4,
+        "n_positive_rarity_or_negative_weighting_pairs": 20
+      },
+      "weighting": {
+        "change": 0.023149,
+        "fold": [
+          0.030145,
+          -0.001344,
+          0.032481
+        ],
+        "donor": [
+          0.036665,
+          0.031378,
+          0.022392,
+          -0.01055,
+          0.007862,
+          0.03747,
+          0.034855,
+          0.025117
+        ],
+        "seed": [
+          0.00842,
+          0.022243,
+          0.058394,
+          0.031171,
+          -0.004485
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 1,
+        "n_positive_rarity_or_negative_weighting_pairs": 10
+      }
+    },
+    "skill0": {
+      "means": [
+        0.833123,
+        0.792757,
+        0.831865
+      ],
+      "rarity": {
+        "change": -0.040366,
+        "fold": [
+          -0.029847,
+          -0.052255,
+          -0.042959
+        ],
+        "donor": [
+          -0.030931,
+          -0.030319,
+          -0.028291,
+          -0.040186,
+          -0.064324,
+          -0.049322,
+          -0.041481,
+          -0.038076
+        ],
+        "seed": [
+          -0.055822,
+          -0.02545,
+          -0.044566,
+          -0.039683,
+          -0.03631
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.039108,
+        "fold": [
+          0.028773,
+          0.054334,
+          0.039293
+        ],
+        "donor": [
+          0.027432,
+          0.030678,
+          0.028209,
+          0.037526,
+          0.071142,
+          0.043193,
+          0.038913,
+          0.035773
+        ],
+        "seed": [
+          0.050535,
+          0.022043,
+          0.048027,
+          0.040879,
+          0.034057
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "skill1": {
+      "means": [
+        0.704096,
+        0.701487,
+        0.708218
+      ],
+      "rarity": {
+        "change": -0.002608,
+        "fold": [
+          -0.012529,
+          0.006961,
+          0.000933
+        ],
+        "donor": [
+          -0.0221,
+          -0.00936,
+          -0.006127,
+          0.00622,
+          0.007702,
+          -0.004217,
+          0.00553,
+          0.001485
+        ],
+        "seed": [
+          -0.006193,
+          0.002411,
+          -0.000563,
+          -0.003473,
+          -0.005224
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 4,
+        "n_positive_rarity_or_negative_weighting_pairs": 19
+      },
+      "weighting": {
+        "change": 0.006731,
+        "fold": [
+          0.015237,
+          -0.003339,
+          0.004937
+        ],
+        "donor": [
+          0.023023,
+          0.01177,
+          0.010918,
+          -0.001509,
+          -0.005169,
+          0.011099,
+          0.001227,
+          0.002486
+        ],
+        "seed": [
+          0.00762,
+          0.006593,
+          0.001995,
+          0.00791,
+          0.009537
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 10
+      }
+    },
+    "ap": {
+      "means": [
+        0.973403,
+        0.971316,
+        0.974078
+      ],
+      "rarity": {
+        "change": -0.002087,
+        "fold": [
+          -0.000389,
+          -0.006544,
+          -0.000813
+        ],
+        "donor": [
+          -0.000104,
+          0.004959,
+          -0.006021,
+          -0.00822,
+          -0.004868,
+          -0.000323,
+          -0.002429,
+          0.000313
+        ],
+        "seed": [
+          -0.002714,
+          0.000472,
+          -0.005245,
+          3.7e-05,
+          -0.002982
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 16
+      },
+      "weighting": {
+        "change": 0.002762,
+        "fold": [
+          0.001186,
+          0.007582,
+          0.001126
+        ],
+        "donor": [
+          0.00057,
+          -0.003398,
+          0.006385,
+          0.01051,
+          0.004654,
+          -0.000949,
+          0.002939,
+          0.001387
+        ],
+        "seed": [
+          0.002719,
+          0.00124,
+          0.004842,
+          0.002681,
+          0.002329
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 15
+      }
+    },
+    "expression": {
+      "means": [
+        0.973806,
+        0.973806,
+        0.973806
+      ],
+      "rarity": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "pca": {
+      "means": [
+        0.976227,
+        0.972736,
+        0.976223
+      ],
+      "rarity": {
+        "change": -0.003491,
+        "fold": [
+          -0.001812,
+          -0.015837,
+          0.00306
+        ],
+        "donor": [
+          0.000301,
+          0.000308,
+          -0.006044,
+          -0.016862,
+          -0.014812,
+          0.006816,
+          0.001229,
+          0.001135
+        ],
+        "seed": [
+          -0.003771,
+          -0.003346,
+          -0.003502,
+          -0.003046,
+          -0.003791
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 22
+      },
+      "weighting": {
+        "change": 0.003487,
+        "fold": [
+          0.001803,
+          0.015956,
+          -0.003143
+        ],
+        "donor": [
+          -0.000213,
+          -0.00024,
+          0.005864,
+          0.017071,
+          0.014841,
+          -0.006969,
+          -0.001194,
+          -0.001266
+        ],
+        "seed": [
+          0.00362,
+          0.003111,
+          0.003679,
+          0.003054,
+          0.00397
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 24
+      }
+    },
+    "prevalence": {
+      "means": [
+        0.60594,
+        0.60594,
+        0.60594
+      ],
+      "rarity": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "coactive": {
+      "means": [
+        6.511653,
+        6.303145,
+        6.469114
+      ],
+      "rarity": {
+        "change": -0.208508,
+        "fold": [
+          -0.34565,
+          -0.069673,
+          -0.163924
+        ],
+        "donor": [
+          -0.368035,
+          -0.329419,
+          -0.339496,
+          -0.149877,
+          0.010531,
+          -0.168617,
+          -0.16003,
+          -0.163126
+        ],
+        "seed": [
+          -0.008278,
+          -0.611761,
+          -0.032851,
+          -0.338927,
+          -0.050725
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 1,
+        "n_positive_rarity_or_negative_weighting_pairs": 11
+      },
+      "weighting": {
+        "change": 0.165969,
+        "fold": [
+          0.315878,
+          0.105093,
+          0.056644
+        ],
+        "donor": [
+          0.2763,
+          0.331175,
+          0.340158,
+          0.123839,
+          0.086346,
+          0.00234,
+          0.068474,
+          0.099119
+        ],
+        "seed": [
+          0.027918,
+          0.28125,
+          0.136206,
+          0.279836,
+          0.104635
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 9
+      }
+    },
+    "on_c": {
+      "means": [
+        6.970297,
+        6.778184,
+        6.873843
+      ],
+      "rarity": {
+        "change": -0.192113,
+        "fold": [
+          -0.299057,
+          -0.06066,
+          -0.172805
+        ],
+        "donor": [
+          -0.274131,
+          -0.332407,
+          -0.290633,
+          -0.137647,
+          0.016327,
+          -0.180851,
+          -0.14507,
+          -0.192493
+        ],
+        "seed": [
+          -0.068907,
+          -0.549411,
+          -0.102616,
+          -0.218898,
+          -0.020736
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 1,
+        "n_positive_rarity_or_negative_weighting_pairs": 12
+      },
+      "weighting": {
+        "change": 0.095659,
+        "fold": [
+          0.232449,
+          -0.055026,
+          0.059325
+        ],
+        "donor": [
+          0.159459,
+          0.300926,
+          0.236962,
+          -0.027059,
+          -0.082993,
+          0.041489,
+          0.035681,
+          0.100804
+        ],
+        "seed": [
+          0.090285,
+          0.163729,
+          0.01112,
+          0.190623,
+          0.022537
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 13
+      }
+    },
+    "on_p": {
+      "means": [
+        7.199383,
+        7.049805,
+        7.170582
+      ],
+      "rarity": {
+        "change": -0.149579,
+        "fold": [
+          -0.23516,
+          -0.141267,
+          -0.069539
+        ],
+        "donor": [
+          -0.198419,
+          -0.255882,
+          -0.251178,
+          -0.22515,
+          -0.057384,
+          -0.1,
+          -0.085987,
+          -0.02263
+        ],
+        "seed": [
+          -0.004756,
+          -0.324833,
+          -0.062309,
+          -0.351968,
+          -0.004029
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 10
+      },
+      "weighting": {
+        "change": 0.120777,
+        "fold": [
+          0.139203,
+          0.174449,
+          0.06657
+        ],
+        "donor": [
+          0.065613,
+          0.189706,
+          0.16229,
+          0.252695,
+          0.096203,
+          0.065,
+          0.096178,
+          0.038532
+        ],
+        "seed": [
+          0.017879,
+          0.048675,
+          0.139338,
+          0.332505,
+          0.065488
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 10
+      }
+    },
+    "random_on": {
+      "means": [
+        6.287008,
+        5.987244,
+        6.177257
+      ],
+      "rarity": {
+        "change": -0.299764,
+        "fold": [
+          -0.472638,
+          -0.166153,
+          -0.215963
+        ],
+        "donor": [
+          -0.439315,
+          -0.498791,
+          -0.479807,
+          -0.298271,
+          -0.034035,
+          -0.247882,
+          -0.206239,
+          -0.193768
+        ],
+        "seed": [
+          -0.060087,
+          -0.759558,
+          -0.152845,
+          -0.510442,
+          -0.015886
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 11
+      },
+      "weighting": {
+        "change": 0.190013,
+        "fold": [
+          0.334462,
+          0.092232,
+          0.110751
+        ],
+        "donor": [
+          0.21728,
+          0.422984,
+          0.363122,
+          0.179273,
+          0.005192,
+          0.089491,
+          0.11707,
+          0.125692
+        ],
+        "seed": [
+          0.093902,
+          0.177692,
+          0.143763,
+          0.464141,
+          0.070567
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 13
+      }
+    },
+    "excess_on": {
+      "means": [
+        0.224646,
+        0.315901,
+        0.291857
+      ],
+      "rarity": {
+        "change": 0.091255,
+        "fold": [
+          0.126988,
+          0.09648,
+          0.052039
+        ],
+        "donor": [
+          0.071281,
+          0.169372,
+          0.140311,
+          0.148395,
+          0.044566,
+          0.079265,
+          0.04621,
+          0.030642
+        ],
+        "seed": [
+          0.051808,
+          0.147797,
+          0.119994,
+          0.171515,
+          -0.034839
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 29
+      },
+      "weighting": {
+        "change": -0.024044,
+        "fold": [
+          -0.018585,
+          0.01286,
+          -0.054107
+        ],
+        "donor": [
+          0.05902,
+          -0.091809,
+          -0.022965,
+          -0.055433,
+          0.081154,
+          -0.087151,
+          -0.048596,
+          -0.026574
+        ],
+        "seed": [
+          -0.065983,
+          0.103557,
+          -0.007557,
+          -0.184306,
+          0.034068
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 6,
+        "n_positive_rarity_or_negative_weighting_pairs": 23
+      }
+    },
+    "dead": {
+      "means": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rarity": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "always": {
+      "means": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rarity": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    }
+  },
+  "limit": {
+    "skill": {
+      "means": [
+        0.407594,
+        0.33428,
+        0.407091
+      ],
+      "rarity": {
+        "change": -0.073314,
+        "fold": [
+          -0.085035,
+          -0.061525,
+          -0.069451
+        ],
+        "donor": [
+          -0.107286,
+          -0.080659,
+          -0.06716,
+          -0.038523,
+          -0.084527,
+          -0.109752,
+          -0.055459,
+          -0.043142
+        ],
+        "seed": [
+          -0.092093,
+          -0.052334,
+          -0.09038,
+          -0.061669,
+          -0.070093
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.07281,
+        "fold": [
+          0.080277,
+          0.068413,
+          0.068275
+        ],
+        "donor": [
+          0.095421,
+          0.08008,
+          0.065331,
+          0.0433,
+          0.093525,
+          0.105451,
+          0.052923,
+          0.046451
+        ],
+        "seed": [
+          0.086975,
+          0.053932,
+          0.090366,
+          0.06973,
+          0.063047
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "linear_limit": {
+      "means": [
+        0.694173,
+        0.694173,
+        0.694173
+      ],
+      "rarity": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "margin": {
+      "means": [
+        -0.286579,
+        -0.359892,
+        -0.287082
+      ],
+      "rarity": {
+        "change": -0.073314,
+        "fold": [
+          -0.085035,
+          -0.061525,
+          -0.069451
+        ],
+        "donor": [
+          -0.107286,
+          -0.080659,
+          -0.06716,
+          -0.038523,
+          -0.084527,
+          -0.109752,
+          -0.055459,
+          -0.043142
+        ],
+        "seed": [
+          -0.092093,
+          -0.052334,
+          -0.09038,
+          -0.061669,
+          -0.070093
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.07281,
+        "fold": [
+          0.080277,
+          0.068413,
+          0.068275
+        ],
+        "donor": [
+          0.095421,
+          0.08008,
+          0.065331,
+          0.0433,
+          0.093525,
+          0.105451,
+          0.052923,
+          0.046451
+        ],
+        "seed": [
+          0.086975,
+          0.053932,
+          0.090366,
+          0.06973,
+          0.063047
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "above": 0
+  },
+  "toy": {
+    "8": {
+      "skill": [
+        0.9541,
+        0.9865,
+        0.99556
+      ],
+      "linear_limit": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "margin": [
+        -0.0459,
+        -0.0135,
+        -0.00444
+      ],
+      "overlap": [
+        0.98026,
+        0.98676,
+        0.99532
+      ],
+      "n_above_half": [
+        23,
+        23.8,
+        24
+      ],
+      "ndefined": [
+        8,
+        8.0,
+        8
+      ]
+    },
+    "24": {
+      "skill": [
+        0.74523,
+        0.75365,
+        0.75864
+      ],
+      "linear_limit": [
+        0.35575,
+        0.3581,
+        0.36163
+      ],
+      "margin": [
+        0.38786,
+        0.39555,
+        0.40154
+      ],
+      "overlap": [
+        0.49102,
+        0.54282,
+        0.60227
+      ],
+      "n_above_half": [
+        24,
+        24.0,
+        24
+      ],
+      "ndefined": [
+        8,
+        8.0,
+        8
+      ]
+    }
+  },
+  "donors": {
+    "0": [
+      518,
+      253
+    ],
+    "1": [
+      216,
+      136
+    ],
+    "2": [
+      395,
+      297
+    ],
+    "3": [
+      170,
+      167
+    ],
+    "4": [
+      294,
+      237
+    ],
+    "5": [
+      188,
+      40
+    ],
+    "6": [
+      426,
+      314
+    ],
+    "7": [
+      373,
+      327
+    ]
+  },
+  "checksums": {
+    "design.md": "6d64c52b52217c258a9c9db285aff4c4eaa532a2a349699b9e695c59dbf3954f",
+    "fit.py": "1b4d47197d967afb85f7c533ec985067560a980ba11f3c8b9c8b41ecc00ccfce",
+    "score.py": "7c703233cb9eb4c01c98a93bd53036df290846b26b26758be65278c4c04bb888",
+    "capacity.py": "9e8b327a112db6d272fa7e4784f19a063a310954b8b67535c5c7a3178b501dfc",
+    "observed.json": "af647a116f4c4461023f6f4625c5d8ba8cd7619266efa2a5e4643a3e05222ce6",
+    "capacity.json": "64031eb1d516f05fd26eab791b95c5678fd9be603d397e91dbda90685542bdd5",
+    "extra.json": "5aedaf7cc64105262d2d96985291d5e526a7426ecbd1d1dfb70c80d3cb90dc2a",
+    "check_neurons.py": "5edc5b407e15df6c5ee19026c6537e427b57ee90ea1e22b34bcf57eac56119f5",
+    "receipts.json": "98fa19905c3f8ea61f2cdf20d0595dbade2e45ac882205292217e3607276e06c"
+  },
+  "after": {
+    "matched_top": {
+      "means": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rarity": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.0,
+        "fold": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "test_matched_top": {
+      "means": [
+        0.0,
+        0.025,
+        0.0
+      ],
+      "rarity": {
+        "change": 0.025,
+        "fold": [
+          0.066667,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.2,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          0.125,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 1,
+        "n_positive_rarity_or_negative_weighting_pairs": 1
+      },
+      "weighting": {
+        "change": -0.025,
+        "fold": [
+          -0.066667,
+          0.0,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          -0.2,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.0,
+          -0.125,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 1,
+        "n_positive_rarity_or_negative_weighting_pairs": 1
+      }
+    },
+    "c_own": {
+      "means": [
+        0.534214,
+        0.462881,
+        0.548626
+      ],
+      "rarity": {
+        "change": -0.071333,
+        "fold": [
+          -0.078813,
+          -0.146891,
+          -0.013481
+        ],
+        "donor": [
+          -0.038708,
+          -0.081058,
+          -0.116674,
+          -0.147897,
+          -0.145884,
+          -0.008784,
+          -0.020153,
+          -0.011507
+        ],
+        "seed": [
+          -0.12994,
+          0.071444,
+          -0.201999,
+          -0.111618,
+          0.015448
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 12
+      },
+      "weighting": {
+        "change": 0.085744,
+        "fold": [
+          0.127484,
+          0.124871,
+          0.01792
+        ],
+        "donor": [
+          0.13442,
+          0.128133,
+          0.119899,
+          0.117033,
+          0.13271,
+          0.019967,
+          0.023335,
+          0.010459
+        ],
+        "seed": [
+          0.116201,
+          0.004064,
+          0.195801,
+          0.075014,
+          0.037643
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 14
+      }
+    },
+    "c_other": {
+      "means": [
+        0.046458,
+        0.070301,
+        0.053139
+      ],
+      "rarity": {
+        "change": 0.023842,
+        "fold": [
+          0.015868,
+          0.034842,
+          0.024484
+        ],
+        "donor": [
+          0.014012,
+          0.018701,
+          0.014889,
+          0.032668,
+          0.037015,
+          0.021885,
+          0.024402,
+          0.027166
+        ],
+        "seed": [
+          -0.013198,
+          0.034742,
+          0.026708,
+          0.001929,
+          0.06903
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 32
+      },
+      "weighting": {
+        "change": -0.017161,
+        "fold": [
+          -0.002558,
+          -0.019494,
+          -0.03021
+        ],
+        "donor": [
+          0.000799,
+          -0.007155,
+          -0.001318,
+          -0.017907,
+          -0.021081,
+          -0.033114,
+          -0.029277,
+          -0.02824
+        ],
+        "seed": [
+          -0.000746,
+          -0.032138,
+          0.017939,
+          -0.009601,
+          -0.061262
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 7,
+        "n_positive_rarity_or_negative_weighting_pairs": 23
+      }
+    },
+    "p_own": {
+      "means": [
+        0.636282,
+        0.615216,
+        0.627156
+      ],
+      "rarity": {
+        "change": -0.021067,
+        "fold": [
+          -0.012407,
+          -0.012173,
+          -0.035656
+        ],
+        "donor": [
+          0.002201,
+          -0.025984,
+          -0.013439,
+          -0.001628,
+          -0.022718,
+          -0.041282,
+          -0.026201,
+          -0.039484
+        ],
+        "seed": [
+          0.065079,
+          0.098643,
+          -0.175333,
+          -0.033283,
+          -0.060439
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 1,
+        "n_positive_rarity_or_negative_weighting_pairs": 13
+      },
+      "weighting": {
+        "change": 0.01194,
+        "fold": [
+          -0.037876,
+          -0.020045,
+          0.08308
+        ],
+        "donor": [
+          -0.050105,
+          -0.028884,
+          -0.034639,
+          -0.025077,
+          -0.015014,
+          0.079456,
+          0.078165,
+          0.091618
+        ],
+        "seed": [
+          0.024909,
+          -0.176456,
+          0.22584,
+          -0.002235,
+          -0.012358
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 19
+      }
+    },
+    "p_other": {
+      "means": [
+        0.042722,
+        0.050303,
+        0.030692
+      ],
+      "rarity": {
+        "change": 0.007581,
+        "fold": [
+          0.030506,
+          0.006555,
+          -0.014661
+        ],
+        "donor": [
+          0.032269,
+          0.029721,
+          0.029528,
+          0.004319,
+          0.008791,
+          -0.009502,
+          -0.017783,
+          -0.016696
+        ],
+        "seed": [
+          -0.022033,
+          -0.018285,
+          0.066322,
+          0.001948,
+          0.009952
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 20
+      },
+      "weighting": {
+        "change": -0.019611,
+        "fold": [
+          -0.048045,
+          -0.001888,
+          -0.002992
+        ],
+        "donor": [
+          -0.038683,
+          -0.047646,
+          -0.057805,
+          0.000785,
+          -0.004561,
+          -0.001444,
+          -0.00464,
+          -0.002891
+        ],
+        "seed": [
+          -0.002113,
+          0.002097,
+          -0.098327,
+          0.005122,
+          -0.004833
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 7,
+        "n_positive_rarity_or_negative_weighting_pairs": 21
+      }
+    },
+    "effective_c": {
+      "means": [
+        3.038319,
+        3.445395,
+        3.036048
+      ],
+      "rarity": {
+        "change": 0.407076,
+        "fold": [
+          0.480044,
+          0.841518,
+          0.044481
+        ],
+        "donor": [
+          0.272746,
+          0.457015,
+          0.710371,
+          1.014501,
+          0.668535,
+          0.058122,
+          0.087745,
+          -0.012426
+        ],
+        "seed": [
+          0.770892,
+          -0.250584,
+          1.087101,
+          0.441856,
+          -0.013883
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 7,
+        "n_positive_rarity_or_negative_weighting_pairs": 28
+      },
+      "weighting": {
+        "change": -0.409347,
+        "fold": [
+          -0.627227,
+          -0.667227,
+          -0.019546
+        ],
+        "donor": [
+          -0.633945,
+          -0.667725,
+          -0.58001,
+          -0.727146,
+          -0.607309,
+          -0.066925,
+          0.028867,
+          -0.020579
+        ],
+        "seed": [
+          -0.539041,
+          0.00261,
+          -1.091037,
+          -0.107323,
+          -0.311942
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 7,
+        "n_positive_rarity_or_negative_weighting_pairs": 28
+      }
+    },
+    "effective_p": {
+      "means": [
+        2.53697,
+        2.472913,
+        2.480256
+      ],
+      "rarity": {
+        "change": -0.064057,
+        "fold": [
+          -0.181593,
+          0.132364,
+          -0.077469
+        ],
+        "donor": [
+          -0.183718,
+          -0.20052,
+          -0.160541,
+          0.069751,
+          0.194976,
+          -0.134319,
+          -0.060423,
+          -0.037664
+        ],
+        "seed": [
+          -0.687335,
+          -1.0119,
+          1.008491,
+          0.195568,
+          0.174889
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 2,
+        "n_positive_rarity_or_negative_weighting_pairs": 26
+      },
+      "weighting": {
+        "change": 0.007343,
+        "fold": [
+          0.273103,
+          0.052512,
+          -0.288529
+        ],
+        "donor": [
+          0.271005,
+          0.211995,
+          0.336308,
+          0.080347,
+          0.024678,
+          -0.263402,
+          -0.276619,
+          -0.325566
+        ],
+        "seed": [
+          -0.167604,
+          1.526144,
+          -1.240704,
+          -0.016252,
+          -0.064868
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 24
+      }
+    },
+    "max_c": {
+      "means": [
+        0.542997,
+        0.470853,
+        0.551176
+      ],
+      "rarity": {
+        "change": -0.072144,
+        "fold": [
+          -0.098166,
+          -0.1327,
+          -0.005751
+        ],
+        "donor": [
+          -0.076076,
+          -0.083882,
+          -0.134541,
+          -0.147897,
+          -0.117502,
+          0.005039,
+          -0.020153,
+          -0.00214
+        ],
+        "seed": [
+          -0.115447,
+          0.049307,
+          -0.201999,
+          -0.093879,
+          0.001298
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 1,
+        "n_positive_rarity_or_negative_weighting_pairs": 13
+      },
+      "weighting": {
+        "change": 0.080323,
+        "fold": [
+          0.128413,
+          0.11068,
+          0.011993
+        ],
+        "donor": [
+          0.13442,
+          0.128133,
+          0.122687,
+          0.117033,
+          0.104328,
+          0.008475,
+          0.023335,
+          0.00417
+        ],
+        "seed": [
+          0.105087,
+          -0.003563,
+          0.195801,
+          0.057276,
+          0.047013
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 13
+      }
+    },
+    "max_p": {
+      "means": [
+        0.636282,
+        0.625258,
+        0.635307
+      ],
+      "rarity": {
+        "change": -0.011025,
+        "fold": [
+          0.000182,
+          -0.012173,
+          -0.021466
+        ],
+        "donor": [
+          0.016696,
+          -0.003026,
+          -0.013123,
+          -0.001628,
+          -0.022718,
+          -0.011191,
+          -0.017814,
+          -0.035393
+        ],
+        "seed": [
+          0.065079,
+          0.110249,
+          -0.160137,
+          -0.033283,
+          -0.037031
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 1,
+        "n_positive_rarity_or_negative_weighting_pairs": 14
+      },
+      "weighting": {
+        "change": 0.010049,
+        "fold": [
+          -0.029802,
+          -0.020045,
+          0.069964
+        ],
+        "donor": [
+          -0.037879,
+          -0.016574,
+          -0.034954,
+          -0.025077,
+          -0.015014,
+          0.052587,
+          0.069777,
+          0.087527
+        ],
+        "seed": [
+          0.024909,
+          -0.186049,
+          0.210644,
+          -0.002235,
+          0.002977
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 17
+      }
+    },
+    "apdrop": {
+      "means": [
+        0.029954,
+        0.037319,
+        0.027215
+      ],
+      "rarity": {
+        "change": 0.007364,
+        "fold": [
+          0.004551,
+          0.007374,
+          0.010172
+        ],
+        "donor": [
+          0.004142,
+          0.000827,
+          0.008683,
+          0.006611,
+          0.008137,
+          0.003558,
+          0.013414,
+          0.013544
+        ],
+        "seed": [
+          -0.002016,
+          0.036206,
+          -0.019189,
+          0.005862,
+          0.01596
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 26
+      },
+      "weighting": {
+        "change": -0.010104,
+        "fold": [
+          -0.002761,
+          -0.025376,
+          -0.007266
+        ],
+        "donor": [
+          -0.00472,
+          0.001586,
+          -0.00515,
+          -0.027503,
+          -0.02325,
+          -0.002891,
+          -0.010415,
+          -0.00849
+        ],
+        "seed": [
+          -0.008114,
+          -0.019034,
+          0.005366,
+          -0.016771,
+          -0.011968
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 7,
+        "n_positive_rarity_or_negative_weighting_pairs": 36
+      }
+    },
+    "trainmatch_c": {
+      "means": [
+        0.9,
+        0.9,
+        0.925
+      ],
+      "rarity": {
+        "change": 0.0,
+        "fold": [
+          0.2,
+          -0.1,
+          -0.133333
+        ],
+        "donor": [
+          0.2,
+          0.2,
+          0.2,
+          0.0,
+          -0.2,
+          -0.2,
+          0.0,
+          -0.2
+        ],
+        "seed": [
+          -0.25,
+          0.125,
+          0.0,
+          -0.125,
+          0.25
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 3,
+        "n_positive_rarity_or_negative_weighting_pairs": 3
+      },
+      "weighting": {
+        "change": 0.025,
+        "fold": [
+          0.0,
+          0.1,
+          0.0
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.2,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "seed": [
+          0.0,
+          0.125,
+          0.0,
+          0.125,
+          -0.125
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 1
+      }
+    },
+    "trainmatch_p": {
+      "means": [
+        1.0,
+        0.8,
+        0.925
+      ],
+      "rarity": {
+        "change": -0.2,
+        "fold": [
+          -0.2,
+          0.0,
+          -0.333333
+        ],
+        "donor": [
+          -0.2,
+          -0.2,
+          -0.2,
+          0.0,
+          0.0,
+          -0.4,
+          -0.2,
+          -0.4
+        ],
+        "seed": [
+          0.0,
+          -0.25,
+          -0.5,
+          0.0,
+          -0.25
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      },
+      "weighting": {
+        "change": 0.125,
+        "fold": [
+          0.066667,
+          0.0,
+          0.266667
+        ],
+        "donor": [
+          0.0,
+          0.0,
+          0.2,
+          0.0,
+          0.0,
+          0.2,
+          0.2,
+          0.4
+        ],
+        "seed": [
+          0.0,
+          0.125,
+          0.5,
+          0.0,
+          0.0
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 0,
+        "n_positive_rarity_or_negative_weighting_pairs": 0
+      }
+    },
+    "fixedref": {
+      "means": [
+        0.243822,
+        0.259469,
+        0.241081
+      ],
+      "rarity": {
+        "change": 0.015647,
+        "fold": [
+          0.030133,
+          0.031945,
+          -0.009705
+        ],
+        "donor": [
+          0.02429,
+          0.029326,
+          0.036784,
+          0.021223,
+          0.042667,
+          -0.000179,
+          -0.00704,
+          -0.021896
+        ],
+        "seed": [
+          -0.046733,
+          -0.017964,
+          0.078372,
+          0.006046,
+          0.058513
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 21
+      },
+      "weighting": {
+        "change": -0.018388,
+        "fold": [
+          -0.062821,
+          0.001065,
+          0.013077
+        ],
+        "donor": [
+          -0.055659,
+          -0.071016,
+          -0.061789,
+          0.014023,
+          -0.011892,
+          0.002694,
+          0.019687,
+          0.01685
+        ],
+        "seed": [
+          -0.014963,
+          0.113691,
+          -0.12507,
+          0.0047,
+          -0.070298
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 4,
+        "n_positive_rarity_or_negative_weighting_pairs": 26
+      }
+    },
+    "raw_own": {
+      "means": [
+        0.378186,
+        0.365444,
+        0.419117
+      ],
+      "rarity": {
+        "change": -0.012742,
+        "fold": [
+          -0.026358,
+          -0.060172,
+          0.032494
+        ],
+        "donor": [
+          0.000653,
+          -0.027942,
+          -0.051785,
+          -0.056971,
+          -0.063373,
+          0.029624,
+          0.040191,
+          0.027666
+        ],
+        "seed": [
+          -0.057687,
+          0.136242,
+          -0.146684,
+          -0.066131,
+          0.07055
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 4,
+        "n_positive_rarity_or_negative_weighting_pairs": 19
+      },
+      "weighting": {
+        "change": 0.053672,
+        "fold": [
+          0.098883,
+          0.064411,
+          0.001302
+        ],
+        "donor": [
+          0.091593,
+          0.100498,
+          0.104559,
+          0.054697,
+          0.074125,
+          0.0014,
+          -0.002797,
+          0.005304
+        ],
+        "seed": [
+          0.101568,
+          -0.033918,
+          0.12618,
+          0.062702,
+          0.01183
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 1,
+        "n_positive_rarity_or_negative_weighting_pairs": 17
+      }
+    },
+    "raw_other": {
+      "means": [
+        0.029698,
+        0.052561,
+        0.036636
+      ],
+      "rarity": {
+        "change": 0.022863,
+        "fold": [
+          0.012063,
+          0.031527,
+          0.027886
+        ],
+        "donor": [
+          0.01054,
+          0.014099,
+          0.011551,
+          0.025736,
+          0.037319,
+          0.023699,
+          0.02919,
+          0.030767
+        ],
+        "seed": [
+          -0.000397,
+          0.031877,
+          0.019192,
+          0.008436,
+          0.055205
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 33
+      },
+      "weighting": {
+        "change": -0.015925,
+        "fold": [
+          -0.003562,
+          -0.019079,
+          -0.026185
+        ],
+        "donor": [
+          -0.001666,
+          -0.006174,
+          -0.002846,
+          -0.015521,
+          -0.022637,
+          -0.027395,
+          -0.026476,
+          -0.024683
+        ],
+        "seed": [
+          -0.007044,
+          -0.028536,
+          0.011888,
+          -0.010808,
+          -0.045123
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 24
+      }
+    },
+    "total_positive": {
+      "means": [
+        0.666999,
+        0.760154,
+        0.733668
+      ],
+      "rarity": {
+        "change": 0.093155,
+        "fold": [
+          0.084642,
+          0.105219,
+          0.093624
+        ],
+        "donor": [
+          0.070251,
+          0.085343,
+          0.098332,
+          0.098053,
+          0.112386,
+          0.087195,
+          0.108107,
+          0.08557
+        ],
+        "seed": [
+          0.081834,
+          0.21239,
+          -0.02762,
+          0.057402,
+          0.141767
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 8,
+        "n_positive_rarity_or_negative_weighting_pairs": 33
+      },
+      "weighting": {
+        "change": -0.026486,
+        "fold": [
+          0.003827,
+          -0.068473,
+          -0.028807
+        ],
+        "donor": [
+          0.001193,
+          0.00385,
+          0.006437,
+          -0.06433,
+          -0.072616,
+          -0.032086,
+          -0.042393,
+          -0.011942
+        ],
+        "seed": [
+          -0.006502,
+          -0.085467,
+          0.019571,
+          -0.02332,
+          -0.036711
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 28
+      }
+    },
+    "rest": {
+      "means": [
+        0.419328,
+        0.466818,
+        0.398235
+      ],
+      "rarity": {
+        "change": 0.047491,
+        "fold": [
+          0.062946,
+          0.112049,
+          -0.011003
+        ],
+        "donor": [
+          0.024696,
+          0.062356,
+          0.101785,
+          0.115229,
+          0.108869,
+          -0.013101,
+          -0.004249,
+          -0.015659
+        ],
+        "seed": [
+          0.143138,
+          -0.106186,
+          0.175292,
+          0.109688,
+          -0.084479
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 26
+      },
+      "weighting": {
+        "change": -0.068583,
+        "fold": [
+          -0.124926,
+          -0.105378,
+          0.01229
+        ],
+        "donor": [
+          -0.135219,
+          -0.120978,
+          -0.118581,
+          -0.099126,
+          -0.111629,
+          0.013146,
+          0.005942,
+          0.017781
+        ],
+        "seed": [
+          -0.115455,
+          0.028074,
+          -0.213739,
+          -0.065413,
+          0.023619
+        ],
+        "n_positive_rarity_or_negative_weighting_donors": 5,
+        "n_positive_rarity_or_negative_weighting_pairs": 23
+      }
+    }
+  },
+  "order": [
+    "1000 cells at 5%",
+    "100 cells at 0.5%",
+    "100 cells at 5%"
+  ],
+  "note": "rarity = low minus high, weighting = weighted minus low. Sign counts describe increases with rarity or decreases with weighting for every metric. Only the primary mean replacement score carries directional hypotheses. Toy triples show min, mean, max."
+}

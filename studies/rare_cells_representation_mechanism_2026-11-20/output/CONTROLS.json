@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "controls": [
+    "dedicated",
+    "sparse_triangular",
+    "correlated_pooling",
+    "neglect",
+    "closed_gate",
+    "rotation_invariance"
+  ]
+}

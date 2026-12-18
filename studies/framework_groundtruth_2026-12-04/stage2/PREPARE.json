@@ -1,0 +1,751 @@
+{
+ "gates": {
+  "vd2": {
+   "antibody": "TCR-V-2",
+   "window": [
+    0.5,
+    2.75
+   ],
+   "bandwidth": 0.15
+  },
+  "va72": {
+   "antibody": "TCR-V-7.2",
+   "window": [
+    -0.75,
+    1.25
+   ],
+   "bandwidth": 0.15
+  },
+  "cd161": {
+   "antibody": "CD161",
+   "window": [
+    -0.5,
+    1.5
+   ],
+   "bandwidth": 0.15
+  }
+ },
+ "margin_for_K3": 0.25,
+ "donors": [
+  "P1",
+  "P2",
+  "P3",
+  "P4",
+  "P5",
+  "P6",
+  "P7",
+  "P8"
+ ],
+ "threshold_vd2": [
+  1.68125,
+  1.1524999999999999,
+  1.52375,
+  1.07375,
+  1.4674999999999998,
+  1.9625,
+  1.94,
+  2.0637499999999998
+ ],
+ "threshold_va72": [
+  0.3700000000000001,
+  0.20000000000000007,
+  0.3600000000000001,
+  0.14,
+  0.51,
+  0.48,
+  0.49,
+  0.48
+ ],
+ "threshold_cd161_among_va72_positive": [
+  0.56,
+  0.37,
+  0.25,
+  -0.47,
+  0.06000000000000005,
+  0.19000000000000006,
+  0.07999999999999996,
+  0.27
+ ],
+ "Vd2": {
+  "cells": 1619,
+  "by_donor": [
+   24,
+   568,
+   33,
+   67,
+   555,
+   179,
+   108,
+   85
+  ],
+  "near_threshold_cells": 6,
+  "near_threshold_gated_cells": 4,
+  "published_label_share_among_gated": 0.9907350216182829
+ },
+ "MAIT": {
+  "cells": 2712,
+  "by_donor": [
+   30,
+   222,
+   366,
+   1050,
+   225,
+   425,
+   272,
+   122
+  ],
+  "near_threshold_cells": 202,
+  "near_threshold_gated_cells": 110,
+  "published_label_share_among_gated": 0.9491150442477876
+ },
+ "units": [
+  {
+   "target": "Vd2",
+   "fold": 0,
+   "draw": 0,
+   "pool_cells": 36291,
+   "pool_target": 891,
+   "pool_other": 35400,
+   "training_cells": 36791,
+   "training_target": 927,
+   "unseen_target": 427,
+   "unseen_other_available": 7914,
+   "unseen_other_used": 7914,
+   "validation_target": 100,
+   "validation_cells": 16225,
+   "test_target": 592,
+   "test_cells": 20243,
+   "test_target_by_donor": {
+    "P1": 24,
+    "P2": 568
+   },
+   "target_cells_by_donor_t140": {
+    "P5": 84,
+    "P6": 27,
+    "P7": 17,
+    "P8": 12
+   }
+  },
+  {
+   "target": "Vd2",
+   "fold": 0,
+   "draw": 1,
+   "pool_cells": 36291,
+   "pool_target": 891,
+   "pool_other": 35400,
+   "training_cells": 36791,
+   "training_target": 927,
+   "unseen_target": 427,
+   "unseen_other_available": 7914,
+   "unseen_other_used": 7914,
+   "validation_target": 100,
+   "validation_cells": 16225,
+   "test_target": 592,
+   "test_cells": 20243,
+   "test_target_by_donor": {
+    "P1": 24,
+    "P2": 568
+   },
+   "target_cells_by_donor_t140": {
+    "P5": 84,
+    "P6": 27,
+    "P7": 17,
+    "P8": 12
+   }
+  },
+  {
+   "target": "Vd2",
+   "fold": 0,
+   "draw": 2,
+   "pool_cells": 36291,
+   "pool_target": 891,
+   "pool_other": 35400,
+   "training_cells": 36791,
+   "training_target": 927,
+   "unseen_target": 427,
+   "unseen_other_available": 7914,
+   "unseen_other_used": 7914,
+   "validation_target": 100,
+   "validation_cells": 16225,
+   "test_target": 592,
+   "test_cells": 20243,
+   "test_target_by_donor": {
+    "P1": 24,
+    "P2": 568
+   },
+   "target_cells_by_donor_t140": {
+    "P5": 84,
+    "P6": 27,
+    "P7": 17,
+    "P8": 12
+   }
+  },
+  {
+   "target": "MAIT",
+   "fold": 0,
+   "draw": 0,
+   "pool_cells": 36291,
+   "pool_target": 955,
+   "pool_other": 35336,
+   "training_cells": 36791,
+   "training_target": 1044,
+   "unseen_target": 544,
+   "unseen_other_available": 7797,
+   "unseen_other_used": 7797,
+   "validation_target": 1416,
+   "validation_cells": 16225,
+   "test_target": 252,
+   "test_cells": 20243,
+   "test_target_by_donor": {
+    "P1": 30,
+    "P2": 222
+   },
+   "target_cells_by_donor_t140": {
+    "P5": 31,
+    "P6": 57,
+    "P7": 36,
+    "P8": 16
+   }
+  },
+  {
+   "target": "MAIT",
+   "fold": 0,
+   "draw": 1,
+   "pool_cells": 36291,
+   "pool_target": 955,
+   "pool_other": 35336,
+   "training_cells": 36791,
+   "training_target": 1044,
+   "unseen_target": 544,
+   "unseen_other_available": 7797,
+   "unseen_other_used": 7797,
+   "validation_target": 1416,
+   "validation_cells": 16225,
+   "test_target": 252,
+   "test_cells": 20243,
+   "test_target_by_donor": {
+    "P1": 30,
+    "P2": 222
+   },
+   "target_cells_by_donor_t140": {
+    "P5": 31,
+    "P6": 57,
+    "P7": 36,
+    "P8": 16
+   }
+  },
+  {
+   "target": "MAIT",
+   "fold": 0,
+   "draw": 2,
+   "pool_cells": 36291,
+   "pool_target": 955,
+   "pool_other": 35336,
+   "training_cells": 36791,
+   "training_target": 1044,
+   "unseen_target": 544,
+   "unseen_other_available": 7797,
+   "unseen_other_used": 7797,
+   "validation_target": 1416,
+   "validation_cells": 16225,
+   "test_target": 252,
+   "test_cells": 20243,
+   "test_target_by_donor": {
+    "P1": 30,
+    "P2": 222
+   },
+   "target_cells_by_donor_t140": {
+    "P5": 31,
+    "P6": 57,
+    "P7": 36,
+    "P8": 16
+   }
+  },
+  {
+   "target": "Vd2",
+   "fold": 1,
+   "draw": 0,
+   "pool_cells": 42279,
+   "pool_target": 754,
+   "pool_other": 41525,
+   "training_cells": 42779,
+   "training_target": 785,
+   "unseen_target": 285,
+   "unseen_other_available": 14044,
+   "unseen_other_used": 14044,
+   "validation_target": 734,
+   "validation_cells": 14255,
+   "test_target": 100,
+   "test_cells": 16225,
+   "test_target_by_donor": {
+    "P3": 33,
+    "P4": 67
+   },
+   "target_cells_by_donor_t140": {
+    "P1": 5,
+    "P2": 101,
+    "P7": 19,
+    "P8": 15
+   }
+  },
+  {
+   "target": "Vd2",
+   "fold": 1,
+   "draw": 1,
+   "pool_cells": 42279,
+   "pool_target": 754,
+   "pool_other": 41525,
+   "training_cells": 42779,
+   "training_target": 785,
+   "unseen_target": 285,
+   "unseen_other_available": 14044,
+   "unseen_other_used": 14044,
+   "validation_target": 734,
+   "validation_cells": 14255,
+   "test_target": 100,
+   "test_cells": 16225,
+   "test_target_by_donor": {
+    "P3": 33,
+    "P4": 67
+   },
+   "target_cells_by_donor_t140": {
+    "P1": 5,
+    "P2": 101,
+    "P7": 19,
+    "P8": 15
+   }
+  },
+  {
+   "target": "Vd2",
+   "fold": 1,
+   "draw": 2,
+   "pool_cells": 42279,
+   "pool_target": 754,
+   "pool_other": 41525,
+   "training_cells": 42779,
+   "training_target": 785,
+   "unseen_target": 285,
+   "unseen_other_available": 14044,
+   "unseen_other_used": 14044,
+   "validation_target": 734,
+   "validation_cells": 14255,
+   "test_target": 100,
+   "test_cells": 16225,
+   "test_target_by_donor": {
+    "P3": 33,
+    "P4": 67
+   },
+   "target_cells_by_donor_t140": {
+    "P1": 5,
+    "P2": 101,
+    "P7": 19,
+    "P8": 15
+   }
+  },
+  {
+   "target": "MAIT",
+   "fold": 1,
+   "draw": 0,
+   "pool_cells": 42279,
+   "pool_target": 557,
+   "pool_other": 41722,
+   "training_cells": 42779,
+   "training_target": 646,
+   "unseen_target": 146,
+   "unseen_other_available": 14183,
+   "unseen_other_used": 14183,
+   "validation_target": 650,
+   "validation_cells": 14255,
+   "test_target": 1416,
+   "test_cells": 16225,
+   "test_target_by_donor": {
+    "P3": 366,
+    "P4": 1050
+   },
+   "target_cells_by_donor_t140": {
+    "P1": 7,
+    "P2": 48,
+    "P7": 58,
+    "P8": 27
+   }
+  },
+  {
+   "target": "MAIT",
+   "fold": 1,
+   "draw": 1,
+   "pool_cells": 42279,
+   "pool_target": 557,
+   "pool_other": 41722,
+   "training_cells": 42779,
+   "training_target": 646,
+   "unseen_target": 146,
+   "unseen_other_available": 14183,
+   "unseen_other_used": 14183,
+   "validation_target": 650,
+   "validation_cells": 14255,
+   "test_target": 1416,
+   "test_cells": 16225,
+   "test_target_by_donor": {
+    "P3": 366,
+    "P4": 1050
+   },
+   "target_cells_by_donor_t140": {
+    "P1": 7,
+    "P2": 48,
+    "P7": 58,
+    "P8": 27
+   }
+  },
+  {
+   "target": "MAIT",
+   "fold": 1,
+   "draw": 2,
+   "pool_cells": 42279,
+   "pool_target": 557,
+   "pool_other": 41722,
+   "training_cells": 42779,
+   "training_target": 646,
+   "unseen_target": 146,
+   "unseen_other_available": 14183,
+   "unseen_other_used": 14183,
+   "validation_target": 650,
+   "validation_cells": 14255,
+   "test_target": 1416,
+   "test_cells": 16225,
+   "test_target_by_donor": {
+    "P3": 366,
+    "P4": 1050
+   },
+   "target_cells_by_donor_t140": {
+    "P1": 7,
+    "P2": 48,
+    "P7": 58,
+    "P8": 27
+   }
+  },
+  {
+   "target": "Vd2",
+   "fold": 2,
+   "draw": 0,
+   "pool_cells": 35968,
+   "pool_target": 625,
+   "pool_other": 35343,
+   "training_cells": 36468,
+   "training_target": 692,
+   "unseen_target": 192,
+   "unseen_other_available": 7826,
+   "unseen_other_used": 7826,
+   "validation_target": 193,
+   "validation_cells": 22536,
+   "test_target": 734,
+   "test_cells": 14255,
+   "test_target_by_donor": {
+    "P5": 555,
+    "P6": 179
+   },
+   "target_cells_by_donor_t140": {
+    "P1": 5,
+    "P2": 116,
+    "P3": 7,
+    "P4": 12
+   }
+  },
+  {
+   "target": "Vd2",
+   "fold": 2,
+   "draw": 1,
+   "pool_cells": 35968,
+   "pool_target": 625,
+   "pool_other": 35343,
+   "training_cells": 36468,
+   "training_target": 692,
+   "unseen_target": 192,
+   "unseen_other_available": 7826,
+   "unseen_other_used": 7826,
+   "validation_target": 193,
+   "validation_cells": 22536,
+   "test_target": 734,
+   "test_cells": 14255,
+   "test_target_by_donor": {
+    "P5": 555,
+    "P6": 179
+   },
+   "target_cells_by_donor_t140": {
+    "P1": 5,
+    "P2": 116,
+    "P3": 7,
+    "P4": 12
+   }
+  },
+  {
+   "target": "Vd2",
+   "fold": 2,
+   "draw": 2,
+   "pool_cells": 35968,
+   "pool_target": 625,
+   "pool_other": 35343,
+   "training_cells": 36468,
+   "training_target": 692,
+   "unseen_target": 192,
+   "unseen_other_available": 7826,
+   "unseen_other_used": 7826,
+   "validation_target": 193,
+   "validation_cells": 22536,
+   "test_target": 734,
+   "test_cells": 14255,
+   "test_target_by_donor": {
+    "P5": 555,
+    "P6": 179
+   },
+   "target_cells_by_donor_t140": {
+    "P1": 5,
+    "P2": 116,
+    "P3": 7,
+    "P4": 12
+   }
+  },
+  {
+   "target": "MAIT",
+   "fold": 2,
+   "draw": 0,
+   "pool_cells": 35968,
+   "pool_target": 1570,
+   "pool_other": 34398,
+   "training_cells": 36468,
+   "training_target": 1668,
+   "unseen_target": 1168,
+   "unseen_other_available": 6850,
+   "unseen_other_used": 6850,
+   "validation_target": 394,
+   "validation_cells": 22536,
+   "test_target": 650,
+   "test_cells": 14255,
+   "test_target_by_donor": {
+    "P5": 225,
+    "P6": 425
+   },
+   "target_cells_by_donor_t140": {
+    "P1": 3,
+    "P2": 18,
+    "P3": 31,
+    "P4": 88
+   }
+  },
+  {
+   "target": "MAIT",
+   "fold": 2,
+   "draw": 1,
+   "pool_cells": 35968,
+   "pool_target": 1570,
+   "pool_other": 34398,
+   "training_cells": 36468,
+   "training_target": 1668,
+   "unseen_target": 1168,
+   "unseen_other_available": 6850,
+   "unseen_other_used": 6850,
+   "validation_target": 394,
+   "validation_cells": 22536,
+   "test_target": 650,
+   "test_cells": 14255,
+   "test_target_by_donor": {
+    "P5": 225,
+    "P6": 425
+   },
+   "target_cells_by_donor_t140": {
+    "P1": 3,
+    "P2": 18,
+    "P3": 31,
+    "P4": 88
+   }
+  },
+  {
+   "target": "MAIT",
+   "fold": 2,
+   "draw": 2,
+   "pool_cells": 35968,
+   "pool_target": 1570,
+   "pool_other": 34398,
+   "training_cells": 36468,
+   "training_target": 1668,
+   "unseen_target": 1168,
+   "unseen_other_available": 6850,
+   "unseen_other_used": 6850,
+   "validation_target": 394,
+   "validation_cells": 22536,
+   "test_target": 650,
+   "test_cells": 14255,
+   "test_target_by_donor": {
+    "P5": 225,
+    "P6": 425
+   },
+   "target_cells_by_donor_t140": {
+    "P1": 3,
+    "P2": 18,
+    "P3": 31,
+    "P4": 88
+   }
+  },
+  {
+   "target": "Vd2",
+   "fold": 3,
+   "draw": 0,
+   "pool_cells": 29980,
+   "pool_target": 769,
+   "pool_other": 29211,
+   "training_cells": 30480,
+   "training_target": 834,
+   "unseen_target": 334,
+   "unseen_other_available": 1696,
+   "unseen_other_used": 1696,
+   "validation_target": 592,
+   "validation_cells": 20243,
+   "test_target": 193,
+   "test_cells": 22536,
+   "test_target_by_donor": {
+    "P7": 108,
+    "P8": 85
+   },
+   "target_cells_by_donor_t140": {
+    "P3": 6,
+    "P4": 11,
+    "P5": 94,
+    "P6": 29
+   }
+  },
+  {
+   "target": "Vd2",
+   "fold": 3,
+   "draw": 1,
+   "pool_cells": 29980,
+   "pool_target": 769,
+   "pool_other": 29211,
+   "training_cells": 30480,
+   "training_target": 834,
+   "unseen_target": 334,
+   "unseen_other_available": 1696,
+   "unseen_other_used": 1696,
+   "validation_target": 592,
+   "validation_cells": 20243,
+   "test_target": 193,
+   "test_cells": 22536,
+   "test_target_by_donor": {
+    "P7": 108,
+    "P8": 85
+   },
+   "target_cells_by_donor_t140": {
+    "P3": 6,
+    "P4": 11,
+    "P5": 94,
+    "P6": 29
+   }
+  },
+  {
+   "target": "Vd2",
+   "fold": 3,
+   "draw": 2,
+   "pool_cells": 29980,
+   "pool_target": 769,
+   "pool_other": 29211,
+   "training_cells": 30480,
+   "training_target": 834,
+   "unseen_target": 334,
+   "unseen_other_available": 1696,
+   "unseen_other_used": 1696,
+   "validation_target": 592,
+   "validation_cells": 20243,
+   "test_target": 193,
+   "test_cells": 22536,
+   "test_target_by_donor": {
+    "P7": 108,
+    "P8": 85
+   },
+   "target_cells_by_donor_t140": {
+    "P3": 6,
+    "P4": 11,
+    "P5": 94,
+    "P6": 29
+   }
+  },
+  {
+   "target": "MAIT",
+   "fold": 3,
+   "draw": 0,
+   "pool_cells": 29980,
+   "pool_target": 1968,
+   "pool_other": 28012,
+   "training_cells": 30480,
+   "training_target": 2066,
+   "unseen_target": 1566,
+   "unseen_other_available": 464,
+   "unseen_other_used": 464,
+   "validation_target": 252,
+   "validation_cells": 20243,
+   "test_target": 394,
+   "test_cells": 22536,
+   "test_target_by_donor": {
+    "P7": 272,
+    "P8": 122
+   },
+   "target_cells_by_donor_t140": {
+    "P3": 25,
+    "P4": 71,
+    "P5": 15,
+    "P6": 29
+   }
+  },
+  {
+   "target": "MAIT",
+   "fold": 3,
+   "draw": 1,
+   "pool_cells": 29980,
+   "pool_target": 1968,
+   "pool_other": 28012,
+   "training_cells": 30480,
+   "training_target": 2066,
+   "unseen_target": 1566,
+   "unseen_other_available": 464,
+   "unseen_other_used": 464,
+   "validation_target": 252,
+   "validation_cells": 20243,
+   "test_target": 394,
+   "test_cells": 22536,
+   "test_target_by_donor": {
+    "P7": 272,
+    "P8": 122
+   },
+   "target_cells_by_donor_t140": {
+    "P3": 25,
+    "P4": 71,
+    "P5": 15,
+    "P6": 29
+   }
+  },
+  {
+   "target": "MAIT",
+   "fold": 3,
+   "draw": 2,
+   "pool_cells": 29980,
+   "pool_target": 1968,
+   "pool_other": 28012,
+   "training_cells": 30480,
+   "training_target": 2066,
+   "unseen_target": 1566,
+   "unseen_other_available": 464,
+   "unseen_other_used": 464,
+   "validation_target": 252,
+   "validation_cells": 20243,
+   "test_target": 394,
+   "test_cells": 22536,
+   "test_target_by_donor": {
+    "P7": 272,
+    "P8": 122
+   },
+   "target_cells_by_donor_t140": {
+    "P3": 25,
+    "P4": 71,
+    "P5": 15,
+    "P6": 29
+   }
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "dense_low_rank": {
+  "rank_WtW": 5,
+  "n_inputs": 40,
+  "hidden": 5,
+  "criterion_WtW_singular": true,
+  "mean_feature_dimensionality_relu": 0.12499994580989489,
+  "mean_feature_dimensionality_pca": 0.12499999999999992,
+  "max_abs_cosine_mean": 0.8963651605480439,
+  "pca_test_mse": 0.0020100359680069236,
+  "relu_test_mse": 0.002016947863152215,
+  "relu_over_pca": 1.0034386922698428,
+  "inputs_recovered_r2_above_half_pca": 39,
+  "inputs_recovered_r2_above_half_relu": 39,
+  "columns_with_norm_above_half": 1,
+  "negative_bias_fraction": 0.3,
+  "closed_when_absent": 0.0,
+  "closed_when_present": 0.0
+ },
+ "sparse_independent": {
+  "rank_WtW": 5,
+  "n_inputs": 40,
+  "hidden": 5,
+  "criterion_WtW_singular": true,
+  "mean_feature_dimensionality_relu": 0.12489724574178918,
+  "mean_feature_dimensionality_pca": 0.12500000000000003,
+  "max_abs_cosine_mean": 0.933997523054499,
+  "pca_test_mse": 0.008591484389642063,
+  "relu_test_mse": 0.005858642338002736,
+  "relu_over_pca": 0.6819127024272947,
+  "inputs_recovered_r2_above_half_pca": 3,
+  "inputs_recovered_r2_above_half_relu": 25,
+  "columns_with_norm_above_half": 29,
+  "negative_bias_fraction": 0.8,
+  "closed_when_absent": 0.7722857776242595,
+  "closed_when_present": 0.35193168628751453
+ }
+}

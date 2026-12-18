@@ -1,0 +1,108 @@
+
+== blood Vd2 | held-out separation: validation | 672 records, 55 test donors (or sites, sections) with FPR of zero out of 1344 ==
+ pca
+   not weighted       n  108 | D_fit 3.23  D_held 3.20  D_imp 2.26 | D_held - D_imp +0.94 (within 0.3 in   3%) | D_fit - D_imp +0.98 | precision at 0.5%: measured 0.264, from D_held 0.697, from D_fit 0.678, mean absolute difference 0.434 and 0.415 | at 5%: measured 0.657, from D_held 0.908, from D_fit 0.876
+   weighted, safe     n  100 | D_fit 4.47  D_held 3.74  D_imp 2.58 | D_held - D_imp +1.16 (within 0.3 in   6%) | D_fit - D_imp +1.89 | precision at 0.5%: measured 0.459, from D_held 0.754, from D_fit 0.772, mean absolute difference 0.295 and 0.313 | at 5%: measured 0.758, from D_held 0.907, from D_fit 0.884
+   weighted, between  n   41 | D_fit 6.02  D_held 4.00  D_imp 2.88 | D_held - D_imp +1.11 (within 0.3 in   7%) | D_fit - D_imp +3.14 | precision at 0.5%: measured 0.562, from D_held 0.946, from D_fit 0.996, mean absolute difference 0.384 and 0.434 | at 5%: measured 0.900, from D_held 0.994, from D_fit 1.000
+   weighted, unsafe   n   87 | D_fit 7.98  D_held 4.04  D_imp 2.90 | D_held - D_imp +1.14 (within 0.3 in   1%) | D_fit - D_imp +5.08 | precision at 0.5%: measured 0.585, from D_held 0.960, from D_fit 1.000, mean absolute difference 0.376 and 0.415 | at 5%: measured 0.918, from D_held 0.995, from D_fit 1.000
+   rank correlation of D_held with D_imp across the conditions of a unit: mean 0.92, lowest 0.70, 12 units
+   rank correlation of D_fit with D_imp across the conditions of a unit: mean 0.76, lowest 0.72, 12 units
+   natural frequency by dimension (condition A, N): d | D_fit | D_held | D_imp | precision at 0.5%%: from D_fit, from D_held, measured
+     d=5   | 1.72 | 2.04 | 1.31 | 0.080, 0.149, 0.032
+     d=10  | 2.17 | 2.51 | 1.64 | 0.172, 0.339, 0.054
+     d=25  | 2.95 | 3.07 | 2.22 | 0.609, 0.674, 0.178
+     d=50  | 3.25 | 3.26 | 2.33 | 0.793, 0.783, 0.231
+     d=100 | 3.37 | 3.35 | 2.36 | 0.853, 0.829, 0.246
+     d=200 | 3.57 | 3.48 | 2.38 | 0.923, 0.882, 0.258
+ relu
+   not weighted       n  108 | D_fit 3.49  D_held 3.45  D_imp 2.46 | D_held - D_imp +1.00 (within 0.3 in   9%) | D_fit - D_imp +1.03 | precision at 0.5%: measured 0.404, from D_held 0.755, from D_fit 0.774, mean absolute difference 0.351 and 0.371 | at 5%: measured 0.743, from D_held 0.913, from D_fit 0.888
+   weighted, safe     n  100 | D_fit 4.60  D_held 3.95  D_imp 2.79 | D_held - D_imp +1.16 (within 0.3 in  10%) | D_fit - D_imp +1.81 | precision at 0.5%: measured 0.583, from D_held 0.800, from D_fit 0.795, mean absolute difference 0.242 and 0.215 | at 5%: measured 0.846, from D_held 0.921, from D_fit 0.896
+   weighted, between  n   41 | D_fit 6.16  D_held 4.16  D_imp 3.02 | D_held - D_imp +1.14 (within 0.3 in   7%) | D_fit - D_imp +3.15 | precision at 0.5%: measured 0.653, from D_held 0.970, from D_fit 0.998, mean absolute difference 0.317 and 0.346 | at 5%: measured 0.936, from D_held 0.997, from D_fit 1.000
+   weighted, unsafe   n   87 | D_fit 9.91  D_held 4.57  D_imp 3.04 | D_held - D_imp +1.52 (within 0.3 in   0%) | D_fit - D_imp +6.87 | precision at 0.5%: measured 0.678, from D_held 0.987, from D_fit 1.000, mean absolute difference 0.309 and 0.322 | at 5%: measured 0.943, from D_held 0.999, from D_fit 1.000
+   rank correlation of D_held with D_imp across the conditions of a unit: mean 0.79, lowest 0.46, 12 units
+   rank correlation of D_fit with D_imp across the conditions of a unit: mean 0.65, lowest 0.47, 12 units
+   natural frequency by dimension (condition A, N): d | D_fit | D_held | D_imp | precision at 0.5%%: from D_fit, from D_held, measured
+     d=5   | 1.69 | 1.98 | 1.27 | 0.073, 0.129, 0.029
+     d=10  | 2.16 | 2.49 | 1.59 | 0.179, 0.326, 0.052
+     d=25  | 3.37 | 3.43 | 2.66 | 0.856, 0.845, 0.409
+     d=50  | 3.84 | 3.78 | 2.79 | 0.974, 0.943, 0.566
+     d=100 | 4.07 | 3.99 | 2.84 | 0.989, 0.975, 0.594
+     d=200 | 4.33 | 4.20 | 2.84 | 0.997, 0.989, 0.573
+
+== blood MAIT | held-out separation: validation | 672 records, 1 test donors (or sites, sections) with FPR of zero out of 1344 ==
+ pca
+   not weighted       n  108 | D_fit 4.18  D_held 4.20  D_imp 2.83 | D_held - D_imp +1.37 (within 0.3 in  14%) | D_fit - D_imp +1.35 | precision at 0.5%: measured 0.541, from D_held 0.883, from D_fit 0.867, mean absolute difference 0.344 and 0.328 | at 5%: measured 0.885, from D_held 0.952, from D_fit 0.942
+   weighted, safe     n  102 | D_fit 5.09  D_held 4.68  D_imp 2.88 | D_held - D_imp +1.80 (within 0.3 in  12%) | D_fit - D_imp +2.20 | precision at 0.5%: measured 0.561, from D_held 0.899, from D_fit 0.909, mean absolute difference 0.337 and 0.360 | at 5%: measured 0.905, from D_held 0.968, from D_fit 0.964
+   weighted, between  n   42 | D_fit 6.25  D_held 4.92  D_imp 3.01 | D_held - D_imp +1.92 (within 0.3 in   0%) | D_fit - D_imp +3.24 | precision at 0.5%: measured 0.637, from D_held 0.999, from D_fit 1.000, mean absolute difference 0.362 and 0.363 | at 5%: measured 0.943, from D_held 1.000, from D_fit 1.000
+   weighted, unsafe   n   84 | D_fit 7.51  D_held 4.91  D_imp 2.97 | D_held - D_imp +1.94 (within 0.3 in   0%) | D_fit - D_imp +4.54 | precision at 0.5%: measured 0.616, from D_held 0.999, from D_fit 1.000, mean absolute difference 0.383 and 0.384 | at 5%: measured 0.938, from D_held 1.000, from D_fit 1.000
+   rank correlation of D_held with D_imp across the conditions of a unit: mean 0.72, lowest 0.25, 12 units
+   rank correlation of D_fit with D_imp across the conditions of a unit: mean 0.43, lowest 0.05, 12 units
+   natural frequency by dimension (condition A, N): d | D_fit | D_held | D_imp | precision at 0.5%%: from D_fit, from D_held, measured
+     d=5   | 1.96 | 2.17 | 1.94 | 0.119, 0.220, 0.113
+     d=10  | 3.15 | 3.39 | 2.75 | 0.704, 0.772, 0.458
+     d=25  | 4.11 | 4.14 | 2.92 | 0.989, 0.977, 0.580
+     d=50  | 4.53 | 4.57 | 2.99 | 0.998, 0.995, 0.626
+     d=100 | 4.65 | 4.66 | 2.99 | 0.999, 0.997, 0.628
+     d=200 | 4.80 | 4.78 | 2.97 | 1.000, 0.998, 0.615
+ relu
+   not weighted       n  108 | D_fit 4.14  D_held 4.19  D_imp 2.84 | D_held - D_imp +1.35 (within 0.3 in  14%) | D_fit - D_imp +1.30 | precision at 0.5%: measured 0.550, from D_held 0.876, from D_fit 0.864, mean absolute difference 0.329 and 0.316 | at 5%: measured 0.884, from D_held 0.950, from D_fit 0.940
+   weighted, safe     n  102 | D_fit 5.11  D_held 4.73  D_imp 2.92 | D_held - D_imp +1.80 (within 0.3 in  12%) | D_fit - D_imp +2.18 | precision at 0.5%: measured 0.590, from D_held 0.892, from D_fit 0.896, mean absolute difference 0.305 and 0.321 | at 5%: measured 0.914, from D_held 0.967, from D_fit 0.963
+   weighted, between  n   42 | D_fit 6.43  D_held 4.92  D_imp 3.03 | D_held - D_imp +1.88 (within 0.3 in   0%) | D_fit - D_imp +3.40 | precision at 0.5%: measured 0.658, from D_held 0.998, from D_fit 1.000, mean absolute difference 0.340 and 0.342 | at 5%: measured 0.947, from D_held 1.000, from D_fit 1.000
+   weighted, unsafe   n   84 | D_fit 9.39  D_held 4.95  D_imp 2.91 | D_held - D_imp +2.03 (within 0.3 in   0%) | D_fit - D_imp +6.47 | precision at 0.5%: measured 0.580, from D_held 0.997, from D_fit 1.000, mean absolute difference 0.417 and 0.420 | at 5%: measured 0.930, from D_held 1.000, from D_fit 1.000
+   rank correlation of D_held with D_imp across the conditions of a unit: mean 0.72, lowest 0.43, 12 units
+   rank correlation of D_fit with D_imp across the conditions of a unit: mean 0.24, lowest 0.12, 12 units
+   natural frequency by dimension (condition A, N): d | D_fit | D_held | D_imp | precision at 0.5%%: from D_fit, from D_held, measured
+     d=5   | 1.93 | 2.15 | 1.91 | 0.113, 0.205, 0.105
+     d=10  | 3.10 | 3.32 | 2.67 | 0.684, 0.741, 0.405
+     d=25  | 4.12 | 4.14 | 3.01 | 0.990, 0.979, 0.642
+     d=50  | 4.63 | 4.74 | 3.05 | 0.999, 0.998, 0.669
+     d=100 | 4.80 | 4.91 | 3.02 | 0.999, 0.999, 0.655
+     d=200 | 4.99 | 5.10 | 3.03 | 1.000, 1.000, 0.657
+
+== marrow cDC2 | held-out separation: unseen | 288 records, 57 test donors (or sites, sections) with FPR of zero out of 576 ==
+ pca
+   not weighted       n   48 | D_fit 4.91  D_held 4.90  D_imp 2.56 | D_held - D_imp +2.34 (within 0.3 in  17%) | D_fit - D_imp +2.36 | precision at 0.5%: measured 0.422, from D_held 0.599, from D_fit 0.602, mean absolute difference 0.242 and 0.249 | at 5%: measured 0.748, from D_held 0.792, from D_fit 0.790
+   weighted, safe     n   66 | D_fit 5.98  D_held 5.32  D_imp 2.83 | D_held - D_imp +2.50 (within 0.3 in   5%) | D_fit - D_imp +3.15 | precision at 0.5%: measured 0.547, from D_held 0.790, from D_fit 0.800, mean absolute difference 0.320 and 0.328 | at 5%: measured 0.864, from D_held 0.894, from D_fit 0.900
+   weighted, between  n    6 | D_fit 6.82  D_held 6.12  D_imp 3.11 | D_held - D_imp +3.01 (within 0.3 in   0%) | D_fit - D_imp +3.71 | precision at 0.5%: measured 0.724, from D_held 0.999, from D_fit 1.000, mean absolute difference 0.275 and 0.276 | at 5%: measured 0.947, from D_held 1.000, from D_fit 1.000
+   weighted, unsafe   n   24 | D_fit 10.78  D_held 8.59  D_imp 3.08 | D_held - D_imp +5.51 (within 0.3 in   0%) | D_fit - D_imp +7.70 | precision at 0.5%: measured 0.720, from D_held 1.000, from D_fit 1.000, mean absolute difference 0.280 and 0.280 | at 5%: measured 0.951, from D_held 1.000, from D_fit 1.000
+   rank correlation of D_held with D_imp across the conditions of a unit: mean 0.79, lowest 0.60, 12 units
+   rank correlation of D_fit with D_imp across the conditions of a unit: mean 0.78, lowest 0.59, 12 units
+   natural frequency by dimension (condition A, N): d | D_fit | D_held | D_imp | precision at 0.5%%: from D_fit, from D_held, measured
+     d=5   | 1.76 | 1.75 | 1.87 | 0.106, 0.100, 0.121
+     d=10  | 2.41 | 2.43 | 2.16 | 0.302, 0.297, 0.169
+     d=50  | 7.44 | 7.46 | 3.14 | 1.000, 1.000, 0.707
+     d=200 | 8.03 | 7.95 | 3.05 | 1.000, 1.000, 0.691
+ relu
+   not weighted       n   48 | D_fit 4.75  D_held 4.83  D_imp 2.69 | D_held - D_imp +2.14 (within 0.3 in   6%) | D_fit - D_imp +2.06 | precision at 0.5%: measured 0.491, from D_held 0.624, from D_fit 0.627, mean absolute difference 0.295 and 0.301 | at 5%: measured 0.810, from D_held 0.817, from D_fit 0.815
+   weighted, safe     n   66 | D_fit 5.26  D_held 4.75  D_imp 2.89 | D_held - D_imp +1.83 (within 0.3 in  23%) | D_fit - D_imp +2.35 | precision at 0.5%: measured 0.581, from D_held 0.732, from D_fit 0.773, mean absolute difference 0.305 and 0.318 | at 5%: measured 0.907, from D_held 0.902, from D_fit 0.914
+   weighted, between  n    6 | D_fit 5.65  D_held 5.18  D_imp 3.13 | D_held - D_imp +2.05 (within 0.3 in  17%) | D_fit - D_imp +2.52 | precision at 0.5%: measured 0.742, from D_held 0.950, from D_fit 0.988, mean absolute difference 0.208 and 0.246 | at 5%: measured 0.939, from D_held 0.995, from D_fit 0.999
+   weighted, unsafe   n   24 | D_fit 11.27  D_held 9.02  D_imp 3.11 | D_held - D_imp +5.99 (within 0.3 in   0%) | D_fit - D_imp +8.25 | precision at 0.5%: measured 0.724, from D_held 1.000, from D_fit 1.000, mean absolute difference 0.276 and 0.276 | at 5%: measured 0.953, from D_held 1.000, from D_fit 1.000
+   rank correlation of D_held with D_imp across the conditions of a unit: mean 0.79, lowest 0.65, 12 units
+   rank correlation of D_fit with D_imp across the conditions of a unit: mean 0.79, lowest 0.65, 12 units
+   natural frequency by dimension (condition A, N): d | D_fit | D_held | D_imp | precision at 0.5%%: from D_fit, from D_held, measured
+     d=5   | 1.84 | 1.83 | 1.92 | 0.118, 0.109, 0.141
+     d=10  | 2.58 | 2.59 | 2.66 | 0.392, 0.387, 0.414
+     d=50  | 7.08 | 7.20 | 3.10 | 1.000, 1.000, 0.719
+     d=200 | 7.51 | 7.69 | 3.07 | 1.000, 1.000, 0.692
+
+== kidney sections | held-out separation: test | 180 records, 0 test donors (or sites, sections) with FPR of zero out of 450 ==
+ pca
+   not weighted       n   72 | D_fit 2.61  D_held 2.67  D_imp 1.79 | D_held - D_imp +0.88 (within 0.3 in  25%) | D_fit - D_imp +0.82 | precision at 0.5%: measured 0.096, from D_held 0.443, from D_fit 0.433, mean absolute difference 0.364 and 0.362 | at 5%: measured 0.464, from D_held 0.720, from D_fit 0.651
+   weighted, safe     n   12 | D_fit 1.43  D_held 1.78  D_imp 1.47 | D_held - D_imp +0.31 (within 0.3 in  50%) | D_fit - D_imp -0.03 | precision at 0.5%: measured 0.062, from D_held 0.114, from D_fit 0.038, mean absolute difference 0.082 and 0.049 | at 5%: measured 0.353, from D_held 0.445, from D_fit 0.275
+   weighted, between  n   12 | D_fit 3.67  D_held 2.82  D_imp 1.92 | D_held - D_imp +0.89 (within 0.3 in  25%) | D_fit - D_imp +1.75 | precision at 0.5%: measured 0.116, from D_held 0.529, from D_fit 0.894, mean absolute difference 0.418 and 0.778 | at 5%: measured 0.518, from D_held 0.868, from D_fit 0.986
+   weighted, unsafe   n   12 | D_fit 6.47  D_held 3.60  D_imp 2.03 | D_held - D_imp +1.57 (within 0.3 in   0%) | D_fit - D_imp +4.44 | precision at 0.5%: measured 0.133, from D_held 0.863, from D_fit 1.000, mean absolute difference 0.730 and 0.867 | at 5%: measured 0.552, from D_held 0.983, from D_fit 1.000
+   rank correlation of D_held with D_imp across the conditions of a unit: mean 0.93, lowest 0.87, 12 units
+   rank correlation of D_fit with D_imp across the conditions of a unit: mean 0.87, lowest 0.73, 12 units
+   natural frequency by dimension (condition A, N): d | D_fit | D_held | D_imp | precision at 0.5%%: from D_fit, from D_held, measured
+     d=5   | 1.29 | 1.72 | 1.39 | 0.028, 0.106, 0.054
+     d=10  | 2.18 | 2.29 | 1.82 | 0.173, 0.233, 0.087
+     d=50  | 3.97 | 3.79 | 2.09 | 0.975, 0.923, 0.143
+ relu
+   not weighted       n   48 | D_fit 2.71  D_held 2.88  D_imp 1.81 | D_held - D_imp +1.07 (within 0.3 in  25%) | D_fit - D_imp +0.90 | precision at 0.5%: measured 0.107, from D_held 0.545, from D_fit 0.506, mean absolute difference 0.450 and 0.451 | at 5%: measured 0.484, from D_held 0.747, from D_fit 0.621
+   weighted, safe     n   12 | D_fit 1.48  D_held 1.96  D_imp 1.60 | D_held - D_imp +0.36 (within 0.3 in  50%) | D_fit - D_imp -0.12 | precision at 0.5%: measured 0.081, from D_held 0.170, from D_fit 0.040, mean absolute difference 0.119 and 0.067 | at 5%: measured 0.407, from D_held 0.531, from D_fit 0.291
+   weighted, unsafe   n   12 | D_fit 7.19  D_held 3.54  D_imp 1.92 | D_held - D_imp +1.62 (within 0.3 in   0%) | D_fit - D_imp +5.28 | precision at 0.5%: measured 0.103, from D_held 0.826, from D_fit 1.000, mean absolute difference 0.723 and 0.897 | at 5%: measured 0.494, from D_held 0.975, from D_fit 1.000
+   rank correlation of D_held with D_imp across the conditions of a unit: mean 0.77, lowest -0.14, 12 units
+   rank correlation of D_fit with D_imp across the conditions of a unit: mean 0.54, lowest -0.49, 12 units
+   natural frequency by dimension (condition A, N): d | D_fit | D_held | D_imp | precision at 0.5%%: from D_fit, from D_held, measured
+     d=5   | 1.34 | 1.85 | 1.51 | 0.031, 0.149, 0.070
+     d=50  | 3.92 | 3.83 | 2.11 | 0.971, 0.928, 0.147

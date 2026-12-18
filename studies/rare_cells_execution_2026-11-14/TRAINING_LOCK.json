@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-14",
+  "status": "locked after numerical checks; before width selection and main fits",
+  "model": "tied linear encoder, decoder ReLU; matched linear-output baseline",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0,
+  "epochs": 400,
+  "batch_size": 512,
+  "checkpoint": "lowest unweighted validation MSE, earliest exact tie",
+  "initialization": "W iid Normal(0, variance=1/G), b=0",
+  "precision": "float32, TF32 disabled, deterministic CUDA operations",
+  "mean_weight": 1.0,
+  "width_candidates": [8, 16, 32, 64, 128],
+  "width_seeds": [100, 101, 102],
+  "main_seeds": [0, 1, 2, 3, 4],
+  "n_biological_train": 20000,
+  "n_synthetic_train": 2400,
+  "width_targets": [0.5, 0.9],
+  "width_gate": "positive best validation gain and distinct selected widths in every fold",
+  "development_evidence": "NUMERICAL_RESULTS.json: linear final excess is 0.002317 of mean-to-PCA gain; repeatability parameter difference is 0",
+  "limitations": "fixed optimization budget, not a proof of convergence; one-fold runtime check, not a full-grid timing measurement"
+}

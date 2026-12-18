@@ -1,0 +1,19 @@
+{
+  "body_pages": 5,
+  "references_pages": 1,
+  "citations": 12,
+  "clean_rebuild_matches": true,
+  "pdf_sha256": "c2e2c9f4eab9fe4c95e50d7699fa75d6a8db851c20834fc0d758d03f3ecc50a1",
+  "zip_sha256": "44757d13b7b4bac4515bc40370a5ff50fdfa96f43d0e0e2517ef079c21af5fbd",
+  "files": {
+    "main.tex": "69e37d3441f75f330fb5f8058d20d7b382cead9e6aa16394dade61922e74fa9d",
+    "references.bib": "15a7abf00c61cdb98919b8706ac986d8d88592f7a114473a8791a467d0a9f7a9",
+    "neurons.pdf": "6956400b83004d86c26c5deae708a1313f40835026e22c64e838595fa06e804d",
+    "reliance.pdf": "ef3b31ceff975b649a6d62ec8ca8c26a8df3cb62d7ef3fbb473f415d1524930f",
+    "neurips_2026.sty": "c3fc2894e83d2517ca18b66741d6c595986d97957dc08ec08bb2125a7ec4555a",
+    "trimspaces.sty": "8e9907a5787d119339d60775c68d4a42e84f0b3993acf567600440dd161c52f8",
+    "environ.sty": "2efd7043a5a2ec8d495bd7575408b118ba737b9303259cffa74572d28b0da608"
+  },
+  "summary_sha256": "c3cfe08098f642fe8c862de676c9147ac51488dc0a57558b33129574748e3213",
+  "review": "New exploratory marrow study. Historical comparisons carried forward. No external upload."
+}

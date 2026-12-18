@@ -1,0 +1,19 @@
+{
+  "source": "Tyler Nguyen, team draft Table 3 and accompanying text. Summary only.",
+  "table3": [
+    "Five-seed, S (pre-registered)",
+    "206.0",
+    "-17.6 [-28.7, -6.5]",
+    "12.0 [2.2, 21.7]"
+  ],
+  "marker_gain": [
+    0.89,
+    0.84
+  ],
+  "AP_skill": [
+    0.94,
+    0.93
+  ],
+  "log_strength_change": -0.167,
+  "log_overlap_change": -0.021
+}

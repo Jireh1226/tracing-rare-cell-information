@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "source": "original",
+  "fits": 135,
+  "seconds": 23.81887358496897,
+  "utc": "2026-11-15T03:31:23.847582+00:00",
+  "script_sha256": "46a2d882e737726c3da5bb7d6f626cc4beecb16690eece76c7fd839d9b49722d",
+  "spec_sha256": "fdd126210587253506db344534ffbb0a027604cc3ce1b68236c203e3e559cff1"
+}

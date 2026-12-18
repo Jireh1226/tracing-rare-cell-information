@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "utc": "2026-11-15T17:52:30.890216+00:00",
+  "input_hashes": {
+    "mechanism_v4/fold_0/donor_gates.csv": "25b52eeb0bafb09a9e5951ea0224fa10dd2a4fa4aea7d3dac6a148da2ed2ee7d",
+    "mechanism_v4/fold_0/SUMMARY.json": "349e9f7660edea1245688e74eafeab8ead77591cfc7c8615b9f47f9d583284d6",
+    "data/processed/fold_0/manifest.json": "30a22973941dd47ffd25fc6bbdb4eb195eaa8092389eed726ad05bb48d2eba2b",
+    "data/processed/fold_0/genes.csv": "f308a99e0c7115c611f3139e0fd63c8fa6758dfd1cf9cc525ca9e38c8b4d5c71",
+    "mechanism_v4/fold_1/donor_gates.csv": "93f9b1635188ec7ba55578089bab613d85e289f49a257ee5cf32cf839fd59898",
+    "mechanism_v4/fold_1/SUMMARY.json": "f580dd2b1a10b3f7228d2b9a9fdee590410f545d4a9ba2816445010c1fca7ddb",
+    "data/processed/fold_1/manifest.json": "ed1f9cb8df051d1c41ade2b1b7a9bc233274e5ff8465fcbe604e11711fdfec2c",
+    "data/processed/fold_1/genes.csv": "81c6049273d5686ca821b4564d4ddad4c812fae28b8ad1fa413459d557e2f570",
+    "mechanism_v4/fold_2/donor_gates.csv": "963ea4faaba3090b538d4d23b1cc000a1fad97e6858fffe2127498eb46eba18d",
+    "mechanism_v4/fold_2/SUMMARY.json": "8f6a9bc89d119af77351bd3264bdf83aa18d3b6f80c950be2544f058ff53a66d",
+    "data/processed/fold_2/manifest.json": "500546976e5e37b73d1638394f14ea4e74bdfa33f83b29531f21ce98268c0724",
+    "data/processed/fold_2/genes.csv": "f20b2b89656c7e4cf30f8198c1b2f49087addb00b6eba76e4f370c1c7a49ad6f"
+  },
+  "rows": 111280,
+  "seed_rows": 18560,
+  "levels": 20304,
+  "contrasts": 15228,
+  "scope": "Exploratory; equal marker within donor, equal donor, paired seeds conditional on eight donors.",
+  "script_sha256": "2e226836e159bda185236a4d88fb4e6f4b600067b063bcf04fd35f1d9cc4b849"
+}

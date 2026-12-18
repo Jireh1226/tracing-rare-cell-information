@@ -1,0 +1,2102 @@
+[
+  {
+    "fold": 1,
+    "model": "pca",
+    "condition": "low",
+    "marker": "TRGV9",
+    "norm": 0.017412951618051783,
+    "dimensionality": 0.0003032108837821341,
+    "max_abs_cosine_other": 0.8114686588710114,
+    "ridge_alignment_cosine": 0.9151812315546061,
+    "ridge_own_input_coefficient": 0.00036224663692298325,
+    "partners": [
+      {
+        "gene": "GNLY",
+        "cosine": 0.42325853052807144,
+        "input_correlation_training": 0.1456934180990976,
+        "contribution_sd_training": 0.5418350963284346,
+        "target_original_mse": 6.819498336104608,
+        "target_direction_removed_mse": 11.971950399679368
+      },
+      {
+        "gene": "NKG7",
+        "cosine": 0.4934905193939402,
+        "input_correlation_training": 0.16300587586303156,
+        "contribution_sd_training": 0.4271278604008564,
+        "target_original_mse": 2.637042974836216,
+        "target_direction_removed_mse": 5.25003095904137
+      },
+      {
+        "gene": "CD7",
+        "cosine": 0.44135046492198976,
+        "input_correlation_training": 0.020759220279476857,
+        "contribution_sd_training": 0.4032843078593014,
+        "target_original_mse": 5.730633773567604,
+        "target_direction_removed_mse": 7.486404131022
+      },
+      {
+        "gene": "TRGC2",
+        "cosine": 0.8063775169153994,
+        "input_correlation_training": 0.16558956568633462,
+        "contribution_sd_training": 0.3552403456522272,
+        "target_original_mse": 10.585392907009926,
+        "target_direction_removed_mse": 16.83486697281029
+      },
+      {
+        "gene": "CCL5",
+        "cosine": 0.2964359479805244,
+        "input_correlation_training": 0.14650904101842505,
+        "contribution_sd_training": 0.3420772433613706,
+        "target_original_mse": 3.9766282685432914,
+        "target_direction_removed_mse": 4.9361279310698425
+      }
+    ],
+    "donors": [
+      {
+        "donor": "P3",
+        "n": 50,
+        "own_variance": 0.0009630743147363772,
+        "context_variance": 24.485270234585833,
+        "own_context_covariance": 0.03497073513643985,
+        "own_context_correlation": 0.22773113517217744,
+        "direction_variance": 24.556174779173443,
+        "ridge_own_prediction_covariance": 0.0011505867697006041,
+        "ridge_total_prediction_covariance": 0.052467930000124695,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 3.264652365744208,
+              "correlation": 0.2336646432122594,
+              "prediction_mean": 0.265478059169794,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 3.170563305727219,
+              "correlation": 0.24138012826149108,
+              "prediction_mean": 0.3659350552994651,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 3.266688809356387,
+              "correlation": 0.22773113517217738,
+              "prediction_mean": 0.26530952833131605,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 3.17294389172031,
+              "correlation": 0.23638572984927142,
+              "prediction_mean": 0.3657337111767196,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 3.5058170951771523,
+              "correlation": null,
+              "prediction_mean": 0.08232517977340807,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 3.4175730836265257,
+              "correlation": 0.16678843256307074,
+              "prediction_mean": 0.14712195163597877,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.00019902834824420804,
+          "other": 0.2829101887128215,
+          "bias": -0.017631157891271676
+        }
+      },
+      {
+        "donor": "P4",
+        "n": 189,
+        "own_variance": 0.000798090872040396,
+        "context_variance": 32.64616310801565,
+        "own_context_covariance": 0.0321981486226396,
+        "own_context_correlation": 0.19947508361006805,
+        "direction_variance": 32.71135749613297,
+        "ridge_own_prediction_covariance": 0.0009534807276423488,
+        "ridge_total_prediction_covariance": 0.05538349760640651,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 2.6592912873396837,
+              "correlation": 0.20421563616109914,
+              "prediction_mean": 0.23647557835059133,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 2.586976466151517,
+              "correlation": 0.245410311572887,
+              "prediction_mean": 0.30989089370727396,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 2.6609419681134914,
+              "correlation": 0.19947508361006783,
+              "prediction_mean": 0.23634689664110795,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 2.5889098052311965,
+              "correlation": 0.24143363860326175,
+              "prediction_mean": 0.30973715741697055,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 2.8280733773730167,
+              "correlation": null,
+              "prediction_mean": 0.08232517977340809,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 2.7608828887960706,
+              "correlation": 0.27550064576276306,
+              "prediction_mean": 0.12572711067093412,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.00015917921924967046,
+          "other": 0.2539475570226133,
+          "bias": -0.017631157891271676
+        }
+      }
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "pca",
+    "condition": "low",
+    "marker": "TRDV2",
+    "norm": 0.0019027808810667768,
+    "dimensionality": 3.620575083771509e-06,
+    "max_abs_cosine_other": 0.624473559851392,
+    "ridge_alignment_cosine": 0.6892990417194621,
+    "ridge_own_input_coefficient": 1.6020223310135905e-05,
+    "partners": [
+      {
+        "gene": "TRBC1",
+        "cosine": 0.21129920583668832,
+        "input_correlation_training": 0.0011662481339730043,
+        "contribution_sd_training": 0.4939170572811884,
+        "target_original_mse": 2.8377127913130327,
+        "target_direction_removed_mse": 3.2715767188938956
+      },
+      {
+        "gene": "LGALS1",
+        "cosine": -0.4175903531307796,
+        "input_correlation_training": 0.004867407913390459,
+        "contribution_sd_training": 0.3209421754838857,
+        "target_original_mse": 5.581552434527472,
+        "target_direction_removed_mse": 6.4459675059810895
+      },
+      {
+        "gene": "DUSP2",
+        "cosine": 0.3600093232270644,
+        "input_correlation_training": 0.07725725233325294,
+        "contribution_sd_training": 0.2897231646164563,
+        "target_original_mse": 4.6070312957226465,
+        "target_direction_removed_mse": 6.042687576610923
+      },
+      {
+        "gene": "TRBC2",
+        "cosine": -0.2821413704685495,
+        "input_correlation_training": -0.036324493957848404,
+        "contribution_sd_training": 0.2701735454919997,
+        "target_original_mse": 5.811011915474062,
+        "target_direction_removed_mse": 7.2224206038139
+      },
+      {
+        "gene": "XBP1",
+        "cosine": 0.40691855883717104,
+        "input_correlation_training": 0.020806226728716577,
+        "contribution_sd_training": 0.26559662071496165,
+        "target_original_mse": 6.543970495075492,
+        "target_direction_removed_mse": 6.621795708768269
+      }
+    ],
+    "donors": [
+      {
+        "donor": "P3",
+        "n": 50,
+        "own_variance": 1.1572934361878018e-05,
+        "context_variance": 17.835475817977986,
+        "own_context_covariance": 0.0016062089352012088,
+        "own_context_correlation": 0.11179900606838168,
+        "direction_variance": 17.838699808782756,
+        "ridge_own_prediction_covariance": 5.120760891983322e-05,
+        "ridge_total_prediction_covariance": 0.025347394142025158,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 3.600976342942001,
+              "correlation": 0.11259435578074506,
+              "prediction_mean": 0.019280273626882945,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 3.4279935056071826,
+              "correlation": 0.23788708152522625,
+              "prediction_mean": 0.1298821043851696,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 3.6010023966859617,
+              "correlation": 0.11179900606838145,
+              "prediction_mean": 0.01927798745892675,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 3.42810579027363,
+              "correlation": 0.2374336133369804,
+              "prediction_mean": 0.12987198861064211,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 3.621124170587023,
+              "correlation": null,
+              "prediction_mean": 0.006122012848844119,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 3.505075422535968,
+              "correlation": 0.2668323028137447,
+              "prediction_mean": 0.07165978574776827,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 2.3816269853322293e-06,
+          "other": -0.015578191214912133,
+          "bias": 0.03485608321480975
+        }
+      },
+      {
+        "donor": "P4",
+        "n": 189,
+        "own_variance": 5.946407960615147e-06,
+        "context_variance": 18.131147255623517,
+        "own_context_covariance": 0.0021840778281635685,
+        "own_context_correlation": 0.21034302577961275,
+        "direction_variance": 18.135521357687804,
+        "ridge_own_prediction_covariance": 2.6311506123115158e-05,
+        "ridge_total_prediction_covariance": 0.025583386494618318,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 1.7293435321731112,
+              "correlation": 0.2108902724404372,
+              "prediction_mean": 0.016079080105375662,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 1.6412024363098903,
+              "correlation": 0.3372384540581957,
+              "prediction_mean": 0.10260594201080439,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 1.7293560475122236,
+              "correlation": 0.2103430257796131,
+              "prediction_mean": 0.016078023571411307,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 1.6412562556425654,
+              "correlation": 0.33693100929168435,
+              "prediction_mean": 0.10260126708771525,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 1.739773132449474,
+              "correlation": null,
+              "prediction_mean": 0.00612201284884412,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 1.6796182770338883,
+              "correlation": 0.30977612411445044,
+              "prediction_mean": 0.058548178429208945,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 1.1519929934945089e-06,
+          "other": -0.018778155102427585,
+          "bias": 0.03485608321480975
+        }
+      }
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "pca",
+    "condition": "low",
+    "marker": "TRDC",
+    "norm": 0.03844877063622713,
+    "dimensionality": 0.001478307963640766,
+    "max_abs_cosine_other": 0.7751294180819227,
+    "ridge_alignment_cosine": 0.9237179031715549,
+    "ridge_own_input_coefficient": 0.00507518076096461,
+    "partners": [
+      {
+        "gene": "CD7",
+        "cosine": 0.4304484424287253,
+        "input_correlation_training": 0.07838443953603098,
+        "contribution_sd_training": 0.39332257688833755,
+        "target_original_mse": 5.730633773567604,
+        "target_direction_removed_mse": 6.296455281688187
+      },
+      {
+        "gene": "PLAC8",
+        "cosine": 0.3912144504949791,
+        "input_correlation_training": 0.06279688884812709,
+        "contribution_sd_training": 0.3267591024127274,
+        "target_original_mse": 7.193362969314693,
+        "target_direction_removed_mse": 7.838467686963838
+      },
+      {
+        "gene": "RORA",
+        "cosine": -0.45755506050191114,
+        "input_correlation_training": 0.040957380049008826,
+        "contribution_sd_training": 0.3204438136133242,
+        "target_original_mse": 5.440437013039228,
+        "target_direction_removed_mse": 5.427396033962618
+      },
+      {
+        "gene": "THEMIS",
+        "cosine": -0.7221524763801354,
+        "input_correlation_training": -0.06208743668810093,
+        "contribution_sd_training": 0.297122201363956,
+        "target_original_mse": 4.383391004583442,
+        "target_direction_removed_mse": 4.060137219723541
+      },
+      {
+        "gene": "TYROBP",
+        "cosine": 0.6521293020639932,
+        "input_correlation_training": 0.17976539199354657,
+        "contribution_sd_training": 0.26186291007764195,
+        "target_original_mse": 6.217683203409451,
+        "target_direction_removed_mse": 6.135905144369078
+      }
+    ],
+    "donors": [
+      {
+        "donor": "P3",
+        "n": 50,
+        "own_variance": 0.011725163103187943,
+        "context_variance": 12.788696553459339,
+        "own_context_covariance": 0.06789079079151242,
+        "own_context_correlation": 0.1753227522526387,
+        "direction_variance": 12.936203298145552,
+        "ridge_own_prediction_covariance": 0.04025367086713893,
+        "ridge_total_prediction_covariance": 0.5753737695626022,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 33.9128278567255,
+              "correlation": 0.20442652228221217,
+              "prediction_mean": 0.43819081072320665,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 23.61814662702149,
+              "correlation": 0.4345524583842265,
+              "prediction_mean": 1.4727868049842572,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 34.011682164789455,
+              "correlation": 0.17532275225263858,
+              "prediction_mean": 0.4307980662638057,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 23.900576475367316,
+              "correlation": 0.40940396616057656,
+              "prediction_mean": 1.4474067655208671,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 35.94042732935344,
+              "correlation": null,
+              "prediction_mean": 0.25675821367203466,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 29.466227407038076,
+              "correlation": 0.4516220952089755,
+              "prediction_mean": 0.849910348427126,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.008203288558227523,
+          "other": 0.02270484391865873,
+          "bias": 0.4072826782463204
+        }
+      },
+      {
+        "donor": "P4",
+        "n": 189,
+        "own_variance": 0.006790616240886216,
+        "context_variance": 22.47324928103854,
+        "own_context_covariance": 0.10084576110407836,
+        "own_context_correlation": 0.2581488053317738,
+        "direction_variance": 22.681731419487583,
+        "ridge_own_prediction_covariance": 0.023312872387366783,
+        "ridge_total_prediction_covariance": 0.45918583030365206,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 38.33798434191411,
+              "correlation": 0.27426246616784283,
+              "prediction_mean": 0.46825064258090215,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 26.417097190766658,
+              "correlation": 0.3532926897736935,
+              "prediction_mean": 1.5627347398661446,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 38.450257894521236,
+              "correlation": 0.258148805331774,
+              "prediction_mean": 0.4597583830351482,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 26.73584266443683,
+              "correlation": 0.3374465712556847,
+              "prediction_mean": 1.5335799539015766,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 41.028182440996545,
+              "correlation": null,
+              "prediction_mean": 0.2567582136720348,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 34.27167332616304,
+              "correlation": 0.14164250677079931,
+              "prediction_mean": 0.8366598401596628,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.009302803644580413,
+          "other": 0.05166516069000123,
+          "bias": 0.4072826782463204
+        }
+      }
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "pca",
+    "condition": "weighted",
+    "marker": "TRGV9",
+    "norm": 0.06380102612901783,
+    "dimensionality": 0.004070570929108066,
+    "max_abs_cosine_other": 0.598479252159125,
+    "ridge_alignment_cosine": 0.8828368208146392,
+    "ridge_own_input_coefficient": 0.0018691825999710575,
+    "partners": [
+      {
+        "gene": "GNLY",
+        "cosine": 0.22997842731759688,
+        "input_correlation_training": 0.1456934180990976,
+        "contribution_sd_training": 0.22069253706189956,
+        "target_original_mse": 7.610525132263218,
+        "target_direction_removed_mse": 8.490385476825193
+      },
+      {
+        "gene": "CD8B",
+        "cosine": -0.22043407151039632,
+        "input_correlation_training": 0.020492051646680113,
+        "contribution_sd_training": 0.2202677348370362,
+        "target_original_mse": 5.279667998927055,
+        "target_direction_removed_mse": 7.2053529196839134
+      },
+      {
+        "gene": "CD8A",
+        "cosine": -0.2313151362321846,
+        "input_correlation_training": 0.05258587565870203,
+        "contribution_sd_training": 0.1979265096730212,
+        "target_original_mse": 6.291155649703933,
+        "target_direction_removed_mse": 8.18770889137289
+      },
+      {
+        "gene": "ITGB1",
+        "cosine": -0.26164901439791977,
+        "input_correlation_training": 0.05309672646277356,
+        "contribution_sd_training": 0.18550373327940797,
+        "target_original_mse": 7.0450106482558565,
+        "target_direction_removed_mse": 7.740032219831079
+      },
+      {
+        "gene": "DUSP2",
+        "cosine": 0.24515321064378331,
+        "input_correlation_training": 0.10282710660003706,
+        "contribution_sd_training": 0.18179975658479555,
+        "target_original_mse": 4.6161677229383695,
+        "target_direction_removed_mse": 5.301413028491171
+      }
+    ],
+    "donors": [
+      {
+        "donor": "P3",
+        "n": 50,
+        "own_variance": 0.012929160924322409,
+        "context_variance": 14.341968648978568,
+        "own_context_covariance": 0.1187813644239673,
+        "own_context_correlation": 0.2758409594526862,
+        "direction_variance": 14.592460538750826,
+        "ridge_own_prediction_covariance": 0.00593699582127114,
+        "ridge_total_prediction_covariance": 0.08528639970401727,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 2.9802672477623355,
+              "correlation": 0.30322921926901847,
+              "prediction_mean": 0.5667575433238008,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 3.072754883797528,
+              "correlation": 0.3089368171239451,
+              "prediction_mean": 0.4488425475275563,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 3.0055166877093664,
+              "correlation": 0.27584095945268633,
+              "prediction_mean": 0.5644950363728308,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 3.0847535007628006,
+              "correlation": 0.28929209588651195,
+              "prediction_mean": 0.4478036174382698,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 3.4772225293554846,
+              "correlation": null,
+              "prediction_mean": 0.10779499180107566,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 3.3051581014990408,
+              "correlation": 0.23421675729812355,
+              "prediction_mean": 0.23808960180589395,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.002671932480782472,
+          "other": 0.6652078133402132,
+          "bias": -0.10112220249719484
+        }
+      },
+      {
+        "donor": "P4",
+        "n": 189,
+        "own_variance": 0.010714277350100046,
+        "context_variance": 12.672493654578464,
+        "own_context_covariance": 0.12088291330063632,
+        "own_context_correlation": 0.3280593610103439,
+        "direction_variance": 12.924973758529834,
+        "ridge_own_prediction_covariance": 0.004919934110791313,
+        "ridge_total_prediction_covariance": 0.08758300752086592,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 2.4265918854300628,
+              "correlation": 0.35363100952953214,
+              "prediction_mean": 0.453965205731878,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 2.5059953496899783,
+              "correlation": 0.33260899136437466,
+              "prediction_mean": 0.37435625886135293,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 2.4472410428060862,
+              "correlation": 0.3280593610103439,
+              "prediction_mean": 0.45223766871373755,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 2.5157565960259283,
+              "correlation": 0.31583828771992994,
+              "prediction_mean": 0.3735629838671113,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 2.806173490920321,
+              "correlation": null,
+              "prediction_mean": 0.10779499180107567,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 2.6789823118518328,
+              "correlation": 0.22949719576660416,
+              "prediction_mean": 0.21539690136047795,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.002136962547952845,
+          "other": 0.55295044568112,
+          "bias": -0.10112220249719484
+        }
+      }
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "pca",
+    "condition": "weighted",
+    "marker": "TRDV2",
+    "norm": 0.043071320504673404,
+    "dimensionality": 0.0018551386498795192,
+    "max_abs_cosine_other": 0.680610407561329,
+    "ridge_alignment_cosine": 0.7677076000455478,
+    "ridge_own_input_coefficient": 0.0007308348626889409,
+    "partners": [
+      {
+        "gene": "GYPC",
+        "cosine": 0.41361632698059914,
+        "input_correlation_training": 0.002263217195202732,
+        "contribution_sd_training": 0.16657193834949927,
+        "target_original_mse": 6.514897723079496,
+        "target_direction_removed_mse": 6.672489398542692
+      },
+      {
+        "gene": "TAPBP",
+        "cosine": -0.3919631665331876,
+        "input_correlation_training": 0.010312645572057905,
+        "contribution_sd_training": 0.16331657989424825,
+        "target_original_mse": 7.4473829839878585,
+        "target_direction_removed_mse": 7.58162071716759
+      },
+      {
+        "gene": "ITGB1",
+        "cosine": -0.2286592827941414,
+        "input_correlation_training": -0.0005183201938452762,
+        "contribution_sd_training": 0.1621146966859829,
+        "target_original_mse": 7.0450106482558565,
+        "target_direction_removed_mse": 7.308530458607338
+      },
+      {
+        "gene": "SPN",
+        "cosine": 0.3959117214865003,
+        "input_correlation_training": 0.026150661853304256,
+        "contribution_sd_training": 0.15930018818574443,
+        "target_original_mse": 6.630647910360392,
+        "target_direction_removed_mse": 6.594469889482514
+      },
+      {
+        "gene": "LGALS1",
+        "cosine": -0.2545697191150939,
+        "input_correlation_training": 0.004867407913390459,
+        "contribution_sd_training": 0.1590399605585887,
+        "target_original_mse": 5.402648011363958,
+        "target_direction_removed_mse": 5.572528809819214
+      }
+    ],
+    "donors": [
+      {
+        "donor": "P3",
+        "n": 50,
+        "own_variance": 0.005929830854604742,
+        "context_variance": 8.032774623503569,
+        "own_context_covariance": 0.08669027062157053,
+        "own_context_correlation": 0.397206562280389,
+        "direction_variance": 8.212084995601314,
+        "ridge_own_prediction_covariance": 0.0023360664273560498,
+        "ridge_total_prediction_covariance": 0.05542572379717822,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 3.251877101043671,
+              "correlation": 0.41971779428115075,
+              "prediction_mean": 0.18299054708537785,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 3.304552533783069,
+              "correlation": 0.3085074388732541,
+              "prediction_mean": 0.200779646384093,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 3.2645178855711516,
+              "correlation": 0.39720656228038886,
+              "prediction_mean": 0.18181914242157002,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 3.30956738455221,
+              "correlation": 0.29667187303827985,
+              "prediction_mean": 0.20031816962783025,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 3.6027573404018924,
+              "correlation": null,
+              "prediction_mean": 0.02036963621047916,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 3.434035067042924,
+              "correlation": 0.16870813169082075,
+              "prediction_mean": 0.13671487630959595,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.0012203167096759158,
+          "other": -0.04694581315578435,
+          "bias": 0.22871604353148628
+        }
+      },
+      {
+        "donor": "P4",
+        "n": 189,
+        "own_variance": 0.0030468671381283867,
+        "context_variance": 6.913805849151719,
+        "own_context_covariance": 0.027259534956754573,
+        "own_context_correlation": 0.18781621942904236,
+        "direction_variance": 6.971371786203355,
+        "ridge_own_prediction_covariance": 0.001200318222309659,
+        "ridge_total_prediction_covariance": 0.03981054017510248,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 1.6268581282453642,
+              "correlation": 0.2079450086646316,
+              "prediction_mean": 0.13888970529332717,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 1.5970992589993989,
+              "correlation": 0.34884400322493736,
+              "prediction_mean": 0.155706714912341,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 1.6330394817693796,
+              "correlation": 0.1878162194290424,
+              "prediction_mean": 0.13834835013612407,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 1.5995119287331068,
+              "correlation": 0.33955539963929104,
+              "prediction_mean": 0.15549344717519528,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 1.731083970366627,
+              "correlation": null,
+              "prediction_mean": 0.020369636210479148,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 1.6339321786313927,
+              "correlation": 0.3659414925556158,
+              "prediction_mean": 0.10901554257690071,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.0005902672030711912,
+          "other": -0.09041660544123029,
+          "bias": 0.22871604353148628
+        }
+      }
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "pca",
+    "condition": "weighted",
+    "marker": "TRDC",
+    "norm": 0.22097158633627922,
+    "dimensionality": 0.048828441953016756,
+    "max_abs_cosine_other": 0.8422062299565473,
+    "ridge_alignment_cosine": 0.9818318587736622,
+    "ridge_own_input_coefficient": 0.051006453459592725,
+    "partners": [
+      {
+        "gene": "CD8B",
+        "cosine": -0.41054585497676976,
+        "input_correlation_training": -0.09321280490747093,
+        "contribution_sd_training": 0.4102360624328554,
+        "target_original_mse": 5.279667998927055,
+        "target_direction_removed_mse": 10.157875556445706
+      },
+      {
+        "gene": "CD8A",
+        "cosine": -0.4176690257455111,
+        "input_correlation_training": -0.06759307182800993,
+        "contribution_sd_training": 0.357381595562176,
+        "target_original_mse": 6.291155649703933,
+        "target_direction_removed_mse": 10.559339830297732
+      },
+      {
+        "gene": "CD7",
+        "cosine": 0.5952894260044425,
+        "input_correlation_training": 0.07838443953603098,
+        "contribution_sd_training": 0.3343496901200023,
+        "target_original_mse": 6.7306016305546486,
+        "target_direction_removed_mse": 7.5076731791885924
+      },
+      {
+        "gene": "TRAC",
+        "cosine": -0.7555220811532647,
+        "input_correlation_training": -0.2554000714271719,
+        "contribution_sd_training": 0.27107429886237033,
+        "target_original_mse": 8.410151637080306,
+        "target_direction_removed_mse": 11.331433790560967
+      },
+      {
+        "gene": "TRGC1",
+        "cosine": 0.8422062299565473,
+        "input_correlation_training": 0.4176447751451675,
+        "contribution_sd_training": 0.25538953878794174,
+        "target_original_mse": 10.250359385343556,
+        "target_direction_removed_mse": 14.214642570935688
+      }
+    ],
+    "donors": [
+      {
+        "donor": "P3",
+        "n": 50,
+        "own_variance": 0.38728158158456416,
+        "context_variance": 8.365013544779064,
+        "own_context_covariance": 0.8091649737571283,
+        "own_context_correlation": 0.44956276058466166,
+        "direction_variance": 10.370625073877886,
+        "ridge_own_prediction_covariance": 0.40455642594141733,
+        "ridge_total_prediction_covariance": 1.2972525942589863,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 19.542094526315303,
+              "correlation": 0.59700423958033,
+              "prediction_mean": 1.8752625010011463,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 17.24482816844655,
+              "correlation": 0.6233179840503795,
+              "prediction_mean": 2.1783866294971728,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 22.07252487199814,
+              "correlation": 0.4495627605846617,
+              "prediction_mean": 1.6310805018860193,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 19.726867103104006,
+              "correlation": 0.4809282110304195,
+              "prediction_mean": 1.923312798107967,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 34.00161970985351,
+              "correlation": null,
+              "prediction_mean": 0.4432135494824466,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 31.539358690619903,
+              "correlation": 0.12378894721639687,
+              "prediction_mean": 0.6824605820224428,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.27095423228365395,
+          "other": 0.19389404650972378,
+          "bias": 1.4104142222077687
+        }
+      },
+      {
+        "donor": "P4",
+        "n": 189,
+        "own_variance": 0.22429373259543028,
+        "context_variance": 11.901535229137483,
+        "own_context_covariance": 0.5625037588310722,
+        "own_context_correlation": 0.34428283180813635,
+        "direction_variance": 13.250836479395057,
+        "ridge_own_prediction_covariance": 0.2342984410686569,
+        "ridge_total_prediction_covariance": 0.8403654568205762,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 21.847269453181394,
+              "correlation": 0.4563864586631978,
+              "prediction_mean": 2.029031479491555,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 19.671258911726433,
+              "correlation": 0.456808002256616,
+              "prediction_mean": 2.290157716507823,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 24.700658024589828,
+              "correlation": 0.34428283180813624,
+              "prediction_mean": 1.748532549185675,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 22.49761018286155,
+              "correlation": 0.3472947234410069,
+              "prediction_mean": 1.997147023201306,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 38.81201657176105,
+              "correlation": null,
+              "prediction_mean": 0.4432135494824466,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 36.613148137386226,
+              "correlation": 0.05038351794092405,
+              "prediction_mean": 0.6336037659342235,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.30727116347440725,
+          "other": 0.311346093809379,
+          "bias": 1.4104142222077687
+        }
+      }
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "relu",
+    "condition": "low",
+    "marker": "TRGV9",
+    "norm": 0.10024235197840954,
+    "dimensionality": 0.0004116059184313823,
+    "max_abs_cosine_other": 0.5677271697588939,
+    "ridge_alignment_cosine": 0.7506966153666902,
+    "ridge_own_input_coefficient": 0.0017369961056530377,
+    "partners": [
+      {
+        "gene": "FHIT",
+        "cosine": -0.390517676018884,
+        "input_correlation_training": -0.05714957735455895,
+        "contribution_sd_training": 0.4992925943095572,
+        "target_original_mse": 1.3914331293403601,
+        "target_direction_removed_mse": 1.3568577888950601
+      },
+      {
+        "gene": "TSHZ2",
+        "cosine": -0.4172695862491962,
+        "input_correlation_training": -0.05561394100461065,
+        "contribution_sd_training": 0.49014343343890565,
+        "target_original_mse": 0.2407949975774706,
+        "target_direction_removed_mse": 0.24066935762174918
+      },
+      {
+        "gene": "TRBC1",
+        "cosine": 0.19651213291185535,
+        "input_correlation_training": 0.015538173859193666,
+        "contribution_sd_training": 0.4841829763872751,
+        "target_original_mse": 2.6456194065530223,
+        "target_direction_removed_mse": 4.050808143703386
+      },
+      {
+        "gene": "TRGC2",
+        "cosine": 0.5473493435997943,
+        "input_correlation_training": 0.16558956568633462,
+        "contribution_sd_training": 0.47131337140077506,
+        "target_original_mse": 8.587909712621101,
+        "target_direction_removed_mse": 15.137568994885644
+      },
+      {
+        "gene": "LRRN3",
+        "cosine": -0.34010754675360877,
+        "input_correlation_training": -0.052479300385484914,
+        "contribution_sd_training": 0.3372645052874943,
+        "target_original_mse": 1.3833803473152644,
+        "target_direction_removed_mse": 1.5065163718013381
+      }
+    ],
+    "donors": [
+      {
+        "donor": "P3",
+        "n": 50,
+        "own_variance": 0.03191666531489479,
+        "context_variance": 24.06249710305677,
+        "own_context_covariance": 0.15904682462209113,
+        "own_context_correlation": 0.18148715838232649,
+        "direction_variance": 24.412507417615856,
+        "ridge_own_prediction_covariance": 0.005517138144227326,
+        "ridge_total_prediction_covariance": 0.06491504365179514,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 3.0482965071408987,
+              "correlation": 0.2367589558346389,
+              "prediction_mean": 0.446010396454805,
+              "zero_fraction": 0.16
+            },
+            "ridge": {
+              "mse": 3.1398466586238687,
+              "correlation": 0.30091790949252456,
+              "prediction_mean": 0.37573732996229986,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 3.111900696814577,
+              "correlation": 0.18706109798033077,
+              "prediction_mean": 0.44026350559478183,
+              "zero_fraction": 0.16
+            },
+            "ridge": {
+              "mse": 3.151207876631032,
+              "correlation": 0.27739455056274165,
+              "prediction_mean": 0.3747718718421759,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 3.6071165490812884,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 3.358633144978745,
+              "correlation": 0.3371668969200539,
+              "prediction_mean": 0.16307542278725912,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.006595878513098482,
+          "other": 0.4901908957470739,
+          "bias": -0.11951348930597305
+        }
+      },
+      {
+        "donor": "P4",
+        "n": 189,
+        "own_variance": 0.02644904849399749,
+        "context_variance": 28.957499464021154,
+        "own_context_covariance": 0.1783360512116445,
+        "own_context_correlation": 0.203776261871663,
+        "direction_variance": 29.340620614938434,
+        "ridge_own_prediction_covariance": 0.004572001895719753,
+        "ridge_total_prediction_covariance": 0.053457961058722706,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 2.5977984967605656,
+              "correlation": 0.2209846161723515,
+              "prediction_mean": 0.2336737871604393,
+              "zero_fraction": 0.41798941798941797
+            },
+            "ridge": {
+              "mse": 2.5825425683712764,
+              "correlation": 0.2512236060459523,
+              "prediction_mean": 0.3246676794628374,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 2.644786706492386,
+              "correlation": 0.16856567001371311,
+              "prediction_mean": 0.22964790022757833,
+              "zero_fraction": 0.42328042328042326
+            },
+            "ridge": {
+              "mse": 2.5918046731665605,
+              "correlation": 0.2309339850902702,
+              "prediction_mean": 0.32393050398531537,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 2.9077338540449262,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 2.7211787583622553,
+              "correlation": 0.19564950918915974,
+              "prediction_mean": 0.17579667126238221,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.005275262550500755,
+          "other": 0.1224809165924542,
+          "bias": -0.11951348930597305
+        }
+      }
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "relu",
+    "condition": "low",
+    "marker": "TRDV2",
+    "norm": 0.1568398922199175,
+    "dimensionality": 0.0008236094848704672,
+    "max_abs_cosine_other": 0.6100640463590224,
+    "ridge_alignment_cosine": -0.08280727211501746,
+    "ridge_own_input_coefficient": -0.00015486162481988705,
+    "partners": [
+      {
+        "gene": "CD4",
+        "cosine": 0.4398335020393,
+        "input_correlation_training": -0.03077945564873187,
+        "contribution_sd_training": 0.7756313824646577,
+        "target_original_mse": 0.4102045017839498,
+        "target_direction_removed_mse": 0.5476950205565407
+      },
+      {
+        "gene": "CD8B",
+        "cosine": -0.4608044013978733,
+        "input_correlation_training": -0.03992630095577137,
+        "contribution_sd_training": 0.6025704177591554,
+        "target_original_mse": 5.280526933141225,
+        "target_direction_removed_mse": 4.529299995503095
+      },
+      {
+        "gene": "CD8A",
+        "cosine": -0.43205879234601424,
+        "input_correlation_training": -0.03451568406463846,
+        "contribution_sd_training": 0.5043337571318753,
+        "target_original_mse": 7.915460628409962,
+        "target_direction_removed_mse": 6.761654871615856
+      },
+      {
+        "gene": "KLRD1",
+        "cosine": -0.3842398370241447,
+        "input_correlation_training": 0.09445061328355457,
+        "contribution_sd_training": 0.3500768499178332,
+        "target_original_mse": 5.819064563291575,
+        "target_direction_removed_mse": 6.31606349638133
+      },
+      {
+        "gene": "TSHZ2",
+        "cosine": 0.2766174727470175,
+        "input_correlation_training": -0.028207964087522016,
+        "contribution_sd_training": 0.324927198888743,
+        "target_original_mse": 0.2407949975774706,
+        "target_direction_removed_mse": 0.24066935762174918
+      }
+    ],
+    "donors": [
+      {
+        "donor": "P3",
+        "n": 50,
+        "own_variance": 0.07862832104600209,
+        "context_variance": 23.403066669551876,
+        "own_context_covariance": -0.27069256423943433,
+        "own_context_correlation": -0.1995494063378519,
+        "direction_variance": 22.940309862119012,
+        "ridge_own_prediction_covariance": -0.0004950051798247649,
+        "ridge_total_prediction_covariance": 0.025850820044387022,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 3.6291408545876176,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 3.4273265838050793,
+              "correlation": 0.24709565019500626,
+              "prediction_mean": 0.1294393568364564,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 3.6291408545876176,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 3.426241333577147,
+              "correlation": 0.25153045420461,
+              "prediction_mean": 0.12953714231979876,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 3.6291408545876176,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 3.430906809695473,
+              "correlation": 0.23710071958492282,
+              "prediction_mean": 0.1282984511043464,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.01618114519264725,
+          "other": -4.6654499163972964,
+          "bias": -0.03982016444206238
+        }
+      },
+      {
+        "donor": "P4",
+        "n": 189,
+        "own_variance": 0.040400823125542794,
+        "context_variance": 34.228344379663355,
+        "own_context_covariance": -0.07433596784692026,
+        "own_context_correlation": -0.06321366158045814,
+        "direction_variance": 34.12007326709506,
+        "ridge_own_prediction_covariance": -0.0002543436824070996,
+        "ridge_total_prediction_covariance": 0.026327677916098288,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 1.7436314521414944,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 1.637722542252855,
+              "correlation": 0.36025994500831565,
+              "prediction_mean": 0.10667793524304132,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 1.7436314521414944,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 1.63720293477064,
+              "correlation": 0.3632828976535754,
+              "prediction_mean": 0.1067231260104529,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 1.7436314521414944,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 1.6391421640505017,
+              "correlation": 0.3551924959251023,
+              "prediction_mean": 0.10443694576447277,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.00782682007024987,
+          "other": -4.831836667771608,
+          "bias": -0.03982016444206238
+        }
+      }
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "relu",
+    "condition": "low",
+    "marker": "TRDC",
+    "norm": 0.058240657920857114,
+    "dimensionality": 0.00012357590231782065,
+    "max_abs_cosine_other": 0.6212087002516106,
+    "ridge_alignment_cosine": 0.9110274004451033,
+    "ridge_own_input_coefficient": 0.007403352235888437,
+    "partners": [
+      {
+        "gene": "TSHZ2",
+        "cosine": -0.4993298929861098,
+        "input_correlation_training": -0.08015316792990751,
+        "contribution_sd_training": 0.5865351231726985,
+        "target_original_mse": 0.2407949975774706,
+        "target_direction_removed_mse": 0.24066935762174918
+      },
+      {
+        "gene": "PLAC8",
+        "cosine": 0.47214262971591314,
+        "input_correlation_training": 0.06279688884812709,
+        "contribution_sd_training": 0.3847009043629312,
+        "target_original_mse": 7.438096939854725,
+        "target_direction_removed_mse": 8.167486944220855
+      },
+      {
+        "gene": "LRRN3",
+        "cosine": -0.3746312238675238,
+        "input_correlation_training": -0.07233650320634082,
+        "contribution_sd_training": 0.37149959061174015,
+        "target_original_mse": 1.3833803473152644,
+        "target_direction_removed_mse": 1.350998192127169
+      },
+      {
+        "gene": "CD8B",
+        "cosine": -0.2395245431807062,
+        "input_correlation_training": -0.09321280490747093,
+        "contribution_sd_training": 0.31321403096440803,
+        "target_original_mse": 5.280526933141225,
+        "target_direction_removed_mse": 8.352404219378467
+      },
+      {
+        "gene": "KLRC2",
+        "cosine": 0.5724679618024281,
+        "input_correlation_training": 0.2796345460648512,
+        "contribution_sd_training": 0.31143612706689733,
+        "target_original_mse": 1.9033097195112416,
+        "target_direction_removed_mse": 2.586670574357199
+      }
+    ],
+    "donors": [
+      {
+        "donor": "P3",
+        "n": 50,
+        "own_variance": 0.02690335987594257,
+        "context_variance": 14.231203830261036,
+        "own_context_covariance": 0.04052307436835503,
+        "own_context_correlation": 0.0654905000644385,
+        "direction_variance": 14.339153338873686,
+        "ridge_own_prediction_covariance": 0.058719505423154385,
+        "ridge_total_prediction_covariance": 0.4303385650480791,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 33.53668953249657,
+              "correlation": 0.10855883603446283,
+              "prediction_mean": 0.48043532442091225,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 23.397253155642293,
+              "correlation": 0.3248759555365212,
+              "prediction_mean": 1.5359742874109958,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 33.761241749653166,
+              "correlation": 0.06567334469131872,
+              "prediction_mean": 0.4635604801098423,
+              "zero_fraction": 0.02
+            },
+            "ridge": {
+              "mse": 23.807280425010678,
+              "correlation": 0.28438893015357436,
+              "prediction_mean": 1.4989514933947858,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 36.60714382802961,
+              "correlation": null,
+              "prediction_mean": 0.19413993959573056,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 28.929892269436312,
+              "correlation": 0.4339389988163228,
+              "prediction_mean": 0.9111035099547158,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.01882242680173825,
+          "other": 0.08117236445801065,
+          "bias": 0.38044053316116333
+        }
+      },
+      {
+        "donor": "P4",
+        "n": 189,
+        "own_variance": 0.01558105340626867,
+        "context_variance": 22.031574761513415,
+        "own_context_covariance": 0.15390505502851645,
+        "own_context_correlation": 0.2626828418965698,
+        "direction_variance": 22.354965924976717,
+        "ridge_own_prediction_covariance": 0.034007341618545586,
+        "ridge_total_prediction_covariance": 0.4974818232475078,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 37.38027450349743,
+              "correlation": 0.28717636484120884,
+              "prediction_mean": 0.5439671665300001,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 24.922039264453627,
+              "correlation": 0.3814342316418404,
+              "prediction_mean": 1.7154079422457267,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 37.63332626224592,
+              "correlation": 0.2629337335830089,
+              "prediction_mean": 0.5245911412550412,
+              "zero_fraction": 0.010582010582010581
+            },
+            "ridge": {
+              "mse": 25.37409978581964,
+              "correlation": 0.35882326455015345,
+              "prediction_mean": 1.6728787871232573,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 41.788045616456074,
+              "correlation": null,
+              "prediction_mean": 0.19413993959573048,
+              "zero_fraction": 0.0
+            },
+            "ridge": {
+              "mse": 32.947580585644005,
+              "correlation": 0.20670204071523152,
+              "prediction_mean": 0.9518720179650345,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.02134526164820083,
+          "other": 0.14218137172063597,
+          "bias": 0.38044053316116333
+        }
+      }
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "relu",
+    "condition": "weighted",
+    "marker": "TRGV9",
+    "norm": 0.6366231583858006,
+    "dimensionality": 0.0023436413174729347,
+    "max_abs_cosine_other": 0.8071858355305364,
+    "ridge_alignment_cosine": 0.7222780540313626,
+    "ridge_own_input_coefficient": 0.018111092052098213,
+    "partners": [
+      {
+        "gene": "TRDC",
+        "cosine": 0.667637313030716,
+        "input_correlation_training": 0.14877351489865268,
+        "contribution_sd_training": 2.0224889571896543,
+        "target_original_mse": 39.851068725467556,
+        "target_direction_removed_mse": 43.049464257073275
+      },
+      {
+        "gene": "CD8B",
+        "cosine": -0.4325373878311082,
+        "input_correlation_training": 0.020492051646680113,
+        "contribution_sd_training": 0.48955308623768184,
+        "target_original_mse": 3.188195890049715,
+        "target_direction_removed_mse": 21.99032983390199
+      },
+      {
+        "gene": "KLRC1",
+        "cosine": 0.6740567770601295,
+        "input_correlation_training": 0.12375230272027489,
+        "contribution_sd_training": 0.46315996571826057,
+        "target_original_mse": 6.426962004689734,
+        "target_direction_removed_mse": 6.9246243299887285
+      },
+      {
+        "gene": "CD8A",
+        "cosine": -0.41705964485994845,
+        "input_correlation_training": 0.05258587565870203,
+        "contribution_sd_training": 0.42187192606311014,
+        "target_original_mse": 3.965555010385296,
+        "target_direction_removed_mse": 19.515365494713706
+      },
+      {
+        "gene": "TRDV2",
+        "cosine": 0.7799004994666768,
+        "input_correlation_training": 0.1419469394797757,
+        "contribution_sd_training": 0.34606588314334896,
+        "target_original_mse": 2.138089486126039,
+        "target_direction_removed_mse": 2.138089486126039
+      }
+    ],
+    "donors": [
+      {
+        "donor": "P3",
+        "n": 50,
+        "own_variance": 1.2873003265266498,
+        "context_variance": 57.41494984802151,
+        "own_context_covariance": 2.021811942835792,
+        "own_context_correlation": 0.23517346768554037,
+        "direction_variance": 62.745874060219755,
+        "ridge_own_prediction_covariance": 0.05752540058613266,
+        "ridge_total_prediction_covariance": 0.18029637783909197,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 3.6071165490812884,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 2.8784083833493015,
+              "correlation": 0.4315452529274603,
+              "prediction_mean": 0.5681198892798659,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 3.6071165490812884,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 2.989849033067427,
+              "correlation": 0.3097310831126536,
+              "prediction_mean": 0.5580533722455998,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 3.6071165490812884,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 3.6462076858765635,
+              "correlation": 0.09097945861576702,
+              "prediction_mean": -0.04702901385416602,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.26603269733443263,
+          "other": -9.714576187698095,
+          "bias": -0.10447199642658234
+        }
+      },
+      {
+        "donor": "P4",
+        "n": 189,
+        "own_variance": 1.0667740011909324,
+        "context_variance": 68.14059093261801,
+        "own_context_covariance": 1.8614128395660385,
+        "own_context_correlation": 0.21832503883343524,
+        "direction_variance": 72.93019061294102,
+        "ridge_own_prediction_covariance": 0.04767077308133467,
+        "ridge_total_prediction_covariance": 0.15126071390636284,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 2.7934811454568824,
+              "correlation": 0.18310617734995938,
+              "prediction_mean": 0.026534765446578536,
+              "zero_fraction": 0.9894179894179894
+            },
+            "ridge": {
+              "mse": 2.3706579044720675,
+              "correlation": 0.47532427834278357,
+              "prediction_mean": 0.47424182988577424,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 2.8829625858811805,
+              "correlation": 0.06657037592182416,
+              "prediction_mean": 0.014823591792311646,
+              "zero_fraction": 0.9894179894179894
+            },
+            "ridge": {
+              "mse": 2.462222860573559,
+              "correlation": 0.34700219373116215,
+              "prediction_mean": 0.46655554153515505,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 2.9077338540449262,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 2.9683660752697754,
+              "correlation": 0.0656877554553634,
+              "prediction_mean": -0.05844028996910877,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.21276806761526854,
+          "other": -11.506748807631782,
+          "bias": -0.10447199642658234
+        }
+      }
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "relu",
+    "condition": "weighted",
+    "marker": "TRDV2",
+    "norm": 1.1691701739408287,
+    "dimensionality": 0.007320183380552364,
+    "max_abs_cosine_other": 0.8111715186379977,
+    "ridge_alignment_cosine": 0.7292980261716622,
+    "ridge_own_input_coefficient": 0.02449037279535089,
+    "partners": [
+      {
+        "gene": "TRDC",
+        "cosine": 0.7310184360580728,
+        "input_correlation_training": 0.2339823828852844,
+        "contribution_sd_training": 2.214490840420543,
+        "target_original_mse": 39.851068725467556,
+        "target_direction_removed_mse": 43.049464257073275
+      },
+      {
+        "gene": "KLRC1",
+        "cosine": 0.768252411247915,
+        "input_correlation_training": 0.15349875229365734,
+        "contribution_sd_training": 0.527883959580476,
+        "target_original_mse": 6.426962004689734,
+        "target_direction_removed_mse": 6.9246243299887285
+      },
+      {
+        "gene": "CD8B",
+        "cosine": -0.3961092098169786,
+        "input_correlation_training": -0.03992630095577137,
+        "contribution_sd_training": 0.4483230620257721,
+        "target_original_mse": 3.188195890049715,
+        "target_direction_removed_mse": 19.52553044593018
+      },
+      {
+        "gene": "CD8A",
+        "cosine": -0.3860532422673338,
+        "input_correlation_training": -0.03451568406463846,
+        "contribution_sd_training": 0.39050775323256176,
+        "target_original_mse": 3.965555010385296,
+        "target_direction_removed_mse": 17.539553766721355
+      },
+      {
+        "gene": "TRGV9",
+        "cosine": 0.7799004994666769,
+        "input_correlation_training": 0.1419469394797757,
+        "contribution_sd_training": 0.36227630542150147,
+        "target_original_mse": 2.9636977570937875,
+        "target_direction_removed_mse": 3.0540482253914454
+      }
+    ],
+    "donors": [
+      {
+        "donor": "P3",
+        "n": 50,
+        "own_variance": 4.369395805660535,
+        "context_variance": 70.82377598348974,
+        "own_context_covariance": -0.2642399421040224,
+        "own_context_correlation": -0.01502097879524632,
+        "direction_variance": 74.66469190494222,
+        "ridge_own_prediction_covariance": 0.0782818945858135,
+        "ridge_total_prediction_covariance": 0.1905518129677559,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 3.6291408545876176,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 2.964857696925422,
+              "correlation": 0.6075212902981691,
+              "prediction_mean": 0.31320497821803245,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 3.6291408545876176,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 3.1249022535009487,
+              "correlation": 0.41084644313078234,
+              "prediction_mean": 0.2977408311524672,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 3.6291408545876176,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 3.6000510548583167,
+              "correlation": 0.37425650436788066,
+              "prediction_mean": -0.12132842233604452,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.8991903552687124,
+          "other": -29.636497930989677,
+          "bias": 0.20457126200199127
+        }
+      },
+      {
+        "donor": "P4",
+        "n": 189,
+        "own_variance": 2.245084020129352,
+        "context_variance": 82.14739805352468,
+        "own_context_covariance": 1.1109614428767165,
+        "own_context_correlation": 0.08180611740809307,
+        "direction_variance": 86.61440495940744,
+        "ridge_own_prediction_covariance": 0.04022282219715084,
+        "ridge_total_prediction_covariance": 0.0851282163793511,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 1.7436314521414944,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 1.4915654639322806,
+              "correlation": 0.5115604075452332,
+              "prediction_mean": 0.26750452090493704,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 1.7436314521414944,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 1.5696019225911841,
+              "correlation": 0.2996250117806354,
+              "prediction_mean": 0.26035789085953687,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 1.7436314521414944,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 1.8266419454310376,
+              "correlation": 0.11193443810790711,
+              "prediction_mean": -0.13334669085764314,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 0.43493838265478657,
+          "other": -31.05225684990702,
+          "bias": 0.20457126200199127
+        }
+      }
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "relu",
+    "condition": "weighted",
+    "marker": "TRDC",
+    "norm": 1.6781025541641144,
+    "dimensionality": 0.009712999554759396,
+    "max_abs_cosine_other": 0.9446339273588017,
+    "ridge_alignment_cosine": 0.73861966913405,
+    "ridge_own_input_coefficient": 0.28821440353628053,
+    "partners": [
+      {
+        "gene": "KLRC1",
+        "cosine": 0.766157312800036,
+        "input_correlation_training": 0.30926832356466005,
+        "contribution_sd_training": 0.5264443690914845,
+        "target_original_mse": 6.426962004689734,
+        "target_direction_removed_mse": 6.9246243299887285
+      },
+      {
+        "gene": "KIR3DL2",
+        "cosine": 0.8116742592262239,
+        "input_correlation_training": 0.21884309783800454,
+        "contribution_sd_training": 0.3662697532491168,
+        "target_original_mse": 0.942225049041772,
+        "target_direction_removed_mse": 0.8943320008421889
+      },
+      {
+        "gene": "CADM1",
+        "cosine": 0.839712903253449,
+        "input_correlation_training": 0.08468608957831003,
+        "contribution_sd_training": 0.356280339205066,
+        "target_original_mse": 0.5250665579469539,
+        "target_direction_removed_mse": 0.46983235167280135
+      },
+      {
+        "gene": "TRDV1",
+        "cosine": 0.7885419538336352,
+        "input_correlation_training": 0.26355081440551587,
+        "contribution_sd_training": 0.3396677744504788,
+        "target_original_mse": 0.7435171106978352,
+        "target_direction_removed_mse": 0.7435171106978352
+      },
+      {
+        "gene": "CD8B",
+        "cosine": -0.29969912921062564,
+        "input_correlation_training": -0.09321280490747093,
+        "contribution_sd_training": 0.3392045122006804,
+        "target_original_mse": 3.188195890049715,
+        "target_direction_removed_mse": 12.563921854585132
+      }
+    ],
+    "donors": [
+      {
+        "donor": "P3",
+        "n": 50,
+        "own_variance": 22.335257982226008,
+        "context_variance": 39.45400212711834,
+        "own_context_covariance": -0.44378793867081884,
+        "own_context_correlation": -0.01494976880179658,
+        "direction_variance": 60.90168423200271,
+        "ridge_own_prediction_covariance": 2.285965423803572,
+        "ridge_total_prediction_covariance": 3.010571415700964,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 35.90749898496779,
+              "correlation": 0.14842134119124223,
+              "prediction_mean": 0.6664578333302574,
+              "zero_fraction": 0.92
+            },
+            "ridge": {
+              "mse": 9.156582270816262,
+              "correlation": 0.835607064221598,
+              "prediction_mean": 3.180634451245856,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 38.72405997355424,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 21.55673725864607,
+              "correlation": 0.34380224300427603,
+              "prediction_mean": 1.73932757368,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 38.72405997355424,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 34.733826772036295,
+              "correlation": 0.21703369084237797,
+              "prediction_mean": 0.3765532718014448,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 15.626440727365095,
+          "other": -33.91454579283498,
+          "bias": 1.5939271450042725
+        }
+      },
+      {
+        "donor": "P4",
+        "n": 189,
+        "own_variance": 12.935441858139265,
+        "context_variance": 53.82282009801862,
+        "own_context_covariance": -2.5674768247245257,
+        "own_context_correlation": -0.09730444353840043,
+        "direction_variance": 61.62330830670883,
+        "ridge_own_prediction_covariance": 1.3239145414330582,
+        "ridge_total_prediction_covariance": 1.716679575887776,
+        "states": {
+          "intact": {
+            "decoder": {
+              "mse": 40.89434114358919,
+              "correlation": 0.12506353152122152,
+              "prediction_mean": 0.8552222833754908,
+              "zero_fraction": 0.8359788359788359
+            },
+            "ridge": {
+              "mse": 10.349841068775204,
+              "correlation": 0.6826316599372978,
+              "prediction_mean": 3.4977116668669095,
+              "zero_fraction": 0.0
+            }
+          },
+          "own_mean_replaced": {
+            "decoder": {
+              "mse": 44.03260571802049,
+              "correlation": 0.0385641079230042,
+              "prediction_mean": 0.013000665570502435,
+              "zero_fraction": 0.9947089947089947
+            },
+            "ridge": {
+              "mse": 24.386677383566113,
+              "correlation": 0.20900404187834531,
+              "prediction_mean": 1.8420407375404664,
+              "zero_fraction": 0.0
+            }
+          },
+          "direction_removed": {
+            "decoder": {
+              "mse": 44.193751104565074,
+              "correlation": null,
+              "prediction_mean": 0.0,
+              "zero_fraction": 1.0
+            },
+            "ridge": {
+              "mse": 42.56553589728305,
+              "correlation": 0.21222827097205807,
+              "prediction_mean": 0.1931960694984985,
+              "zero_fraction": 0.0
+            }
+          }
+        },
+        "preactivation_means": {
+          "own": 17.72090652651157,
+          "other": -31.11946614604908,
+          "bias": 1.5939271450042725
+        }
+      }
+    ]
+  }
+]

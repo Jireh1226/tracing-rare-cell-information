@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "fits": 135,
+  "main_fits_sha256": "99e3e2c2e8a08bf3a4dc90ee54610954f84a1997ca04f8d0e7bb543857b457de",
+  "script_sha256": "104b33e97b2318aac7346d74941775885102aaa77f0272c9885ff5689e65ebfd",
+  "scope": "descriptive angles and norms; no new thresholds, selection or primary hypothesis",
+  "caution": "D and 1-D are not independent evidence; correlated-gene pooling remains an alternative"
+}

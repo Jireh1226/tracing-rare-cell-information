@@ -1,0 +1,39 @@
+{
+  "status": "complete",
+  "utc": "2026-11-15T19:48:55.250494+00:00",
+  "input_hashes": {
+    "mechanism_v5/feature_importance.py": "6f278c9514b8195c0fde8c3ac2c7cbed64b132c1f9cc89373a9ed8d9fd7b4c13",
+    "mechanism_v5/FEATURE_IMPORTANCE_SPEC.md": "66f54b524bbc911041e7faeec891d87406cebe882ee96b27bd8b521226859e5c",
+    "data/raw/hca_observations.csv.gz": "130a7c3faf71fbb46796341ececc84b153f92c885c3ec1ed2608b07db75e7033",
+    "data/processed/fold_0/expression_log1p.npz": "dc04aeeae65555130dd0a2da7dc424b0cd681e8bb5ba1cb82686deaa70733ad9",
+    "data/processed/fold_0/manifest.json": "30a22973941dd47ffd25fc6bbdb4eb195eaa8092389eed726ad05bb48d2eba2b",
+    "data/processed/fold_0/genes.csv": "f308a99e0c7115c611f3139e0fd63c8fa6758dfd1cf9cc525ca9e38c8b4d5c71",
+    "data/processed/fold_0/samples_seed_0.npz": "dd155d421b698f6f2a236c81ec11940e89bbee740c7eb08026f81b7cec0ab1d6",
+    "data/processed/fold_0/samples_seed_1.npz": "ceb346920ed095fdb0266ec6028296f513b150d6aba33aa03271d4334eb4b78a",
+    "data/processed/fold_0/samples_seed_2.npz": "33698c3b15af77fc6a3e24911a5b13b19c78e49cd98fc489a340bdfc89706a6f",
+    "data/processed/fold_0/samples_seed_3.npz": "8454a74c6f8ce6fc5fadf5bf3624a017a0ef94a3295b30e3b8eb42e003455dd2",
+    "data/processed/fold_0/samples_seed_4.npz": "ebf4dedfd6fd6f393072556c27074654bec60f1899aeaee82a8f93dc31c3bee2",
+    "data/processed/fold_1/expression_log1p.npz": "410677c037b9418a25295e5b2b72d74fdc7b08a199d9ba3acb40bae8e656b5d9",
+    "data/processed/fold_1/manifest.json": "ed1f9cb8df051d1c41ade2b1b7a9bc233274e5ff8465fcbe604e11711fdfec2c",
+    "data/processed/fold_1/genes.csv": "81c6049273d5686ca821b4564d4ddad4c812fae28b8ad1fa413459d557e2f570",
+    "data/processed/fold_1/samples_seed_0.npz": "b5a0908c92aade282ccd9d9b8aa514eac065b703a6cc326f744e9ba0d71d3e6d",
+    "data/processed/fold_1/samples_seed_1.npz": "d1e4573bfc5fb99f6f7b7868c780ae73b9f553e9342149723c966aa653426594",
+    "data/processed/fold_1/samples_seed_2.npz": "6b0f78fac149c3b446e044cf77bee1f1e0dd7d18860bd75b4a30885061e16540",
+    "data/processed/fold_1/samples_seed_3.npz": "e8c0f0b7f18810ec8b0a025a305632c6253f5a7b0fec0f27b0dc8c8a5feb9f55",
+    "data/processed/fold_1/samples_seed_4.npz": "ed4a3c205de8de67d429697deb929d06dd3b4188dad868fe371aa98a6e58dd4f",
+    "data/processed/fold_2/expression_log1p.npz": "6b5014d90a52b1a7d6d695695f652ffd552c1405dce7c6a15da29f655da68e9c",
+    "data/processed/fold_2/manifest.json": "500546976e5e37b73d1638394f14ea4e74bdfa33f83b29531f21ce98268c0724",
+    "data/processed/fold_2/genes.csv": "f20b2b89656c7e4cf30f8198c1b2f49087addb00b6eba76e4f370c1c7a49ad6f",
+    "data/processed/fold_2/samples_seed_0.npz": "e70dbe8ffa4eeb08684d81d190bbc3af5bd221d9030e25a7ca793597812babeb",
+    "data/processed/fold_2/samples_seed_1.npz": "d55b49e909abac967b93131aa6d33de626ad475144e2c6a8a25d10621a865662",
+    "data/processed/fold_2/samples_seed_2.npz": "69dfa506b3a0cb34b7bf5a17bac76347af29d49a30b1ac3d1e3423fc8528acf9",
+    "data/processed/fold_2/samples_seed_3.npz": "b737e897b47ad631f56c0b77ab4c714c7ae316c1dec502e615f1806a976f6d7f",
+    "data/processed/fold_2/samples_seed_4.npz": "9a903887e8769ec9078db9a5cc95203957b3f15a6a90da914a0823f9fcb1b158"
+  },
+  "rows": 900,
+  "output_hashes": {
+    "markers.csv": "869a4265174d09d3ced6af6758973ad18f9ca1f014553c0369158c34fd539fc0",
+    "donors.csv": "5c0a3162691dcd02c0c9ada1e5719d1aaca7edf37b33b3f6f53e07c4000bb872"
+  },
+  "scope": "training-only descriptive accounting"
+}

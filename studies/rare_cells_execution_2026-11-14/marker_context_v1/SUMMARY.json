@@ -1,0 +1,139 @@
+{
+  "status": "complete",
+  "utc": "2026-11-14T23:55:42.181733+00:00",
+  "scope": "Descriptive marker context; no enrichment p-values, model outcomes or panel changes.",
+  "timing": "Reference sets chosen after inspecting training marker names and before H1/H2 outcomes.",
+  "matching": "Exact original or updated CELLxGENE symbol; no inferred alias mapping.",
+  "limits": "Membership is not a cell-cycle phase or causal test. Nonmembership does not exclude cell-cycle effects.",
+  "sources": [
+    {
+      "name": "HALLMARK_G2M_CHECKPOINT",
+      "url": "https://www.gsea-msigdb.org/gsea/msigdb/human/download_geneset.jsp?fileType=json&geneSetName=HALLMARK_G2M_CHECKPOINT",
+      "bytes": 1874,
+      "sha256": "4e979e1bd7679436356897b6204708499973a71f26a96b0df30e0173c2a2d9c6",
+      "gene_count": 200,
+      "systematic_name": "M5901",
+      "pmid": "26771021"
+    },
+    {
+      "name": "HALLMARK_E2F_TARGETS",
+      "url": "https://www.gsea-msigdb.org/gsea/msigdb/human/download_geneset.jsp?fileType=json&geneSetName=HALLMARK_E2F_TARGETS",
+      "bytes": 1868,
+      "sha256": "1727c427ae43864afcb6d1045bc5611cdaf6d3aa2222d187918307a23c7a5b9f",
+      "gene_count": 200,
+      "systematic_name": "M5925",
+      "pmid": "26771021"
+    }
+  ],
+  "inputs_unchanged": {
+    "data/processed/fold_0/genes.csv": "f308a99e0c7115c611f3139e0fd63c8fa6758dfd1cf9cc525ca9e38c8b4d5c71",
+    "data/processed/fold_0/manifest.json": "30a22973941dd47ffd25fc6bbdb4eb195eaa8092389eed726ad05bb48d2eba2b",
+    "data/processed/fold_1/genes.csv": "81c6049273d5686ca821b4564d4ddad4c812fae28b8ad1fa413459d557e2f570",
+    "data/processed/fold_1/manifest.json": "ed1f9cb8df051d1c41ade2b1b7a9bc233274e5ff8465fcbe604e11711fdfec2c",
+    "data/processed/fold_2/genes.csv": "f20b2b89656c7e4cf30f8198c1b2f49087addb00b6eba76e4f370c1c7a49ad6f",
+    "data/processed/fold_2/manifest.json": "500546976e5e37b73d1638394f14ea4e74bdfa33f83b29531f21ce98268c0724"
+  },
+  "panels": [
+    {
+      "fold": 0,
+      "panel": "cDC2",
+      "n_markers": 20,
+      "counts": {
+        "HALLMARK_G2M_CHECKPOINT": 0,
+        "HALLMARK_E2F_TARGETS": 0,
+        "in_either_reference_set": 0
+      },
+      "matched_original_symbols": []
+    },
+    {
+      "fold": 0,
+      "panel": "Pre-cDC",
+      "n_markers": 20,
+      "counts": {
+        "HALLMARK_G2M_CHECKPOINT": 5,
+        "HALLMARK_E2F_TARGETS": 8,
+        "in_either_reference_set": 10
+      },
+      "matched_original_symbols": [
+        "STMN1",
+        "H2AFZ",
+        "TUBB",
+        "HMGB2",
+        "HMGN2",
+        "CKS1B",
+        "PCNA",
+        "H2AFV",
+        "DUT",
+        "RAN"
+      ]
+    },
+    {
+      "fold": 1,
+      "panel": "cDC2",
+      "n_markers": 20,
+      "counts": {
+        "HALLMARK_G2M_CHECKPOINT": 0,
+        "HALLMARK_E2F_TARGETS": 0,
+        "in_either_reference_set": 0
+      },
+      "matched_original_symbols": []
+    },
+    {
+      "fold": 1,
+      "panel": "Pre-cDC",
+      "n_markers": 20,
+      "counts": {
+        "HALLMARK_G2M_CHECKPOINT": 5,
+        "HALLMARK_E2F_TARGETS": 8,
+        "in_either_reference_set": 10
+      },
+      "matched_original_symbols": [
+        "STMN1",
+        "H2AFZ",
+        "TUBB",
+        "HMGN2",
+        "HMGB2",
+        "RANBP1",
+        "PCNA",
+        "CKS1B",
+        "DUT",
+        "H2AFV"
+      ]
+    },
+    {
+      "fold": 2,
+      "panel": "cDC2",
+      "n_markers": 20,
+      "counts": {
+        "HALLMARK_G2M_CHECKPOINT": 0,
+        "HALLMARK_E2F_TARGETS": 0,
+        "in_either_reference_set": 0
+      },
+      "matched_original_symbols": []
+    },
+    {
+      "fold": 2,
+      "panel": "Pre-cDC",
+      "n_markers": 20,
+      "counts": {
+        "HALLMARK_G2M_CHECKPOINT": 5,
+        "HALLMARK_E2F_TARGETS": 9,
+        "in_either_reference_set": 11
+      },
+      "matched_original_symbols": [
+        "STMN1",
+        "H2AFZ",
+        "TUBB",
+        "HMGN2",
+        "HMGB2",
+        "PCNA",
+        "H2AFV",
+        "RANBP1",
+        "CKS1B",
+        "DEK",
+        "RAN"
+      ]
+    }
+  ],
+  "script_sha256": "c1e070f0e622a42ddf4f55da0fca5cd0f37dcb01a7686bab473f38f4fde90755"
+}

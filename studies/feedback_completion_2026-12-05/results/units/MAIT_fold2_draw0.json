@@ -1,0 +1,3995 @@
+{
+  "unit": "MAIT_fold2_draw0",
+  "pop": "MAIT",
+  "fold": 2,
+  "draw": 0,
+  "complete": true,
+  "utc": "2026-12-05T20:32:16.761858+00:00",
+  "seconds": 68.41349523421377,
+  "old_sources_unchanged": {
+    "/work/rare-cell-study/framework_groundtruth_2026-12-04/stage2/fits/MAIT_fold2_draw0/eval/RESULTS.json": "6c6df6d4c0e1bc961ea894bf187f786254130b960ce9df1df3de37fe21236628",
+    "/work/rare-cell-study/framework_groundtruth_2026-12-04/stage2/fits/MAIT_fold2_draw0/models_A.npz": "def32a48faa5602faee8c66bd33646229df8e3deecd6be4920efbb6670d57629",
+    "/work/rare-cell-study/framework_groundtruth_2026-12-04/stage2/fits/MAIT_fold2_draw0/models_AW.npz": "f29d532d8e8b7bcdd8ec9395eaf8068bc572fb66be37d1304a28d025ed344052",
+    "/work/rare-cell-study/framework_groundtruth_2026-12-04/stage2/fits/MAIT_fold2_draw0/models_N500W.npz": "dde18403bac45ecd0ab8c5e82bfc389937d538c9f2a366a1682a0214fe9bea03"
+  },
+  "records": [
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "A",
+      "representation": "pca",
+      "d": 5,
+      "selection": {
+        "C": 0.01,
+        "validation_loss": 0.04965887368999555,
+        "iterations": 16,
+        "grid": {
+          "0.001": 0.06529421314563061,
+          "0.01": 0.04965887368999555,
+          "0.1": 0.04985861828131764,
+          "1.0": 0.050338555538431855,
+          "10.0": 0.050399641600917366,
+          "100.0": 0.05040590656780032
+        },
+        "warnings": [],
+        "reused_selected_C": false
+      },
+      "new_model_sha256": null,
+      "AP": 0.5990003189974016,
+      "AP_by_group": {
+        "P5": 0.5472407419748813,
+        "P6": 0.6507598960199218
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.3200364348613054,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 235,
+            "FN": 159,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.5964467005076142,
+            "precision": 0.5153508771929824,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 333,
+            "FN": 317,
+            "FP": 194,
+            "TN": 13411,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.5123076923076924,
+            "precision": 0.6318785578747628,
+            "FPR": 0.014259463432561558
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 228,
+              "FN": 44,
+              "FP": 210,
+              "TN": 8938,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.8382352941176471,
+              "precision": 0.5205479452054794,
+              "FPR": 0.022955837341495408
+            },
+            "P8": {
+              "TP": 7,
+              "FN": 115,
+              "FP": 11,
+              "TN": 12983,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.05737704918032787,
+              "precision": 0.3888888888888889,
+              "FPR": 0.0008465445590272433
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 75,
+              "FN": 150,
+              "FP": 32,
+              "TN": 7354,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.3333333333333333,
+              "precision": 0.7009345794392523,
+              "FPR": 0.004332520985648524
+            },
+            "P6": {
+              "TP": 258,
+              "FN": 167,
+              "FP": 162,
+              "TN": 6057,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.6070588235294118,
+              "precision": 0.6142857142857143,
+              "FPR": 0.02604920405209841
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.7506399521639747,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 90,
+            "FN": 304,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.22842639593908629,
+            "precision": 0.8035714285714286,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 63,
+            "FN": 587,
+            "FP": 14,
+            "TN": 13591,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.09692307692307692,
+            "precision": 0.8181818181818182,
+            "FPR": 0.0010290334435869165
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 90,
+              "FN": 182,
+              "FP": 22,
+              "TN": 9126,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.33088235294117646,
+              "precision": 0.8035714285714286,
+              "FPR": 0.002404897245299519
+            },
+            "P8": {
+              "TP": 0,
+              "FN": 122,
+              "FP": 0,
+              "TN": 12994,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.0,
+              "precision": null,
+              "FPR": 0.0
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 4,
+              "FN": 221,
+              "FP": 1,
+              "TN": 7385,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.017777777777777778,
+              "precision": 0.8,
+              "FPR": 0.00013539128080151638
+            },
+            "P6": {
+              "TP": 59,
+              "FN": 366,
+              "FP": 13,
+              "TN": 6206,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.1388235294117647,
+              "precision": 0.8194444444444444,
+              "FPR": 0.002090368226402959
+            }
+          }
+        }
+      },
+      "old_AP": 0.5990003189974016,
+      "AP_replay_difference": 0.0,
+      "predictions": "predictions/MAIT_fold2_draw0/A_pca_d5.npz",
+      "prediction_sha256": "e98626b72e256111b269701f7474f380a2285dd24b6fefa43431774acb4425d0",
+      "seconds": 1.0625404138118029
+    },
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "A",
+      "representation": "relu",
+      "d": 5,
+      "selection": {
+        "C": 0.01,
+        "validation_loss": 0.04584960540152286,
+        "iterations": 15,
+        "grid": {
+          "0.001": 0.06069612333883288,
+          "0.01": 0.04584960540152286,
+          "0.1": 0.045897387528792244,
+          "1.0": 0.046269663932478874,
+          "10.0": 0.046317342932340105,
+          "100.0": 0.04632223436918796
+        },
+        "warnings": [],
+        "reused_selected_C": false
+      },
+      "new_model_sha256": null,
+      "AP": 0.5649754715431858,
+      "AP_by_group": {
+        "P5": 0.5008992491878412,
+        "P6": 0.6290516938985306
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.27835577129637734,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 247,
+            "FN": 147,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.6269035532994924,
+            "precision": 0.5277777777777778,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 336,
+            "FN": 314,
+            "FP": 216,
+            "TN": 13389,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.5169230769230769,
+            "precision": 0.6086956521739131,
+            "FPR": 0.01587651598676957
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 238,
+              "FN": 34,
+              "FP": 203,
+              "TN": 8945,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.875,
+              "precision": 0.5396825396825397,
+              "FPR": 0.02219064276344556
+            },
+            "P8": {
+              "TP": 9,
+              "FN": 113,
+              "FP": 18,
+              "TN": 12976,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.07377049180327869,
+              "precision": 0.3333333333333333,
+              "FPR": 0.0013852547329536709
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 78,
+              "FN": 147,
+              "FP": 49,
+              "TN": 7337,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.3466666666666667,
+              "precision": 0.6141732283464567,
+              "FPR": 0.006634172759274303
+            },
+            "P6": {
+              "TP": 258,
+              "FN": 167,
+              "FP": 167,
+              "TN": 6052,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.6070588235294118,
+              "precision": 0.6070588235294118,
+              "FPR": 0.02685319183148416
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.7108378548858743,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 84,
+            "FN": 310,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.2131979695431472,
+            "precision": 0.7924528301886793,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 58,
+            "FN": 592,
+            "FP": 17,
+            "TN": 13588,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.08923076923076922,
+            "precision": 0.7733333333333333,
+            "FPR": 0.0012495406100698273
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 84,
+              "FN": 188,
+              "FP": 22,
+              "TN": 9126,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.3088235294117647,
+              "precision": 0.7924528301886793,
+              "FPR": 0.002404897245299519
+            },
+            "P8": {
+              "TP": 0,
+              "FN": 122,
+              "FP": 0,
+              "TN": 12994,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.0,
+              "precision": null,
+              "FPR": 0.0
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 4,
+              "FN": 221,
+              "FP": 2,
+              "TN": 7384,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.017777777777777778,
+              "precision": 0.6666666666666666,
+              "FPR": 0.00027078256160303275
+            },
+            "P6": {
+              "TP": 54,
+              "FN": 371,
+              "FP": 15,
+              "TN": 6204,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.12705882352941175,
+              "precision": 0.782608695652174,
+              "FPR": 0.00241196333815726
+            }
+          }
+        }
+      },
+      "old_AP": 0.5649754715431858,
+      "AP_replay_difference": 0.0,
+      "predictions": "predictions/MAIT_fold2_draw0/A_relu_d5.npz",
+      "prediction_sha256": "075e65f386b8545018dcc1bbc244c50b406865fa9c4d519a6361519e944b26af",
+      "seconds": 0.7091979822143912
+    },
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "A",
+      "representation": "pca",
+      "d": 10,
+      "selection": {
+        "C": 1.0,
+        "validation_loss": 0.03085241741444387,
+        "iterations": 21,
+        "grid": {
+          "0.001": 0.04655681913454975,
+          "0.01": 0.032654144002594324,
+          "0.1": 0.030876289135789985,
+          "1.0": 0.03085241741444387,
+          "10.0": 0.03085599480740148,
+          "100.0": 0.03085643209430749
+        },
+        "warnings": [],
+        "reused_selected_C": false
+      },
+      "new_model_sha256": null,
+      "AP": 0.7925202300125973,
+      "AP_by_group": {
+        "P5": 0.7208774267432418,
+        "P6": 0.8641630332819529
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.25072629614843844,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 330,
+            "FN": 64,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.8375634517766497,
+            "precision": 0.5989110707803993,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 600,
+            "FN": 50,
+            "FP": 288,
+            "TN": 13317,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.9230769230769231,
+            "precision": 0.6756756756756757,
+            "FPR": 0.021168687982359425
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 264,
+              "FN": 8,
+              "FP": 144,
+              "TN": 9004,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.9705882352941176,
+              "precision": 0.6470588235294118,
+              "FPR": 0.015741145605596852
+            },
+            "P8": {
+              "TP": 66,
+              "FN": 56,
+              "FP": 77,
+              "TN": 12917,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.5409836065573771,
+              "precision": 0.46153846153846156,
+              "FPR": 0.005925811913190703
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 201,
+              "FN": 24,
+              "FP": 138,
+              "TN": 7248,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.8933333333333333,
+              "precision": 0.5929203539823009,
+              "FPR": 0.01868399675060926
+            },
+            "P6": {
+              "TP": 399,
+              "FN": 26,
+              "FP": 150,
+              "TN": 6069,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.9388235294117647,
+              "precision": 0.726775956284153,
+              "FPR": 0.0241196333815726
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.9166659902967799,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 141,
+            "FN": 253,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.35786802030456855,
+            "precision": 0.8650306748466258,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 167,
+            "FN": 483,
+            "FP": 18,
+            "TN": 13587,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.2569230769230769,
+            "precision": 0.9027027027027027,
+            "FPR": 0.001323042998897464
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 134,
+              "FN": 138,
+              "FP": 22,
+              "TN": 9126,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.49264705882352944,
+              "precision": 0.8589743589743589,
+              "FPR": 0.002404897245299519
+            },
+            "P8": {
+              "TP": 7,
+              "FN": 115,
+              "FP": 0,
+              "TN": 12994,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.05737704918032787,
+              "precision": 1.0,
+              "FPR": 0.0
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 45,
+              "FN": 180,
+              "FP": 7,
+              "TN": 7379,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.2,
+              "precision": 0.8653846153846154,
+              "FPR": 0.0009477389656106146
+            },
+            "P6": {
+              "TP": 122,
+              "FN": 303,
+              "FP": 11,
+              "TN": 6208,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.28705882352941176,
+              "precision": 0.9172932330827067,
+              "FPR": 0.0017687731146486573
+            }
+          }
+        }
+      },
+      "old_AP": 0.7925202300125973,
+      "AP_replay_difference": 0.0,
+      "predictions": "predictions/MAIT_fold2_draw0/A_pca_d10.npz",
+      "prediction_sha256": "13b37d01c89a0fb2b2f44752d51060065145892f08ff33b7979fbcadb0590c01",
+      "seconds": 0.8718603169545531
+    },
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "A",
+      "representation": "relu",
+      "d": 10,
+      "selection": {
+        "C": 0.1,
+        "validation_loss": 0.03034361909183085,
+        "iterations": 26,
+        "grid": {
+          "0.001": 0.045925739869377716,
+          "0.01": 0.0317074475859526,
+          "0.1": 0.03034361909183085,
+          "1.0": 0.030374843997814302,
+          "10.0": 0.030384209859964886,
+          "100.0": 0.03038522718173573
+        },
+        "warnings": [],
+        "reused_selected_C": false
+      },
+      "new_model_sha256": null,
+      "AP": 0.7209347153686183,
+      "AP_by_group": {
+        "P5": 0.621171807071108,
+        "P6": 0.8206976236661285
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.23401325202003312,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 337,
+            "FN": 57,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.8553299492385786,
+            "precision": 0.6039426523297491,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 589,
+            "FN": 61,
+            "FP": 329,
+            "TN": 13276,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.9061538461538462,
+            "precision": 0.6416122004357299,
+            "FPR": 0.02418228592429254
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 263,
+              "FN": 9,
+              "FP": 129,
+              "TN": 9019,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.9669117647058824,
+              "precision": 0.6709183673469388,
+              "FPR": 0.01410144293834718
+            },
+            "P8": {
+              "TP": 74,
+              "FN": 48,
+              "FP": 92,
+              "TN": 12902,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.6065573770491803,
+              "precision": 0.4457831325301205,
+              "FPR": 0.007080190857318762
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 197,
+              "FN": 28,
+              "FP": 173,
+              "TN": 7213,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.8755555555555555,
+              "precision": 0.5324324324324324,
+              "FPR": 0.023422691578662336
+            },
+            "P6": {
+              "TP": 392,
+              "FN": 33,
+              "FP": 156,
+              "TN": 6063,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.9223529411764706,
+              "precision": 0.7153284671532847,
+              "FPR": 0.025084418716835505
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.9019474803769089,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 99,
+            "FN": 295,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.2512690355329949,
+            "precision": 0.8181818181818182,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 96,
+            "FN": 554,
+            "FP": 20,
+            "TN": 13585,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.1476923076923077,
+            "precision": 0.8275862068965517,
+            "FPR": 0.001470047776552738
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 96,
+              "FN": 176,
+              "FP": 20,
+              "TN": 9128,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.35294117647058826,
+              "precision": 0.8275862068965517,
+              "FPR": 0.0021862702229995625
+            },
+            "P8": {
+              "TP": 3,
+              "FN": 119,
+              "FP": 2,
+              "TN": 12992,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.02459016393442623,
+              "precision": 0.6,
+              "FPR": 0.00015391719255040788
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 25,
+              "FN": 200,
+              "FP": 12,
+              "TN": 7374,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.1111111111111111,
+              "precision": 0.6756756756756757,
+              "FPR": 0.0016246953696181965
+            },
+            "P6": {
+              "TP": 71,
+              "FN": 354,
+              "FP": 8,
+              "TN": 6211,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.16705882352941176,
+              "precision": 0.8987341772151899,
+              "FPR": 0.0012863804470172053
+            }
+          }
+        }
+      },
+      "old_AP": 0.7209347153686183,
+      "AP_replay_difference": 0.0,
+      "predictions": "predictions/MAIT_fold2_draw0/A_relu_d10.npz",
+      "prediction_sha256": "f3e31a1e4883c9df800a8fce8601bfdbeee8dfddc9d9c8353da5f89c63fe45a5",
+      "seconds": 0.8841706421226263
+    },
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "A",
+      "representation": "pca",
+      "d": 25,
+      "selection": {
+        "C": 10000.0,
+        "validation_loss": 0.024267098423952235,
+        "iterations": 24,
+        "grid": {
+          "0.001": 0.04032645040827951,
+          "0.01": 0.026716503702049473,
+          "0.1": 0.02445506139584572,
+          "1.0": 0.02428092439374696,
+          "10.0": 0.024268404987574946,
+          "100.0": 0.024267227125943595,
+          "1000.0": 0.024267110117034384,
+          "10000.0": 0.024267098423952235
+        },
+        "warnings": [],
+        "reused_selected_C": false
+      },
+      "new_model_sha256": null,
+      "AP": 0.8508559405168471,
+      "AP_by_group": {
+        "P5": 0.791895682786209,
+        "P6": 0.9098161982474852
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.13982619990279027,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 347,
+            "FN": 47,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.8807106598984772,
+            "precision": 0.6109154929577465,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 610,
+            "FN": 40,
+            "FP": 287,
+            "TN": 13318,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.9384615384615385,
+            "precision": 0.6800445930880713,
+            "FPR": 0.02109518559353179
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 263,
+              "FN": 9,
+              "FP": 86,
+              "TN": 9062,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.9669117647058824,
+              "precision": 0.7535816618911175,
+              "FPR": 0.00940096195889812
+            },
+            "P8": {
+              "TP": 84,
+              "FN": 38,
+              "FP": 135,
+              "TN": 12859,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.6885245901639344,
+              "precision": 0.3835616438356164,
+              "FPR": 0.010389410497152533
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 208,
+              "FN": 17,
+              "FP": 165,
+              "TN": 7221,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.9244444444444444,
+              "precision": 0.5576407506702413,
+              "FPR": 0.022339561332250204
+            },
+            "P6": {
+              "TP": 402,
+              "FN": 23,
+              "FP": 122,
+              "TN": 6097,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.9458823529411765,
+              "precision": 0.767175572519084,
+              "FPR": 0.01961730181701238
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.8247547330995737,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 172,
+            "FN": 222,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.4365482233502538,
+            "precision": 0.8865979381443299,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 337,
+            "FN": 313,
+            "FP": 40,
+            "TN": 13565,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.5184615384615384,
+            "precision": 0.8938992042440318,
+            "FPR": 0.002940095553105476
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 152,
+              "FN": 120,
+              "FP": 18,
+              "TN": 9130,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.5588235294117647,
+              "precision": 0.8941176470588236,
+              "FPR": 0.0019676432006996065
+            },
+            "P8": {
+              "TP": 20,
+              "FN": 102,
+              "FP": 4,
+              "TN": 12990,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.16393442622950818,
+              "precision": 0.8333333333333334,
+              "FPR": 0.00030783438510081576
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 110,
+              "FN": 115,
+              "FP": 22,
+              "TN": 7364,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.4888888888888889,
+              "precision": 0.8333333333333334,
+              "FPR": 0.0029786081776333605
+            },
+            "P6": {
+              "TP": 227,
+              "FN": 198,
+              "FP": 18,
+              "TN": 6201,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.5341176470588235,
+              "precision": 0.926530612244898,
+              "FPR": 0.002894356005788712
+            }
+          }
+        }
+      },
+      "old_AP": 0.8508559405168471,
+      "AP_replay_difference": 0.0,
+      "predictions": "predictions/MAIT_fold2_draw0/A_pca_d25.npz",
+      "prediction_sha256": "9c1adfd20b5d8d5ffc3e936d584d8131de9c75f5b50450e88dbb1f84f9ef0f1b",
+      "seconds": 1.6090284860692918
+    },
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "A",
+      "representation": "relu",
+      "d": 25,
+      "selection": {
+        "C": 10000.0,
+        "validation_loss": 0.023174520260312317,
+        "iterations": 25,
+        "grid": {
+          "0.001": 0.039154506190533046,
+          "0.01": 0.025804280575626126,
+          "0.1": 0.02340649286590249,
+          "1.0": 0.023193335308693226,
+          "10.0": 0.0231763320518325,
+          "100.0": 0.023174699142031376,
+          "1000.0": 0.02317453651631777,
+          "10000.0": 0.023174520260312317
+        },
+        "warnings": [],
+        "reused_selected_C": false
+      },
+      "new_model_sha256": null,
+      "AP": 0.8450221691950435,
+      "AP_by_group": {
+        "P5": 0.7801167316463898,
+        "P6": 0.9099276067436972
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.13343782091626671,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 353,
+            "FN": 41,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.8959390862944162,
+            "precision": 0.6149825783972126,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 611,
+            "FN": 39,
+            "FP": 271,
+            "TN": 13334,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.94,
+            "precision": 0.6927437641723356,
+            "FPR": 0.0199191473722896
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 266,
+              "FN": 6,
+              "FP": 82,
+              "TN": 9066,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.9779411764705882,
+              "precision": 0.764367816091954,
+              "FPR": 0.008963707914298208
+            },
+            "P8": {
+              "TP": 87,
+              "FN": 35,
+              "FP": 139,
+              "TN": 12855,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.7131147540983607,
+              "precision": 0.38495575221238937,
+              "FPR": 0.010697244882253348
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 209,
+              "FN": 16,
+              "FP": 157,
+              "TN": 7229,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.9288888888888889,
+              "precision": 0.5710382513661202,
+              "FPR": 0.021256431085838072
+            },
+            "P6": {
+              "TP": 402,
+              "FN": 23,
+              "FP": 114,
+              "TN": 6105,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.9458823529411765,
+              "precision": 0.7790697674418605,
+              "FPR": 0.018330921369995177
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.8065386666255694,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 205,
+            "FN": 189,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.5203045685279187,
+            "precision": 0.9030837004405287,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 396,
+            "FN": 254,
+            "FP": 42,
+            "TN": 13563,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.6092307692307692,
+            "precision": 0.9041095890410958,
+            "FPR": 0.0030871003307607497
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 170,
+              "FN": 102,
+              "FP": 16,
+              "TN": 9132,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.625,
+              "precision": 0.9139784946236559,
+              "FPR": 0.0017490161783996502
+            },
+            "P8": {
+              "TP": 35,
+              "FN": 87,
+              "FP": 6,
+              "TN": 12988,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.28688524590163933,
+              "precision": 0.8536585365853658,
+              "FPR": 0.00046175157765122367
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 128,
+              "FN": 97,
+              "FP": 24,
+              "TN": 7362,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.5688888888888889,
+              "precision": 0.8421052631578947,
+              "FPR": 0.003249390739236393
+            },
+            "P6": {
+              "TP": 268,
+              "FN": 157,
+              "FP": 18,
+              "TN": 6201,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.6305882352941177,
+              "precision": 0.9370629370629371,
+              "FPR": 0.002894356005788712
+            }
+          }
+        }
+      },
+      "old_AP": 0.8450221691950435,
+      "AP_replay_difference": 0.0,
+      "predictions": "predictions/MAIT_fold2_draw0/A_relu_d25.npz",
+      "prediction_sha256": "7015d2e00c2163b37e1f30c31407d2f17c825eaa1223d4902a389e4a643591d6",
+      "seconds": 1.637959981802851
+    },
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "A",
+      "representation": "pca",
+      "d": 50,
+      "selection": {
+        "C": 10000.0,
+        "validation_loss": 0.023626001688763144,
+        "iterations": 25,
+        "grid": {
+          "10000.0": 0.023626001688763144
+        },
+        "warnings": [],
+        "reused_selected_C": true
+      },
+      "new_model_sha256": null,
+      "AP": 0.8526287692323841,
+      "AP_by_group": {
+        "P5": 0.7917150319106011,
+        "P6": 0.913542506554167
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.11157326235729642,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 350,
+            "FN": 44,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.8883248730964467,
+            "precision": 0.6129597197898424,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 611,
+            "FN": 39,
+            "FP": 287,
+            "TN": 13318,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.94,
+            "precision": 0.6804008908685969,
+            "FPR": 0.02109518559353179
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 264,
+              "FN": 8,
+              "FP": 92,
+              "TN": 9056,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.9705882352941176,
+              "precision": 0.7415730337078652,
+              "FPR": 0.010056843025797988
+            },
+            "P8": {
+              "TP": 86,
+              "FN": 36,
+              "FP": 129,
+              "TN": 12865,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.7049180327868853,
+              "precision": 0.4,
+              "FPR": 0.009927658919501309
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 208,
+              "FN": 17,
+              "FP": 170,
+              "TN": 7216,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.9244444444444444,
+              "precision": 0.5502645502645502,
+              "FPR": 0.023016517736257784
+            },
+            "P6": {
+              "TP": 403,
+              "FN": 22,
+              "FP": 117,
+              "TN": 6102,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.9482352941176471,
+              "precision": 0.775,
+              "FPR": 0.01881331403762663
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.7692815372478962,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 208,
+            "FN": 186,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.5279187817258884,
+            "precision": 0.9043478260869565,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 382,
+            "FN": 268,
+            "FP": 43,
+            "TN": 13562,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.5876923076923077,
+            "precision": 0.8988235294117647,
+            "FPR": 0.0031606027195883865
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 179,
+              "FN": 93,
+              "FP": 19,
+              "TN": 9129,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.6580882352941176,
+              "precision": 0.9040404040404041,
+              "FPR": 0.0020769567118495845
+            },
+            "P8": {
+              "TP": 29,
+              "FN": 93,
+              "FP": 3,
+              "TN": 12991,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.23770491803278687,
+              "precision": 0.90625,
+              "FPR": 0.00023087578882561183
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 124,
+              "FN": 101,
+              "FP": 24,
+              "TN": 7362,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.5511111111111111,
+              "precision": 0.8378378378378378,
+              "FPR": 0.003249390739236393
+            },
+            "P6": {
+              "TP": 258,
+              "FN": 167,
+              "FP": 19,
+              "TN": 6200,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.6070588235294118,
+              "precision": 0.9314079422382672,
+              "FPR": 0.003055153561665863
+            }
+          }
+        }
+      },
+      "old_AP": 0.8526287692323841,
+      "AP_replay_difference": 0.0,
+      "marker": {
+        "decoder_marker_mse": 6.887205912693927,
+        "ridge_marker_mse": 5.32597739742816,
+        "ridge_clipped_marker_mse": 5.325941325296814,
+        "ridge_selection": {
+          "alpha": 0.0,
+          "validation_mse": 5.2163784191796525,
+          "trace": [
+            {
+              "alpha": 0.0,
+              "validation_mse": 5.2163784191796525
+            },
+            {
+              "alpha": 0.0001,
+              "validation_mse": 5.2164866538321455
+            },
+            {
+              "alpha": 0.001,
+              "validation_mse": 5.2174605352361025
+            },
+            {
+              "alpha": 0.01,
+              "validation_mse": 5.2271763960300035
+            },
+            {
+              "alpha": 0.1,
+              "validation_mse": 5.321930372608995
+            },
+            {
+              "alpha": 1.0,
+              "validation_mse": 6.031293918732951
+            },
+            {
+              "alpha": 10.0,
+              "validation_mse": 7.410819572672615
+            }
+          ],
+          "boundary": true
+        },
+        "by_group": {
+          "P5": {
+            "n": 225,
+            "decoder_mse": 6.971045450664285,
+            "ridge_mse": 5.389954722082314,
+            "measured_mean": [
+              3.2452384440104165,
+              0.06661778132120769,
+              1.977510191599528
+            ],
+            "decoder_mean": [
+              0.9517205904551033,
+              0.008790057299832284,
+              0.5193287137778895
+            ],
+            "ridge_mean": [
+              1.9640246586839003,
+              0.03088762842046841,
+              0.8653279464401206
+            ],
+            "measured_variance": [
+              7.215634226769402,
+              0.3284793025251798,
+              6.264874966525772
+            ],
+            "decoder_variance": [
+              0.02883982287921225,
+              3.232211409213127e-05,
+              0.009078255552267015
+            ],
+            "ridge_variance": [
+              0.12801081124650765,
+              6.392352484822584e-05,
+              0.02374280149267919
+            ]
+          },
+          "P6": {
+            "n": 425,
+            "decoder_mse": 6.803366374723569,
+            "ridge_mse": 5.262000072774006,
+            "measured_mean": [
+              3.3437956731459675,
+              0.13940070320578182,
+              1.7407468133814195
+            ],
+            "decoder_mean": [
+              0.956903245972126,
+              0.009520811899229839,
+              0.5594120309335573
+            ],
+            "ridge_mean": [
+              1.9488159611303923,
+              0.03249133269945303,
+              0.8984026217333525
+            ],
+            "measured_variance": [
+              6.977237975815183,
+              0.6723751959150993,
+              5.895003792870503
+            ],
+            "decoder_variance": [
+              0.030544064709875824,
+              3.42754807236351e-05,
+              0.010082890259687574
+            ],
+            "ridge_variance": [
+              0.13529007108145322,
+              7.37604287388156e-05,
+              0.02528368758063532
+            ]
+          }
+        },
+        "decoder_excess": 1.5612285152657677
+      },
+      "predictions": "predictions/MAIT_fold2_draw0/A_pca_d50.npz",
+      "prediction_sha256": "a6c266639d3411c2e7d357cbae750835805f528194d015436746b9f470afb7aa",
+      "seconds": 2.222056632861495
+    },
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "A",
+      "representation": "relu",
+      "d": 50,
+      "selection": {
+        "C": 10000.0,
+        "validation_loss": 0.022458116961638318,
+        "iterations": 27,
+        "grid": {
+          "10000.0": 0.022458116961638318
+        },
+        "warnings": [],
+        "reused_selected_C": true
+      },
+      "new_model_sha256": null,
+      "AP": 0.8617367021616235,
+      "AP_by_group": {
+        "P5": 0.8067216746846808,
+        "P6": 0.9167517296385661
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.11154842670244548,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 355,
+            "FN": 39,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.9010152284263959,
+            "precision": 0.6163194444444444,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 612,
+            "FN": 38,
+            "FP": 266,
+            "TN": 13339,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.9415384615384615,
+            "precision": 0.6970387243735763,
+            "FPR": 0.019551635428151415
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 265,
+              "FN": 7,
+              "FP": 91,
+              "TN": 9057,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.9742647058823529,
+              "precision": 0.7443820224719101,
+              "FPR": 0.00994752951464801
+            },
+            "P8": {
+              "TP": 90,
+              "FN": 32,
+              "FP": 130,
+              "TN": 12864,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.7377049180327869,
+              "precision": 0.4090909090909091,
+              "FPR": 0.010004617515776512
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 209,
+              "FN": 16,
+              "FP": 138,
+              "TN": 7248,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.9288888888888889,
+              "precision": 0.6023054755043228,
+              "FPR": 0.01868399675060926
+            },
+            "P6": {
+              "TP": 403,
+              "FN": 22,
+              "FP": 128,
+              "TN": 6091,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.9482352941176471,
+              "precision": 0.7589453860640302,
+              "FPR": 0.020582087152275285
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.8064620120785332,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 223,
+            "FN": 171,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.565989847715736,
+            "precision": 0.9102040816326531,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 409,
+            "FN": 241,
+            "FP": 32,
+            "TN": 13573,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.6292307692307693,
+            "precision": 0.927437641723356,
+            "FPR": 0.0023520764424843806
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 184,
+              "FN": 88,
+              "FP": 17,
+              "TN": 9131,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.6764705882352942,
+              "precision": 0.9154228855721394,
+              "FPR": 0.0018583296895496283
+            },
+            "P8": {
+              "TP": 39,
+              "FN": 83,
+              "FP": 5,
+              "TN": 12989,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.319672131147541,
+              "precision": 0.8863636363636364,
+              "FPR": 0.0003847929813760197
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 123,
+              "FN": 102,
+              "FP": 16,
+              "TN": 7370,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.5466666666666666,
+              "precision": 0.8848920863309353,
+              "FPR": 0.002166260492824262
+            },
+            "P6": {
+              "TP": 286,
+              "FN": 139,
+              "FP": 16,
+              "TN": 6203,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.6729411764705883,
+              "precision": 0.9470198675496688,
+              "FPR": 0.0025727608940344106
+            }
+          }
+        }
+      },
+      "old_AP": 0.8617367021616235,
+      "AP_replay_difference": 0.0,
+      "marker": {
+        "decoder_marker_mse": 4.464875988089228,
+        "ridge_marker_mse": 5.094631067658628,
+        "ridge_clipped_marker_mse": 5.094598015312712,
+        "ridge_selection": {
+          "alpha": 0.0,
+          "validation_mse": 4.989937388284011,
+          "trace": [
+            {
+              "alpha": 0.0,
+              "validation_mse": 4.989937388284011
+            },
+            {
+              "alpha": 0.0001,
+              "validation_mse": 4.99006578906537
+            },
+            {
+              "alpha": 0.001,
+              "validation_mse": 4.991220834617332
+            },
+            {
+              "alpha": 0.01,
+              "validation_mse": 5.002716741082741
+            },
+            {
+              "alpha": 0.1,
+              "validation_mse": 5.112931019053813
+            },
+            {
+              "alpha": 1.0,
+              "validation_mse": 5.9039723847766465
+            },
+            {
+              "alpha": 10.0,
+              "validation_mse": 7.386398931587113
+            }
+          ],
+          "boundary": true
+        },
+        "by_group": {
+          "P5": {
+            "n": 225,
+            "decoder_mse": 4.640896437930719,
+            "ridge_mse": 5.184208565493828,
+            "measured_mean": [
+              3.2452384440104165,
+              0.06661778132120769,
+              1.977510191599528
+            ],
+            "decoder_mean": [
+              3.093513948867465,
+              0.0,
+              0.7926222944988618
+            ],
+            "ridge_mean": [
+              2.073403588486719,
+              0.032367449902724055,
+              0.903742048835046
+            ],
+            "measured_variance": [
+              7.215634226769402,
+              0.3284793025251798,
+              6.264874966525772
+            ],
+            "decoder_variance": [
+              1.2612848259053635,
+              0.0,
+              0.16865946496706563
+            ],
+            "ridge_variance": [
+              0.15995661342470177,
+              6.0149570869495985e-05,
+              0.03155834597763445
+            ]
+          },
+          "P6": {
+            "n": 425,
+            "decoder_mse": 4.288855538247738,
+            "ridge_mse": 5.005053569823428,
+            "measured_mean": [
+              3.3437956731459675,
+              0.13940070320578182,
+              1.7407468133814195
+            ],
+            "decoder_mean": [
+              3.2476407956419298,
+              0.0,
+              0.9971753008085523
+            ],
+            "ridge_mean": [
+              2.076865649435793,
+              0.034030137832708335,
+              0.9510097904046086
+            ],
+            "measured_variance": [
+              6.977237975815183,
+              0.6723751959150993,
+              5.895003792870503
+            ],
+            "decoder_variance": [
+              1.3102455945567126,
+              0.0,
+              0.18109603794236104
+            ],
+            "ridge_variance": [
+              0.1739969430664339,
+              7.02046987123579e-05,
+              0.03399959219868188
+            ]
+          }
+        },
+        "decoder_excess": -0.6297550795693994
+      },
+      "predictions": "predictions/MAIT_fold2_draw0/A_relu_d50.npz",
+      "prediction_sha256": "8d90a83d064a8199cef94095164dd17b42c27bdb510740af2fdfd94eb415ba14",
+      "seconds": 2.1116596730425954
+    },
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "A",
+      "representation": "pca",
+      "d": 100,
+      "selection": {
+        "C": 1.0,
+        "validation_loss": 0.023992522100192582,
+        "iterations": 27,
+        "grid": {
+          "0.001": 0.03606703430212156,
+          "0.01": 0.025348492803142955,
+          "0.1": 0.024027503554277654,
+          "1.0": 0.023992522100192582,
+          "10.0": 0.023995313965164248,
+          "100.0": 0.02399568716536958
+        },
+        "warnings": [],
+        "reused_selected_C": false
+      },
+      "new_model_sha256": null,
+      "AP": 0.8577364695348174,
+      "AP_by_group": {
+        "P5": 0.8016501054680607,
+        "P6": 0.9138228336015741
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.11039353782509627,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 350,
+            "FN": 44,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.8883248730964467,
+            "precision": 0.6129597197898424,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 617,
+            "FN": 33,
+            "FP": 275,
+            "TN": 13330,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.9492307692307692,
+            "precision": 0.6917040358744395,
+            "FPR": 0.020213156927600145
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 263,
+              "FN": 9,
+              "FP": 86,
+              "TN": 9062,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.9669117647058824,
+              "precision": 0.7535816618911175,
+              "FPR": 0.00940096195889812
+            },
+            "P8": {
+              "TP": 87,
+              "FN": 35,
+              "FP": 135,
+              "TN": 12859,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.7131147540983607,
+              "precision": 0.3918918918918919,
+              "FPR": 0.010389410497152533
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 213,
+              "FN": 12,
+              "FP": 152,
+              "TN": 7234,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.9466666666666667,
+              "precision": 0.5835616438356165,
+              "FPR": 0.020579474681830492
+            },
+            "P6": {
+              "TP": 404,
+              "FN": 21,
+              "FP": 123,
+              "TN": 6096,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.9505882352941176,
+              "precision": 0.7666034155597723,
+              "FPR": 0.019778099372889532
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.7609027366275755,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 198,
+            "FN": 196,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.5025380710659898,
+            "precision": 0.9,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 402,
+            "FN": 248,
+            "FP": 43,
+            "TN": 13562,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.6184615384615385,
+            "precision": 0.903370786516854,
+            "FPR": 0.0031606027195883865
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 167,
+              "FN": 105,
+              "FP": 18,
+              "TN": 9130,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.6139705882352942,
+              "precision": 0.9027027027027027,
+              "FPR": 0.0019676432006996065
+            },
+            "P8": {
+              "TP": 31,
+              "FN": 91,
+              "FP": 4,
+              "TN": 12990,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.2540983606557377,
+              "precision": 0.8857142857142857,
+              "FPR": 0.00030783438510081576
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 128,
+              "FN": 97,
+              "FP": 24,
+              "TN": 7362,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.5688888888888889,
+              "precision": 0.8421052631578947,
+              "FPR": 0.003249390739236393
+            },
+            "P6": {
+              "TP": 274,
+              "FN": 151,
+              "FP": 19,
+              "TN": 6200,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.6447058823529411,
+              "precision": 0.9351535836177475,
+              "FPR": 0.003055153561665863
+            }
+          }
+        }
+      },
+      "old_AP": 0.8577364695348174,
+      "AP_replay_difference": 0.0,
+      "predictions": "predictions/MAIT_fold2_draw0/A_pca_d100.npz",
+      "prediction_sha256": "196d655d2152fa3580433dc6f837ea1a789ec496d21105baeee3e25076a96eb7",
+      "seconds": 4.899463183246553
+    },
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "A",
+      "representation": "relu",
+      "d": 100,
+      "selection": {
+        "C": 0.1,
+        "validation_loss": 0.022694458856836016,
+        "iterations": 27,
+        "grid": {
+          "0.001": 0.03430396947860041,
+          "0.01": 0.024032809278588023,
+          "0.1": 0.022694458856836016,
+          "1.0": 0.022736655366116007,
+          "10.0": 0.022753096350514958,
+          "100.0": 0.022754902884298697
+        },
+        "warnings": [],
+        "reused_selected_C": false
+      },
+      "new_model_sha256": null,
+      "AP": 0.8575076927919572,
+      "AP_by_group": {
+        "P5": 0.8031335576981646,
+        "P6": 0.9118818278857497
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.12364844242101451,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 358,
+            "FN": 36,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.9086294416243654,
+            "precision": 0.6183074265975821,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 614,
+            "FN": 36,
+            "FP": 250,
+            "TN": 13355,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.9446153846153846,
+            "precision": 0.7106481481481481,
+            "FPR": 0.018375597206909223
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 265,
+              "FN": 7,
+              "FP": 86,
+              "TN": 9062,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.9742647058823529,
+              "precision": 0.7549857549857549,
+              "FPR": 0.00940096195889812
+            },
+            "P8": {
+              "TP": 93,
+              "FN": 29,
+              "FP": 135,
+              "TN": 12859,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.7622950819672131,
+              "precision": 0.40789473684210525,
+              "FPR": 0.010389410497152533
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 211,
+              "FN": 14,
+              "FP": 122,
+              "TN": 7264,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.9377777777777778,
+              "precision": 0.6336336336336337,
+              "FPR": 0.016517736257785
+            },
+            "P6": {
+              "TP": 403,
+              "FN": 22,
+              "FP": 128,
+              "TN": 6091,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.9482352941176471,
+              "precision": 0.7589453860640302,
+              "FPR": 0.020582087152275285
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.8215178732001214,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 217,
+            "FN": 177,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.550761421319797,
+            "precision": 0.9079497907949791,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 399,
+            "FN": 251,
+            "FP": 37,
+            "TN": 13568,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.6138461538461538,
+            "precision": 0.9151376146788991,
+            "FPR": 0.0027195883866225653
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 184,
+              "FN": 88,
+              "FP": 17,
+              "TN": 9131,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.6764705882352942,
+              "precision": 0.9154228855721394,
+              "FPR": 0.0018583296895496283
+            },
+            "P8": {
+              "TP": 33,
+              "FN": 89,
+              "FP": 5,
+              "TN": 12989,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.27049180327868855,
+              "precision": 0.868421052631579,
+              "FPR": 0.0003847929813760197
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 129,
+              "FN": 96,
+              "FP": 19,
+              "TN": 7367,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.5733333333333334,
+              "precision": 0.8716216216216216,
+              "FPR": 0.0025724343352288115
+            },
+            "P6": {
+              "TP": 270,
+              "FN": 155,
+              "FP": 18,
+              "TN": 6201,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.6352941176470588,
+              "precision": 0.9375,
+              "FPR": 0.002894356005788712
+            }
+          }
+        }
+      },
+      "old_AP": 0.8575076927919572,
+      "AP_replay_difference": 0.0,
+      "predictions": "predictions/MAIT_fold2_draw0/A_relu_d100.npz",
+      "prediction_sha256": "bfc159c14141e29d946e1ee5b4d7679a99d8cd2c4a457e91bf0ebe1379ea50bd",
+      "seconds": 5.016420242842287
+    },
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "A",
+      "representation": "pca",
+      "d": 200,
+      "selection": {
+        "C": 0.1,
+        "validation_loss": 0.024775474131968584,
+        "iterations": 25,
+        "grid": {
+          "0.001": 0.035464684472815505,
+          "0.01": 0.025628801424592576,
+          "0.1": 0.024775474131968584,
+          "1.0": 0.024856892058608405,
+          "10.0": 0.024874232911942185,
+          "100.0": 0.02487609182191587
+        },
+        "warnings": [],
+        "reused_selected_C": false
+      },
+      "new_model_sha256": null,
+      "AP": 0.8526815009616078,
+      "AP_by_group": {
+        "P5": 0.7971093123519654,
+        "P6": 0.9082536895712503
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.11986653423915435,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 350,
+            "FN": 44,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.8883248730964467,
+            "precision": 0.6129597197898424,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 616,
+            "FN": 34,
+            "FP": 278,
+            "TN": 13327,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.9476923076923077,
+            "precision": 0.6890380313199105,
+            "FPR": 0.020433664094083058
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 263,
+              "FN": 9,
+              "FP": 86,
+              "TN": 9062,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.9669117647058824,
+              "precision": 0.7535816618911175,
+              "FPR": 0.00940096195889812
+            },
+            "P8": {
+              "TP": 87,
+              "FN": 35,
+              "FP": 135,
+              "TN": 12859,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.7131147540983607,
+              "precision": 0.3918918918918919,
+              "FPR": 0.010389410497152533
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 211,
+              "FN": 14,
+              "FP": 154,
+              "TN": 7232,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.9377777777777778,
+              "precision": 0.5780821917808219,
+              "FPR": 0.020850257243433524
+            },
+            "P6": {
+              "TP": 405,
+              "FN": 20,
+              "FP": 124,
+              "TN": 6095,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.9529411764705882,
+              "precision": 0.7655954631379962,
+              "FPR": 0.019938896928766683
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.7930828933638081,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 188,
+            "FN": 206,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.47715736040609136,
+            "precision": 0.8952380952380953,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 372,
+            "FN": 278,
+            "FP": 37,
+            "TN": 13568,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.5723076923076923,
+            "precision": 0.9095354523227384,
+            "FPR": 0.0027195883866225653
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 161,
+              "FN": 111,
+              "FP": 20,
+              "TN": 9128,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.5919117647058824,
+              "precision": 0.8895027624309392,
+              "FPR": 0.0021862702229995625
+            },
+            "P8": {
+              "TP": 27,
+              "FN": 95,
+              "FP": 2,
+              "TN": 12992,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.22131147540983606,
+              "precision": 0.9310344827586207,
+              "FPR": 0.00015391719255040788
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 116,
+              "FN": 109,
+              "FP": 20,
+              "TN": 7366,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.5155555555555555,
+              "precision": 0.8529411764705882,
+              "FPR": 0.0027078256160303275
+            },
+            "P6": {
+              "TP": 256,
+              "FN": 169,
+              "FP": 17,
+              "TN": 6202,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.6023529411764705,
+              "precision": 0.9377289377289377,
+              "FPR": 0.002733558449911561
+            }
+          }
+        }
+      },
+      "old_AP": 0.8526815009616078,
+      "AP_replay_difference": 0.0,
+      "predictions": "predictions/MAIT_fold2_draw0/A_pca_d200.npz",
+      "prediction_sha256": "88b8eef9357b832c8bea0b824b0f3d7e2b94b07a6755fc85a209c1c46f17060d",
+      "seconds": 14.438805172219872
+    },
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "A",
+      "representation": "relu",
+      "d": 200,
+      "selection": {
+        "C": 0.1,
+        "validation_loss": 0.02354315788966998,
+        "iterations": 34,
+        "grid": {
+          "0.001": 0.03346382225556545,
+          "0.01": 0.024199681784224797,
+          "0.1": 0.02354315788966998,
+          "1.0": 0.023823000212801173,
+          "10.0": 0.023873348962366116,
+          "100.0": 0.023878728557352673
+        },
+        "warnings": [],
+        "reused_selected_C": false
+      },
+      "new_model_sha256": null,
+      "AP": 0.8519607629037298,
+      "AP_by_group": {
+        "P5": 0.7920287205635781,
+        "P6": 0.9118928052438814
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.12369085213207562,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 352,
+            "FN": 42,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.8934010152284264,
+            "precision": 0.6143106457242583,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 612,
+            "FN": 38,
+            "FP": 244,
+            "TN": 13361,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.9415384615384615,
+            "precision": 0.7149532710280374,
+            "FPR": 0.017934582873943405
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 264,
+              "FN": 8,
+              "FP": 95,
+              "TN": 9053,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.9705882352941176,
+              "precision": 0.7353760445682451,
+              "FPR": 0.010384783559247924
+            },
+            "P8": {
+              "TP": 88,
+              "FN": 34,
+              "FP": 126,
+              "TN": 12868,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.7213114754098361,
+              "precision": 0.411214953271028,
+              "FPR": 0.009696783130675696
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 209,
+              "FN": 16,
+              "FP": 110,
+              "TN": 7276,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.9288888888888889,
+              "precision": 0.6551724137931034,
+              "FPR": 0.014893040888166802
+            },
+            "P6": {
+              "TP": 403,
+              "FN": 22,
+              "FP": 134,
+              "TN": 6085,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.9482352941176471,
+              "precision": 0.750465549348231,
+              "FPR": 0.02154687248753819
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.8721009831940575,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 197,
+            "FN": 197,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.5,
+            "precision": 0.8995433789954338,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 376,
+            "FN": 274,
+            "FP": 30,
+            "TN": 13575,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.5784615384615385,
+            "precision": 0.9261083743842364,
+            "FPR": 0.002205071664829107
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 173,
+              "FN": 99,
+              "FP": 16,
+              "TN": 9132,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.6360294117647058,
+              "precision": 0.9153439153439153,
+              "FPR": 0.0017490161783996502
+            },
+            "P8": {
+              "TP": 24,
+              "FN": 98,
+              "FP": 6,
+              "TN": 12988,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.19672131147540983,
+              "precision": 0.8,
+              "FPR": 0.00046175157765122367
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 113,
+              "FN": 112,
+              "FP": 16,
+              "TN": 7370,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.5022222222222222,
+              "precision": 0.875968992248062,
+              "FPR": 0.002166260492824262
+            },
+            "P6": {
+              "TP": 263,
+              "FN": 162,
+              "FP": 14,
+              "TN": 6205,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.6188235294117647,
+              "precision": 0.9494584837545126,
+              "FPR": 0.0022511657822801095
+            }
+          }
+        }
+      },
+      "old_AP": 0.8519607629037298,
+      "AP_replay_difference": 0.0,
+      "predictions": "predictions/MAIT_fold2_draw0/A_relu_d200.npz",
+      "prediction_sha256": "b8887329cbee64328df73bc39fa5f3abe32c952543fae9537051bf1f55ea1d2a",
+      "seconds": 13.977954620029777
+    },
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "AW",
+      "representation": "pca",
+      "d": 50,
+      "selection": {
+        "C": 1.0,
+        "validation_loss": 0.022849652551235045,
+        "iterations": 27,
+        "grid": {
+          "1.0": 0.022849652551235045
+        },
+        "warnings": [],
+        "reused_selected_C": true
+      },
+      "new_model_sha256": null,
+      "AP": 0.8716269128485349,
+      "AP_by_group": {
+        "P5": 0.8244148514716916,
+        "P6": 0.9188389742253782
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.11960549444901332,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 355,
+            "FN": 39,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.9010152284263959,
+            "precision": 0.6163194444444444,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 619,
+            "FN": 31,
+            "FP": 246,
+            "TN": 13359,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.9523076923076923,
+            "precision": 0.715606936416185,
+            "FPR": 0.018081587651598677
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 266,
+              "FN": 6,
+              "FP": 79,
+              "TN": 9069,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.9779411764705882,
+              "precision": 0.7710144927536232,
+              "FPR": 0.008635767380848272
+            },
+            "P8": {
+              "TP": 89,
+              "FN": 33,
+              "FP": 142,
+              "TN": 12852,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.7295081967213115,
+              "precision": 0.3852813852813853,
+              "FPR": 0.01092812067107896
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 213,
+              "FN": 12,
+              "FP": 144,
+              "TN": 7242,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.9466666666666667,
+              "precision": 0.5966386554621849,
+              "FPR": 0.01949634443541836
+            },
+            "P6": {
+              "TP": 406,
+              "FN": 19,
+              "FP": 102,
+              "TN": 6117,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.9552941176470588,
+              "precision": 0.7992125984251969,
+              "FPR": 0.016401350699469366
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.8509509818298439,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 173,
+            "FN": 221,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.43908629441624364,
+            "precision": 0.8871794871794871,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 391,
+            "FN": 259,
+            "FP": 41,
+            "TN": 13564,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.6015384615384616,
+            "precision": 0.9050925925925926,
+            "FPR": 0.003013597941933113
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 151,
+              "FN": 121,
+              "FP": 19,
+              "TN": 9129,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.5551470588235294,
+              "precision": 0.888235294117647,
+              "FPR": 0.0020769567118495845
+            },
+            "P8": {
+              "TP": 22,
+              "FN": 100,
+              "FP": 3,
+              "TN": 12991,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.18032786885245902,
+              "precision": 0.88,
+              "FPR": 0.00023087578882561183
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 130,
+              "FN": 95,
+              "FP": 25,
+              "TN": 7361,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.5777777777777777,
+              "precision": 0.8387096774193549,
+              "FPR": 0.0033847820200379095
+            },
+            "P6": {
+              "TP": 261,
+              "FN": 164,
+              "FP": 16,
+              "TN": 6203,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.6141176470588235,
+              "precision": 0.9422382671480144,
+              "FPR": 0.0025727608940344106
+            }
+          }
+        }
+      },
+      "old_AP": 0.8716269128485349,
+      "AP_replay_difference": 0.0,
+      "marker": {
+        "decoder_marker_mse": 5.2334881845753785,
+        "ridge_marker_mse": 4.982258968280041,
+        "ridge_clipped_marker_mse": 4.982252309317291,
+        "ridge_selection": {
+          "alpha": 0.0,
+          "validation_mse": 5.001324421491548,
+          "trace": [
+            {
+              "alpha": 0.0,
+              "validation_mse": 5.001324421491548
+            },
+            {
+              "alpha": 0.0001,
+              "validation_mse": 5.001524990243345
+            },
+            {
+              "alpha": 0.001,
+              "validation_mse": 5.003329785956304
+            },
+            {
+              "alpha": 0.01,
+              "validation_mse": 5.021343411769246
+            },
+            {
+              "alpha": 0.1,
+              "validation_mse": 5.196290623234905
+            },
+            {
+              "alpha": 1.0,
+              "validation_mse": 6.288548374644661
+            },
+            {
+              "alpha": 10.0,
+              "validation_mse": 7.574584197484545
+            }
+          ],
+          "boundary": true
+        },
+        "by_group": {
+          "P5": {
+            "n": 225,
+            "decoder_mse": 5.2570947262024195,
+            "ridge_mse": 5.023480211797692,
+            "measured_mean": [
+              3.2452384440104165,
+              0.06661778132120769,
+              1.977510191599528
+            ],
+            "decoder_mean": [
+              2.046249128612938,
+              0.0033944571119875976,
+              0.8432739191706358
+            ],
+            "ridge_mean": [
+              2.2449878522222635,
+              0.03520020589150033,
+              0.9677532237643628
+            ],
+            "measured_variance": [
+              7.215634226769402,
+              0.3284793025251798,
+              6.264874966525772
+            ],
+            "decoder_variance": [
+              0.16971716576343612,
+              1.4476011950975459e-05,
+              0.03627498839894903
+            ],
+            "ridge_variance": [
+              0.1760511361966718,
+              7.586676202535668e-05,
+              0.030246543841340776
+            ]
+          },
+          "P6": {
+            "n": 425,
+            "decoder_mse": 5.2098816429483366,
+            "ridge_mse": 4.94103772476239,
+            "measured_mean": [
+              3.3437956731459675,
+              0.13940070320578182,
+              1.7407468133814195
+            ],
+            "decoder_mean": [
+              1.958538167904841,
+              0.004803409771177418,
+              0.8377755884363983
+            ],
+            "ridge_mean": [
+              2.1920719937093143,
+              0.035682079758831836,
+              0.986612179335016
+            ],
+            "measured_variance": [
+              6.977237975815183,
+              0.6723751959150993,
+              5.895003792870503
+            ],
+            "decoder_variance": [
+              0.19845050851726123,
+              1.227734956683344e-05,
+              0.041690840004097306
+            ],
+            "ridge_variance": [
+              0.1936734576042036,
+              7.701452346708369e-05,
+              0.033826809825333835
+            ]
+          }
+        },
+        "decoder_excess": 0.25122921629533757
+      },
+      "predictions": "predictions/MAIT_fold2_draw0/AW_pca_d50.npz",
+      "prediction_sha256": "c3952a12da0c7d123b367326447d967090f594ef84b6f3bf207454d45c44b193",
+      "seconds": 2.0774770407006145
+    },
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "AW",
+      "representation": "relu",
+      "d": 50,
+      "selection": {
+        "C": 0.1,
+        "validation_loss": 0.02562779981423091,
+        "iterations": 28,
+        "grid": {
+          "0.1": 0.02562779981423091
+        },
+        "warnings": [],
+        "reused_selected_C": true
+      },
+      "new_model_sha256": null,
+      "AP": 0.8440013724100868,
+      "AP_by_group": {
+        "P5": 0.7908550018290392,
+        "P6": 0.8971477429911343
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.0850700562845623,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 346,
+            "FN": 48,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.8781725888324873,
+            "precision": 0.6102292768959435,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 602,
+            "FN": 48,
+            "FP": 187,
+            "TN": 13418,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.9261538461538461,
+            "precision": 0.7629911280101395,
+            "FPR": 0.0137449467107681
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 260,
+              "FN": 12,
+              "FP": 75,
+              "TN": 9073,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.9558823529411765,
+              "precision": 0.7761194029850746,
+              "FPR": 0.00819851333624836
+            },
+            "P8": {
+              "TP": 86,
+              "FN": 36,
+              "FP": 146,
+              "TN": 12848,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.7049180327868853,
+              "precision": 0.3706896551724138,
+              "FPR": 0.011235955056179775
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 207,
+              "FN": 18,
+              "FP": 94,
+              "TN": 7292,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.92,
+              "precision": 0.6877076411960132,
+              "FPR": 0.01272678039534254
+            },
+            "P6": {
+              "TP": 395,
+              "FN": 30,
+              "FP": 93,
+              "TN": 6126,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.9294117647058824,
+              "precision": 0.8094262295081968,
+              "FPR": 0.014954172696575013
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.8089336548448214,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 183,
+            "FN": 211,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.46446700507614214,
+            "precision": 0.8926829268292683,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 348,
+            "FN": 302,
+            "FP": 29,
+            "TN": 13576,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.5353846153846153,
+            "precision": 0.9230769230769231,
+            "FPR": 0.00213156927600147
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 153,
+              "FN": 119,
+              "FP": 12,
+              "TN": 9136,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.5625,
+              "precision": 0.9272727272727272,
+              "FPR": 0.0013117621337997377
+            },
+            "P8": {
+              "TP": 30,
+              "FN": 92,
+              "FP": 10,
+              "TN": 12984,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.2459016393442623,
+              "precision": 0.75,
+              "FPR": 0.0007695859627520394
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 115,
+              "FN": 110,
+              "FP": 16,
+              "TN": 7370,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.5111111111111111,
+              "precision": 0.8778625954198473,
+              "FPR": 0.002166260492824262
+            },
+            "P6": {
+              "TP": 233,
+              "FN": 192,
+              "FP": 13,
+              "TN": 6206,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.548235294117647,
+              "precision": 0.9471544715447154,
+              "FPR": 0.002090368226402959
+            }
+          }
+        }
+      },
+      "old_AP": 0.8440013724100868,
+      "AP_replay_difference": 0.0,
+      "marker": {
+        "decoder_marker_mse": 9.348308627195411,
+        "ridge_marker_mse": 4.647986994704665,
+        "ridge_clipped_marker_mse": 4.644093432696167,
+        "ridge_selection": {
+          "alpha": 0.0,
+          "validation_mse": 4.649407506398558,
+          "trace": [
+            {
+              "alpha": 0.0,
+              "validation_mse": 4.649407506398558
+            },
+            {
+              "alpha": 0.0001,
+              "validation_mse": 4.649702811792512
+            },
+            {
+              "alpha": 0.001,
+              "validation_mse": 4.6523596478385905
+            },
+            {
+              "alpha": 0.01,
+              "validation_mse": 4.678831616239076
+            },
+            {
+              "alpha": 0.1,
+              "validation_mse": 4.930143829266835
+            },
+            {
+              "alpha": 1.0,
+              "validation_mse": 6.271733153446027
+            },
+            {
+              "alpha": 10.0,
+              "validation_mse": 7.587878958603955
+            }
+          ],
+          "boundary": true
+        },
+        "by_group": {
+          "P5": {
+            "n": 225,
+            "decoder_mse": 9.42422282513837,
+            "ridge_mse": 4.613254258644522,
+            "measured_mean": [
+              3.2452384440104165,
+              0.06661778132120769,
+              1.977510191599528
+            ],
+            "decoder_mean": [
+              0.05251777018058451,
+              0.0,
+              0.0018001062924029206
+            ],
+            "ridge_mean": [
+              2.262491122500157,
+              0.03688516630682342,
+              0.9665056223894991
+            ],
+            "measured_variance": [
+              7.215634226769402,
+              0.3284793025251798,
+              6.264874966525772
+            ],
+            "decoder_variance": [
+              0.6178180253819131,
+              0.0,
+              0.0007258457167244819
+            ],
+            "ridge_variance": [
+              0.5139677112677973,
+              0.0001238710383430347,
+              0.08153379229170284
+            ]
+          },
+          "P6": {
+            "n": 425,
+            "decoder_mse": 9.272394429252452,
+            "ridge_mse": 4.682719730764807,
+            "measured_mean": [
+              3.3437956731459675,
+              0.13940070320578182,
+              1.7407468133814195
+            ],
+            "decoder_mean": [
+              0.028917154401871956,
+              0.0,
+              0.0
+            ],
+            "ridge_mean": [
+              2.231751157590028,
+              0.03828690523172347,
+              0.9580045338377637
+            ],
+            "measured_variance": [
+              6.977237975815183,
+              0.6723751959150993,
+              5.895003792870503
+            ],
+            "decoder_variance": [
+              0.35454957112953045,
+              0.0,
+              0.0
+            ],
+            "ridge_variance": [
+              0.4834571330845882,
+              0.00013509221087744651,
+              0.07989098755782727
+            ]
+          }
+        },
+        "decoder_excess": 4.700321632490747
+      },
+      "predictions": "predictions/MAIT_fold2_draw0/AW_relu_d50.npz",
+      "prediction_sha256": "ca587c1ce373206f510ba52935a208c50e796cc47f0c9de45e6623bfadd9dafe",
+      "seconds": 2.1293683401308954
+    },
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "N500W",
+      "representation": "pca",
+      "d": 50,
+      "selection": {
+        "C": 1.0,
+        "validation_loss": 0.02152479551494217,
+        "iterations": 23,
+        "grid": {
+          "1.0": 0.02152479551494217
+        },
+        "warnings": [],
+        "reused_selected_C": true
+      },
+      "new_model_sha256": null,
+      "AP": 0.8760069176803036,
+      "AP_by_group": {
+        "P5": 0.8349663421263993,
+        "P6": 0.9170474932342078
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.08568170673287262,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 355,
+            "FN": 39,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.9010152284263959,
+            "precision": 0.6163194444444444,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 620,
+            "FN": 30,
+            "FP": 236,
+            "TN": 13369,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.9538461538461539,
+            "precision": 0.7242990654205608,
+            "FPR": 0.017346563763322307
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 265,
+              "FN": 7,
+              "FP": 75,
+              "TN": 9073,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.9742647058823529,
+              "precision": 0.7794117647058824,
+              "FPR": 0.00819851333624836
+            },
+            "P8": {
+              "TP": 90,
+              "FN": 32,
+              "FP": 146,
+              "TN": 12848,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.7377049180327869,
+              "precision": 0.3813559322033898,
+              "FPR": 0.011235955056179775
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 214,
+              "FN": 11,
+              "FP": 138,
+              "TN": 7248,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.9511111111111111,
+              "precision": 0.6079545454545454,
+              "FPR": 0.01868399675060926
+            },
+            "P6": {
+              "TP": 406,
+              "FN": 19,
+              "FP": 98,
+              "TN": 6121,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.9552941176470588,
+              "precision": 0.8055555555555556,
+              "FPR": 0.015758160475960764
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.7759316477941127,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 230,
+            "FN": 164,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.583756345177665,
+            "precision": 0.9126984126984127,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 459,
+            "FN": 191,
+            "FP": 43,
+            "TN": 13562,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.7061538461538461,
+            "precision": 0.9143426294820717,
+            "FPR": 0.0031606027195883865
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 183,
+              "FN": 89,
+              "FP": 18,
+              "TN": 9130,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.6727941176470589,
+              "precision": 0.9104477611940298,
+              "FPR": 0.0019676432006996065
+            },
+            "P8": {
+              "TP": 47,
+              "FN": 75,
+              "FP": 4,
+              "TN": 12990,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.38524590163934425,
+              "precision": 0.9215686274509803,
+              "FPR": 0.00030783438510081576
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 146,
+              "FN": 79,
+              "FP": 22,
+              "TN": 7364,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.6488888888888888,
+              "precision": 0.8690476190476191,
+              "FPR": 0.0029786081776333605
+            },
+            "P6": {
+              "TP": 313,
+              "FN": 112,
+              "FP": 21,
+              "TN": 6198,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.7364705882352941,
+              "precision": 0.937125748502994,
+              "FPR": 0.003376748673420164
+            }
+          }
+        }
+      },
+      "old_AP": 0.8760069176803036,
+      "AP_replay_difference": 0.0,
+      "predictions": "predictions/MAIT_fold2_draw0/N500W_pca_d50.npz",
+      "prediction_sha256": "5203f99843bd91d7ecddc59003adb0d0158dab650827fcb6c48f854b0f2929a5",
+      "seconds": 2.0569139812141657
+    },
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "N500W",
+      "representation": "relu",
+      "d": 50,
+      "selection": {
+        "C": 0.1,
+        "validation_loss": 0.02041404896703894,
+        "iterations": 26,
+        "grid": {
+          "0.1": 0.02041404896703894
+        },
+        "warnings": [],
+        "reused_selected_C": true
+      },
+      "new_model_sha256": null,
+      "AP": 0.8928746970423234,
+      "AP_by_group": {
+        "P5": 0.8594029488748854,
+        "P6": 0.9263464452097612
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.07985104041715946,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 358,
+            "FN": 36,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.9086294416243654,
+            "precision": 0.6183074265975821,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 619,
+            "FN": 31,
+            "FP": 206,
+            "TN": 13399,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.9523076923076923,
+            "precision": 0.7503030303030302,
+            "FPR": 0.015141492098493201
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 266,
+              "FN": 6,
+              "FP": 71,
+              "TN": 9077,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.9779411764705882,
+              "precision": 0.7893175074183977,
+              "FPR": 0.007761259291648448
+            },
+            "P8": {
+              "TP": 92,
+              "FN": 30,
+              "FP": 150,
+              "TN": 12844,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.7540983606557377,
+              "precision": 0.38016528925619836,
+              "FPR": 0.01154378944128059
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 214,
+              "FN": 11,
+              "FP": 110,
+              "TN": 7276,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.9511111111111111,
+              "precision": 0.6604938271604939,
+              "FPR": 0.014893040888166802
+            },
+            "P6": {
+              "TP": 405,
+              "FN": 20,
+              "FP": 96,
+              "TN": 6123,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.9529411764705882,
+              "precision": 0.8083832335329342,
+              "FPR": 0.015436565364206465
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.7804541022998991,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 239,
+            "FN": 155,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.6065989847715736,
+            "precision": 0.9157088122605364,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 476,
+            "FN": 174,
+            "FP": 37,
+            "TN": 13568,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.7323076923076923,
+            "precision": 0.9278752436647173,
+            "FPR": 0.0027195883866225653
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 191,
+              "FN": 81,
+              "FP": 17,
+              "TN": 9131,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.7022058823529411,
+              "precision": 0.9182692307692307,
+              "FPR": 0.0018583296895496283
+            },
+            "P8": {
+              "TP": 48,
+              "FN": 74,
+              "FP": 5,
+              "TN": 12989,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.39344262295081966,
+              "precision": 0.9056603773584906,
+              "FPR": 0.0003847929813760197
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 156,
+              "FN": 69,
+              "FP": 19,
+              "TN": 7367,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.6933333333333334,
+              "precision": 0.8914285714285715,
+              "FPR": 0.0025724343352288115
+            },
+            "P6": {
+              "TP": 320,
+              "FN": 105,
+              "FP": 18,
+              "TN": 6201,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.7529411764705882,
+              "precision": 0.9467455621301775,
+              "FPR": 0.002894356005788712
+            }
+          }
+        }
+      },
+      "old_AP": 0.8928746970423234,
+      "AP_replay_difference": 0.0,
+      "predictions": "predictions/MAIT_fold2_draw0/N500W_relu_d50.npz",
+      "prediction_sha256": "d117854b36b0ea86ad48d58f883598a4fb0292f868e21a0a7ae81a283345ad2d",
+      "seconds": 2.182846804149449
+    },
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "A",
+      "representation": "untied",
+      "d": 50,
+      "selection": {
+        "C": 1.0,
+        "validation_loss": 0.025388895183651512,
+        "iterations": 30,
+        "grid": {
+          "0.001": 0.03987969854424166,
+          "0.01": 0.02777903744235081,
+          "0.1": 0.025519587955544935,
+          "1.0": 0.025388895183651512,
+          "10.0": 0.02539570823922737,
+          "100.0": 0.025396785157824307
+        },
+        "warnings": [],
+        "reused_selected_C": false
+      },
+      "new_model_sha256": "f6b1113a50d945317df1b211fc36b8db107d077c078c17a1c5083261123f3a95",
+      "AP": 0.8439486239390788,
+      "AP_by_group": {
+        "P5": 0.792542527804294,
+        "P6": 0.8953547200738634
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.1482062085190306,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 342,
+            "FN": 52,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.868020304568528,
+            "precision": 0.6074600355239786,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 609,
+            "FN": 41,
+            "FP": 288,
+            "TN": 13317,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.936923076923077,
+            "precision": 0.6789297658862876,
+            "FPR": 0.021168687982359425
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 257,
+              "FN": 15,
+              "FP": 87,
+              "TN": 9061,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.9448529411764706,
+              "precision": 0.747093023255814,
+              "FPR": 0.009510275470048098
+            },
+            "P8": {
+              "TP": 85,
+              "FN": 37,
+              "FP": 134,
+              "TN": 12860,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.6967213114754098,
+              "precision": 0.3881278538812785,
+              "FPR": 0.010312451900877328
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 208,
+              "FN": 17,
+              "FP": 182,
+              "TN": 7204,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.9244444444444444,
+              "precision": 0.5333333333333333,
+              "FPR": 0.02464121310587598
+            },
+            "P6": {
+              "TP": 401,
+              "FN": 24,
+              "FP": 106,
+              "TN": 6113,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.9435294117647058,
+              "precision": 0.7909270216962525,
+              "FPR": 0.017044540922977972
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.8137237856628796,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 204,
+            "FN": 190,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.5177664974619289,
+            "precision": 0.9026548672566371,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 375,
+            "FN": 275,
+            "FP": 39,
+            "TN": 13566,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.5769230769230769,
+            "precision": 0.9057971014492754,
+            "FPR": 0.002866593164277839
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 170,
+              "FN": 102,
+              "FP": 15,
+              "TN": 9133,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.625,
+              "precision": 0.918918918918919,
+              "FPR": 0.001639702667249672
+            },
+            "P8": {
+              "TP": 34,
+              "FN": 88,
+              "FP": 7,
+              "TN": 12987,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.2786885245901639,
+              "precision": 0.8292682926829268,
+              "FPR": 0.0005387101739264276
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 125,
+              "FN": 100,
+              "FP": 24,
+              "TN": 7362,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.5555555555555556,
+              "precision": 0.8389261744966443,
+              "FPR": 0.003249390739236393
+            },
+            "P6": {
+              "TP": 250,
+              "FN": 175,
+              "FP": 15,
+              "TN": 6204,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.5882352941176471,
+              "precision": 0.9433962264150944,
+              "FPR": 0.00241196333815726
+            }
+          }
+        }
+      },
+      "marker": {
+        "decoder_marker_mse": 5.392755404698251,
+        "ridge_marker_mse": 5.425405650634697,
+        "ridge_clipped_marker_mse": 5.425372917246506,
+        "ridge_selection": {
+          "alpha": 0.0,
+          "validation_mse": 5.260695914406293,
+          "trace": [
+            {
+              "alpha": 0.0,
+              "validation_mse": 5.260695914406293
+            },
+            {
+              "alpha": 0.0001,
+              "validation_mse": 5.260819291137283
+            },
+            {
+              "alpha": 0.001,
+              "validation_mse": 5.261927736809305
+            },
+            {
+              "alpha": 0.01,
+              "validation_mse": 5.272839277242017
+            },
+            {
+              "alpha": 0.1,
+              "validation_mse": 5.3728835301570115
+            },
+            {
+              "alpha": 1.0,
+              "validation_mse": 6.069402354161172
+            },
+            {
+              "alpha": 10.0,
+              "validation_mse": 7.40811205156848
+            }
+          ],
+          "boundary": true
+        },
+        "by_group": {
+          "P5": {
+            "n": 225,
+            "decoder_mse": 5.60857406286794,
+            "ridge_mse": 5.481741017146173,
+            "measured_mean": [
+              3.2452384440104165,
+              0.06661778132120769,
+              1.977510191599528
+            ],
+            "decoder_mean": [
+              3.737076543040334,
+              0.0,
+              0.7944072957195416
+            ],
+            "ridge_mean": [
+              1.9019497674392252,
+              0.03202166500286448,
+              0.8227997715623125
+            ],
+            "measured_variance": [
+              7.215634226769402,
+              0.3284793025251798,
+              6.264874966525772
+            ],
+            "decoder_variance": [
+              4.0093100804977,
+              0.0,
+              0.38367790323979395
+            ],
+            "ridge_variance": [
+              0.1475591014453323,
+              6.297905418661584e-05,
+              0.027535585554006738
+            ]
+          },
+          "P6": {
+            "n": 425,
+            "decoder_mse": 5.176936746528562,
+            "ridge_mse": 5.369070284123221,
+            "measured_mean": [
+              3.3437956731459675,
+              0.13940070320578182,
+              1.7407468133814195
+            ],
+            "decoder_mean": [
+              3.7795935907982225,
+              0.0,
+              1.0452632214523636
+            ],
+            "ridge_mean": [
+              1.8506275431367682,
+              0.03328726104266859,
+              0.847489254674884
+            ],
+            "measured_variance": [
+              6.977237975815183,
+              0.6723751959150993,
+              5.895003792870503
+            ],
+            "decoder_variance": [
+              3.8875733515574713,
+              0.0,
+              0.5166637145205123
+            ],
+            "ridge_variance": [
+              0.14320544905361313,
+              6.821766327203114e-05,
+              0.027393683237481075
+            ]
+          }
+        },
+        "decoder_excess": -0.03265024593644572
+      },
+      "predictions": "predictions/MAIT_fold2_draw0/A_untied_d50.npz",
+      "prediction_sha256": "28479b37f78e733cd573c0f149736ef8bd179d9525ccedf6a0fba49cefbc5ccb",
+      "seconds": 2.2837043860927224
+    },
+    {
+      "pop": "MAIT",
+      "fold": 2,
+      "draw": 0,
+      "unit": "MAIT_fold2_draw0",
+      "condition": "AW",
+      "representation": "untied",
+      "d": 50,
+      "selection": {
+        "C": 0.01,
+        "validation_loss": 0.03199139733672316,
+        "iterations": 21,
+        "grid": {
+          "0.001": 0.0384557061967355,
+          "0.01": 0.03199139733672316,
+          "0.1": 0.032806523124903376,
+          "1.0": 0.03329074444187806,
+          "10.0": 0.03335426041528137,
+          "100.0": 0.03336081752232854
+        },
+        "warnings": [],
+        "reused_selected_C": false
+      },
+      "new_model_sha256": "f391c3b954a1a7a6486faf3b94c83794a2cec144c9b351e6879f4e0656d3774a",
+      "AP": 0.8120931023233939,
+      "AP_by_group": {
+        "P5": 0.7429839428413468,
+        "P6": 0.8812022618054411
+      },
+      "thresholds": {
+        "0.01": {
+          "threshold": 0.20676561291132775,
+          "validation_false_positives_allowed": 221,
+          "validation": {
+            "TP": 323,
+            "FN": 71,
+            "FP": 221,
+            "TN": 21921,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.8197969543147208,
+            "precision": 0.59375,
+            "FPR": 0.00998103152380092
+          },
+          "test": {
+            "TP": 592,
+            "FN": 58,
+            "FP": 212,
+            "TN": 13393,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.9107692307692308,
+            "precision": 0.736318407960199,
+            "FPR": 0.015582506431459022
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 245,
+              "FN": 27,
+              "FP": 68,
+              "TN": 9080,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.9007352941176471,
+              "precision": 0.7827476038338658,
+              "FPR": 0.007433318758198513
+            },
+            "P8": {
+              "TP": 78,
+              "FN": 44,
+              "FP": 153,
+              "TN": 12841,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.639344262295082,
+              "precision": 0.33766233766233766,
+              "FPR": 0.011774665230106203
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 202,
+              "FN": 23,
+              "FP": 120,
+              "TN": 7266,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.8977777777777778,
+              "precision": 0.6273291925465838,
+              "FPR": 0.016246953696181964
+            },
+            "P6": {
+              "TP": 390,
+              "FN": 35,
+              "FP": 92,
+              "TN": 6127,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.9176470588235294,
+              "precision": 0.8091286307053942,
+              "FPR": 0.01479337514069786
+            }
+          }
+        },
+        "0.001": {
+          "threshold": 0.9401356110449574,
+          "validation_false_positives_allowed": 22,
+          "validation": {
+            "TP": 137,
+            "FN": 257,
+            "FP": 22,
+            "TN": 22120,
+            "positives": 394,
+            "negatives": 22142,
+            "recall": 0.3477157360406091,
+            "precision": 0.8616352201257862,
+            "FPR": 0.0009935868485231687
+          },
+          "test": {
+            "TP": 301,
+            "FN": 349,
+            "FP": 37,
+            "TN": 13568,
+            "positives": 650,
+            "negatives": 13605,
+            "recall": 0.46307692307692305,
+            "precision": 0.8905325443786982,
+            "FPR": 0.0027195883866225653
+          },
+          "validation_by_group": {
+            "P7": {
+              "TP": 115,
+              "FN": 157,
+              "FP": 9,
+              "TN": 9139,
+              "positives": 272,
+              "negatives": 9148,
+              "recall": 0.4227941176470588,
+              "precision": 0.9274193548387096,
+              "FPR": 0.0009838216003498032
+            },
+            "P8": {
+              "TP": 22,
+              "FN": 100,
+              "FP": 13,
+              "TN": 12981,
+              "positives": 122,
+              "negatives": 12994,
+              "recall": 0.18032786885245902,
+              "precision": 0.6285714285714286,
+              "FPR": 0.0010004617515776513
+            }
+          },
+          "test_by_group": {
+            "P5": {
+              "TP": 108,
+              "FN": 117,
+              "FP": 21,
+              "TN": 7365,
+              "positives": 225,
+              "negatives": 7386,
+              "recall": 0.48,
+              "precision": 0.8372093023255814,
+              "FPR": 0.002843216896831844
+            },
+            "P6": {
+              "TP": 193,
+              "FN": 232,
+              "FP": 16,
+              "TN": 6203,
+              "positives": 425,
+              "negatives": 6219,
+              "recall": 0.4541176470588235,
+              "precision": 0.9234449760765551,
+              "FPR": 0.0025727608940344106
+            }
+          }
+        }
+      },
+      "marker": {
+        "decoder_marker_mse": 5.591333111704055,
+        "ridge_marker_mse": 4.178612285877088,
+        "ridge_clipped_marker_mse": 4.177836148750014,
+        "ridge_selection": {
+          "alpha": 0.0,
+          "validation_mse": 4.291390139428872,
+          "trace": [
+            {
+              "alpha": 0.0,
+              "validation_mse": 4.291390139428872
+            },
+            {
+              "alpha": 0.0001,
+              "validation_mse": 4.291527415728623
+            },
+            {
+              "alpha": 0.001,
+              "validation_mse": 4.292763401023084
+            },
+            {
+              "alpha": 0.01,
+              "validation_mse": 4.305164314184575
+            },
+            {
+              "alpha": 0.1,
+              "validation_mse": 4.429280377126165
+            },
+            {
+              "alpha": 1.0,
+              "validation_mse": 5.3394269839173045
+            },
+            {
+              "alpha": 10.0,
+              "validation_mse": 7.13186835797411
+            }
+          ],
+          "boundary": true
+        },
+        "by_group": {
+          "P5": {
+            "n": 225,
+            "decoder_mse": 5.80799947541733,
+            "ridge_mse": 4.132827812028375,
+            "measured_mean": [
+              3.2452384440104165,
+              0.06661778132120769,
+              1.977510191599528
+            ],
+            "decoder_mean": [
+              1.7714013416990093,
+              0.0,
+              0.09031675648653018
+            ],
+            "ridge_mean": [
+              2.5785938566613766,
+              0.04214177785839303,
+              1.0257078263351995
+            ],
+            "measured_variance": [
+              7.215634226769402,
+              0.3284793025251798,
+              6.264874966525772
+            ],
+            "decoder_variance": [
+              0.6676016130231929,
+              0.0,
+              0.05292845981100211
+            ],
+            "ridge_variance": [
+              1.0711488557323665,
+              0.0003232160970205586,
+              0.1364900074143783
+            ]
+          },
+          "P6": {
+            "n": 425,
+            "decoder_mse": 5.37466674799078,
+            "ridge_mse": 4.224396759725801,
+            "measured_mean": [
+              3.3437956731459675,
+              0.13940070320578182,
+              1.7407468133814195
+            ],
+            "decoder_mean": [
+              2.020832742249302,
+              0.0,
+              0.1735944842163457
+            ],
+            "ridge_mean": [
+              2.622871117960816,
+              0.04360151897947161,
+              1.047745647647718
+            ],
+            "measured_variance": [
+              6.977237975815183,
+              0.6723751959150993,
+              5.895003792870503
+            ],
+            "decoder_variance": [
+              0.5962328627769499,
+              0.0,
+              0.11863722470042767
+            ],
+            "ridge_variance": [
+              0.874165786244,
+              0.0003478377426519886,
+              0.12406896610765802
+            ]
+          }
+        },
+        "decoder_excess": 1.4127208258269661
+      },
+      "predictions": "predictions/MAIT_fold2_draw0/AW_untied_d50.npz",
+      "prediction_sha256": "cde0f388f9a3efc9274ec27e997f0923105d875a790c05f653f24e7a459e35fc",
+      "seconds": 2.357548365369439
+    }
+  ]
+}

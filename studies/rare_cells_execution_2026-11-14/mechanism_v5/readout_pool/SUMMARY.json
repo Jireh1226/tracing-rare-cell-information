@@ -1,0 +1,1076 @@
+{
+  "utc": "2026-11-15T19:15:35.175953+00:00",
+  "status": "complete",
+  "expression_read": false,
+  "folds": [
+    {
+      "fold": 0,
+      "original_counts": {
+        "HCA_BM_BM1": 15,
+        "HCA_BM_BM2": 16,
+        "HCA_BM_BM4": 37,
+        "HCA_BM_BM5": 32
+      },
+      "extra_counts": {
+        "HCA_BM_BM1": 97,
+        "HCA_BM_BM2": 104,
+        "HCA_BM_BM4": 235,
+        "HCA_BM_BM5": 210
+      },
+      "fit_union_target_count": 411,
+      "total_available": 746,
+      "sizes": [
+        100,
+        250,
+        500
+      ],
+      "selected_counts": {
+        "n100": {
+          "HCA_BM_BM1": 15,
+          "HCA_BM_BM2": 16,
+          "HCA_BM_BM4": 37,
+          "HCA_BM_BM5": 32
+        },
+        "n250": {
+          "HCA_BM_BM1": 63,
+          "HCA_BM_BM2": 63,
+          "HCA_BM_BM4": 62,
+          "HCA_BM_BM5": 62
+        },
+        "n500": {
+          "HCA_BM_BM1": 112,
+          "HCA_BM_BM2": 120,
+          "HCA_BM_BM4": 134,
+          "HCA_BM_BM5": 134
+        },
+        "control100_r0": {
+          "HCA_BM_BM1": 25,
+          "HCA_BM_BM2": 25,
+          "HCA_BM_BM4": 25,
+          "HCA_BM_BM5": 25
+        },
+        "control100_r1": {
+          "HCA_BM_BM1": 25,
+          "HCA_BM_BM2": 25,
+          "HCA_BM_BM4": 25,
+          "HCA_BM_BM5": 25
+        },
+        "control100_r2": {
+          "HCA_BM_BM1": 25,
+          "HCA_BM_BM2": 25,
+          "HCA_BM_BM4": 25,
+          "HCA_BM_BM5": 25
+        }
+      },
+      "encoders": 40,
+      "provenance": [
+        {
+          "checkpoint": "amendment_v3/temporal/f0_s0_low/checkpoint_1600.npz",
+          "sample": "data/processed/fold_0/samples_seed_0.npz",
+          "config": "results/main_fits_v1/f0_s0_d8_low_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f0_s0_weighted/checkpoint_1600.npz",
+          "sample": "data/processed/fold_0/samples_seed_0.npz",
+          "config": "results/main_fits_v1/f0_s0_d8_weighted_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f0_s1_low/checkpoint_1600.npz",
+          "sample": "data/processed/fold_0/samples_seed_1.npz",
+          "config": "results/main_fits_v1/f0_s1_d8_low_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f0_s1_weighted/checkpoint_1600.npz",
+          "sample": "data/processed/fold_0/samples_seed_1.npz",
+          "config": "results/main_fits_v1/f0_s1_d8_weighted_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f0_s2_low/checkpoint_1600.npz",
+          "sample": "data/processed/fold_0/samples_seed_2.npz",
+          "config": "results/main_fits_v1/f0_s2_d8_low_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f0_s2_weighted/checkpoint_1600.npz",
+          "sample": "data/processed/fold_0/samples_seed_2.npz",
+          "config": "results/main_fits_v1/f0_s2_d8_weighted_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f0_s3_low/checkpoint_1600.npz",
+          "sample": "data/processed/fold_0/samples_seed_3.npz",
+          "config": "results/main_fits_v1/f0_s3_d8_low_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f0_s3_weighted/checkpoint_1600.npz",
+          "sample": "data/processed/fold_0/samples_seed_3.npz",
+          "config": "results/main_fits_v1/f0_s3_d8_weighted_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f0_s4_low/checkpoint_1600.npz",
+          "sample": "data/processed/fold_0/samples_seed_4.npz",
+          "config": "results/main_fits_v1/f0_s4_d8_low_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f0_s4_weighted/checkpoint_1600.npz",
+          "sample": "data/processed/fold_0/samples_seed_4.npz",
+          "config": "results/main_fits_v1/f0_s4_d8_weighted_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f0_s0_d8_low_linear/pca_reference.npz",
+          "sample": "data/processed/fold_0/samples_seed_0.npz",
+          "config": "results/main_fits_v1/f0_s0_d8_low_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f0_s0_d8_weighted_linear/pca_reference.npz",
+          "sample": "data/processed/fold_0/samples_seed_0.npz",
+          "config": "results/main_fits_v1/f0_s0_d8_weighted_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f0_s1_d8_low_linear/pca_reference.npz",
+          "sample": "data/processed/fold_0/samples_seed_1.npz",
+          "config": "results/main_fits_v1/f0_s1_d8_low_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f0_s1_d8_weighted_linear/pca_reference.npz",
+          "sample": "data/processed/fold_0/samples_seed_1.npz",
+          "config": "results/main_fits_v1/f0_s1_d8_weighted_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f0_s2_d8_low_linear/pca_reference.npz",
+          "sample": "data/processed/fold_0/samples_seed_2.npz",
+          "config": "results/main_fits_v1/f0_s2_d8_low_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f0_s2_d8_weighted_linear/pca_reference.npz",
+          "sample": "data/processed/fold_0/samples_seed_2.npz",
+          "config": "results/main_fits_v1/f0_s2_d8_weighted_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f0_s3_d8_low_linear/pca_reference.npz",
+          "sample": "data/processed/fold_0/samples_seed_3.npz",
+          "config": "results/main_fits_v1/f0_s3_d8_low_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f0_s3_d8_weighted_linear/pca_reference.npz",
+          "sample": "data/processed/fold_0/samples_seed_3.npz",
+          "config": "results/main_fits_v1/f0_s3_d8_weighted_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f0_s4_d8_low_linear/pca_reference.npz",
+          "sample": "data/processed/fold_0/samples_seed_4.npz",
+          "config": "results/main_fits_v1/f0_s4_d8_low_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f0_s4_d8_weighted_linear/pca_reference.npz",
+          "sample": "data/processed/fold_0/samples_seed_4.npz",
+          "config": "results/main_fits_v1/f0_s4_d8_weighted_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s0_m0_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_0.npz",
+          "config": "mechanism_v5/output_loss/f0_s0_m0_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s0_m1_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_0.npz",
+          "config": "mechanism_v5/output_loss/f0_s0_m1_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s0_m0_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_0.npz",
+          "config": "mechanism_v5/output_loss/f0_s0_m0_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s0_m1_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_0.npz",
+          "config": "mechanism_v5/output_loss/f0_s0_m1_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s1_m0_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_1.npz",
+          "config": "mechanism_v5/output_loss/f0_s1_m0_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s1_m1_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_1.npz",
+          "config": "mechanism_v5/output_loss/f0_s1_m1_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s1_m0_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_1.npz",
+          "config": "mechanism_v5/output_loss/f0_s1_m0_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s1_m1_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_1.npz",
+          "config": "mechanism_v5/output_loss/f0_s1_m1_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s2_m0_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_2.npz",
+          "config": "mechanism_v5/output_loss/f0_s2_m0_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s2_m1_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_2.npz",
+          "config": "mechanism_v5/output_loss/f0_s2_m1_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s2_m0_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_2.npz",
+          "config": "mechanism_v5/output_loss/f0_s2_m0_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s2_m1_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_2.npz",
+          "config": "mechanism_v5/output_loss/f0_s2_m1_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s3_m0_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_3.npz",
+          "config": "mechanism_v5/output_loss/f0_s3_m0_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s3_m1_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_3.npz",
+          "config": "mechanism_v5/output_loss/f0_s3_m1_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s3_m0_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_3.npz",
+          "config": "mechanism_v5/output_loss/f0_s3_m0_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s3_m1_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_3.npz",
+          "config": "mechanism_v5/output_loss/f0_s3_m1_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s4_m0_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_4.npz",
+          "config": "mechanism_v5/output_loss/f0_s4_m0_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s4_m1_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_4.npz",
+          "config": "mechanism_v5/output_loss/f0_s4_m1_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s4_m0_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_4.npz",
+          "config": "mechanism_v5/output_loss/f0_s4_m0_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f0_s4_m1_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_0/samples_seed_4.npz",
+          "config": "mechanism_v5/output_loss/f0_s4_m1_c1/START.json",
+          "rows": "low=weighted"
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "original_counts": {
+        "HCA_BM_BM2": 11,
+        "HCA_BM_BM3": 30,
+        "HCA_BM_BM4": 25,
+        "HCA_BM_BM5": 22,
+        "HCA_BM_BM7": 12
+      },
+      "extra_counts": {
+        "HCA_BM_BM2": 130,
+        "HCA_BM_BM3": 358,
+        "HCA_BM_BM4": 292,
+        "HCA_BM_BM5": 250,
+        "HCA_BM_BM7": 150
+      },
+      "fit_union_target_count": 441,
+      "total_available": 1280,
+      "sizes": [
+        100,
+        250,
+        500
+      ],
+      "selected_counts": {
+        "n100": {
+          "HCA_BM_BM2": 11,
+          "HCA_BM_BM3": 30,
+          "HCA_BM_BM4": 25,
+          "HCA_BM_BM5": 22,
+          "HCA_BM_BM7": 12
+        },
+        "n250": {
+          "HCA_BM_BM2": 50,
+          "HCA_BM_BM3": 50,
+          "HCA_BM_BM4": 50,
+          "HCA_BM_BM5": 50,
+          "HCA_BM_BM7": 50
+        },
+        "n500": {
+          "HCA_BM_BM2": 100,
+          "HCA_BM_BM3": 100,
+          "HCA_BM_BM4": 100,
+          "HCA_BM_BM5": 100,
+          "HCA_BM_BM7": 100
+        },
+        "control100_r0": {
+          "HCA_BM_BM2": 20,
+          "HCA_BM_BM3": 20,
+          "HCA_BM_BM4": 20,
+          "HCA_BM_BM5": 20,
+          "HCA_BM_BM7": 20
+        },
+        "control100_r1": {
+          "HCA_BM_BM2": 20,
+          "HCA_BM_BM3": 20,
+          "HCA_BM_BM4": 20,
+          "HCA_BM_BM5": 20,
+          "HCA_BM_BM7": 20
+        },
+        "control100_r2": {
+          "HCA_BM_BM2": 20,
+          "HCA_BM_BM3": 20,
+          "HCA_BM_BM4": 20,
+          "HCA_BM_BM5": 20,
+          "HCA_BM_BM7": 20
+        }
+      },
+      "encoders": 40,
+      "provenance": [
+        {
+          "checkpoint": "amendment_v3/temporal/f1_s0_low/checkpoint_1600.npz",
+          "sample": "data/processed/fold_1/samples_seed_0.npz",
+          "config": "results/main_fits_v1/f1_s0_d8_low_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f1_s0_weighted/checkpoint_1600.npz",
+          "sample": "data/processed/fold_1/samples_seed_0.npz",
+          "config": "results/main_fits_v1/f1_s0_d8_weighted_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f1_s1_low/checkpoint_1600.npz",
+          "sample": "data/processed/fold_1/samples_seed_1.npz",
+          "config": "results/main_fits_v1/f1_s1_d8_low_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f1_s1_weighted/checkpoint_1600.npz",
+          "sample": "data/processed/fold_1/samples_seed_1.npz",
+          "config": "results/main_fits_v1/f1_s1_d8_weighted_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f1_s2_low/checkpoint_1600.npz",
+          "sample": "data/processed/fold_1/samples_seed_2.npz",
+          "config": "results/main_fits_v1/f1_s2_d8_low_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f1_s2_weighted/checkpoint_1600.npz",
+          "sample": "data/processed/fold_1/samples_seed_2.npz",
+          "config": "results/main_fits_v1/f1_s2_d8_weighted_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f1_s3_low/checkpoint_1600.npz",
+          "sample": "data/processed/fold_1/samples_seed_3.npz",
+          "config": "results/main_fits_v1/f1_s3_d8_low_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f1_s3_weighted/checkpoint_1600.npz",
+          "sample": "data/processed/fold_1/samples_seed_3.npz",
+          "config": "results/main_fits_v1/f1_s3_d8_weighted_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f1_s4_low/checkpoint_1600.npz",
+          "sample": "data/processed/fold_1/samples_seed_4.npz",
+          "config": "results/main_fits_v1/f1_s4_d8_low_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f1_s4_weighted/checkpoint_1600.npz",
+          "sample": "data/processed/fold_1/samples_seed_4.npz",
+          "config": "results/main_fits_v1/f1_s4_d8_weighted_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f1_s0_d8_low_linear/pca_reference.npz",
+          "sample": "data/processed/fold_1/samples_seed_0.npz",
+          "config": "results/main_fits_v1/f1_s0_d8_low_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f1_s0_d8_weighted_linear/pca_reference.npz",
+          "sample": "data/processed/fold_1/samples_seed_0.npz",
+          "config": "results/main_fits_v1/f1_s0_d8_weighted_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f1_s1_d8_low_linear/pca_reference.npz",
+          "sample": "data/processed/fold_1/samples_seed_1.npz",
+          "config": "results/main_fits_v1/f1_s1_d8_low_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f1_s1_d8_weighted_linear/pca_reference.npz",
+          "sample": "data/processed/fold_1/samples_seed_1.npz",
+          "config": "results/main_fits_v1/f1_s1_d8_weighted_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f1_s2_d8_low_linear/pca_reference.npz",
+          "sample": "data/processed/fold_1/samples_seed_2.npz",
+          "config": "results/main_fits_v1/f1_s2_d8_low_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f1_s2_d8_weighted_linear/pca_reference.npz",
+          "sample": "data/processed/fold_1/samples_seed_2.npz",
+          "config": "results/main_fits_v1/f1_s2_d8_weighted_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f1_s3_d8_low_linear/pca_reference.npz",
+          "sample": "data/processed/fold_1/samples_seed_3.npz",
+          "config": "results/main_fits_v1/f1_s3_d8_low_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f1_s3_d8_weighted_linear/pca_reference.npz",
+          "sample": "data/processed/fold_1/samples_seed_3.npz",
+          "config": "results/main_fits_v1/f1_s3_d8_weighted_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f1_s4_d8_low_linear/pca_reference.npz",
+          "sample": "data/processed/fold_1/samples_seed_4.npz",
+          "config": "results/main_fits_v1/f1_s4_d8_low_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f1_s4_d8_weighted_linear/pca_reference.npz",
+          "sample": "data/processed/fold_1/samples_seed_4.npz",
+          "config": "results/main_fits_v1/f1_s4_d8_weighted_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s0_m0_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_0.npz",
+          "config": "mechanism_v5/output_loss/f1_s0_m0_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s0_m1_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_0.npz",
+          "config": "mechanism_v5/output_loss/f1_s0_m1_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s0_m0_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_0.npz",
+          "config": "mechanism_v5/output_loss/f1_s0_m0_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s0_m1_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_0.npz",
+          "config": "mechanism_v5/output_loss/f1_s0_m1_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s1_m0_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_1.npz",
+          "config": "mechanism_v5/output_loss/f1_s1_m0_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s1_m1_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_1.npz",
+          "config": "mechanism_v5/output_loss/f1_s1_m1_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s1_m0_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_1.npz",
+          "config": "mechanism_v5/output_loss/f1_s1_m0_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s1_m1_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_1.npz",
+          "config": "mechanism_v5/output_loss/f1_s1_m1_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s2_m0_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_2.npz",
+          "config": "mechanism_v5/output_loss/f1_s2_m0_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s2_m1_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_2.npz",
+          "config": "mechanism_v5/output_loss/f1_s2_m1_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s2_m0_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_2.npz",
+          "config": "mechanism_v5/output_loss/f1_s2_m0_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s2_m1_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_2.npz",
+          "config": "mechanism_v5/output_loss/f1_s2_m1_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s3_m0_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_3.npz",
+          "config": "mechanism_v5/output_loss/f1_s3_m0_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s3_m1_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_3.npz",
+          "config": "mechanism_v5/output_loss/f1_s3_m1_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s3_m0_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_3.npz",
+          "config": "mechanism_v5/output_loss/f1_s3_m0_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s3_m1_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_3.npz",
+          "config": "mechanism_v5/output_loss/f1_s3_m1_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s4_m0_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_4.npz",
+          "config": "mechanism_v5/output_loss/f1_s4_m0_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s4_m1_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_4.npz",
+          "config": "mechanism_v5/output_loss/f1_s4_m1_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s4_m0_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_4.npz",
+          "config": "mechanism_v5/output_loss/f1_s4_m0_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f1_s4_m1_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_1/samples_seed_4.npz",
+          "config": "mechanism_v5/output_loss/f1_s4_m1_c1/START.json",
+          "rows": "low=weighted"
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "original_counts": {
+        "HCA_BM_BM3": 36,
+        "HCA_BM_BM6": 21,
+        "HCA_BM_BM7": 15,
+        "HCA_BM_BM8": 28
+      },
+      "extra_counts": {
+        "HCA_BM_BM3": 327,
+        "HCA_BM_BM6": 181,
+        "HCA_BM_BM7": 133,
+        "HCA_BM_BM8": 249
+      },
+      "fit_union_target_count": 433,
+      "total_available": 990,
+      "sizes": [
+        100,
+        250,
+        500
+      ],
+      "selected_counts": {
+        "n100": {
+          "HCA_BM_BM3": 36,
+          "HCA_BM_BM6": 21,
+          "HCA_BM_BM7": 15,
+          "HCA_BM_BM8": 28
+        },
+        "n250": {
+          "HCA_BM_BM3": 63,
+          "HCA_BM_BM6": 63,
+          "HCA_BM_BM7": 62,
+          "HCA_BM_BM8": 62
+        },
+        "n500": {
+          "HCA_BM_BM3": 125,
+          "HCA_BM_BM6": 125,
+          "HCA_BM_BM7": 125,
+          "HCA_BM_BM8": 125
+        },
+        "control100_r0": {
+          "HCA_BM_BM3": 25,
+          "HCA_BM_BM6": 25,
+          "HCA_BM_BM7": 25,
+          "HCA_BM_BM8": 25
+        },
+        "control100_r1": {
+          "HCA_BM_BM3": 25,
+          "HCA_BM_BM6": 25,
+          "HCA_BM_BM7": 25,
+          "HCA_BM_BM8": 25
+        },
+        "control100_r2": {
+          "HCA_BM_BM3": 25,
+          "HCA_BM_BM6": 25,
+          "HCA_BM_BM7": 25,
+          "HCA_BM_BM8": 25
+        }
+      },
+      "encoders": 40,
+      "provenance": [
+        {
+          "checkpoint": "amendment_v3/temporal/f2_s0_low/checkpoint_1600.npz",
+          "sample": "data/processed/fold_2/samples_seed_0.npz",
+          "config": "results/main_fits_v1/f2_s0_d8_low_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f2_s0_weighted/checkpoint_1600.npz",
+          "sample": "data/processed/fold_2/samples_seed_0.npz",
+          "config": "results/main_fits_v1/f2_s0_d8_weighted_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f2_s1_low/checkpoint_1600.npz",
+          "sample": "data/processed/fold_2/samples_seed_1.npz",
+          "config": "results/main_fits_v1/f2_s1_d8_low_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f2_s1_weighted/checkpoint_1600.npz",
+          "sample": "data/processed/fold_2/samples_seed_1.npz",
+          "config": "results/main_fits_v1/f2_s1_d8_weighted_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f2_s2_low/checkpoint_1600.npz",
+          "sample": "data/processed/fold_2/samples_seed_2.npz",
+          "config": "results/main_fits_v1/f2_s2_d8_low_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f2_s2_weighted/checkpoint_1600.npz",
+          "sample": "data/processed/fold_2/samples_seed_2.npz",
+          "config": "results/main_fits_v1/f2_s2_d8_weighted_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f2_s3_low/checkpoint_1600.npz",
+          "sample": "data/processed/fold_2/samples_seed_3.npz",
+          "config": "results/main_fits_v1/f2_s3_d8_low_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f2_s3_weighted/checkpoint_1600.npz",
+          "sample": "data/processed/fold_2/samples_seed_3.npz",
+          "config": "results/main_fits_v1/f2_s3_d8_weighted_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f2_s4_low/checkpoint_1600.npz",
+          "sample": "data/processed/fold_2/samples_seed_4.npz",
+          "config": "results/main_fits_v1/f2_s4_d8_low_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "amendment_v3/temporal/f2_s4_weighted/checkpoint_1600.npz",
+          "sample": "data/processed/fold_2/samples_seed_4.npz",
+          "config": "results/main_fits_v1/f2_s4_d8_weighted_relu/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f2_s0_d8_low_linear/pca_reference.npz",
+          "sample": "data/processed/fold_2/samples_seed_0.npz",
+          "config": "results/main_fits_v1/f2_s0_d8_low_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f2_s0_d8_weighted_linear/pca_reference.npz",
+          "sample": "data/processed/fold_2/samples_seed_0.npz",
+          "config": "results/main_fits_v1/f2_s0_d8_weighted_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f2_s1_d8_low_linear/pca_reference.npz",
+          "sample": "data/processed/fold_2/samples_seed_1.npz",
+          "config": "results/main_fits_v1/f2_s1_d8_low_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f2_s1_d8_weighted_linear/pca_reference.npz",
+          "sample": "data/processed/fold_2/samples_seed_1.npz",
+          "config": "results/main_fits_v1/f2_s1_d8_weighted_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f2_s2_d8_low_linear/pca_reference.npz",
+          "sample": "data/processed/fold_2/samples_seed_2.npz",
+          "config": "results/main_fits_v1/f2_s2_d8_low_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f2_s2_d8_weighted_linear/pca_reference.npz",
+          "sample": "data/processed/fold_2/samples_seed_2.npz",
+          "config": "results/main_fits_v1/f2_s2_d8_weighted_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f2_s3_d8_low_linear/pca_reference.npz",
+          "sample": "data/processed/fold_2/samples_seed_3.npz",
+          "config": "results/main_fits_v1/f2_s3_d8_low_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f2_s3_d8_weighted_linear/pca_reference.npz",
+          "sample": "data/processed/fold_2/samples_seed_3.npz",
+          "config": "results/main_fits_v1/f2_s3_d8_weighted_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f2_s4_d8_low_linear/pca_reference.npz",
+          "sample": "data/processed/fold_2/samples_seed_4.npz",
+          "config": "results/main_fits_v1/f2_s4_d8_low_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "results/main_fits_v1/f2_s4_d8_weighted_linear/pca_reference.npz",
+          "sample": "data/processed/fold_2/samples_seed_4.npz",
+          "config": "results/main_fits_v1/f2_s4_d8_weighted_linear/config.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s0_m0_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_0.npz",
+          "config": "mechanism_v5/output_loss/f2_s0_m0_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s0_m1_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_0.npz",
+          "config": "mechanism_v5/output_loss/f2_s0_m1_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s0_m0_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_0.npz",
+          "config": "mechanism_v5/output_loss/f2_s0_m0_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s0_m1_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_0.npz",
+          "config": "mechanism_v5/output_loss/f2_s0_m1_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s1_m0_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_1.npz",
+          "config": "mechanism_v5/output_loss/f2_s1_m0_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s1_m1_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_1.npz",
+          "config": "mechanism_v5/output_loss/f2_s1_m1_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s1_m0_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_1.npz",
+          "config": "mechanism_v5/output_loss/f2_s1_m0_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s1_m1_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_1.npz",
+          "config": "mechanism_v5/output_loss/f2_s1_m1_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s2_m0_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_2.npz",
+          "config": "mechanism_v5/output_loss/f2_s2_m0_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s2_m1_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_2.npz",
+          "config": "mechanism_v5/output_loss/f2_s2_m1_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s2_m0_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_2.npz",
+          "config": "mechanism_v5/output_loss/f2_s2_m0_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s2_m1_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_2.npz",
+          "config": "mechanism_v5/output_loss/f2_s2_m1_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s3_m0_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_3.npz",
+          "config": "mechanism_v5/output_loss/f2_s3_m0_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s3_m1_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_3.npz",
+          "config": "mechanism_v5/output_loss/f2_s3_m1_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s3_m0_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_3.npz",
+          "config": "mechanism_v5/output_loss/f2_s3_m0_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s3_m1_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_3.npz",
+          "config": "mechanism_v5/output_loss/f2_s3_m1_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s4_m0_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_4.npz",
+          "config": "mechanism_v5/output_loss/f2_s4_m0_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s4_m1_c0/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_4.npz",
+          "config": "mechanism_v5/output_loss/f2_s4_m1_c0/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s4_m0_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_4.npz",
+          "config": "mechanism_v5/output_loss/f2_s4_m0_c1/START.json",
+          "rows": "low=weighted"
+        },
+        {
+          "checkpoint": "mechanism_v5/output_loss/f2_s4_m1_c1/checkpoint_0400.npz",
+          "sample": "data/processed/fold_2/samples_seed_4.npz",
+          "config": "mechanism_v5/output_loss/f2_s4_m1_c1/START.json",
+          "rows": "low=weighted"
+        }
+      ]
+    }
+  ],
+  "all_sizes_feasible": true,
+  "exposure": "Additional cells excluded from every included AE/PCA fit; preprocessing/marker-selection exposure remains.",
+  "input_hashes": {
+    "data/raw/hca_observations.csv.gz": "130a7c3faf71fbb46796341ececc84b153f92c885c3ec1ed2608b07db75e7033",
+    "mechanism_v5/readout_pool.py": "31756b2d9333a7335cd0724870ded4b844664bd3be63c1b3dcf74051d4d5751c",
+    "results/main_fits_v1/f0_s0_d8_low_relu/config.json": "45a1554c10cd389d7f1bee13e8a12a82a6a7c82ef8bdf71ff215f6c69f1f4034",
+    "data/processed/fold_0/samples_seed_0.npz": "dd155d421b698f6f2a236c81ec11940e89bbee740c7eb08026f81b7cec0ab1d6",
+    "results/main_fits_v1/f0_s0_d8_weighted_relu/config.json": "2dadb55de2935c2d57e04ca9371e6f911a5945e27f3cf4354df92a52a3ce024b",
+    "results/main_fits_v1/f0_s1_d8_low_relu/config.json": "01f34107e22934cfcf3f3ee6b23e67fb9a93c936547e31926fc70b12ff95a3fe",
+    "data/processed/fold_0/samples_seed_1.npz": "ceb346920ed095fdb0266ec6028296f513b150d6aba33aa03271d4334eb4b78a",
+    "results/main_fits_v1/f0_s1_d8_weighted_relu/config.json": "f7505f14874531ce3d3e62726cc0476d8ed5647147f960ddcb0227aba809b0bd",
+    "results/main_fits_v1/f0_s2_d8_low_relu/config.json": "4c8490d6e4f9efd069a48e301c83027057dfb9584b50663f467fc1c877546a8b",
+    "data/processed/fold_0/samples_seed_2.npz": "33698c3b15af77fc6a3e24911a5b13b19c78e49cd98fc489a340bdfc89706a6f",
+    "results/main_fits_v1/f0_s2_d8_weighted_relu/config.json": "c454fe3269540aa9509762eebc6251d2a3ebe6a28f92031972689f29b9b56be7",
+    "results/main_fits_v1/f0_s3_d8_low_relu/config.json": "f4e62c9d7011e84db7b6df9246589cd335a2ad4bde92f6eb6a236f8a3fbdc408",
+    "data/processed/fold_0/samples_seed_3.npz": "8454a74c6f8ce6fc5fadf5bf3624a017a0ef94a3295b30e3b8eb42e003455dd2",
+    "results/main_fits_v1/f0_s3_d8_weighted_relu/config.json": "09ebe5b8095132ac20881e4e92a3047e7ed13637c865a1172b5bb10b5159715a",
+    "results/main_fits_v1/f0_s4_d8_low_relu/config.json": "8c183eafdbd5a358d81e3f5f30cb8beabab785f945efff21cf2e1eeeb34d7cd0",
+    "data/processed/fold_0/samples_seed_4.npz": "ebf4dedfd6fd6f393072556c27074654bec60f1899aeaee82a8f93dc31c3bee2",
+    "results/main_fits_v1/f0_s4_d8_weighted_relu/config.json": "791cf799852b4337f455a58c0e350784ead3282884490de296fe58b9a0fe54b9",
+    "results/main_fits_v1/f0_s0_d8_low_linear/config.json": "2dd78534a854f6487a2e511ee0ccdc61ddd7bbf58de4db1229557867012d9c7a",
+    "results/main_fits_v1/f0_s0_d8_weighted_linear/config.json": "953412819266dc6eb768239faf5e160bf982b9ddb030f9f54b4b69d45e92f175",
+    "results/main_fits_v1/f0_s1_d8_low_linear/config.json": "4ac978a033afd2f11354050905299cd223c8f7a7ad266e5006f6375d6b4f7821",
+    "results/main_fits_v1/f0_s1_d8_weighted_linear/config.json": "3f3093024826090412061b8bda317b154838243d33d3e30bbae290aa42e610b0",
+    "results/main_fits_v1/f0_s2_d8_low_linear/config.json": "35ae4a23a9686919173b8997f91c26646a8bf26b7a7c1fed278ba264b66753c1",
+    "results/main_fits_v1/f0_s2_d8_weighted_linear/config.json": "96d038a5a88996cd37cc491a8bd21f96184fe88803e686dcd97b100f38648a17",
+    "results/main_fits_v1/f0_s3_d8_low_linear/config.json": "b35b10060f44882f64ec4a5a225e98448b6a6448a3de553495f2412f2a486f71",
+    "results/main_fits_v1/f0_s3_d8_weighted_linear/config.json": "d13155656983487c54c96f1950d4383d4a3417acb669ba853b985eeaa645016b",
+    "results/main_fits_v1/f0_s4_d8_low_linear/config.json": "b8a776c1399b29fe2d3e21bc4a1d19044e73a632b5bcd76a32ed1e9e4c7a96c5",
+    "results/main_fits_v1/f0_s4_d8_weighted_linear/config.json": "7fe351b912a5aa77405f41d8d5a92052f5894920d1acbba772b6b72c48425b7f",
+    "mechanism_v5/output_loss/f0_s0_m0_c0/START.json": "337a5497f9377ab1f0558c5407a1c6771662a3fd9d6d96846798fd51f81ddb7a",
+    "mechanism_v5/output_loss/f0_s0_m1_c0/START.json": "1839836acba515d107acb16d0d336b2c484b586704eae416f4c33befe486f96d",
+    "mechanism_v5/output_loss/f0_s0_m0_c1/START.json": "e5054e745ff99f900c45fb3c0738d4d03221cb20af0d48b18dc53036ec0edebe",
+    "mechanism_v5/output_loss/f0_s0_m1_c1/START.json": "6e4ef5fef0f36f23b55189a056a0da41cf4810e02da239dd2fc69661fbe44aac",
+    "mechanism_v5/output_loss/f0_s1_m0_c0/START.json": "f225cfd3e39c03acd6ae323c144f403c2d8822b3eca5532f9876fd7fdf0a512a",
+    "mechanism_v5/output_loss/f0_s1_m1_c0/START.json": "057fa0d35aee5bc20fce03a29b23c6d77a630ef0791f77dea2e31a87e960ba26",
+    "mechanism_v5/output_loss/f0_s1_m0_c1/START.json": "4aa7459748e32f8e582c97c12d83fd0b7fcc2c9709c73a3e987d3be324453b93",
+    "mechanism_v5/output_loss/f0_s1_m1_c1/START.json": "2ade00e87a4635bbdd2072c8dda523e35f822b351179db1f6be179760137336a",
+    "mechanism_v5/output_loss/f0_s2_m0_c0/START.json": "dc9c6d7fdabe54c6205e7ca38486f8eeef20fbcd8bc38701c72aedea7d07639f",
+    "mechanism_v5/output_loss/f0_s2_m1_c0/START.json": "d9892df3418ff8070194bfcd32a8c6913e16532706a36916a0e709790eddf16d",
+    "mechanism_v5/output_loss/f0_s2_m0_c1/START.json": "cc4324ecaccfe34f0f9b06d36837decbf5ce7c894e6602177d6bae6a16003f6d",
+    "mechanism_v5/output_loss/f0_s2_m1_c1/START.json": "ce465acc07167993a89dd6ae49f6cba395d72d77f420a0cf6de12cc6c7388ff5",
+    "mechanism_v5/output_loss/f0_s3_m0_c0/START.json": "2e36596e5570d0d93927d3b48d630455793f0f712941a8b487e2ff0243b0124b",
+    "mechanism_v5/output_loss/f0_s3_m1_c0/START.json": "905d9ca74e03716bbdcaef4e672552a13bd1c26c5a2ec2f1c3136e201508f5fb",
+    "mechanism_v5/output_loss/f0_s3_m0_c1/START.json": "0adf61219573dab192f365fe9e8c34852e5e6b3f4bb308793674ca2f5e50b303",
+    "mechanism_v5/output_loss/f0_s3_m1_c1/START.json": "d44519ed72cb933b9484d46ef2a91226347a2152ff26c09217cb166129425d37",
+    "mechanism_v5/output_loss/f0_s4_m0_c0/START.json": "be5f51b2a4131a9e55ac39003b094dd3eda58a5816e4703d7d3c3e76f1fd45df",
+    "mechanism_v5/output_loss/f0_s4_m1_c0/START.json": "9521ebe0d0b8aa77d64a186856586dece9dc8e4e608e671257664f6fa3aef33b",
+    "mechanism_v5/output_loss/f0_s4_m0_c1/START.json": "9837a48f8e30f43c3797440e006faaa685ef56eee78fe7a975600518bd7bc1a1",
+    "mechanism_v5/output_loss/f0_s4_m1_c1/START.json": "235501b96d9fe3f8fe2398afd6102ad9f3f74002ac33303c0f34d42437bb9c53",
+    "data/processed/fold_0/partitions.npz": "4c3bb088c591e382516e76ec4aa419ce18f257b92e77ea73a54a7f150a7e1f58",
+    "data/processed/fold_0/manifest.json": "30a22973941dd47ffd25fc6bbdb4eb195eaa8092389eed726ad05bb48d2eba2b",
+    "results/main_fits_v1/f1_s0_d8_low_relu/config.json": "ce2abc57bbf49134ca2c2481aa7dda0432dc169c223746985b047c1e5edacbf0",
+    "data/processed/fold_1/samples_seed_0.npz": "b5a0908c92aade282ccd9d9b8aa514eac065b703a6cc326f744e9ba0d71d3e6d",
+    "results/main_fits_v1/f1_s0_d8_weighted_relu/config.json": "8dba10cc3b57ca222bb88abaaaa59152adbce3bf80469f952e87e39eff66482f",
+    "results/main_fits_v1/f1_s1_d8_low_relu/config.json": "bec391b56d92e77adc18802069fff73316b7e5a176a3ca01d96eaa5bb75482ed",
+    "data/processed/fold_1/samples_seed_1.npz": "d1e4573bfc5fb99f6f7b7868c780ae73b9f553e9342149723c966aa653426594",
+    "results/main_fits_v1/f1_s1_d8_weighted_relu/config.json": "8661d1edde0ffd5886cf7e557e0db7b273854238d9410b581c899c40d3fa9cfc",
+    "results/main_fits_v1/f1_s2_d8_low_relu/config.json": "3ba6efef79b5424b0c6ee612407107862c9a3db4ccf631a975bdccba184411be",
+    "data/processed/fold_1/samples_seed_2.npz": "6b0f78fac149c3b446e044cf77bee1f1e0dd7d18860bd75b4a30885061e16540",
+    "results/main_fits_v1/f1_s2_d8_weighted_relu/config.json": "31698ec49ecba738d2f5fdf69679e0e6c479efb4350d516c06c958783df02129",
+    "results/main_fits_v1/f1_s3_d8_low_relu/config.json": "c524050bd5eb97ef985788dfce0ae317f0db955da78fa6c32e7c53194dd2d612",
+    "data/processed/fold_1/samples_seed_3.npz": "e8c0f0b7f18810ec8b0a025a305632c6253f5a7b0fec0f27b0dc8c8a5feb9f55",
+    "results/main_fits_v1/f1_s3_d8_weighted_relu/config.json": "5d34a818c9250def04fe4a54c3e6881ac3d0284b7c56974295b2e09257dd7e92",
+    "results/main_fits_v1/f1_s4_d8_low_relu/config.json": "889155eb3eb91bd253ea978cd22a2c13751c649ffb57d0031f60a27300c6c42f",
+    "data/processed/fold_1/samples_seed_4.npz": "ed4a3c205de8de67d429697deb929d06dd3b4188dad868fe371aa98a6e58dd4f",
+    "results/main_fits_v1/f1_s4_d8_weighted_relu/config.json": "dd11a4fcf2ad47f69375e3b91e7001d0a57efa10ec56623e50c47a8059660e0d",
+    "results/main_fits_v1/f1_s0_d8_low_linear/config.json": "a191ccfad4e1be776914acdbccf58e5e5dccbd83d94d49a5a039c1defd3746f8",
+    "results/main_fits_v1/f1_s0_d8_weighted_linear/config.json": "463ccd8ef9a7e8105790e9c943b086cc19e15ca73b7a5358a2bef28ef483b06f",
+    "results/main_fits_v1/f1_s1_d8_low_linear/config.json": "7f92052f70449b9c7ec8d4e57aa399f8d31a9f9f534a37818717a815896aadad",
+    "results/main_fits_v1/f1_s1_d8_weighted_linear/config.json": "2d26a6386e9dfff8bb470d1d4c377081bcc14da3cda52a0438b0edc55a73895c",
+    "results/main_fits_v1/f1_s2_d8_low_linear/config.json": "b82ef3a25e73a8a76b3c814067c4abf02e54caf9b44fc88203d535c4fe73b080",
+    "results/main_fits_v1/f1_s2_d8_weighted_linear/config.json": "685eda95a33e04b7a2d015df1638bd0928bd8921838a87083ada7947116ff13b",
+    "results/main_fits_v1/f1_s3_d8_low_linear/config.json": "5c12ce271bd32e7faba5e2dece9e4162d8830ebf51663d94ab2f0840f0355ac9",
+    "results/main_fits_v1/f1_s3_d8_weighted_linear/config.json": "fcdc8a9c215625713df9420aa924cae372db8efe45e664871df5bba4bc8e82a4",
+    "results/main_fits_v1/f1_s4_d8_low_linear/config.json": "4197117038dd0f4f5421b4532810627d425fec0d3790a44fdf3ae36369c631cc",
+    "results/main_fits_v1/f1_s4_d8_weighted_linear/config.json": "265a998b01fc56d2a81c0a48214dacc340d0229ae759ed5ade8f957b38e5748d",
+    "mechanism_v5/output_loss/f1_s0_m0_c0/START.json": "10556e156d83a416639bb42a282f5ae54540e3da986f37ff0128ea9b16cdbf3f",
+    "mechanism_v5/output_loss/f1_s0_m1_c0/START.json": "8f2dfa6a315272bb531ef52f42ed8f0f026ed2752b65e35eb1e0e2fdde0f0b5c",
+    "mechanism_v5/output_loss/f1_s0_m0_c1/START.json": "a640aa64e3e13b6cff3897c6460e5f5c2554c834c1d994a2af661caf572f60c8",
+    "mechanism_v5/output_loss/f1_s0_m1_c1/START.json": "8f671e0d524022cb310967b705a0e056ecdb497daf5cf4221e37eb52c81988df",
+    "mechanism_v5/output_loss/f1_s1_m0_c0/START.json": "f0cba8eb6d8b0c440488bd860f8b1e8384195508fcbb006e5393ef1abb4ccb1e",
+    "mechanism_v5/output_loss/f1_s1_m1_c0/START.json": "e9f326f9ca1da8df0ce0d32577bfe7fe6a9e117e8d02bfb81801e4d626c842e6",
+    "mechanism_v5/output_loss/f1_s1_m0_c1/START.json": "100c9265dbce4ddb143c46341447d9083a172ae6e9e324743e81c7f9834c41d1",
+    "mechanism_v5/output_loss/f1_s1_m1_c1/START.json": "bd9893f3f0c24c345959a1dd6a0ed0459da6e93978893fca30a4ba31f260c88e",
+    "mechanism_v5/output_loss/f1_s2_m0_c0/START.json": "7fc78609f25aba8be3002893fcc6f40392cdcb354052b4bec419fd0cf4c70592",
+    "mechanism_v5/output_loss/f1_s2_m1_c0/START.json": "09eb64f3231083c8ae92dc580e6756ddaaaf97a1279740029f0bf605c40d3ccc",
+    "mechanism_v5/output_loss/f1_s2_m0_c1/START.json": "c280414054801dbcc32d62babbf41cdfc2865a2829628bbf64df3bf708c5c341",
+    "mechanism_v5/output_loss/f1_s2_m1_c1/START.json": "296996e5aac775fde90cd323f764e61e24948991eccd23c383a429df110034f8",
+    "mechanism_v5/output_loss/f1_s3_m0_c0/START.json": "f50c3610be68770349aec80f88b6f9026a6f03f7949f6eb41009ee12502a06f7",
+    "mechanism_v5/output_loss/f1_s3_m1_c0/START.json": "6218beab34020249ee14a40ca917eb108b03122b53ffa64cf55e994dd7c622a1",
+    "mechanism_v5/output_loss/f1_s3_m0_c1/START.json": "9eaaec5b11c1c6ac9ccc1c357211fc573ab55234582551d15bd7038e9e1957ee",
+    "mechanism_v5/output_loss/f1_s3_m1_c1/START.json": "0b73bcc2b429852d477c8f5fb44b19ed44ef864a7f437fd691a0c1d83e8462ec",
+    "mechanism_v5/output_loss/f1_s4_m0_c0/START.json": "b523b618eb622ab084dc4247e2b8caee9d1497ee29f502821ba1ef634ef96143",
+    "mechanism_v5/output_loss/f1_s4_m1_c0/START.json": "bd497ba0fb4a4c1c5291955df9ed5a2ca5809e33e745036fdd206f71c688b455",
+    "mechanism_v5/output_loss/f1_s4_m0_c1/START.json": "cca8cd6abbc4f89508c70ed5475d731c9ba49518c23b70b1b992ba31f0d2c39f",
+    "mechanism_v5/output_loss/f1_s4_m1_c1/START.json": "ce32937ebae2288b88b90322674f0e847b240047d4082e7179e5e0c5444de9b3",
+    "data/processed/fold_1/partitions.npz": "63d6442f4109e676240249a2dc2745bd4f4760018177668076c6d6ee602e3698",
+    "data/processed/fold_1/manifest.json": "ed1f9cb8df051d1c41ade2b1b7a9bc233274e5ff8465fcbe604e11711fdfec2c",
+    "results/main_fits_v1/f2_s0_d8_low_relu/config.json": "eb077cd0a47bf2760a01fc83b4cd777863556792bae731d7279ac067a37fa34f",
+    "data/processed/fold_2/samples_seed_0.npz": "e70dbe8ffa4eeb08684d81d190bbc3af5bd221d9030e25a7ca793597812babeb",
+    "results/main_fits_v1/f2_s0_d8_weighted_relu/config.json": "910a8da4f4e8fbaa093175ddb178bf16c318119c7e533c43ded158479531c736",
+    "results/main_fits_v1/f2_s1_d8_low_relu/config.json": "c79132d6f63616438a2fc071cf6a0b0150491150e9889169bbac34131376cbb3",
+    "data/processed/fold_2/samples_seed_1.npz": "d55b49e909abac967b93131aa6d33de626ad475144e2c6a8a25d10621a865662",
+    "results/main_fits_v1/f2_s1_d8_weighted_relu/config.json": "c34892ad2424227460301bbd6ff3cf10f1a65d18653a07b108c4e4fe32c0ba21",
+    "results/main_fits_v1/f2_s2_d8_low_relu/config.json": "49828ee88b6f7598c0d5c5c28622819ae82b0480fb3e9c3f68d12678ba53701b",
+    "data/processed/fold_2/samples_seed_2.npz": "69dfa506b3a0cb34b7bf5a17bac76347af29d49a30b1ac3d1e3423fc8528acf9",
+    "results/main_fits_v1/f2_s2_d8_weighted_relu/config.json": "5893081d04034bf564c380cb93baeeedbfc3a98aaee64b4b03288857b28e88eb",
+    "results/main_fits_v1/f2_s3_d8_low_relu/config.json": "3dd7a3649fdf96488eb68778d6bca7886beedafa038375309e172991a357114f",
+    "data/processed/fold_2/samples_seed_3.npz": "b737e897b47ad631f56c0b77ab4c714c7ae316c1dec502e615f1806a976f6d7f",
+    "results/main_fits_v1/f2_s3_d8_weighted_relu/config.json": "9bccf30bd3934032ae2a8e22f036f291689044cfbbe04b44345126e7467b0147",
+    "results/main_fits_v1/f2_s4_d8_low_relu/config.json": "9d569fea71cd85994c3ee30ff8702d1393c7c2d66377750cca38628b060af5fe",
+    "data/processed/fold_2/samples_seed_4.npz": "9a903887e8769ec9078db9a5cc95203957b3f15a6a90da914a0823f9fcb1b158",
+    "results/main_fits_v1/f2_s4_d8_weighted_relu/config.json": "fdcd8037aa8670b5ab6c535a4b8aa002d31d3edf19a43918b3f3b806c0e9cdf7",
+    "results/main_fits_v1/f2_s0_d8_low_linear/config.json": "477e89213f0ab080420e64abebd0657034b4b470f20063c3a7ec36f3c21558f9",
+    "results/main_fits_v1/f2_s0_d8_weighted_linear/config.json": "d43e5db63740c57a6b50ba9543a6103e6e29d8a86a41c805edeabc31b4b5a0c5",
+    "results/main_fits_v1/f2_s1_d8_low_linear/config.json": "383e15f52ff7855f93c75723f7e3de160ed3e21f66f94383bbdddf0473166948",
+    "results/main_fits_v1/f2_s1_d8_weighted_linear/config.json": "106ed1eb89ed4fbb91effc207733c568c36187d7c7341fe12fe0525f28740c72",
+    "results/main_fits_v1/f2_s2_d8_low_linear/config.json": "46741fee2e271da5e9ad445548d8e31fe26a17949f69fc8de613a7d57b370a9d",
+    "results/main_fits_v1/f2_s2_d8_weighted_linear/config.json": "558d340e9ec7b90ea00fe3670ecf20c803e2deb43a37836bf693915b5a6f2597",
+    "results/main_fits_v1/f2_s3_d8_low_linear/config.json": "9bc9ff012f5f498f56d2d291ec872e888fb38c8e24758d705fc58ff1ccb94353",
+    "results/main_fits_v1/f2_s3_d8_weighted_linear/config.json": "bf98255df9ac12097c651b03465902716bbcfa342d1cd296871b0ac19d78d69d",
+    "results/main_fits_v1/f2_s4_d8_low_linear/config.json": "d5e7726044be11348be9113a6654453aee957a4f8b462dea26f235b3e1445dbf",
+    "results/main_fits_v1/f2_s4_d8_weighted_linear/config.json": "a45e28468306c891206bcc7881ded76c7a2c95b70a003f7c680ebf2510c2f4dd",
+    "mechanism_v5/output_loss/f2_s0_m0_c0/START.json": "56d6b179ee8f1cdc33f6712f9dee8c7d604034f255b2b98314a142d1518c6676",
+    "mechanism_v5/output_loss/f2_s0_m1_c0/START.json": "1d502d3b9fe3eba6348fca0d0579521f74d02145c6fa3b07b64a90d0990ed4c1",
+    "mechanism_v5/output_loss/f2_s0_m0_c1/START.json": "c5e1b6c4bdd1654103a0ffceeec87226ca061ac4e87f4ea27f9ebf1ae7747d1f",
+    "mechanism_v5/output_loss/f2_s0_m1_c1/START.json": "e5e1cf89cbbad9d26516bb2e8a8fd434b9d821a05ea4155bcbb6817155aee3fe",
+    "mechanism_v5/output_loss/f2_s1_m0_c0/START.json": "9524f7c39e204ad7336253cce059e307a8d7d4cc1b300284a6b7f61be82d6f1f",
+    "mechanism_v5/output_loss/f2_s1_m1_c0/START.json": "1118f07be584dcd4315e8956d9889d363f0c4d186e4bc76095de12aee929ebf4",
+    "mechanism_v5/output_loss/f2_s1_m0_c1/START.json": "baedfe8bd2fc567753c182fd955bc58550c3d0f538dd03aaef0be7d6c77b29a2",
+    "mechanism_v5/output_loss/f2_s1_m1_c1/START.json": "dc95f2cf67c07a91bce6b2dbc5fd7d89049e6feb2f1eab35695248fc78f55299",
+    "mechanism_v5/output_loss/f2_s2_m0_c0/START.json": "f0975d85b7ad00e144c22483663053ca395f3f1c047ea468cb295180a730a049",
+    "mechanism_v5/output_loss/f2_s2_m1_c0/START.json": "610ccb77963d30cdf8b109d6ef43cd861ed8c384e0be4d6de643384f517e06a8",
+    "mechanism_v5/output_loss/f2_s2_m0_c1/START.json": "186a6e896ab1350cfc4be4a98ca2da3581ddfcb12bfa32dc6a60b9fc1d8e770a",
+    "mechanism_v5/output_loss/f2_s2_m1_c1/START.json": "8b1aeefcb3babfef51efca15fbcca391edcdf08c626f06dc024dd37c0454256c",
+    "mechanism_v5/output_loss/f2_s3_m0_c0/START.json": "572303f6f378a30f8ddafffb64428d7b58c6042c2dc0ac37c517f4597e55e112",
+    "mechanism_v5/output_loss/f2_s3_m1_c0/START.json": "b5cb8f9429843671d1486a44095dcdb0da107ec12fc40d666d634f36529f0b9f",
+    "mechanism_v5/output_loss/f2_s3_m0_c1/START.json": "ccff59b797a9884e8324c8f6ee6b9770c762198e139d97793b6174c53546fbac",
+    "mechanism_v5/output_loss/f2_s3_m1_c1/START.json": "27eafc728124fd822058e723d7ecabefe87222504ffc3308370c79c1646c3dd8",
+    "mechanism_v5/output_loss/f2_s4_m0_c0/START.json": "38c1a56952333ae861cfbd0a81df0f3c615198bd3fe341205a92fceb2572ad32",
+    "mechanism_v5/output_loss/f2_s4_m1_c0/START.json": "0a385811d2db210a140dab143a6e3c70682edc64bde9e14afcd677036c6ffe36",
+    "mechanism_v5/output_loss/f2_s4_m0_c1/START.json": "5c8908b93c9a44f5b9b3f9d07eca6c6e5defd157e449ab15df8ae063166d35ea",
+    "mechanism_v5/output_loss/f2_s4_m1_c1/START.json": "0a37f80d6ca38ebd4eff302e42033f01ff057ebb95ed94f03d9317f1bf6f4414",
+    "data/processed/fold_2/partitions.npz": "c510d2d3ecf29c9258e9d42dbc32460f63068f7dc899de23f53d5cfe973a9f60",
+    "data/processed/fold_2/manifest.json": "500546976e5e37b73d1638394f14ea4e74bdfa33f83b29531f21ce98268c0724"
+  },
+  "output_hashes": {
+    "fold_0.npz": "3a5bb59b1392ba41d6ce4046e1c8da5eef21cfaaf081596507e7bd1563f91df9",
+    "fold_1.npz": "4ad68c69dfbbf6dfa19c397d4ddd990609a863039b9f4720f46720ce489cea68",
+    "fold_2.npz": "dc13815cc12a16d63657edfb7a4e9198fa0aaee23f7158fd9fc83a47ff25f019"
+  }
+}

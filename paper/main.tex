@@ -1,0 +1,341 @@
+\documentclass{article}
+\PassOptionsToPackage{numbers,sort&compress}{natbib}
+\usepackage[preprint]{neurips_2026}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs,graphicx,microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\hypersetup{pdftitle={Tracing Rare-Cell Information Under Compression},pdfauthor={Tyler Nguyen and Jireh Katebe}}
+\newcommand{\gd}{\ensuremath{\gamma\delta}}
+\newcommand{\vd}{\ensuremath{\mathrm{V}\delta2^{+}}}
+\title{Tracing Rare-Cell Information Under Compression}
+\author{Tyler Nguyen \\ Vanderbilt University \And Jireh Katebe \\ Vanderbilt University}
+\begin{document}
+\maketitle
+\begin{abstract}
+Single-cell RNA sequencing can yield thousands of gene measurements per cell.
+To make cells easier to compare, researchers use dimensionality-reduction
+methods such as principal component analysis (PCA) and autoencoders.
+Averaging reconstruction loss over cells gives rare populations little influence on which features the model retains. We ask what happens to rare-cell
+information in latent space as training frequency falls and whether giving rare cells more weight helps preserve it. As the share of dendritic cells in training fell from 5\% to 0.5\%, their signal
+shared with monocytes persisted, while the signal distinguishing them weakened
+by 7.3\%. The decoder still recovered much of their expression pattern. Across marrow,
+it recovered an average of 94 genes that linear decoding missed, consistent with nonlinear
+superposition. Dendritic cells remained easy to distinguish from precursors, but across
+marrow a classifier missed 1,023 of 2,580 instead of 682. Giving rare cells 5\% of the loss
+largely restored identification in both marrow cohorts. In blood, giving rare cells more
+weight reduced missed detections but increased marker reconstruction error. When we
+distributed that same weight across more rare cells, missed detections fell further
+and reconstruction error decreased.
+\end{abstract}
+
+\section{Background}
+To distinguish immune cell populations, researchers compare gene expression profiles from
+single-cell RNA sequencing \citep{hao2021}. Comparing thousands of genes across thousands of cells is
+difficult. Dimensionality-reduction methods such as PCA and autoencoders make these comparisons
+easier \citep{eraslan2019}, but representing each cell with fewer features can obscure
+the gene expression patterns that distinguish rare populations. With uniform loss, cells that make up 0.5\%
+of the data receive 0.5\% of the weight. Importance weighting \citep{dockes2021} can give those same cells more influence.
+DeMeo and Berger \citep{demeo2023} found that PCA obscured differences between gamma delta (\gd{}) and
+other T cells. To help researchers decide between collecting more examples and reweighting
+existing ones, we ask, \emph{“At a fixed latent dimension, what
+happens to the rare-cell signal in the latent representation as training frequency falls, and can
+greater loss weight preserve it?”}
+
+Elhage et al.\ \citep{elhage2022} showed that a network can represent more sparse features than it has
+neurons by encoding them along overlapping directions in activation space, a phenomenon called \emph{superposition}.
+This suggests that rare cells could remain identifiable even as their marker directions become less
+distinct. We expected rarity and weighting to affect marker distinctness in opposite ways.
+
+\textbf{H1 (rarity).} With uniform loss, reducing a population’s share of training cells from 5\% to 0.5\%
+lowers marker distinctness while preserving marker reconstruction and cell identification.\\
+\textbf{H2 (weighting).} At 0.5\% frequency, giving rare cells 5\% of the loss increases marker distinctness.
+
+To test both predictions, we followed type 2 conventional dendritic cells (cDC2) in bone marrow.
+We also asked whether these cells and their precursors shared more neurons as cDC2 cells became rarer.
+Because the decoder can miss information retained in latent space, we compared how well it and
+ridge regression recovered blood \gd{} T-cell markers from the same activations.
+
+\textbf{H3 (marker recovery).} Upweighting rare cells benefits ridge regression more than the tied decoder.
+
+\clearpage
+
+\section{Methodology}
+\subsection{Learning the latent representation}
+To understand how rarity affects the representation of cells in latent space, we adapted the tied
+autoencoder developed by Elhage et al.\ \citep{elhage2022}. We followed the same held-out cells as we varied the
+proportion of rare cells in training and their share of the loss.
+
+The linear encoder maps $g$ gene measurements $x_i$ for cell $i$ to $d$ signed activations $z_i$. Column
+$w_j$ of $W$ gives the direction of gene $j$ in latent space. The tied decoder reuses these directions
+to reconstruct expression and applies a rectified linear unit (ReLU) to set negative outputs to zero.
+\begin{equation}
+z_i=Wx_i,\qquad \hat x_i=\mathrm{ReLU}(W^\top z_i+b),\qquad W\in\mathbb R^{d\times g}.
+\end{equation}
+Tying lets us trace how overlapping directions affect reconstruction. Before the ReLU, gene $k$
+contributes $x_{ik}w_j^\top w_k$ to output $j$, where the baseline at the training mean $\bar x$ is $W^\top W\bar x+b$.
+To set each group's loss share, we adapted the importance weights described by Dockès et al.\ \citep{dockes2021}. We minimized weighted mean squared error (MSE) with adaptive moment estimation (Adam).
+\begin{equation}
+L=\frac{1}{ng}\sum_{i=1}^n\omega_i\|x_i-\hat x_i\|^2,\qquad
+\omega_i=\begin{cases}\pi/p & \text{target cell},\\(1-\pi)/(1-p)&\text{other cell}.\end{cases}
+\end{equation}
+Targets have frequency $p$ among $n$ cells and weight share $\pi$. For H1 we lowered $p$ from 5\% to 0.5\% with
+$\pi=p$. For H2 we raised $\pi$ to 5\% for those same cells (10 per target, about 0.955 otherwise).
+
+\textbf{Marrow.} RNA-based labels in the Human Cell Atlas \citep{hay2018} subset of BoneMarrowMap \citep{zeng2025} identified
+2,580 cDC2 cells among 96,791 (10x 3$'$ v2). We tested each donor once (folds of 3, 2 and 3), holding
+one out for validation. The five-seed study used the most variable genes and ranked markers
+against all other cells. The 40-seed study compared cDC2 with precursors, kept 20 markers per group
+and filled 2,000 inputs by dispersion within expression bins. In both studies, paired 95\% $t$-intervals for
+$\Delta A$ across seeds had to exclude zero in the predicted direction. PCA matched draws and weights for
+the first five seeds of 40 (Table~\ref{tab:setup}). We checked cDC2 separation and identification in a second marrow cohort
+(GSE194122) \citep{luecken2021} with four folds of five training, two validation and two test donors.
+
+\textbf{Blood.} To compare the markers used for identification with those recovered by the decoder,
+we chose \gd{} T cells because a few receptor genes help distinguish them from
+other T cells \citep{demeo2023}. We traced T cell receptor delta constant (TRDC), gamma variable 9
+(TRGV9) and delta variable 2 (TRDV2). Of 73,259 T cells, 3,649 were \gd{} \citep{hao2021}. Each of eight donors
+served once in a test pair, with four training and two validation donors. We kept genes detected in at least three fitting cells
+(19,975--21,522 per fold). We replaced 450 of 500 \gd{} cells with other
+T cells, then reweighted the remaining 50.
+
+\textbf{Protein labels.} To test whether compressed RNA could identify \vd{} T cells, we defined this
+\gd{} subset by surface protein levels \citep{hao2021}. Cells above each donor’s cutoff between low
+and high V$\delta$2 were positive (centered log ratios, Gaussian bandwidth 0.15). We compared logistic
+regression on all genes, PCA scores and $z$, then increased training targets from 140 to 500 at 5\%
+loss share.
+
+\textbf{Human Immune Health Atlas.} For H3 we used partly RNA-derived \gd{} labels for 64 blood donors \citep{gong2025}
+in eight blocks (4 training, 2 validation, 2 test) with 20,210--20,603 genes after filtering.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Draws resample cells. Xavier-normal used $b=\bar x$. Best fits minimized validation MSE.}
+\label{tab:setup}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrlll@{}}
+\toprule
+Population & Targets / total & $d$ & Initializer & Adam rate & Runs, checkpoint\\
+\midrule
+Marrow cDC2 & 1,000 or 100 / 20,000 & 8 & Xavier & 0.001 & 5 seeds, epoch 150\\
+Marrow cDC2 & 1,000 or 100 / 20,000 & 8 & Normal & 0.001 & 40 seeds, best by 400\\
+cDC2, hidden ReLU & 1,000 or 100 / 20,000 & 8 & Normal & 0.001 & 200 seeds, epoch 100\\
+GSE194122 cDC2 & 500 or 50 / 10,000 & 8 & Normal & 0.001 & 20 seeds, best by 800\\
+Blood \gd{} & 500 or 50 / 10,000 & 50 & Normal & tuned & 3 ReLU seeds, best MSE\\
+Blood \vd{} & 140 or 500 / 28,000 & 50 & PCA & 0.0003 & 3 draws, epoch 400\\
+Atlas \gd{} & 140 / 28,000 & 50 & PCA & 0.0003 & 3 draws, epoch 400\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Optimization.} We used $\log(1+x)$ on counts per 10,000 in marrow and per million in blood,
+with batches of 512 and 1,024, respectively. Normal starts used $W_{jk}\sim\mathcal N(0,1/g)$ and $b=0$.
+For blood \gd{}
+cells we tuned the rate on seed 0 ($10^{-4}$ to $9\times10^{-3}$). From epoch 100 we stopped after 60 epochs
+without validation gains, extending the cap from 400 to 800 if the best epoch was at least 360.
+
+\clearpage
+
+\subsection{Tracing rare-cell information in latent space}
+\textbf{Marker directions.} For H1 and H2 we averaged feature dimensionality \citep{elhage2022} for 20 cDC2 markers $M$.
+\begin{equation}
+\label{eq:distinctness}
+S_j=\|w_j\|^2,\;\;
+I_j=\sum_{k\ne j}\frac{(w_j^\top w_k)^2}{S_j},\;\;
+D_j=\frac{S_j}{S_j+I_j},\;\;
+A=\frac{1}{20}\sum_{j\in M}D_j,\;\;
+D_j=0\ \text{if }S_j=0.
+\end{equation}
+Distinctness $A$ ranges from 0 to 1 and can fall as markers weaken or overlap more with other genes.
+We compared log changes in each marker’s strength $S_j$ and overlap $I_j$. We tested 32
+combinations of input genes, donor split, initialization, stopping rule and markers (12 seeds each) \citep{steegen2016}.
+
+\textbf{Gene programs.} Because markers capture only part of cell identity, we tested recovery of gene
+programs, groups of genes that vary together \citep{kotliar2019}. We ran independent component
+analysis (FastICA) on 20 whitened principal components of 20,000 training cells
+per fold. We compared directions $Wa_j$ (loadings $a_j$) by root mean square cosine and decorrelated
+scores with one transform estimated from 6,000 observed test profiles. We repeated calibration on
+training donors only. The linear readout or decoder recovered a program if its scores had squared
+correlation $r^2\geq0.5$ with observed scores.
+
+\textbf{Nonlinear superposition.} To find genes that needed nonlinear decoding, we tested recovered
+genes with overlapping directions \citep{prieto2026}. We required $R^2\geq0.5$ for the ReLU decoder
+and $R^2<0.5$ for the best linear fit on test cells. We used a common nonlinear probe (two 128-unit layers, five seeds).
+
+\textbf{Shared neurons.} Rotating the linear encoder’s latent space can change individual activations without
+affecting reconstruction. To test each neuron's role, we followed Elhage
+et al.\ \citep{elhage2022} and added ReLU to the hidden layer, $h_i=\mathrm{ReLU}(Wx_i)$, with decoder $\mathrm{ReLU}(W^\top h_i+b)$.
+We adapted single-neuron ablation \citep{bau2020} by setting one activation at a time to its training mean. We normalized positive marker MSE
+increases for cDC2 and precursors separately and summed the smaller share per neuron. In five earlier
+seeds we adjusted only the 5\% model's output biases to match mean marker outputs at 0.5\%.
+
+\textbf{Cell positions.} To see if rarity made cDC2 cells less distinct in latent space, we tracked
+their 15 nearest neighbors by Euclidean distance within test donors. As most false positives at
+0.5\% under uniform loss were CD14 monocytes, we tested whether shared signal grew or distinct
+signal weakened. We centered mean profiles on each fold's test mean and projected cDC2 onto the monocyte axis \citep{bolukbasi2016}.
+After encoding, we measured the projection's length and the cDC2 profile's distance from that axis.
+
+For \gd{} cells, distances to their own ($a$) and nearest other T-cell center ($b$) gave margin $(b-a)/(b+a)$.
+We tracked position between centers and standardized logistic scores against other T cells per donor.
+
+\textbf{Profile retention.} Adapting Feldman and Zhang's test \citep{feldman2020}, we measured how much of each
+centered profile's squared length lay in the row space of $W$ across fits including or omitting that cell.
+
+\subsection{Evaluating rare-cell identification}
+As training frequency fell, we compared average precision (AP) on new donors with classifier training sets fixed.
+Each fold’s logistic cutoff maximized validation recall at a false-positive rate $\leq1\%$.
+
+\textbf{Marrow.} For H1, multilayer perceptron (MLP) AP against precursors had to exceed shuffled-label
+AP (40 seeds) or satisfy $(\mathrm{AP}-p_0)/(1-p_0)>0.5$ at prevalence $p_0$ (five seeds). A 256-unit
+MLP and logistic regression ($C=1$) used 500 labels (100 cDC2). We compared logistic AP across marrow on
+genes, $z$, PCA and reconstructions and varied output ReLU at fixed starts (100 epochs, five seeds).
+
+\textbf{Blood.} Logistic regression and a 64-unit MLP used standardized $z$ and all training labels.
+We retuned the MLP by validation log loss after a 400-step cap (48 settings, three starts, up to 80
+epochs in batches of 1,024). We averaged margins and within-donor ranks over seeds. We removed
+receptor or matched genes with and without refitting logistic regression and projected out the
+receptor span or 32 random spans \citep{elazar2021}. For \vd{} we matched 1\% test false-positive
+budgets per fold, rounding down.
+
+\subsection{Investigating decoder recovery}
+For H1, cDC2 marker MSE had to improve on training-mean prediction by over 25\% in the
+five-seed study and by any positive margin in the 40-seed study. To test whether blood decoders missed signals
+in $z$, we fit ridge regression on fixed $z$ as in Richter et al.\ \citep{richter2026}, tuning by validation MSE.
+Let $\Delta$ be weighted minus uniform marker MSE. H3 required $T=\Delta_{\rm tied}-\Delta_{\rm ridge}>0$ on average
+and in $\geq7$ of 8 atlas blocks. We jointly fit $W$ and untied $\mathrm{ReLU}(Vz_i+b)$ from weighted PCA (140 targets).
+
+\section{Results}
+\subsection{Separation of dendritic cells from monocytes in latent space}
+As cDC2 cells became rarer in training (5\% to 0.5\%), CD14 monocytes made up a larger share
+of their nearest neighbors in latent space (13.5\% to 15.1\%; Table~\ref{tab:programs}).
+The signal the two populations shared barely changed, but the signal separating them weakened
+in all 120 paired fits (7.3\% on average) and in 79 of 80 pairs in GSE194122 (12.5\%). Giving the
+remaining cDC2 cells more weight largely restored separation in both cohorts.
+
+\begin{table}[!ht]
+\centering\small
+\caption{Weighting gives 0.5\% of cells 5\% of the loss. Gene programs use 35 seeds, neuron sharing 200,
+others 40 unless marked. Paired 95\% intervals for $\Delta A$ ($10^{-4}$) with rarity and weighting, respectively,
+were $[-28.7,-6.5]$ and $[2.2,21.7]$ for five seeds, $[-0.4,2.0]$ and $[-5.7,-2.9]$ for 40.}
+\label{tab:programs}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{\hskip 10pt}lrrr@{}}
+\toprule
+\textbf{Cell positions} & 5\% & 0.5\% & Weighted & \textbf{Gene programs} & 5\% & 0.5\% & Weighted\\
+\cmidrule(r){1-4}\cmidrule(l){5-8}
+Shared signal length & 8.69 & 8.70 & 8.69 & Overlap with cDC2 & 0.433 & 0.447 & 0.433\\
+Distinct signal length & 8.04 & 7.45 & 7.96 & Linear $r^2$, cDC2 & 0.394 & 0.326 & 0.406\\
+CD14 neighbors & 13.5\% & 15.1\% & 13.7\% & Decoder $r^2$, cDC2 & 0.788 & 0.761 & 0.789\\
+\cmidrule(r){1-4}\cmidrule(l){5-8}
+\textbf{Markers and neurons} & 5\% & 0.5\% & Weighted & \textbf{Logistic regression} & 5\% & 0.5\% & Weighted\\
+\cmidrule(r){1-4}\cmidrule(l){5-8}
+Distinctness $A$, 5 seeds & 0.0206 & 0.0188 & 0.0200 & AP vs.\ precursors & 0.974 & 0.970 & 0.974\\
+Distinctness $A$, 40 seeds & 0.0048 & 0.0049 & 0.0045 & AP across marrow & 0.734 & 0.590 & 0.730\\
+Neuron sharing & 0.249 & 0.267 & 0.263 & Missed of 2,580 & 682 & 1,023 & 704\\
+Genes in superposition & 93.8 & 95.0 & 93.3 & Test false-positive rate & 1.7\% & 1.8\% & 1.6\%\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Evidence of nonlinear superposition}
+\textbf{Marker directions.} In the five-seed study, $A$ fell 8.6\% with rarity (H1) and largely recovered with
+weighting (H2). The decline reflected weaker marker influence while overlap fell slightly.
+Across 40 seeds, $A$ barely changed with rarity and fell with weighting. Of five settings varied separately
+over 12 seeds, only selecting the most variable genes reproduced both predicted shifts.
+
+\textbf{Gene programs.} At the lower training frequency, the cDC2 program overlapped slightly more
+with others and remained closest to a monocyte program in every fold. Although the cDC2 pattern
+became harder to recover linearly, the ReLU decoder still recovered much of it from the same eight
+activations. Weighting improved linear recovery in all 35 seeds, even with calibration on training donors alone.
+
+On new donors, the ReLU decoder recovered an average of 94 of 2,000 genes that no linear decoder
+could recover. Their directions also overlapped with those of other genes, meeting the criterion for
+nonlinear superposition \citep{prieto2026}. Counts showed no clear rise with rarity (95\% interval $[-0.3,2.7]$).
+The same nonlinear probe found 118 such genes for ReLU and 55 each for linear output and PCA.
+
+\textbf{Neuron sharing.} The sharing score rose with rarity. Changing only decoder biases also raised it with
+neuron activity fixed, so the increase alone could not establish greater sharing.
+
+\subsection{Rare-cell identification in marrow and blood}
+\textbf{Marrow.} The MLP still distinguished cDC2 cells from precursors, meeting H1’s identification
+criterion in each study. Across marrow, logistic regression missed 341 more cDC2 cells on average
+(95\% paired $t$-interval across seeds 298--384) despite little change in $A$ over 40 seeds.
+With 2,000 input genes, the same classifier missed 486 cells at a 2.2\% test false-positive rate (AP 0.658).
+The AP decline extended to PCA and decoded expression. At 100 epochs, AP fell more with linear output than
+with ReLU in all eight donors. Weighting largely restored logistic AP in both marrow cohorts.
+
+\textbf{Blood.} As \gd{} cells became rarer, 3,037 of 3,649 had smaller margins and 3,008 of those also fell
+in the logistic ranking. Weighting favored cells seen in training. Across 577 pairs, the same cells
+retained 35.6\% of their profiles when included in training and 1.6\% when omitted (Figure~\ref{fig:units}A).
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.745\linewidth]{figures/marker_directions.pdf}
+\caption{Blood profile retention (A). Removing the span of three receptor genes lowered AP (B).}
+\label{fig:units}
+\end{figure}
+
+Weighting still improved logistic AP on new donors. Removing three receptor inputs erased nearly
+all the gain even after refitting, while removing matched genes had little effect (Figure~\ref{fig:units}B).
+Mean MLP AP improved only after retuning, with gains in seven of eight donors.
+
+Weighting cut misses for protein-defined \vd{} cells (Table~\ref{tab:blood}). At a retrospectively matched 1\% test
+budget and 5\% loss share, using 500 targets instead of 140 cut mean misses from 140 to 83 of 1,619.
+
+\begin{table}[!ht]
+\centering\small
+\caption{\vd{} test false-positive rates exceeded the 1\% validation limit. Ranges span three draws.}
+\label{tab:blood}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Input & Targets & Loss share & AP & Missed of 1,619 & False positives & Decoder MSE & Ridge MSE\\
+\midrule
+All genes & -- & -- & 0.844 & 73 & 2.7\% & -- & --\\
+PCA & 140 & 0.5\% & 0.438 & 698--726 & 3.7--3.8\% & -- & --\\
+Tied & 140 & 0.5\% & 0.652 & 281--308 & 2.7--3.0\% & 10.09 & 10.96\\
+Tied & 140 & 5\% & 0.721 & 159--177 & 2.1--2.4\% & 16.88 & 8.67\\
+Tied & 500 & 5\% & 0.823 & 101--111 & 2.5--2.6\% & 6.05 & 8.29\\
+Untied & 140 & 0.5\% & 0.498 & 425--496 & 2.7--3.2\% & 11.96 & 12.47\\
+Untied & 140 & 5\% & 0.681 & 309--319 & 1.9--2.0\% & 9.99 & 7.62\\
+\bottomrule
+\end{tabular*}
+\end{table}
+\subsection{Marker recovery by the decoder and ridge regression}
+cDC2 marker error stayed at least 80\% below baseline, meeting H1’s reconstruction criterion.
+Weighting 140 \vd{} cells raised tied decoder error but lowered ridge error on the same activations
+(Table~\ref{tab:blood}). With untied weights, both mean errors fell, but ridge gained more in all 12 paired fits.
+All eight atlas blocks favored ridge (H3, mean $T=14.94$, 95\% interval 9.80--20.08).
+
+\section{Changes since the midway report}
+At midway, cDC2 cells remained identifiable against precursors, so we counted misses across marrow.
+To explain why a separate five-seed study differed on $A$, we varied five settings. We also tested
+nonlinear recovery to distinguish superposition from overlap. Following instructor feedback, we used protein labels,
+untied the decoder and tested a Gaussian model. At 0.5\% prevalence and half recall, it overestimated
+\vd{} precision from 50 PCA scores (0.78 vs.\ 0.23), so we rely on measured errors.
+
+\section{Conclusion}
+As cDC2 cells became rarer in training, the encoder retained what they shared with monocytes but
+lost part of what set them apart. We found nonlinear superposition but no clear increase with rarity.
+Marker reconstruction and separation from precursors remained strong even as the classifier missed
+more cDC2 cells across marrow. We therefore recommend testing against all other cell types.
+
+Across 40 seeds, $A$ barely changed with rarity, giving no support for H1, and fell with weighting,
+contradicting H2. Only the five-seed study supported both. All eight atlas blocks supported H3.
+Even when weighting lowered $A$, it improved identification. In both marrow cohorts, reweighting
+a tenth as many cDC2 cells brought AP within 0.005 of its original value. This suggests reweighting
+labeled cells before collecting more. In blood, weighting cut misses but raised decoder error,
+while adding \vd{} cells reduced both. Future work could compare gains from sampling new and existing donors.
+
+\begingroup\small
+\textbf{Contributions and tools.} Tyler Nguyen contributed the five-seed study, sensitivity tests and draft.
+Jireh Katebe contributed the forty-seed and cross-cohort studies. We designed comparisons and interpreted results.
+OpenAI Codex and Anthropic Claude assisted with code, analysis and writing. Google Gemini reviewed the paper.
+Recorded prompts included
+“is there something we didnt test that is worth testing we need to to that” and “make sure you track the whts happens to th cells in tied and weigted aswell in conjuction with the classification”.\par
+\endgroup
+\clearpage
+\small
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

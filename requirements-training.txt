@@ -1,0 +1,4 @@
+# Optional CPU training, in a separate CPython 3.11 environment
+-r studies/rare_cells_execution_2026-11-14/requirements-jarvis.txt
+torch==2.2.2 ; sys_platform == "darwin" and platform_machine == "x86_64"
+torch==2.6.0 ; sys_platform != "darwin" or platform_machine != "x86_64"

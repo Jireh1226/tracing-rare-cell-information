@@ -1,0 +1,424 @@
+[
+ {
+  "fold": 3,
+  "condition": "low",
+  "curve": [
+   {
+    "epoch": 0,
+    "errors": {
+     "fitted_target": {
+      "n": 140,
+      "marker_mse": 14.164532934695957,
+      "marker_mean_predictor_mse": 15.40102218571585,
+      "trdc_mse": 34.928642470580726,
+      "cell_mse_all_genes": 1.433074906358667
+     },
+     "unseen_fitting_donor_target": {
+      "n": 1186,
+      "marker_mse": 16.67385152297668,
+      "marker_mean_predictor_mse": 17.827692326939697,
+      "trdc_mse": 38.70995130931786,
+      "cell_mse_all_genes": 1.4586828923185207
+     },
+     "validation_target": {
+      "n": 825,
+      "marker_mse": 15.089091189922353,
+      "marker_mean_predictor_mse": 15.806907539067744,
+      "trdc_mse": 39.38129915099496,
+      "cell_mse_all_genes": 1.3718034266259658
+     },
+     "test_target": {
+      "n": 1498,
+      "marker_mse": 13.63134649670291,
+      "marker_mean_predictor_mse": 14.892853034682524,
+      "trdc_mse": 36.68419116737488,
+      "cell_mse_all_genes": 1.536636417339074
+     }
+    },
+    "readout": {
+     "selection": {
+      "C": 0.1,
+      "validation_loss": 0.09690100326177335,
+      "boundary": false
+     },
+     "test": {
+      "P7": {
+       "AP": 0.1841397456869051,
+       "log_loss": 0.17028280835047555
+      },
+      "P8": {
+       "AP": 0.42612652942370843,
+       "log_loss": 0.1921710532124199
+      }
+     }
+    },
+    "trdc_norm": 0.03365668900003255
+   },
+   {
+    "epoch": 100,
+    "errors": {
+     "fitted_target": {
+      "n": 140,
+      "marker_mse": 12.069281572412013,
+      "marker_mean_predictor_mse": 15.40102218571585,
+      "trdc_mse": 30.5084776870791,
+      "cell_mse_all_genes": 1.430967361762749
+     },
+     "unseen_fitting_donor_target": {
+      "n": 1186,
+      "marker_mse": 14.974743846668948,
+      "marker_mean_predictor_mse": 17.827692326939697,
+      "trdc_mse": 34.983476902760344,
+      "cell_mse_all_genes": 1.4582440663045666
+     },
+     "validation_target": {
+      "n": 825,
+      "marker_mse": 14.013734494543968,
+      "marker_mean_predictor_mse": 15.806907539067744,
+      "trdc_mse": 36.472726282792685,
+      "cell_mse_all_genes": 1.3714626300778492
+     },
+     "test_target": {
+      "n": 1498,
+      "marker_mse": 12.693851711354178,
+      "marker_mean_predictor_mse": 14.892853034682524,
+      "trdc_mse": 34.173400977171895,
+      "cell_mse_all_genes": 1.5366465164601961
+     }
+    },
+    "readout": {
+     "selection": {
+      "C": 0.1,
+      "validation_loss": 0.08061420847109918,
+      "boundary": false
+     },
+     "test": {
+      "P7": {
+       "AP": 0.2628677012738401,
+       "log_loss": 0.1550991868843237
+      },
+      "P8": {
+       "AP": 0.4998669156971479,
+       "log_loss": 0.18177322004204385
+      }
+     }
+    },
+    "trdc_norm": 0.10742847144187469
+   },
+   {
+    "epoch": 200,
+    "errors": {
+     "fitted_target": {
+      "n": 140,
+      "marker_mse": 10.964548511994447,
+      "marker_mean_predictor_mse": 15.40102218571585,
+      "trdc_mse": 27.86662358232155,
+      "cell_mse_all_genes": 1.4310436515187153
+     },
+     "unseen_fitting_donor_target": {
+      "n": 1186,
+      "marker_mse": 13.922436075062558,
+      "marker_mean_predictor_mse": 17.827692326939697,
+      "trdc_mse": 32.49882634583869,
+      "cell_mse_all_genes": 1.4582552127699613
+     },
+     "validation_target": {
+      "n": 825,
+      "marker_mse": 13.302833280186665,
+      "marker_mean_predictor_mse": 15.806907539067744,
+      "trdc_mse": 34.55621247924793,
+      "cell_mse_all_genes": 1.3714413032144215
+     },
+     "test_target": {
+      "n": 1498,
+      "marker_mse": 12.108740091103613,
+      "marker_mean_predictor_mse": 14.892853034682524,
+      "trdc_mse": 32.53700495844057,
+      "cell_mse_all_genes": 1.5368295331906054
+     }
+    },
+    "readout": {
+     "selection": {
+      "C": 0.1,
+      "validation_loss": 0.07632078565554834,
+      "boundary": false
+     },
+     "test": {
+      "P7": {
+       "AP": 0.2883559752211474,
+       "log_loss": 0.1512273228575135
+      },
+      "P8": {
+       "AP": 0.531999745554547,
+       "log_loss": 0.17641882601068473
+      }
+     }
+    },
+    "trdc_norm": 0.14042672469788348
+   },
+   {
+    "epoch": 400,
+    "errors": {
+     "fitted_target": {
+      "n": 140,
+      "marker_mse": 10.60530751004875,
+      "marker_mean_predictor_mse": 15.40102218571585,
+      "trdc_mse": 27.086127724705634,
+      "cell_mse_all_genes": 1.4307312477217975
+     },
+     "unseen_fitting_donor_target": {
+      "n": 1186,
+      "marker_mse": 13.64426283155336,
+      "marker_mean_predictor_mse": 17.827692326939697,
+      "trdc_mse": 31.893682961305952,
+      "cell_mse_all_genes": 1.458429216309994
+     },
+     "validation_target": {
+      "n": 825,
+      "marker_mse": 13.234127449089053,
+      "marker_mean_predictor_mse": 15.806907539067744,
+      "trdc_mse": 34.4015691103193,
+      "cell_mse_all_genes": 1.371573734579902
+     },
+     "test_target": {
+      "n": 1498,
+      "marker_mse": 12.056331310815537,
+      "marker_mean_predictor_mse": 14.892853034682524,
+      "trdc_mse": 32.409796555214214,
+      "cell_mse_all_genes": 1.5370656702467
+     }
+    },
+    "readout": {
+     "selection": {
+      "C": 0.1,
+      "validation_loss": 0.07450298702285613,
+      "boundary": false
+     },
+     "test": {
+      "P7": {
+       "AP": 0.2994888820897719,
+       "log_loss": 0.14929319172235528
+      },
+      "P8": {
+       "AP": 0.5456823288007259,
+       "log_loss": 0.17343229637372473
+      }
+     }
+    },
+    "trdc_norm": 0.1591214496539877
+   }
+  ],
+  "seconds": 36.443877552985214
+ },
+ {
+  "fold": 3,
+  "condition": "weighted",
+  "curve": [
+   {
+    "epoch": 0,
+    "errors": {
+     "fitted_target": {
+      "n": 140,
+      "marker_mse": 3.8834829522658767,
+      "marker_mean_predictor_mse": 15.40102218571585,
+      "trdc_mse": 7.539123007214807,
+      "cell_mse_all_genes": 1.0479544140032222
+     },
+     "unseen_fitting_donor_target": {
+      "n": 1186,
+      "marker_mse": 9.910938802149914,
+      "marker_mean_predictor_mse": 17.827692326939697,
+      "trdc_mse": 20.27751937199603,
+      "cell_mse_all_genes": 1.462490731980893
+     },
+     "validation_target": {
+      "n": 825,
+      "marker_mse": 9.130193792938428,
+      "marker_mean_predictor_mse": 15.806907539067744,
+      "trdc_mse": 22.07599562926056,
+      "cell_mse_all_genes": 1.3762564062059344
+     },
+     "test_target": {
+      "n": 1498,
+      "marker_mse": 8.562669120853595,
+      "marker_mean_predictor_mse": 14.892853034682524,
+      "trdc_mse": 21.843457051172006,
+      "cell_mse_all_genes": 1.542776876477783
+     }
+    },
+    "readout": {
+     "selection": {
+      "C": 10000.0,
+      "validation_loss": 0.054470230007155146,
+      "boundary": true
+     },
+     "test": {
+      "P7": {
+       "AP": 0.42654485169552836,
+       "log_loss": 0.1346295076377255
+      },
+      "P8": {
+       "AP": 0.6626576574726047,
+       "log_loss": 0.14960001363623224
+      }
+     }
+    },
+    "trdc_norm": 0.22453492878632125
+   },
+   {
+    "epoch": 100,
+    "errors": {
+     "fitted_target": {
+      "n": 140,
+      "marker_mse": 3.073050364861589,
+      "marker_mean_predictor_mse": 15.40102218571585,
+      "trdc_mse": 6.997947724369652,
+      "cell_mse_all_genes": 0.9011401438502213
+     },
+     "unseen_fitting_donor_target": {
+      "n": 1186,
+      "marker_mse": 15.94079217740958,
+      "marker_mean_predictor_mse": 17.827692326939697,
+      "trdc_mse": 36.39390470184798,
+      "cell_mse_all_genes": 1.4752137367933187
+     },
+     "validation_target": {
+      "n": 825,
+      "marker_mse": 11.472034889387722,
+      "marker_mean_predictor_mse": 15.806907539067744,
+      "trdc_mse": 28.638590191549756,
+      "cell_mse_all_genes": 1.3854026737398881
+     },
+     "test_target": {
+      "n": 1498,
+      "marker_mse": 14.85072534274507,
+      "marker_mean_predictor_mse": 14.892853034682524,
+      "trdc_mse": 40.17339723878899,
+      "cell_mse_all_genes": 1.5548130517732646
+     }
+    },
+    "readout": {
+     "selection": {
+      "C": 1.0,
+      "validation_loss": 0.039733031033943364,
+      "boundary": false
+     },
+     "test": {
+      "P7": {
+       "AP": 0.6363621431470671,
+       "log_loss": 0.10716867920538517
+      },
+      "P8": {
+       "AP": 0.7778363365209064,
+       "log_loss": 0.12736604222319253
+      }
+     }
+    },
+    "trdc_norm": 0.946524317613546
+   },
+   {
+    "epoch": 200,
+    "errors": {
+     "fitted_target": {
+      "n": 140,
+      "marker_mse": 2.276475030000046,
+      "marker_mean_predictor_mse": 15.40102218571585,
+      "trdc_mse": 5.262743481814396,
+      "cell_mse_all_genes": 0.8798745976593637
+     },
+     "unseen_fitting_donor_target": {
+      "n": 1186,
+      "marker_mse": 17.50250626788819,
+      "marker_mean_predictor_mse": 17.827692326939697,
+      "trdc_mse": 40.861872468562225,
+      "cell_mse_all_genes": 1.4808771004545584
+     },
+     "validation_target": {
+      "n": 825,
+      "marker_mse": 14.277132416146294,
+      "marker_mean_predictor_mse": 15.806907539067744,
+      "trdc_mse": 36.43160470950794,
+      "cell_mse_all_genes": 1.3895770833441246
+     },
+     "test_target": {
+      "n": 1498,
+      "marker_mse": 15.136209878319221,
+      "marker_mean_predictor_mse": 14.892853034682524,
+      "trdc_mse": 40.98970160695309,
+      "cell_mse_all_genes": 1.5598806472388258
+     }
+    },
+    "readout": {
+     "selection": {
+      "C": 0.1,
+      "validation_loss": 0.0368625188747511,
+      "boundary": false
+     },
+     "test": {
+      "P7": {
+       "AP": 0.6803234371875513,
+       "log_loss": 0.0949645514440396
+      },
+      "P8": {
+       "AP": 0.8411491909866922,
+       "log_loss": 0.10024741052710405
+      }
+     }
+    },
+    "trdc_norm": 1.3870619140453448
+   },
+   {
+    "epoch": 400,
+    "errors": {
+     "fitted_target": {
+      "n": 140,
+      "marker_mse": 2.7252015121027426,
+      "marker_mean_predictor_mse": 15.40102218571585,
+      "trdc_mse": 6.3224843829729425,
+      "cell_mse_all_genes": 0.8591046718129031
+     },
+     "unseen_fitting_donor_target": {
+      "n": 1186,
+      "marker_mse": 19.213427334731467,
+      "marker_mean_predictor_mse": 17.827692326939697,
+      "trdc_mse": 44.91278884775014,
+      "cell_mse_all_genes": 1.48614977181745
+     },
+     "validation_target": {
+      "n": 825,
+      "marker_mse": 16.84870930068993,
+      "marker_mean_predictor_mse": 15.806907539067744,
+      "trdc_mse": 43.044367743584274,
+      "cell_mse_all_genes": 1.3931012687000548
+     },
+     "test_target": {
+      "n": 1498,
+      "marker_mse": 15.368545733589668,
+      "marker_mean_predictor_mse": 14.892853034682524,
+      "trdc_mse": 41.48335959177646,
+      "cell_mse_all_genes": 1.5641333050475592
+     }
+    },
+    "readout": {
+     "selection": {
+      "C": 0.1,
+      "validation_loss": 0.03515782972225447,
+      "boundary": false
+     },
+     "test": {
+      "P7": {
+       "AP": 0.6979221765996283,
+       "log_loss": 0.09181070952178338
+      },
+      "P8": {
+       "AP": 0.8613842530191551,
+       "log_loss": 0.09149618379274513
+      }
+     }
+    },
+    "trdc_norm": 1.7310808412811733
+   }
+  ],
+  "seconds": 36.452576439944096
+ }
+]

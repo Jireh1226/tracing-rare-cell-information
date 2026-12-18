@@ -1,0 +1,5190 @@
+{
+ "rows": [
+  {
+   "fold": 0,
+   "seed": 0,
+   "arch": "relu",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.039357465309000736,
+       "fitcenter": 0.039726782409362456,
+       "measured": 48,
+       "off": 1,
+       "pre": 3.626004275828564,
+       "own": 0.9448447846063468,
+       "other": 3.4014623824075216,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.04112068544047221,
+       "fitcenter": 0.041441281143292326,
+       "measured": 424,
+       "off": 4,
+       "pre": 3.8275651302526352,
+       "own": 0.9307566827541328,
+       "other": 3.617111338683807,
+       "off_without_other": 22
+      },
+      "unused": {
+       "n": 2085,
+       "profile": 0.0327213490655429,
+       "fitcenter": 0.033054307170186835,
+       "measured": 1945,
+       "off": 39,
+       "pre": 3.2107878286922693,
+       "own": 0.939425479075836,
+       "other": 2.991665240801738,
+       "off_without_other": 84
+      },
+      "test": {
+       "n": 825,
+       "profile": 0.02872613638541237,
+       "fitcenter": 0.029071143357931924,
+       "measured": 775,
+       "off": 25,
+       "pre": 2.7876740731550482,
+       "own": 0.9509960624490519,
+       "other": 2.556980901891302,
+       "off_without_other": 31
+      }
+     },
+     "offset": -0.7203028911853049,
+     "example": 0.019526643035807315
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.039280409466239605,
+       "fitcenter": 0.0405013820459802,
+       "measured": 48,
+       "off": 48,
+       "pre": -3.6521999878583693,
+       "own": 0.006229017828223028,
+       "other": -0.05669191013495112,
+       "off_without_other": 48
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.03280037317290992,
+       "fitcenter": 0.0338127450444325,
+       "measured": 424,
+       "off": 424,
+       "pre": -3.5731737551298393,
+       "own": 0.006136140099486002,
+       "other": 0.02242720032231611,
+       "off_without_other": 424
+      },
+      "unused": {
+       "n": 2085,
+       "profile": 0.03272592909749327,
+       "fitcenter": 0.033763527359756726,
+       "measured": 1945,
+       "off": 1945,
+       "pre": -3.5390045950767295,
+       "own": 0.006193290318989643,
+       "other": 0.0565392101559225,
+       "off_without_other": 1945
+      },
+      "test": {
+       "n": 825,
+       "profile": 0.029768210620637864,
+       "fitcenter": 0.030574027721977825,
+       "measured": 775,
+       "off": 775,
+       "pre": -3.0307340681456596,
+       "own": 0.006269570964540044,
+       "other": 0.5647334564414415,
+       "off_without_other": 775
+      }
+     },
+     "offset": -3.6017370955516412,
+     "example": 0.020057991091412836
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.490225525649998,
+       "fitcenter": 0.49018645248350845,
+       "measured": 48,
+       "off": 48,
+       "pre": -85.79805296076466,
+       "own": 11.120585132288932,
+       "other": 31.660108430728787,
+       "off_without_other": 48
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.024524411172759938,
+       "fitcenter": 0.02557277039669245,
+       "measured": 424,
+       "off": 424,
+       "pre": -114.48047516017033,
+       "own": 10.954771721925265,
+       "other": 3.143499641686798,
+       "off_without_other": 424
+      },
+      "unused": {
+       "n": 2085,
+       "profile": 0.024851531474130082,
+       "fitcenter": 0.025931930995315745,
+       "measured": 1945,
+       "off": 1945,
+       "pre": -112.74079297475028,
+       "own": 11.056801271180953,
+       "other": 4.781152277851173,
+       "off_without_other": 1945
+      },
+      "test": {
+       "n": 825,
+       "profile": 0.018731829808015087,
+       "fitcenter": 0.01961679538645597,
+       "measured": 775,
+       "off": 775,
+       "pre": -79.84718329383982,
+       "own": 11.192984123146106,
+       "other": 37.53857910679647,
+       "off_without_other": 775
+      }
+     },
+     "offset": -128.5787465237824,
+     "example": 0.009192171925051092
+    }
+   },
+   "transitions": [
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "both",
+     "n": 210,
+     "before": 6.454241565490753,
+     "after": 6.631265972244724,
+     "higher": 134
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "gained",
+     "n": 2,
+     "before": 0.09454970234121979,
+     "after": 0.10614942973077818,
+     "higher": 2
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "lost",
+     "n": 405,
+     "before": 11.201693945649994,
+     "after": 11.534768793530635,
+     "higher": 288
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "neither",
+     "n": 208,
+     "before": 5.948577304483237,
+     "after": 6.286589566520101,
+     "higher": 172
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "both",
+     "n": 527,
+     "before": 14.889165773946463,
+     "after": 15.334725373145847,
+     "higher": 365
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "gained",
+     "n": 6,
+     "before": 0.1551876203906724,
+     "after": 0.17319868095418617,
+     "higher": 5
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "lost",
+     "n": 189,
+     "before": 5.375424459978448,
+     "after": 5.574884971656081,
+     "higher": 135
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "neither",
+     "n": 103,
+     "before": 3.2792846636496202,
+     "after": 3.4759647362701265,
+     "higher": 91
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "both",
+     "n": 174,
+     "before": 5.353978796223503,
+     "after": 3.483498567888604,
+     "higher": 1
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "gained",
+     "n": 381,
+     "before": 11.080661311866304,
+     "after": 7.292380929326468,
+     "higher": 4
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "lost",
+     "n": 38,
+     "before": 1.3834366057520002,
+     "after": 0.8225614417568018,
+     "higher": 0
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "neither",
+     "n": 232,
+     "before": 6.7406970481844315,
+     "after": 3.855318652640572,
+     "higher": 0
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "both",
+     "n": 387,
+     "before": 10.995323996617506,
+     "after": 7.310572565537701,
+     "higher": 3
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "gained",
+     "n": 131,
+     "before": 3.9190140285342423,
+     "after": 2.5317278398626053,
+     "higher": 2
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "lost",
+     "n": 146,
+     "before": 4.512600057482528,
+     "after": 2.7108253927171058,
+     "higher": 0
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "neither",
+     "n": 161,
+     "before": 5.1318356793919655,
+     "after": 2.900633793495035,
+     "higher": 0
+    }
+   ]
+  },
+  {
+   "fold": 0,
+   "seed": 0,
+   "arch": "linear",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.07541346369061148,
+       "fitcenter": 0.07618212285164985,
+       "measured": 48,
+       "off": 0,
+       "pre": 2.23565772165021,
+       "own": 0.1430360144992666,
+       "other": 1.4492812914985933,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.08168524760455957,
+       "fitcenter": 0.082357582704517,
+       "measured": 424,
+       "off": 0,
+       "pre": 2.324754983027247,
+       "own": 0.14090327696011623,
+       "other": 1.5405112904147802,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 2085,
+       "profile": 0.06785240817887138,
+       "fitcenter": 0.06855705727746692,
+       "measured": 1945,
+       "off": 0,
+       "pre": 2.0612754087451477,
+       "own": 0.1422156089923864,
+       "other": 1.275719384100411,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 825,
+       "profile": 0.06806654419798139,
+       "fitcenter": 0.06903750219720065,
+       "measured": 775,
+       "off": 1,
+       "pre": 1.676585112319422,
+       "own": 0.14396723016667884,
+       "other": 0.8892774665003927,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.6433404156523507,
+     "example": 0.04625794477491543
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.07393837038146192,
+       "fitcenter": 0.07638729419128674,
+       "measured": 48,
+       "off": 0,
+       "pre": 0.6661797409725213,
+       "own": 0.010968562761678296,
+       "other": 0.29821404843636473,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.06638253236299671,
+       "fitcenter": 0.06841559386974515,
+       "measured": 424,
+       "off": 0,
+       "pre": 0.6071801243581236,
+       "own": 0.010805016079856575,
+       "other": 0.2393779785037888,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 2085,
+       "profile": 0.06628714662446261,
+       "fitcenter": 0.06838757926308159,
+       "measured": 1945,
+       "off": 0,
+       "pre": 0.609764876604264,
+       "own": 0.010905650848732842,
+       "other": 0.24186209598105288,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 825,
+       "profile": 0.0669621712002243,
+       "fitcenter": 0.06875422212350774,
+       "measured": 775,
+       "off": 1,
+       "pre": 0.4538862237422972,
+       "own": 0.011039972032472272,
+       "other": 0.08584912193534668,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.3569971297744783,
+     "example": 0.044189906845669265
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.8468279341031263,
+       "fitcenter": 0.8472697681949982,
+       "measured": 48,
+       "off": 1,
+       "pre": 5.462937438713337,
+       "own": 0.2247610112746916,
+       "other": 4.756785444194926,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.06061084310539979,
+       "fitcenter": 0.06263593025096732,
+       "measured": 424,
+       "off": 1,
+       "pre": 1.6175263081467866,
+       "own": 0.221409713716793,
+       "other": 0.914725611186275,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 2085,
+       "profile": 0.06051937624398315,
+       "fitcenter": 0.06261192532999123,
+       "measured": 1945,
+       "off": 3,
+       "pre": 1.6136785282120751,
+       "own": 0.22347185922422902,
+       "other": 0.9088156857441276,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 825,
+       "profile": 0.06144710788152035,
+       "fitcenter": 0.06327140637190884,
+       "measured": 775,
+       "off": 9,
+       "pre": 1.391819870222521,
+       "own": 0.22622428593216243,
+       "other": 0.68420460104664,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.48139098324371843,
+     "example": 0.04232865393259192
+    }
+   },
+   "transitions": []
+  },
+  {
+   "fold": 0,
+   "seed": 0,
+   "arch": "pca",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.07631393570885753,
+       "fitcenter": 0.07708418009284404,
+       "measured": 48,
+       "off": 0,
+       "pre": 2.2862137889964504,
+       "own": 0.1515146181719238,
+       "other": 1.4884584314619023,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.08293045818031043,
+       "fitcenter": 0.08360193493170923,
+       "measured": 424,
+       "off": 0,
+       "pre": 2.4083113288658944,
+       "own": 0.14925546046932325,
+       "other": 1.612815129033947,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 2085,
+       "profile": 0.06830264235672802,
+       "fitcenter": 0.0690071812619201,
+       "measured": 1945,
+       "off": 0,
+       "pre": 2.1119128330940162,
+       "own": 0.15064558230318645,
+       "other": 1.3150265114282054,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 825,
+       "profile": 0.06861060951026825,
+       "fitcenter": 0.06958044848932977,
+       "measured": 775,
+       "off": 0,
+       "pre": 1.7746552840089658,
+       "own": 0.15250103258494843,
+       "other": 0.9759135120613934,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.6462407393626242,
+     "example": 0.047778736714287846
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.07494655824835837,
+       "fitcenter": 0.07740114328767887,
+       "measured": 48,
+       "off": 0,
+       "pre": 0.6618650247294593,
+       "own": 0.011673191049677298,
+       "other": 0.2923428302595095,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.06677170085950662,
+       "fitcenter": 0.06880492626303529,
+       "measured": 424,
+       "off": 0,
+       "pre": 0.6182766024722575,
+       "own": 0.011499138012472123,
+       "other": 0.24892846103951283,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 2085,
+       "profile": 0.06672276898873021,
+       "fitcenter": 0.06882355528882596,
+       "measured": 1945,
+       "off": 0,
+       "pre": 0.6206485961929511,
+       "own": 0.011606237630613253,
+       "other": 0.25119335514206537,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 825,
+       "profile": 0.06735174496314525,
+       "fitcenter": 0.06914158857302255,
+       "measured": 775,
+       "off": 1,
+       "pre": 0.48275748962891096,
+       "own": 0.011749187702913265,
+       "other": 0.1131592985057252,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.35784900342027254,
+     "example": 0.044529772567081696
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.8634292838651344,
+       "fitcenter": 0.8636562476675658,
+       "measured": 48,
+       "off": 0,
+       "pre": 5.640969422955713,
+       "own": 0.23408428405930412,
+       "other": 4.928767072024016,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.06090332887589789,
+       "fitcenter": 0.061023295049380824,
+       "measured": 424,
+       "off": 0,
+       "pre": 1.629173784732217,
+       "own": 0.23059397190480135,
+       "other": 0.920461745955022,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 2085,
+       "profile": 0.06089236718809122,
+       "fitcenter": 0.061068695373746325,
+       "measured": 1945,
+       "off": 6,
+       "pre": 1.6319457268806268,
+       "own": 0.2327416569147443,
+       "other": 0.9210860030934885,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 825,
+       "profile": 0.06153241050752253,
+       "fitcenter": 0.062093995199970005,
+       "measured": 775,
+       "off": 5,
+       "pre": 1.4081662763263674,
+       "own": 0.23560825656073392,
+       "other": 0.6944399528932397,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.4781180668723939,
+     "example": 0.0419121464291313
+    }
+   },
+   "transitions": []
+  },
+  {
+   "fold": 0,
+   "seed": 1,
+   "arch": "relu",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.04122761422571373,
+       "fitcenter": 0.04158231568014676,
+       "measured": 47,
+       "off": 2,
+       "pre": 4.169638166087821,
+       "own": 1.113793270862567,
+       "other": 4.279650799236019,
+       "off_without_other": 37
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.04161261874895208,
+       "fitcenter": 0.041967906720486385,
+       "measured": 420,
+       "off": 10,
+       "pre": 4.162878767270475,
+       "own": 1.101089191098728,
+       "other": 4.285595480182512,
+       "off_without_other": 349
+      },
+      "unused": {
+       "n": 2085,
+       "profile": 0.0326292352023143,
+       "fitcenter": 0.03298069165622855,
+       "measured": 1950,
+       "off": 50,
+       "pre": 3.4354100621872505,
+       "own": 1.1128502116217218,
+       "other": 3.546365754576294,
+       "off_without_other": 1569
+      },
+      "test": {
+       "n": 825,
+       "profile": 0.030397788705046922,
+       "fitcenter": 0.030818824018628448,
+       "measured": 775,
+       "off": 41,
+       "pre": 2.7084091482124624,
+       "own": 1.1262005390484353,
+       "other": 2.8060145131747922,
+       "off_without_other": 607
+      }
+     },
+     "offset": -1.223805904010765,
+     "example": 0.022872101949344536
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.04074563577347499,
+       "fitcenter": 0.04173846160118683,
+       "measured": 47,
+       "off": 0,
+       "pre": 0.6048494611172877,
+       "own": 0.014248323038783128,
+       "other": 0.27750351915270083,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.031677714291754276,
+       "fitcenter": 0.03271358299748439,
+       "measured": 420,
+       "off": 0,
+       "pre": 0.5733659743800361,
+       "own": 0.014085804699769043,
+       "other": 0.24618255075446338,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 2085,
+       "profile": 0.03150807639082801,
+       "fitcenter": 0.032542071672509415,
+       "measured": 1950,
+       "off": 0,
+       "pre": 0.5725038340352931,
+       "own": 0.014236258849620027,
+       "other": 0.24516995625986948,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 825,
+       "profile": 0.029555017357290693,
+       "fitcenter": 0.030372416971958215,
+       "measured": 775,
+       "off": 1,
+       "pre": 0.42610996932981327,
+       "own": 0.014407044383009026,
+       "other": 0.09860530602100058,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.3130976189258037,
+     "example": 0.021328958355546396
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.44833509124342713,
+       "fitcenter": 0.44827739552443346,
+       "measured": 47,
+       "off": 1,
+       "pre": 6.668138728436459,
+       "own": 9.44091391394134,
+       "other": 45.1870436816646,
+       "off_without_other": 47
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.022193642796442453,
+       "fitcenter": 0.023175762946629402,
+       "measured": 420,
+       "off": 418,
+       "pre": -34.48174383308296,
+       "own": 9.33322954688338,
+       "other": 4.144845487203141,
+       "off_without_other": 420
+      },
+      "unused": {
+       "n": 2085,
+       "profile": 0.022181523374651065,
+       "fitcenter": 0.023163754089307893,
+       "measured": 1950,
+       "off": 1939,
+       "pre": -33.740388830763955,
+       "own": 9.432920203311653,
+       "other": 4.786509833093867,
+       "off_without_other": 1950
+      },
+      "test": {
+       "n": 825,
+       "profile": 0.017091756944521672,
+       "fitcenter": 0.017944590053131593,
+       "measured": 775,
+       "off": 701,
+       "pre": -11.89606268210744,
+       "own": 9.546082398896589,
+       "other": 26.517673786165453,
+       "off_without_other": 775
+      }
+     },
+     "offset": -47.95981886716948,
+     "example": 0.007682717977720808
+    }
+   },
+   "transitions": [
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "both",
+     "n": 197,
+     "before": 6.502651587725335,
+     "after": 6.281669360847527,
+     "higher": 50
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "gained",
+     "n": 0,
+     "before": 0.0,
+     "after": 0.0,
+     "higher": 0
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "lost",
+     "n": 445,
+     "before": 13.112708928183523,
+     "after": 12.679927320027103,
+     "higher": 118
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "neither",
+     "n": 183,
+     "before": 5.462815165754849,
+     "after": 5.421292638890195,
+     "higher": 84
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "both",
+     "n": 451,
+     "before": 13.692673988584128,
+     "after": 13.206078527761187,
+     "higher": 106
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "gained",
+     "n": 3,
+     "before": 0.06961235122742976,
+     "after": 0.0723890384809862,
+     "higher": 3
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "lost",
+     "n": 276,
+     "before": 8.06666945002949,
+     "after": 7.885015025683754,
+     "higher": 99
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "neither",
+     "n": 95,
+     "before": 3.2492198918226602,
+     "after": 3.219406727838897,
+     "higher": 44
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "both",
+     "n": 191,
+     "before": 6.020483871112389,
+     "after": 3.6041900961102806,
+     "higher": 1
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "gained",
+     "n": 523,
+     "before": 14.829521988395744,
+     "after": 8.714829641020092,
+     "higher": 1
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "lost",
+     "n": 6,
+     "before": 0.26118548973513767,
+     "after": 0.13466836767472598,
+     "higher": 0
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "neither",
+     "n": 105,
+     "before": 3.2716979705215543,
+     "after": 1.647011374425281,
+     "higher": 0
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "both",
+     "n": 443,
+     "before": 12.861931962306837,
+     "after": 7.831405157960692,
+     "higher": 2
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "gained",
+     "n": 287,
+     "before": 8.339360241483728,
+     "after": 4.701934898260596,
+     "higher": 0
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "lost",
+     "n": 11,
+     "before": 0.4165356039353368,
+     "after": 0.22955796081095245,
+     "higher": 0
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "neither",
+     "n": 84,
+     "before": 2.7650615120389235,
+     "after": 1.3378014621981387,
+     "higher": 0
+    }
+   ]
+  },
+  {
+   "fold": 0,
+   "seed": 2,
+   "arch": "relu",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.043798452720922566,
+       "fitcenter": 0.04427867349235824,
+       "measured": 48,
+       "off": 1,
+       "pre": 3.9408358897789433,
+       "own": 0.9096473289832273,
+       "other": 3.9478545844906647,
+       "off_without_other": 24
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.04288742820165148,
+       "fitcenter": 0.043326805976092814,
+       "measured": 416,
+       "off": 14,
+       "pre": 3.8270415726333797,
+       "own": 0.9179561565069343,
+       "other": 3.8257514398213948,
+       "off_without_other": 175
+      },
+      "unused": {
+       "n": 2085,
+       "profile": 0.034915188856102626,
+       "fitcenter": 0.03535419336369791,
+       "measured": 1953,
+       "off": 75,
+       "pre": 3.273161962841508,
+       "own": 0.9165107931221929,
+       "other": 3.2733171934142637,
+       "off_without_other": 850
+      },
+      "test": {
+       "n": 825,
+       "profile": 0.03066565905497126,
+       "fitcenter": 0.03091285101087077,
+       "measured": 775,
+       "off": 33,
+       "pre": 2.7540551633585,
+       "own": 0.9293108704084005,
+       "other": 2.7414103166450476,
+       "off_without_other": 319
+      }
+     },
+     "offset": -0.9166660236949488,
+     "example": 0.01961994879926957
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.0414216244581183,
+       "fitcenter": 0.042648387012130674,
+       "measured": 48,
+       "off": 0,
+       "pre": 0.7320319800695878,
+       "own": 0.017776028628457195,
+       "other": 0.3789261888953375,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.032368923916685756,
+       "fitcenter": 0.03347582061198071,
+       "measured": 416,
+       "off": 0,
+       "pre": 0.6623184526301011,
+       "own": 0.017938397000489263,
+       "other": 0.3090502930838186,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 2085,
+       "profile": 0.03285269373188102,
+       "fitcenter": 0.03398166211310826,
+       "measured": 1953,
+       "off": 0,
+       "pre": 0.6750017806017283,
+       "own": 0.017910152185067883,
+       "other": 0.32176186587086725,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 825,
+       "profile": 0.029897712381439547,
+       "fitcenter": 0.030602322310970397,
+       "measured": 775,
+       "off": 1,
+       "pre": 0.47261573476606256,
+       "own": 0.018160287081347325,
+       "other": 0.119125685138922,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.33532976254579316,
+     "example": 0.018930954941872188
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.46738004069744277,
+       "fitcenter": 0.4674446778132536,
+       "measured": 48,
+       "off": 48,
+       "pre": -101.822107467902,
+       "own": 14.833351530890562,
+       "other": 48.517839114336546,
+       "off_without_other": 48
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.024151214063825973,
+       "fitcenter": 0.02525702031729284,
+       "measured": 416,
+       "off": 416,
+       "pre": -146.9626997067952,
+       "own": 14.968841138282082,
+       "other": 3.2417572680518054,
+       "off_without_other": 416
+      },
+      "unused": {
+       "n": 2085,
+       "profile": 0.02454274023392132,
+       "fitcenter": 0.025676874624424802,
+       "measured": 1953,
+       "off": 1953,
+       "pre": -146.81188602185824,
+       "own": 14.945272022546089,
+       "other": 3.416140068724777,
+       "off_without_other": 1953
+      },
+      "test": {
+       "n": 825,
+       "profile": 0.018707512039414544,
+       "fitcenter": 0.01965788092943196,
+       "measured": 775,
+       "off": 775,
+       "pre": -106.47056445592888,
+       "own": 15.153999119256321,
+       "other": 43.548734537943886,
+       "off_without_other": 775
+      }
+     },
+     "offset": -165.1732981131291,
+     "example": 0.009969587626824105
+    }
+   },
+   "transitions": [
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "both",
+     "n": 208,
+     "before": 6.719100905349627,
+     "after": 6.482540305998076,
+     "higher": 43
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "gained",
+     "n": 0,
+     "before": 0.0,
+     "after": 0.0,
+     "higher": 0
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "lost",
+     "n": 406,
+     "before": 12.270432426225241,
+     "after": 11.932891533661032,
+     "higher": 102
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "neither",
+     "n": 211,
+     "before": 6.309635388776421,
+     "after": 6.250180875028518,
+     "higher": 84
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "both",
+     "n": 535,
+     "before": 16.06710794571704,
+     "after": 15.56442225414417,
+     "higher": 125
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "gained",
+     "n": 3,
+     "before": 0.10261116070375664,
+     "after": 0.10195370368374448,
+     "higher": 1
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "lost",
+     "n": 175,
+     "before": 5.229467839824508,
+     "after": 5.126024306031226,
+     "higher": 53
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "neither",
+     "n": 112,
+     "before": 3.899981774105982,
+     "after": 3.8732124508284844,
+     "higher": 50
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "both",
+     "n": 183,
+     "before": 5.475879541696756,
+     "after": 3.7440786192694597,
+     "higher": 3
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "gained",
+     "n": 389,
+     "before": 11.494015047511887,
+     "after": 7.439980705096022,
+     "higher": 7
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "lost",
+     "n": 25,
+     "before": 1.006660764301321,
+     "after": 0.5459810639245944,
+     "higher": 0
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "neither",
+     "n": 228,
+     "before": 6.689057361177662,
+     "after": 3.7036570442269223,
+     "higher": 1
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "both",
+     "n": 440,
+     "before": 12.761826423926564,
+     "after": 8.408484050816917,
+     "higher": 7
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "gained",
+     "n": 144,
+     "before": 4.447767411075662,
+     "after": 2.8231216039511593,
+     "higher": 2
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "lost",
+     "n": 98,
+     "before": 2.904549533901352,
+     "after": 1.7935200771992477,
+     "higher": 0
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "neither",
+     "n": 143,
+     "before": 4.551469345784049,
+     "after": 2.4085717005496763,
+     "higher": 2
+    }
+   ]
+  },
+  {
+   "fold": 1,
+   "seed": 0,
+   "arch": "relu",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.01286429685754753,
+       "fitcenter": 0.012879239936603068,
+       "measured": 44,
+       "off": 0,
+       "pre": 3.5809555306135437,
+       "own": 0.6482769244402148,
+       "other": 3.6623922680663723,
+       "off_without_other": 38
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.013167341554599367,
+       "fitcenter": 0.013192296685706616,
+       "measured": 424,
+       "off": 2,
+       "pre": 3.7356894289576954,
+       "own": 0.6488110962464632,
+       "other": 3.8165919946042743,
+       "off_without_other": 373
+      },
+      "unused": {
+       "n": 1823,
+       "profile": 0.010968598504364354,
+       "fitcenter": 0.010994145832300418,
+       "measured": 1682,
+       "off": 28,
+       "pre": 3.1089739819534534,
+       "own": 0.654416960004322,
+       "other": 3.1842706838421737,
+       "off_without_other": 1449
+      },
+      "test": {
+       "n": 239,
+       "profile": 0.006794534831491283,
+       "fitcenter": 0.006831374343077738,
+       "measured": 211,
+       "off": 1,
+       "pre": 2.465325511831613,
+       "own": 0.6486278121511835,
+       "other": 2.5464113615734716,
+       "off_without_other": 193
+      }
+     },
+     "offset": -0.7297136618930424,
+     "example": 0.005969479707005119
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.01284314453667972,
+       "fitcenter": 0.01306099445761038,
+       "measured": 44,
+       "off": 1,
+       "pre": 0.7206147318687822,
+       "own": 0.0291117121821326,
+       "other": 0.5681898717961994,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.010568371584100966,
+       "fitcenter": 0.010778079775028277,
+       "measured": 424,
+       "off": 12,
+       "pre": 0.5577466128519066,
+       "own": 0.029135699856678843,
+       "other": 0.40529776510477733,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 1823,
+       "profile": 0.01083639334323325,
+       "fitcenter": 0.011052876678127762,
+       "measured": 1682,
+       "off": 46,
+       "pre": 0.5624295260301106,
+       "own": 0.029387438405589803,
+       "other": 0.4097289397340704,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 239,
+       "profile": 0.006655811090184426,
+       "fitcenter": 0.006766568305213591,
+       "measured": 211,
+       "off": 9,
+       "pre": 0.3067246265955798,
+       "own": 0.02912746924777054,
+       "other": 0.15428400945735896,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.12331314789045039,
+     "example": 0.005995267384301683
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.45428234535790296,
+       "fitcenter": 0.4544305356337544,
+       "measured": 44,
+       "off": 0,
+       "pre": 6.867170341585186,
+       "own": 9.501011216785342,
+       "other": 41.114636610648205,
+       "off_without_other": 44
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.02692177802751678,
+       "fitcenter": 0.0279582091297753,
+       "measured": 424,
+       "off": 407,
+       "pre": -26.87672516637318,
+       "own": 9.508839927219912,
+       "other": 7.362912392255268,
+       "off_without_other": 424
+      },
+      "unused": {
+       "n": 1823,
+       "profile": 0.02749869125602437,
+       "fitcenter": 0.028565361807570744,
+       "measured": 1682,
+       "off": 1602,
+       "pre": -26.93508300057873,
+       "own": 9.59099829571217,
+       "other": 7.222396189557461,
+       "off_without_other": 1682
+      },
+      "test": {
+       "n": 239,
+       "profile": 0.016713963276142815,
+       "fitcenter": 0.01734606931660047,
+       "measured": 211,
+       "off": 203,
+       "pre": -19.159593595608484,
+       "own": 9.50615375379701,
+       "other": 15.082730136442871,
+       "off_without_other": 211
+      }
+     },
+     "offset": -43.74847748584836,
+     "example": 0.006816140532973996
+    }
+   },
+   "transitions": [
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "both",
+     "n": 14,
+     "before": 0.11039380388512338,
+     "after": 0.10690808753852053,
+     "higher": 2
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "gained",
+     "n": 0,
+     "before": 0.0,
+     "after": 0.0,
+     "higher": 0
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "lost",
+     "n": 75,
+     "before": 0.5229862693537654,
+     "after": 0.5008399336259155,
+     "higher": 9
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "neither",
+     "n": 150,
+     "before": 0.9905137514875278,
+     "after": 0.9829908293896418,
+     "higher": 49
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "both",
+     "n": 49,
+     "before": 0.324923023540279,
+     "after": 0.3102106734114116,
+     "higher": 1
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "gained",
+     "n": 0,
+     "before": 0.0,
+     "after": 0.0,
+     "higher": 0
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "lost",
+     "n": 113,
+     "before": 0.7834331276430514,
+     "after": 0.7667335335969832,
+     "higher": 28
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "neither",
+     "n": 77,
+     "before": 0.5155376735430861,
+     "after": 0.513794643545683,
+     "higher": 31
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "both",
+     "n": 13,
+     "before": 0.10050750310730834,
+     "after": 0.2479261824343179,
+     "higher": 13
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "gained",
+     "n": 127,
+     "before": 0.8554091902372691,
+     "after": 2.2769991387227,
+     "higher": 125
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "lost",
+     "n": 1,
+     "before": 0.006400584431212196,
+     "after": 0.02762213259223981,
+     "higher": 1
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "neither",
+     "n": 98,
+     "before": 0.6284215727782883,
+     "after": 1.4420897692488754,
+     "higher": 96
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "both",
+     "n": 44,
+     "before": 0.27686551964658185,
+     "after": 0.794495537266868,
+     "higher": 44
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "gained",
+     "n": 139,
+     "before": 0.935936283730217,
+     "after": 2.2912114967677937,
+     "higher": 137
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "lost",
+     "n": 5,
+     "before": 0.033345153764829806,
+     "after": 0.09881113472023347,
+     "higher": 5
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "neither",
+     "n": 51,
+     "before": 0.34459189341244917,
+     "after": 0.8101190542432385,
+     "higher": 49
+    }
+   ]
+  },
+  {
+   "fold": 1,
+   "seed": 0,
+   "arch": "linear",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.09153349470120879,
+       "fitcenter": 0.0916769633762586,
+       "measured": 44,
+       "off": 0,
+       "pre": 2.720106624935974,
+       "own": 0.17800814211685012,
+       "other": 2.0231201141241066,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.090063652279073,
+       "fitcenter": 0.09025148184007242,
+       "measured": 424,
+       "off": 0,
+       "pre": 2.657423890094872,
+       "own": 0.17815481852505882,
+       "other": 1.9602907028747958,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 1823,
+       "profile": 0.07693426798717753,
+       "fitcenter": 0.07712576507256082,
+       "measured": 1682,
+       "off": 1,
+       "pre": 2.333292761735823,
+       "own": 0.17969411346966652,
+       "other": 1.634620279571139,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 239,
+       "profile": 0.0480545342555946,
+       "fitcenter": 0.04831847794390452,
+       "measured": 211,
+       "off": 0,
+       "pre": 1.8309259663258302,
+       "own": 0.17810449117257982,
+       "other": 1.1338431064582328,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.5189783686950173,
+     "example": 0.04343150575684858
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.08920966647819543,
+       "fitcenter": 0.09110343742815934,
+       "measured": 44,
+       "off": 0,
+       "pre": 0.6749796487400633,
+       "own": 0.01009473387741109,
+       "other": 0.41887820206752635,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.07340728484130361,
+       "fitcenter": 0.07517131442491465,
+       "measured": 424,
+       "off": 0,
+       "pre": 0.5440548843398982,
+       "own": 0.010103051807643683,
+       "other": 0.2879451197371286,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 1823,
+       "profile": 0.07480928015817993,
+       "fitcenter": 0.07662342741401532,
+       "measured": 1682,
+       "off": 2,
+       "pre": 0.5439172657677541,
+       "own": 0.01019034429123389,
+       "other": 0.28772020868139425,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 239,
+       "profile": 0.04657033413238661,
+       "fitcenter": 0.047554567286154016,
+       "measured": 211,
+       "off": 0,
+       "pre": 0.3849151423108885,
+       "own": 0.01010019777397989,
+       "other": 0.12880823174178269,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.24600671279512598,
+     "example": 0.04252623052008602
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.8497552092353817,
+       "fitcenter": 0.8500583441325508,
+       "measured": 44,
+       "off": 0,
+       "pre": 5.973107988214264,
+       "own": 0.24418735925668883,
+       "other": 5.397153358875662,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.06754165693668897,
+       "fitcenter": 0.06931526795033431,
+       "measured": 424,
+       "off": 1,
+       "pre": 1.5336650087554342,
+       "own": 0.24438856648440213,
+       "other": 0.9575091721891192,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 1823,
+       "profile": 0.06885997388399112,
+       "fitcenter": 0.07068237520755574,
+       "measured": 1682,
+       "off": 3,
+       "pre": 1.5483496385445952,
+       "own": 0.2465001348833026,
+       "other": 0.9700822335793801,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 239,
+       "profile": 0.040884074720482506,
+       "fitcenter": 0.04188141503556209,
+       "measured": 211,
+       "off": 0,
+       "pre": 1.2967072396904145,
+       "own": 0.24431952861257175,
+       "other": 0.72062044099593,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.33176727008191254,
+     "example": 0.03326538035466703
+    }
+   },
+   "transitions": []
+  },
+  {
+   "fold": 1,
+   "seed": 0,
+   "arch": "pca",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.09174418606199654,
+       "fitcenter": 0.09188290596377063,
+       "measured": 44,
+       "off": 0,
+       "pre": 2.6904355856053113,
+       "own": 0.168650492943968,
+       "other": 2.002544108776389,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.0913144025734224,
+       "fitcenter": 0.09150230879879641,
+       "measured": 424,
+       "off": 0,
+       "pre": 2.640113189777702,
+       "own": 0.1687894587702132,
+       "other": 1.9520827471225342,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 1823,
+       "profile": 0.07732827823750663,
+       "fitcenter": 0.07751980853114356,
+       "measured": 1682,
+       "off": 1,
+       "pre": 2.3278343659338576,
+       "own": 0.1702478350450683,
+       "other": 1.6383455470038346,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 239,
+       "profile": 0.04872994429504594,
+       "fitcenter": 0.04899274150496038,
+       "measured": 211,
+       "off": 0,
+       "pre": 1.829003852716211,
+       "own": 0.1687417770591228,
+       "other": 1.1410210917721333,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.5192409838849545,
+     "example": 0.04497721993589432
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.09034108088536925,
+       "fitcenter": 0.0922259574186039,
+       "measured": 44,
+       "off": 0,
+       "pre": 0.6756629298466321,
+       "own": 0.008971333133712138,
+       "other": 0.42134159618900796,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.07388265832062475,
+       "fitcenter": 0.07564718000621494,
+       "measured": 424,
+       "off": 0,
+       "pre": 0.5420516495623499,
+       "own": 0.008978725396252761,
+       "other": 0.28772292364218516,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 1823,
+       "profile": 0.07521787356805064,
+       "fitcenter": 0.07703257510550002,
+       "measured": 1682,
+       "off": 1,
+       "pre": 0.5428205322654248,
+       "own": 0.009056303464170856,
+       "other": 0.28841422827734203,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 239,
+       "profile": 0.047158517079413646,
+       "fitcenter": 0.04814229802847916,
+       "measured": 211,
+       "off": 0,
+       "pre": 0.37315033742270914,
+       "own": 0.008976188976067384,
+       "other": 0.11882414792272984,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.24535000052391193,
+     "example": 0.04560192630611282
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.8634443891441053,
+       "fitcenter": 0.8635959353966688,
+       "measured": 44,
+       "off": 0,
+       "pre": 5.900618036799262,
+       "own": 0.23643032658022128,
+       "other": 5.332978402750518,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.06772267574684679,
+       "fitcenter": 0.06746459377440414,
+       "measured": 424,
+       "off": 1,
+       "pre": 1.5471033590727918,
+       "own": 0.23662514211327496,
+       "other": 0.9792689094909941,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 1823,
+       "profile": 0.06910188409142773,
+       "fitcenter": 0.0688606922549741,
+       "measured": 1682,
+       "off": 3,
+       "pre": 1.5662951940474135,
+       "own": 0.23866963289964577,
+       "other": 0.996416253679245,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 239,
+       "profile": 0.04093969005883559,
+       "fitcenter": 0.04098864384386222,
+       "measured": 211,
+       "off": 0,
+       "pre": 1.2598661648329408,
+       "own": 0.2365582973485298,
+       "other": 0.6920985600158883,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.33120930746852273,
+     "example": 0.03324217281240017
+    }
+   },
+   "transitions": []
+  },
+  {
+   "fold": 1,
+   "seed": 1,
+   "arch": "relu",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.012999437894700126,
+       "fitcenter": 0.013011183029998104,
+       "measured": 47,
+       "off": 3,
+       "pre": 3.404172408556805,
+       "own": 0.6268662024245434,
+       "other": 3.4650857689640837,
+       "off_without_other": 36
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.01383715939933822,
+       "fitcenter": 0.01385153295924083,
+       "measured": 421,
+       "off": 5,
+       "pre": 3.7827843566126735,
+       "own": 0.6322595830718943,
+       "other": 3.8383043363726026,
+       "off_without_other": 324
+      },
+      "unused": {
+       "n": 1823,
+       "profile": 0.010813797571198555,
+       "fitcenter": 0.010826486903744065,
+       "measured": 1682,
+       "off": 43,
+       "pre": 3.15498345552829,
+       "own": 0.632885185211898,
+       "other": 3.2098778331482145,
+       "off_without_other": 1283
+      },
+      "test": {
+       "n": 239,
+       "profile": 0.006785931229303719,
+       "fitcenter": 0.006789080937681386,
+       "measured": 211,
+       "off": 4,
+       "pre": 2.4088942284750754,
+       "own": 0.6282165744934606,
+       "other": 2.4684572168134387,
+       "off_without_other": 177
+      }
+     },
+     "offset": -0.6877795628318228,
+     "example": 0.005397688191890251
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.013023042451088467,
+       "fitcenter": 0.013212320389430845,
+       "measured": 47,
+       "off": 1,
+       "pre": 0.6642627070812783,
+       "own": 0.03061168158401543,
+       "other": 0.4803199685975381,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.011285706882842203,
+       "fitcenter": 0.011518235809590646,
+       "measured": 421,
+       "off": 5,
+       "pre": 0.5789148812304721,
+       "own": 0.030875055890046826,
+       "other": 0.3947087684407004,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 1823,
+       "profile": 0.01084617874272924,
+       "fitcenter": 0.011069217812125222,
+       "measured": 1682,
+       "off": 24,
+       "pre": 0.5755507854739459,
+       "own": 0.03090560584382325,
+       "other": 0.39131412273039784,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 239,
+       "profile": 0.006610974803024321,
+       "fitcenter": 0.006695498774441173,
+       "measured": 211,
+       "off": 8,
+       "pre": 0.37900566631470073,
+       "own": 0.030677624140231997,
+       "other": 0.19499698527474382,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.15333105689972482,
+     "example": 0.005229601852795776
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.4774464222607303,
+       "fitcenter": 0.4775883142935766,
+       "measured": 47,
+       "off": 3,
+       "pre": 5.557031859074377,
+       "own": 5.508610988827329,
+       "other": 27.427700001661684,
+       "off_without_other": 47
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.028544685040399326,
+       "fitcenter": 0.029660304313440872,
+       "measured": 421,
+       "off": 394,
+       "pre": -18.14283625503493,
+       "own": 5.556005529777243,
+       "other": 3.680437346602467,
+       "off_without_other": 421
+      },
+      "unused": {
+       "n": 1823,
+       "profile": 0.027514385039128255,
+       "fitcenter": 0.028585764969796465,
+       "measured": 1682,
+       "off": 1597,
+       "pre": -18.191347230177666,
+       "own": 5.561503032768678,
+       "other": 3.6264288684682975,
+       "off_without_other": 1682
+      },
+      "test": {
+       "n": 239,
+       "profile": 0.017178898427817512,
+       "fitcenter": 0.017787865569302723,
+       "measured": 211,
+       "off": 199,
+       "pre": -12.017227896494092,
+       "own": 5.5204774355891315,
+       "other": 9.841573799331417,
+       "off_without_other": 211
+      }
+     },
+     "offset": -27.37927913141464,
+     "example": 0.008525968323239439
+    }
+   },
+   "transitions": [
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "both",
+     "n": 10,
+     "before": 0.08637787987328885,
+     "after": 0.08390845339265933,
+     "higher": 2
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "gained",
+     "n": 0,
+     "before": 0.0,
+     "after": 0.0,
+     "higher": 0
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "lost",
+     "n": 64,
+     "before": 0.44545334144340765,
+     "after": 0.4261958321197636,
+     "higher": 8
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "neither",
+     "n": 165,
+     "before": 1.0900063424868924,
+     "after": 1.0699186924103898,
+     "higher": 52
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "both",
+     "n": 64,
+     "before": 0.43942550307278794,
+     "after": 0.41615541796702105,
+     "higher": 2
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "gained",
+     "n": 0,
+     "before": 0.0,
+     "after": 0.0,
+     "higher": 0
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "lost",
+     "n": 98,
+     "before": 0.6548065007856747,
+     "after": 0.6392881992502402,
+     "higher": 29
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "neither",
+     "n": 77,
+     "before": 0.5276055599451261,
+     "after": 0.5245793607055516,
+     "higher": 31
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "both",
+     "n": 5,
+     "before": 0.031988613392399085,
+     "after": 0.09178193098719835,
+     "higher": 5
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "gained",
+     "n": 106,
+     "before": 0.6768972047701012,
+     "after": 1.9114125888491982,
+     "higher": 106
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "lost",
+     "n": 5,
+     "before": 0.051919840000260245,
+     "after": 0.09735483446140472,
+     "higher": 5
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "neither",
+     "n": 123,
+     "before": 0.8192173197600522,
+     "after": 2.005207369950584,
+     "higher": 122
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "both",
+     "n": 55,
+     "before": 0.362634008876248,
+     "after": 1.0265823373957341,
+     "higher": 55
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "gained",
+     "n": 89,
+     "before": 0.5917382898820385,
+     "after": 1.4835200673028521,
+     "higher": 88
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "lost",
+     "n": 9,
+     "before": 0.0535214090907731,
+     "after": 0.14252396554150187,
+     "higher": 9
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "neither",
+     "n": 86,
+     "before": 0.5721292700737532,
+     "after": 1.453130354008297,
+     "higher": 86
+    }
+   ]
+  },
+  {
+   "fold": 1,
+   "seed": 2,
+   "arch": "relu",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.013200367333649708,
+       "fitcenter": 0.013219566794798764,
+       "measured": 49,
+       "off": 0,
+       "pre": 3.5183431648308505,
+       "own": 0.551451662186178,
+       "other": 3.5038383559398136,
+       "off_without_other": 14
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.012835118420012934,
+       "fitcenter": 0.01285486493200708,
+       "measured": 408,
+       "off": 2,
+       "pre": 3.629674731159473,
+       "own": 0.55413723975668,
+       "other": 3.6124843446979322,
+       "off_without_other": 132
+      },
+      "unused": {
+       "n": 1823,
+       "profile": 0.010670464666960363,
+       "fitcenter": 0.010688783327081043,
+       "measured": 1693,
+       "off": 20,
+       "pre": 2.959055981348269,
+       "own": 0.5517519921544057,
+       "other": 2.9442508424890033,
+       "off_without_other": 593
+      },
+      "test": {
+       "n": 239,
+       "profile": 0.006554728651355488,
+       "fitcenter": 0.0065630806556758745,
+       "measured": 211,
+       "off": 3,
+       "pre": 2.444614871073743,
+       "own": 0.5483445261143942,
+       "other": 2.4332171982544883,
+       "off_without_other": 78
+      }
+     },
+     "offset": -0.5369468532951396,
+     "example": 0.005265413023603301
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.01332992105205406,
+       "fitcenter": 0.013536415077938695,
+       "measured": 49,
+       "off": 1,
+       "pre": 0.7159406051207309,
+       "own": 0.02059674790544217,
+       "other": 0.5241325418534165,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.010350603662311289,
+       "fitcenter": 0.010555880578383648,
+       "measured": 408,
+       "off": 1,
+       "pre": 0.5603509680682272,
+       "own": 0.020697054365632805,
+       "other": 0.3684425983407222,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 1823,
+       "profile": 0.010688957080391633,
+       "fitcenter": 0.01089555502279592,
+       "measured": 1693,
+       "off": 18,
+       "pre": 0.5599456298826523,
+       "own": 0.020607965245180545,
+       "other": 0.3681263492755995,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 239,
+       "profile": 0.00655007766899312,
+       "fitcenter": 0.006631602277003392,
+       "measured": 211,
+       "off": 6,
+       "pre": 0.38555151764517354,
+       "own": 0.020480696213577232,
+       "other": 0.19385950606972402,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.17121131536187223,
+     "example": 0.005069902607940401
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.43568868088239315,
+       "fitcenter": 0.4357227829596144,
+       "measured": 49,
+       "off": 2,
+       "pre": 6.166855786270413,
+       "own": 11.266282571720128,
+       "other": 50.273355227394504,
+       "off_without_other": 49
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.023611690296003636,
+       "fitcenter": 0.024448113005088288,
+       "measured": 408,
+       "off": 402,
+       "pre": -36.25190828473458,
+       "own": 11.321149530788853,
+       "other": 7.799724197320769,
+       "off_without_other": 408
+      },
+      "unused": {
+       "n": 1823,
+       "profile": 0.02435386528312486,
+       "fitcenter": 0.025204703717013135,
+       "measured": 1693,
+       "off": 1665,
+       "pre": -36.14670258321656,
+       "own": 11.272418381109832,
+       "other": 7.953661048517825,
+       "off_without_other": 1693
+      },
+      "test": {
+       "n": 239,
+       "profile": 0.015155449754353904,
+       "fitcenter": 0.015676108457205642,
+       "measured": 211,
+       "off": 210,
+       "pre": -27.274628255981515,
+       "own": 11.202803076827099,
+       "other": 16.895350680035595,
+       "off_without_other": 211
+      }
+     },
+     "offset": -55.37278201284421,
+     "example": 0.006677724465271439
+    }
+   },
+   "transitions": [
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "both",
+     "n": 14,
+     "before": 0.11718624825161449,
+     "after": 0.11699842565580022,
+     "higher": 6
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "gained",
+     "n": 1,
+     "before": 0.007368454308991665,
+     "after": 0.007430715611063747,
+     "higher": 1
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "lost",
+     "n": 62,
+     "before": 0.40305676188611134,
+     "after": 0.39395158383062384,
+     "higher": 20
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "neither",
+     "n": 162,
+     "before": 1.0389686832272442,
+     "after": 1.0470878377918678,
+     "higher": 82
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "both",
+     "n": 79,
+     "before": 0.4949162940615136,
+     "after": 0.4877798691421631,
+     "higher": 25
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "gained",
+     "n": 3,
+     "before": 0.033832379254619294,
+     "after": 0.03593266666673958,
+     "higher": 3
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "lost",
+     "n": 83,
+     "before": 0.5379758961396898,
+     "after": 0.5324802487732375,
+     "higher": 35
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "neither",
+     "n": 74,
+     "before": 0.4998555782181388,
+     "after": 0.5092757783072153,
+     "higher": 46
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "both",
+     "n": 12,
+     "before": 0.10271301746186438,
+     "after": 0.19347454736740466,
+     "higher": 11
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "gained",
+     "n": 136,
+     "before": 0.8679532565130588,
+     "after": 2.1248304798147037,
+     "higher": 135
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "lost",
+     "n": 3,
+     "before": 0.021716123804999585,
+     "after": 0.045709037724139465,
+     "higher": 3
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "neither",
+     "n": 88,
+     "before": 0.5730861651094328,
+     "after": 1.2581384263843343,
+     "higher": 86
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "both",
+     "n": 72,
+     "before": 0.4681042093399329,
+     "after": 1.0917812780002054,
+     "higher": 72
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "gained",
+     "n": 107,
+     "before": 0.6856615811490014,
+     "after": 1.5896243057337256,
+     "higher": 105
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "lost",
+     "n": 10,
+     "before": 0.055608326468969814,
+     "after": 0.13764558877794283,
+     "higher": 10
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "neither",
+     "n": 50,
+     "before": 0.35609444593145134,
+     "after": 0.8031013187787086,
+     "higher": 48
+    }
+   ]
+  },
+  {
+   "fold": 2,
+   "seed": 0,
+   "arch": "relu",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.010723954885316347,
+       "fitcenter": 0.01063049035510065,
+       "measured": 48,
+       "off": 2,
+       "pre": 4.580768642299106,
+       "own": 0.8913422892831072,
+       "other": 5.39416910883411,
+       "off_without_other": 48
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.010595802742922857,
+       "fitcenter": 0.010507140936043788,
+       "measured": 409,
+       "off": 9,
+       "pre": 4.347613844215931,
+       "own": 0.9050104018046432,
+       "other": 5.147346198229399,
+       "off_without_other": 409
+      },
+      "unused": {
+       "n": 564,
+       "profile": 0.008001350734257501,
+       "fitcenter": 0.0079084491729826,
+       "measured": 529,
+       "off": 15,
+       "pre": 3.5825625500859357,
+       "own": 0.9210106500123707,
+       "other": 4.366294655891677,
+       "off_without_other": 529
+      },
+      "test": {
+       "n": 1087,
+       "profile": 0.015411810419727428,
+       "fitcenter": 0.015260159297482435,
+       "measured": 1042,
+       "off": 24,
+       "pre": 3.7822117509474924,
+       "own": 0.8975738703090599,
+       "other": 4.589380636456545,
+       "off_without_other": 1042
+      }
+     },
+     "offset": -1.704742755818112,
+     "example": 0.029527983642778564
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.010532692948095883,
+       "fitcenter": 0.010661460664240651,
+       "measured": 48,
+       "off": 6,
+       "pre": 0.8844100548834892,
+       "own": 0.07409916336727297,
+       "other": 1.169263012969004,
+       "off_without_other": 48
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.007559412462333977,
+       "fitcenter": 0.007680538456833598,
+       "measured": 409,
+       "off": 61,
+       "pre": 0.496209424184299,
+       "own": 0.07523542237218359,
+       "other": 0.7799261232649032,
+       "off_without_other": 409
+      },
+      "unused": {
+       "n": 564,
+       "profile": 0.0076840003658313295,
+       "fitcenter": 0.007808254434315597,
+       "measured": 529,
+       "off": 85,
+       "pre": 0.47885990516516946,
+       "own": 0.07656555673259285,
+       "other": 0.7612464698853644,
+       "off_without_other": 529
+      },
+      "test": {
+       "n": 1087,
+       "profile": 0.015347566100298575,
+       "fitcenter": 0.015437377783494154,
+       "measured": 1042,
+       "off": 54,
+       "pre": 0.7426624278336666,
+       "own": 0.07461720783350138,
+       "other": 1.0269973414529532,
+       "off_without_other": 1042
+      }
+     },
+     "offset": -0.35895212145278776,
+     "example": 0.029232643356004107
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.2533803701473549,
+       "fitcenter": 0.2531979528704531,
+       "measured": 48,
+       "off": 0,
+       "pre": 6.614882885854597,
+       "own": 2.16340443282438,
+       "other": 19.631201685998075,
+       "off_without_other": 48
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.006576335829917984,
+       "fitcenter": 0.006695382738478679,
+       "measured": 409,
+       "off": 395,
+       "pre": -8.956793328729049,
+       "own": 2.1965787313772025,
+       "other": 4.026351172861604,
+       "off_without_other": 409
+      },
+      "unused": {
+       "n": 564,
+       "profile": 0.006798233364713058,
+       "fitcenter": 0.006920170293821694,
+       "measured": 529,
+       "off": 515,
+       "pre": -9.384850768644291,
+       "own": 2.235413428569376,
+       "other": 3.559459035754187,
+       "off_without_other": 529
+      },
+      "test": {
+       "n": 1087,
+       "profile": 0.007583666694999496,
+       "fitcenter": 0.0076894393334484,
+       "measured": 1042,
+       "off": 1037,
+       "pre": -20.61480433479375,
+       "own": 2.1785292958283486,
+       "other": -7.613610397654245,
+       "off_without_other": 1042
+      }
+     },
+     "offset": -15.179723232967856,
+     "example": 0.00858789726538021
+    }
+   },
+   "transitions": [
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "both",
+     "n": 238,
+     "before": 4.056650133385868,
+     "after": 4.047543656643047,
+     "higher": 104
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "gained",
+     "n": 3,
+     "before": 0.08604807571551815,
+     "after": 0.08766990079943207,
+     "higher": 2
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "lost",
+     "n": 431,
+     "before": 6.51944958872206,
+     "after": 6.455492203513887,
+     "higher": 133
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "neither",
+     "n": 415,
+     "before": 6.090490128420268,
+     "after": 6.092098590068185,
+     "higher": 198
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "both",
+     "n": 608,
+     "before": 9.196899920366565,
+     "after": 9.127949417690644,
+     "higher": 214
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "gained",
+     "n": 8,
+     "before": 0.15379683634488003,
+     "after": 0.15526640606470687,
+     "higher": 5
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "lost",
+     "n": 203,
+     "before": 3.0310322734283073,
+     "after": 3.012322847637381,
+     "higher": 75
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "neither",
+     "n": 268,
+     "before": 4.370908896103961,
+     "after": 4.387265679631819,
+     "higher": 143
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "both",
+     "n": 163,
+     "before": 2.374208375088288,
+     "after": 1.304734948213441,
+     "higher": 1
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "gained",
+     "n": 312,
+     "before": 3.962767868016114,
+     "after": 2.403513738910151,
+     "higher": 21
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "lost",
+     "n": 78,
+     "before": 1.7610051823541903,
+     "after": 0.6734443046003017,
+     "higher": 0
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "neither",
+     "n": 534,
+     "before": 8.584822925565959,
+     "after": 3.861752705740559,
+     "higher": 11
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "both",
+     "n": 97,
+     "before": 0.8704521728980572,
+     "after": 0.6844762347089449,
+     "higher": 15
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "gained",
+     "n": 23,
+     "before": 0.16765306406119118,
+     "after": 0.13818238832027485,
+     "higher": 6
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "lost",
+     "n": 519,
+     "before": 8.412763650857295,
+     "after": 3.9772661854522418,
+     "higher": 4
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "neither",
+     "n": 448,
+     "before": 7.231935463208009,
+     "after": 3.4435208889829907,
+     "higher": 8
+    }
+   ]
+  },
+  {
+   "fold": 2,
+   "seed": 0,
+   "arch": "linear",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.06851063147616533,
+       "fitcenter": 0.0677150340060914,
+       "measured": 48,
+       "off": 0,
+       "pre": 3.0572533039349943,
+       "own": 0.20066079780208965,
+       "other": 2.5038389774109966,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.0671023021310908,
+       "fitcenter": 0.06635992718848763,
+       "measured": 409,
+       "off": 1,
+       "pre": 2.897461492203746,
+       "own": 0.20373779122649682,
+       "other": 2.340970172255341,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 564,
+       "profile": 0.05302337277069606,
+       "fitcenter": 0.05227194628336631,
+       "measured": 529,
+       "off": 0,
+       "pre": 2.4639634323962136,
+       "own": 0.20733979980277148,
+       "other": 1.9038701038715335,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 1087,
+       "profile": 0.08877218335740752,
+       "fitcenter": 0.08771395472335178,
+       "measured": 1042,
+       "off": 0,
+       "pre": 2.7042167424164747,
+       "own": 0.20206366405815132,
+       "other": 2.1493995496364144,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.3527535287219087,
+     "example": 0.16015206462723156
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.0649003084599898,
+       "fitcenter": 0.0659162109255126,
+       "measured": 48,
+       "off": 0,
+       "pre": 0.4541398035864943,
+       "own": 0.005096433101463501,
+       "other": 0.3256463930400293,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.04931032650137406,
+       "fitcenter": 0.050255393142786646,
+       "measured": 409,
+       "off": 1,
+       "pre": 0.36084021445666764,
+       "own": 0.005174583349608139,
+       "other": 0.23226865366205798,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 564,
+       "profile": 0.05023313854728734,
+       "fitcenter": 0.05119883104524754,
+       "measured": 529,
+       "off": 1,
+       "pre": 0.35009794817073614,
+       "own": 0.005266068063817177,
+       "other": 0.22143490266191745,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 1087,
+       "profile": 0.08635346689549148,
+       "fitcenter": 0.08720059094777984,
+       "measured": 1042,
+       "off": 0,
+       "pre": 0.42840365048904555,
+       "own": 0.005132063449307382,
+       "other": 0.29987460959473666,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.12339697744500153,
+     "example": 0.15791685384569248
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.8575457642723441,
+       "fitcenter": 0.8577577906314108,
+       "measured": 48,
+       "off": 0,
+       "pre": 5.537679859964359,
+       "own": 0.24951560493698452,
+       "other": 5.070586170705732,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.04568011196834855,
+       "fitcenter": 0.04666332214825093,
+       "measured": 409,
+       "off": 0,
+       "pre": 1.8784173238637636,
+       "own": 0.2533417527649988,
+       "other": 1.407497486777121,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 564,
+       "profile": 0.04649920493540577,
+       "fitcenter": 0.04750516379717099,
+       "measured": 529,
+       "off": 1,
+       "pre": 1.8134511333210406,
+       "own": 0.25782074098164004,
+       "other": 1.3380523080177573,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 1087,
+       "profile": 0.08284042254285291,
+       "fitcenter": 0.08372712889802546,
+       "measured": 1042,
+       "off": 1,
+       "pre": 1.9442997038242327,
+       "own": 0.2512600264999455,
+       "other": 1.4754615930026438,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.2175780843216435,
+     "example": 0.1476307918027607
+    }
+   },
+   "transitions": []
+  },
+  {
+   "fold": 2,
+   "seed": 0,
+   "arch": "pca",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.07019569026009116,
+       "fitcenter": 0.06940257205715829,
+       "measured": 48,
+       "off": 0,
+       "pre": 3.006610828786718,
+       "own": 0.1886064471846979,
+       "other": 2.4662728036073145,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.06787973728569208,
+       "fitcenter": 0.06713902566735933,
+       "measured": 409,
+       "off": 1,
+       "pre": 2.8333586926439476,
+       "own": 0.19149859554723214,
+       "other": 2.2901285191020104,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 564,
+       "profile": 0.05336531206556969,
+       "fitcenter": 0.05261622144886596,
+       "measured": 529,
+       "off": 0,
+       "pre": 2.4209556759103834,
+       "own": 0.1948842196837913,
+       "other": 1.8743398782318856,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 1087,
+       "profile": 0.08904038544131987,
+       "fitcenter": 0.08798071272685046,
+       "measured": 1042,
+       "off": 0,
+       "pre": 2.6489399452126774,
+       "own": 0.18992503867505997,
+       "other": 2.107283328542912,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.351731577994706,
+     "example": 0.15756486257330352
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.06690602913368157,
+       "fitcenter": 0.06791138543346598,
+       "measured": 48,
+       "off": 0,
+       "pre": 0.4158877940519557,
+       "own": 0.0041181411391428046,
+       "other": 0.29057463586756643,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.04963317083003978,
+       "fitcenter": 0.05057595337917943,
+       "measured": 409,
+       "off": 1,
+       "pre": 0.3467987457876032,
+       "own": 0.004181289962155165,
+       "other": 0.22142243878020162,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 564,
+       "profile": 0.050674543770494636,
+       "fitcenter": 0.051639375524139525,
+       "measured": 529,
+       "off": 0,
+       "pre": 0.3391106458939508,
+       "own": 0.0042552136177170866,
+       "other": 0.21366041523098728,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 1087,
+       "profile": 0.0866385634223941,
+       "fitcenter": 0.0874784628515043,
+       "measured": 1042,
+       "off": 0,
+       "pre": 0.42155720561204063,
+       "own": 0.004146932020595898,
+       "other": 0.29621525654619835,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.12119501704524643,
+     "example": 0.15497893032973936
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.8774195226391183,
+       "fitcenter": 0.877413634625605,
+       "measured": 48,
+       "off": 0,
+       "pre": 5.466100879868261,
+       "own": 0.243108337895639,
+       "other": 5.0018171578989765,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.045670956664675535,
+       "fitcenter": 0.04455201036717313,
+       "measured": 409,
+       "off": 0,
+       "pre": 1.8831473213201761,
+       "own": 0.24683623475101393,
+       "other": 1.415135702495517,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 564,
+       "profile": 0.04648335733558898,
+       "fitcenter": 0.045359834270355684,
+       "measured": 529,
+       "off": 1,
+       "pre": 1.8248548723059597,
+       "own": 0.2512002078222645,
+       "other": 1.35247928041005,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 1087,
+       "profile": 0.08273544336847077,
+       "fitcenter": 0.08133100306511519,
+       "measured": 1042,
+       "off": 1,
+       "pre": 1.9967555155941408,
+       "own": 0.24480796476614217,
+       "other": 1.5307721667543537,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.22117538407364523,
+     "example": 0.14701892834071048
+    }
+   },
+   "transitions": []
+  },
+  {
+   "fold": 2,
+   "seed": 1,
+   "arch": "relu",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.010444034867729357,
+       "fitcenter": 0.01033667243092297,
+       "measured": 49,
+       "off": 1,
+       "pre": 4.446933224389983,
+       "own": 0.922315431341695,
+       "other": 5.180360340699042,
+       "off_without_other": 49
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.010909458374422408,
+       "fitcenter": 0.01081232351448805,
+       "measured": 410,
+       "off": 14,
+       "pre": 4.328062469938472,
+       "own": 0.9070325257728991,
+       "other": 5.076772491816326,
+       "off_without_other": 410
+      },
+      "unused": {
+       "n": 564,
+       "profile": 0.007604032681973393,
+       "fitcenter": 0.007510348552060752,
+       "measured": 527,
+       "off": 13,
+       "pre": 3.6320249872908255,
+       "own": 0.8953873697903951,
+       "other": 4.392380165151183,
+       "off_without_other": 527
+      },
+      "test": {
+       "n": 1087,
+       "profile": 0.014834690847575922,
+       "fitcenter": 0.014806450558443316,
+       "measured": 1042,
+       "off": 20,
+       "pre": 3.671094528232169,
+       "own": 0.8864035269184142,
+       "other": 4.440433548964508,
+       "off_without_other": 1042
+      }
+     },
+     "offset": -1.6557425476507537,
+     "example": 0.027047638166965055
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.009954225642951004,
+       "fitcenter": 0.010083708846228159,
+       "measured": 49,
+       "off": 1,
+       "pre": 0.6450112189726329,
+       "own": 0.030760860417477567,
+       "other": 0.6912969912454301,
+       "off_without_other": 49
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.00757459132699139,
+       "fitcenter": 0.007692179158119918,
+       "measured": 410,
+       "off": 28,
+       "pre": 0.4521202919617678,
+       "own": 0.03025114832874959,
+       "other": 0.4989157763232929,
+       "off_without_other": 410
+      },
+      "unused": {
+       "n": 564,
+       "profile": 0.007130268781708495,
+       "fitcenter": 0.007243566076347988,
+       "measured": 527,
+       "off": 24,
+       "pre": 0.4506254095769297,
+       "own": 0.02986276166021423,
+       "other": 0.49780928060699015,
+       "off_without_other": 527
+      },
+      "test": {
+       "n": 1087,
+       "profile": 0.014326796253481777,
+       "fitcenter": 0.014527653200844266,
+       "measured": 1042,
+       "off": 44,
+       "pre": 0.4846328223134593,
+       "own": 0.029563134518342006,
+       "other": 0.532116320485392,
+       "off_without_other": 1042
+      }
+     },
+     "offset": -0.07704663269027473,
+     "example": 0.026556224991405083
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.26023652839467204,
+       "fitcenter": 0.25999999626456954,
+       "measured": 49,
+       "off": 3,
+       "pre": 6.168829781352234,
+       "own": 2.6540136999771318,
+       "other": 20.993517810446793,
+       "off_without_other": 49
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.0065155224976957485,
+       "fitcenter": 0.006611240250967536,
+       "measured": 410,
+       "off": 390,
+       "pre": -10.030446629513404,
+       "own": 2.610036293358187,
+       "other": 4.838218806200096,
+       "off_without_other": 410
+      },
+      "unused": {
+       "n": 564,
+       "profile": 0.006288319065111985,
+       "fitcenter": 0.006379681602013252,
+       "measured": 527,
+       "off": 507,
+       "pre": -9.852025332665107,
+       "own": 2.576526712507982,
+       "other": 5.050149683898599,
+       "off_without_other": 527
+      },
+      "test": {
+       "n": 1087,
+       "profile": 0.007413875594126891,
+       "fitcenter": 0.007518920254452748,
+       "measured": 1042,
+       "off": 1037,
+       "pre": -22.20661427989373,
+       "own": 2.550675207425827,
+       "other": -7.278587758247871,
+       "off_without_other": 1042
+      }
+     },
+     "offset": -17.478701729071688,
+     "example": 0.008100527422351792
+    }
+   },
+   "transitions": [
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "both",
+     "n": 185,
+     "before": 2.953167286154742,
+     "after": 2.860565491312517,
+     "higher": 12
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "gained",
+     "n": 3,
+     "before": 0.044864588640299644,
+     "after": 0.04514024275001244,
+     "higher": 2
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "lost",
+     "n": 497,
+     "before": 7.234231373451576,
+     "after": 6.941454501712846,
+     "higher": 15
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "neither",
+     "n": 402,
+     "before": 5.8930457030684105,
+     "after": 5.726067291759316,
+     "higher": 42
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "both",
+     "n": 537,
+     "before": 7.633290026447851,
+     "after": 7.337053782298487,
+     "higher": 23
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "gained",
+     "n": 6,
+     "before": 0.08223962166225608,
+     "after": 0.08032404180738717,
+     "higher": 1
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "lost",
+     "n": 279,
+     "before": 4.255612618830488,
+     "after": 4.1004665654912476,
+     "higher": 11
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "neither",
+     "n": 265,
+     "before": 4.154166684374433,
+     "after": 4.055383137937569,
+     "higher": 36
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "both",
+     "n": 128,
+     "before": 1.6751264639110108,
+     "after": 0.981075246075582,
+     "higher": 2
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "gained",
+     "n": 388,
+     "before": 4.650387746879465,
+     "after": 2.8509364176920022,
+     "higher": 24
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "lost",
+     "n": 60,
+     "before": 1.2305792701515186,
+     "after": 0.5270616780820129,
+     "higher": 0
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "neither",
+     "n": 511,
+     "before": 8.017134046592696,
+     "after": 3.6998094289663346,
+     "higher": 8
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "both",
+     "n": 83,
+     "before": 0.6636932950685633,
+     "after": 0.5601852051755167,
+     "higher": 15
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "gained",
+     "n": 20,
+     "before": 0.13929551657230652,
+     "after": 0.1249177232812907,
+     "higher": 8
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "lost",
+     "n": 460,
+     "before": 6.7536845290373115,
+     "after": 3.430587049621508,
+     "higher": 1
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "neither",
+     "n": 524,
+     "before": 8.01655418685651,
+     "after": 3.943192792737617,
+     "higher": 10
+    }
+   ]
+  },
+  {
+   "fold": 2,
+   "seed": 2,
+   "arch": "relu",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.010430820199448663,
+       "fitcenter": 0.01034669708050104,
+       "measured": 42,
+       "off": 0,
+       "pre": 4.594513883698914,
+       "own": 1.02591711914998,
+       "other": 5.37351350468961,
+       "off_without_other": 42
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.010476606986583488,
+       "fitcenter": 0.010382775338093671,
+       "measured": 422,
+       "off": 12,
+       "pre": 4.581020667357715,
+       "own": 1.023270092723073,
+       "other": 5.36266731477532,
+       "off_without_other": 422
+      },
+      "unused": {
+       "n": 564,
+       "profile": 0.007847435915502262,
+       "fitcenter": 0.0077535249274074056,
+       "measured": 522,
+       "off": 17,
+       "pre": 3.8893115222130348,
+       "own": 1.0241088840070183,
+       "other": 4.670119378346692,
+       "off_without_other": 522
+      },
+      "test": {
+       "n": 1087,
+       "profile": 0.015174442409015413,
+       "fitcenter": 0.015079813340003714,
+       "measured": 1042,
+       "off": 19,
+       "pre": 4.03659869533335,
+       "own": 1.0066061581993178,
+       "other": 4.834909277274708,
+       "off_without_other": 1042
+      }
+     },
+     "offset": -1.8049167401406767,
+     "example": 0.029229948583992558
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.010240894776468638,
+       "fitcenter": 0.010356917685703858,
+       "measured": 42,
+       "off": 3,
+       "pre": 0.6077796126197077,
+       "own": 0.033241435868536555,
+       "other": 0.7742359079847609,
+       "off_without_other": 42
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.007392514229111552,
+       "fitcenter": 0.007511249013712192,
+       "measured": 422,
+       "off": 47,
+       "pre": 0.3814289491563101,
+       "own": 0.03315566777131905,
+       "other": 0.5479710126185808,
+       "off_without_other": 422
+      },
+      "unused": {
+       "n": 564,
+       "profile": 0.007533196361289771,
+       "fitcenter": 0.007651504628973233,
+       "measured": 522,
+       "off": 59,
+       "pre": 0.39529152254652855,
+       "own": 0.03318284601618104,
+       "other": 0.5618064077639374,
+       "off_without_other": 522
+      },
+      "test": {
+       "n": 1087,
+       "profile": 0.014757106013198996,
+       "fitcenter": 0.014906154025248917,
+       "measured": 1042,
+       "off": 30,
+       "pre": 0.5612094077695661,
+       "own": 0.03261572833522908,
+       "other": 0.7282914106679269,
+       "off_without_other": 1042
+      }
+     },
+     "offset": -0.19969773123358986,
+     "example": 0.028021176422330662
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.26663487009017195,
+       "fitcenter": 0.26646604995966605,
+       "measured": 42,
+       "off": 1,
+       "pre": 6.24558959035996,
+       "own": 1.8599662680297673,
+       "other": 19.311438924437912,
+       "off_without_other": 42
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.006678021456083882,
+       "fitcenter": 0.006787569722718847,
+       "measured": 422,
+       "off": 406,
+       "pre": -8.230448208931833,
+       "own": 1.8551672645111301,
+       "other": 4.8402001286647565,
+       "off_without_other": 422
+      },
+      "unused": {
+       "n": 564,
+       "profile": 0.006690248070717238,
+       "fitcenter": 0.006797851433697019,
+       "measured": 522,
+       "off": 505,
+       "pre": -8.57742529883377,
+       "own": 1.8566879755558474,
+       "other": 4.4917023277181025,
+       "off_without_other": 522
+      },
+      "test": {
+       "n": 1087,
+       "profile": 0.007715268098874686,
+       "fitcenter": 0.007821487218691862,
+       "measured": 1042,
+       "off": 1032,
+       "pre": -18.30851271891405,
+       "own": 1.824955899939574,
+       "other": -5.207653016745905,
+       "off_without_other": 1042
+      }
+     },
+     "offset": -14.92581560210772,
+     "example": 0.009675084873106502
+    }
+   },
+   "transitions": [
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "both",
+     "n": 199,
+     "before": 3.3297335872039366,
+     "after": 3.2387096425947695,
+     "higher": 18
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "gained",
+     "n": 8,
+     "before": 0.1416404044946502,
+     "after": 0.1402953960115345,
+     "higher": 1
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "lost",
+     "n": 455,
+     "before": 6.67021957037114,
+     "after": 6.453909443577491,
+     "higher": 28
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "neither",
+     "n": 425,
+     "before": 6.353025336530026,
+     "after": 6.208059754163516,
+     "higher": 78
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "both",
+     "n": 592,
+     "before": 8.853825650347025,
+     "after": 8.582000303128998,
+     "higher": 45
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "gained",
+     "n": 23,
+     "before": 0.42700321177256373,
+     "after": 0.41757657426649464,
+     "higher": 4
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "lost",
+     "n": 205,
+     "before": 2.8300558219088425,
+     "after": 2.7439860146283506,
+     "higher": 27
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "neither",
+     "n": 267,
+     "before": 4.383734214571321,
+     "after": 4.297411344323468,
+     "higher": 49
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "both",
+     "n": 153,
+     "before": 2.2809557283077746,
+     "after": 1.2802819555351785,
+     "higher": 3
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "gained",
+     "n": 367,
+     "before": 4.471014958451187,
+     "after": 2.7968229059592673,
+     "higher": 32
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "lost",
+     "n": 54,
+     "before": 1.0980493102985303,
+     "after": 0.4929177571887586,
+     "higher": 0
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "neither",
+     "n": 513,
+     "before": 8.19095423928982,
+     "after": 3.816473804793579,
+     "higher": 14
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "both",
+     "n": 81,
+     "before": 0.6916466672898285,
+     "after": 0.6002921709112503,
+     "higher": 21
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "gained",
+     "n": 23,
+     "before": 0.14449223953583948,
+     "after": 0.1424746170481597,
+     "higher": 12
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "lost",
+     "n": 534,
+     "before": 8.307930210105665,
+     "after": 4.198401014189902,
+     "higher": 2
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "neither",
+     "n": 449,
+     "before": 6.896905119415978,
+     "after": 3.4453286213274716,
+     "higher": 14
+    }
+   ]
+  },
+  {
+   "fold": 3,
+   "seed": 0,
+   "arch": "relu",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.00561474711063746,
+       "fitcenter": 0.0055991352810669005,
+       "measured": 50,
+       "off": 3,
+       "pre": 4.583299397496739,
+       "own": 1.0851388063297975,
+       "other": 5.1964285815404745,
+       "off_without_other": 50
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.006029291700884984,
+       "fitcenter": 0.006014510530115831,
+       "measured": 422,
+       "off": 4,
+       "pre": 4.982947571833472,
+       "own": 1.0978929924775644,
+       "other": 5.58332256972944,
+       "off_without_other": 422
+      },
+      "unused": {
+       "n": 826,
+       "profile": 0.0044493234416216245,
+       "fitcenter": 0.004433386557285745,
+       "measured": 781,
+       "off": 18,
+       "pre": 4.344262486856347,
+       "own": 1.0906902487110475,
+       "other": 4.951840228518831,
+       "off_without_other": 781
+      },
+      "test": {
+       "n": 1498,
+       "profile": 0.006636246641701035,
+       "fitcenter": 0.006616412503013945,
+       "measured": 1375,
+       "off": 19,
+       "pre": 3.2601196648809894,
+       "own": 1.1045285372810185,
+       "other": 3.8538591179735024,
+       "off_without_other": 1375
+      }
+     },
+     "offset": -1.6982679903735325,
+     "example": 0.0028432286945363023
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.006086335797989875,
+       "fitcenter": 0.006203764028035229,
+       "measured": 50,
+       "off": 1,
+       "pre": 0.7520541239366846,
+       "own": 0.023418392743462354,
+       "other": 0.6018620151423618,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.004761277823378334,
+       "fitcenter": 0.0048864438838771285,
+       "measured": 422,
+       "off": 2,
+       "pre": 0.6748468008793425,
+       "own": 0.023693640977687655,
+       "other": 0.5243794438507942,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 826,
+       "profile": 0.004720312276498159,
+       "fitcenter": 0.004841547246018987,
+       "measured": 781,
+       "off": 8,
+       "pre": 0.6494988096216942,
+       "own": 0.023538198483722003,
+       "other": 0.4991868950871115,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 1498,
+       "profile": 0.006932574879878055,
+       "fitcenter": 0.007068419406979215,
+       "measured": 1375,
+       "off": 0,
+       "pre": 0.5853745564635436,
+       "own": 0.023836842744473345,
+       "other": 0.43476399766820967,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.12677371605086063,
+     "example": 0.0032125375511366087
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.24114528482750053,
+       "fitcenter": 0.2407312663774373,
+       "measured": 50,
+       "off": 1,
+       "pre": 6.372658400566263,
+       "own": 1.6469403957168138,
+       "other": 16.20529018610005,
+       "off_without_other": 50
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.006687685489196686,
+       "fitcenter": 0.0068596788105365295,
+       "measured": 422,
+       "off": 410,
+       "pre": -9.475634161619798,
+       "own": 1.6662977205666125,
+       "other": 0.33764029906418985,
+       "off_without_other": 422
+      },
+      "unused": {
+       "n": 826,
+       "profile": 0.0067229823751750045,
+       "fitcenter": 0.0068950867846055185,
+       "measured": 781,
+       "off": 748,
+       "pre": -8.818505277487779,
+       "own": 1.6553659488892216,
+       "other": 1.005700954873601,
+       "off_without_other": 781
+      },
+      "test": {
+       "n": 1498,
+       "profile": 0.008797953826431034,
+       "fitcenter": 0.00897930162004512,
+       "measured": 1375,
+       "off": 1296,
+       "pre": -11.237177698903183,
+       "own": 1.6763686411904541,
+       "other": -1.433974158843036,
+       "off_without_other": 1375
+      }
+     },
+     "offset": -11.479572181250601,
+     "example": 0.00518905552483529
+    }
+   },
+   "transitions": [
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "both",
+     "n": 914,
+     "before": 6.341909195155468,
+     "after": 6.650206983435129,
+     "higher": 839
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "gained",
+     "n": 20,
+     "before": 0.14655606170181817,
+     "after": 0.15472361864663367,
+     "higher": 19
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "lost",
+     "n": 353,
+     "before": 2.236459542518263,
+     "after": 2.3159097068792507,
+     "higher": 288
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "neither",
+     "n": 211,
+     "before": 1.2161726698926019,
+     "after": 1.264156861096314,
+     "higher": 176
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "both",
+     "n": 784,
+     "before": 4.952720371400339,
+     "after": 5.193309992669539,
+     "higher": 697
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "gained",
+     "n": 24,
+     "before": 0.15276748427900744,
+     "after": 0.15880154586179368,
+     "higher": 21
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "lost",
+     "n": 440,
+     "before": 2.9808422860377135,
+     "after": 3.10402447791053,
+     "higher": 386
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "neither",
+     "n": 250,
+     "before": 1.854767327551091,
+     "after": 1.9288611536154643,
+     "higher": 218
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "both",
+     "n": 524,
+     "before": 3.5266639047594026,
+     "after": 4.6794299801713555,
+     "higher": 486
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "gained",
+     "n": 192,
+     "before": 1.0147213537535578,
+     "after": 1.4255533820848498,
+     "higher": 185
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "lost",
+     "n": 410,
+     "before": 3.27826669732236,
+     "after": 3.957859198826594,
+     "higher": 352
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "neither",
+     "n": 372,
+     "before": 2.5653452142220066,
+     "after": 3.11649227091089,
+     "higher": 324
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "both",
+     "n": 429,
+     "before": 2.5753153897660166,
+     "after": 3.3835121075537007,
+     "higher": 385
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "gained",
+     "n": 164,
+     "before": 1.0518376575300077,
+     "after": 1.3934908059899307,
+     "higher": 152
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "lost",
+     "n": 379,
+     "before": 2.776796148765315,
+     "after": 3.388479469695678,
+     "higher": 334
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "neither",
+     "n": 526,
+     "before": 3.981047973995987,
+     "after": 5.013852448754381,
+     "higher": 476
+    }
+   ]
+  },
+  {
+   "fold": 3,
+   "seed": 0,
+   "arch": "linear",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.07846744725401802,
+       "fitcenter": 0.07825385447296387,
+       "measured": 50,
+       "off": 0,
+       "pre": 3.126857996405807,
+       "own": 0.2202701691171447,
+       "other": 2.4034896387672386,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.08164319346071273,
+       "fitcenter": 0.0814413121206914,
+       "measured": 422,
+       "off": 0,
+       "pre": 3.1932794210117166,
+       "own": 0.22285911600885344,
+       "other": 2.46732211648144,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 826,
+       "profile": 0.06606680524034929,
+       "fitcenter": 0.06585596579812796,
+       "measured": 781,
+       "off": 0,
+       "pre": 2.701773866751994,
+       "own": 0.22139704537023702,
+       "other": 1.9772786328603342,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 1498,
+       "profile": 0.08946217710393166,
+       "fitcenter": 0.08925564804065143,
+       "measured": 1375,
+       "off": 0,
+       "pre": 2.1629710863226865,
+       "own": 0.22420605205750962,
+       "other": 1.435666845743754,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.5030981885214227,
+     "example": 0.034639568887288266
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.0751264307710632,
+       "fitcenter": 0.07707744991987918,
+       "measured": 50,
+       "off": 0,
+       "pre": 0.5842212598677236,
+       "own": 0.007057804971860152,
+       "other": 0.3384235679357231,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.06396285561799125,
+       "fitcenter": 0.06601555181128685,
+       "measured": 422,
+       "off": 0,
+       "pre": 0.5342216383683321,
+       "own": 0.007140758929345276,
+       "other": 0.28834099247884665,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 826,
+       "profile": 0.06335071883073216,
+       "fitcenter": 0.06534091926332934,
+       "measured": 781,
+       "off": 0,
+       "pre": 0.5221712500030387,
+       "own": 0.007093911871190296,
+       "other": 0.27633745117170816,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 1498,
+       "profile": 0.08794892666549041,
+       "fitcenter": 0.09005118124454627,
+       "measured": 1375,
+       "off": 0,
+       "pre": 0.5218360849450098,
+       "own": 0.007183916892945544,
+       "other": 0.275912281091924,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.23873988696014023,
+     "example": 0.03610339050536673
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.8478899472483004,
+       "fitcenter": 0.8481587530409732,
+       "measured": 50,
+       "off": 1,
+       "pre": 5.41315596620979,
+       "own": 0.2208685279873528,
+       "other": 4.837493532748844,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.05978932512531511,
+       "fitcenter": 0.061871315736600686,
+       "measured": 422,
+       "off": 1,
+       "pre": 1.8687771230280747,
+       "own": 0.22346450769400591,
+       "other": 1.2905187098604753,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 826,
+       "profile": 0.059265070484097127,
+       "fitcenter": 0.06128608849602972,
+       "measured": 781,
+       "off": 1,
+       "pre": 1.8959801700286296,
+       "own": 0.22199846537398113,
+       "other": 1.3191877991810548,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 1498,
+       "profile": 0.081714742528436,
+       "fitcenter": 0.08382052337420595,
+       "measured": 1375,
+       "off": 2,
+       "pre": 1.3383873189331283,
+       "own": 0.22481510266359328,
+       "other": 0.7587783107959412,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.3547939054735938,
+     "example": 0.03088922358012153
+    }
+   },
+   "transitions": []
+  },
+  {
+   "fold": 3,
+   "seed": 0,
+   "arch": "pca",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.07918360004616753,
+       "fitcenter": 0.07896842013058683,
+       "measured": 50,
+       "off": 0,
+       "pre": 3.1624525889867288,
+       "own": 0.2192249494910756,
+       "other": 2.4423799145676774,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.08302083418244627,
+       "fitcenter": 0.08281708596796748,
+       "measured": 422,
+       "off": 0,
+       "pre": 3.197345512841478,
+       "own": 0.2218016113869863,
+       "other": 2.4746961765265163,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 826,
+       "profile": 0.06653982751502674,
+       "fitcenter": 0.06632788191956224,
+       "measured": 781,
+       "off": 1,
+       "pre": 2.7040816099811433,
+       "own": 0.22034647852361333,
+       "other": 1.9828874065295536,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 1498,
+       "profile": 0.08978710191954699,
+       "fitcenter": 0.08958275778235376,
+       "measured": 1375,
+       "off": 1,
+       "pre": 2.145807136729937,
+       "own": 0.22314215599372014,
+       "other": 1.4218172558082407,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.5008477249279761,
+     "example": 0.03660938237451916
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.07597642565508837,
+       "fitcenter": 0.07793163049777503,
+       "measured": 50,
+       "off": 0,
+       "pre": 0.5899301127274186,
+       "own": 0.006486693461551677,
+       "other": 0.3432510803830684,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.06453506257431234,
+       "fitcenter": 0.06658961468990585,
+       "measured": 422,
+       "off": 0,
+       "pre": 0.5372942305856152,
+       "own": 0.006562934856117551,
+       "other": 0.2905389568466993,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 826,
+       "profile": 0.06380974372243779,
+       "fitcenter": 0.06580351631580851,
+       "measured": 781,
+       "off": 0,
+       "pre": 0.5281219265922543,
+       "own": 0.006519878621631272,
+       "other": 0.2814097090878247,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 1498,
+       "profile": 0.0882369010831266,
+       "fitcenter": 0.09034024669758771,
+       "measured": 1375,
+       "off": 0,
+       "pre": 0.5266718500497014,
+       "own": 0.0066026005144087544,
+       "other": 0.2798769106524942,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.2401923388827984,
+     "example": 0.03746682702865944
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.8766718459172854,
+       "fitcenter": 0.8767439434585208,
+       "measured": 50,
+       "off": 0,
+       "pre": 5.582554974769098,
+       "own": 0.23194128253569418,
+       "other": 4.999462629276589,
+       "off_without_other": 0
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.05961000754225451,
+       "fitcenter": 0.05920918422736051,
+       "measured": 422,
+       "off": 0,
+       "pre": 1.8911057668693223,
+       "own": 0.23466740593627314,
+       "other": 1.305287297976234,
+       "off_without_other": 0
+      },
+      "unused": {
+       "n": 826,
+       "profile": 0.05905266381464939,
+       "fitcenter": 0.058626016571765124,
+       "measured": 781,
+       "off": 2,
+       "pre": 1.9124014399539735,
+       "own": 0.23312786683101128,
+       "other": 1.328122510166147,
+       "off_without_other": 0
+      },
+      "test": {
+       "n": 1498,
+       "profile": 0.0808525475498755,
+       "fitcenter": 0.08057936257367425,
+       "measured": 1375,
+       "off": 15,
+       "pre": 1.327453019299799,
+       "own": 0.23608570999383582,
+       "other": 0.7402162463491477,
+       "off_without_other": 0
+      }
+     },
+     "offset": 0.3511510629568153,
+     "example": 0.03067329360361874
+    }
+   },
+   "transitions": []
+  },
+  {
+   "fold": 3,
+   "seed": 1,
+   "arch": "relu",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.006672551941350485,
+       "fitcenter": 0.006643577854931047,
+       "measured": 47,
+       "off": 1,
+       "pre": 5.092001055451086,
+       "own": 1.1358204423794274,
+       "other": 5.75704544670936,
+       "off_without_other": 47
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.006473739871974551,
+       "fitcenter": 0.006452861278164725,
+       "measured": 429,
+       "off": 4,
+       "pre": 4.7381645214959365,
+       "own": 1.13276753506398,
+       "other": 5.406261820069658,
+       "off_without_other": 429
+      },
+      "unused": {
+       "n": 826,
+       "profile": 0.005033507747612309,
+       "fitcenter": 0.005011890961260184,
+       "measured": 777,
+       "off": 12,
+       "pre": 4.305578549263944,
+       "own": 1.135852911532095,
+       "other": 4.970590471369551,
+       "off_without_other": 777
+      },
+      "test": {
+       "n": 1498,
+       "profile": 0.007105655869658487,
+       "fitcenter": 0.007086335389046771,
+       "measured": 1375,
+       "off": 29,
+       "pre": 2.9557190538898337,
+       "own": 1.1468753566863488,
+       "other": 3.609708530841186,
+       "off_without_other": 1375
+      }
+     },
+     "offset": -1.8008648336377013,
+     "example": 0.002805989583618548
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.006553352520882073,
+       "fitcenter": 0.006665976594504792,
+       "measured": 47,
+       "off": 1,
+       "pre": 1.0338621761548688,
+       "own": 0.06142589565198077,
+       "other": 1.040181375048217,
+       "off_without_other": 38
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.004731757030920641,
+       "fitcenter": 0.0048455249490580105,
+       "measured": 429,
+       "off": 9,
+       "pre": 0.7975048323444797,
+       "own": 0.061260792472642836,
+       "other": 0.8039891344171655,
+       "off_without_other": 371
+      },
+      "unused": {
+       "n": 826,
+       "profile": 0.004879764580398954,
+       "fitcenter": 0.004999530729135932,
+       "measured": 777,
+       "off": 21,
+       "pre": 0.7901610556171724,
+       "own": 0.06142765160451449,
+       "other": 0.7964784985579866,
+       "off_without_other": 670
+      },
+      "test": {
+       "n": 1498,
+       "profile": 0.006864604706442619,
+       "fitcenter": 0.007001133676671836,
+       "measured": 1375,
+       "off": 29,
+       "pre": 0.5624752733781188,
+       "own": 0.062023752485087215,
+       "other": 0.5681966154383602,
+       "off_without_other": 1064
+      }
+     },
+     "offset": -0.06774509454532862,
+     "example": 0.0025658033352609806
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.24255383513592918,
+       "fitcenter": 0.24221409402656677,
+       "measured": 47,
+       "off": 1,
+       "pre": 6.380419770658196,
+       "own": 1.7409635884044854,
+       "other": 16.355847679337977,
+       "off_without_other": 47
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.007003892719386937,
+       "fitcenter": 0.007208533975818785,
+       "measured": 429,
+       "off": 414,
+       "pre": -9.286300009008878,
+       "own": 1.7362841511654146,
+       "other": 0.693807336909976,
+       "off_without_other": 429
+      },
+      "unused": {
+       "n": 826,
+       "profile": 0.007288174754951615,
+       "fitcenter": 0.007503798909899833,
+       "measured": 777,
+       "off": 735,
+       "pre": -9.149040722052803,
+       "own": 1.7410133564931995,
+       "other": 0.8263374185382643,
+       "off_without_other": 777
+      },
+      "test": {
+       "n": 1498,
+       "profile": 0.008972938662357563,
+       "fitcenter": 0.009190123218087778,
+       "measured": 1375,
+       "off": 1326,
+       "pre": -11.834587425384159,
+       "own": 1.7579083470680665,
+       "other": -1.8761042753679569,
+       "off_without_other": 1375
+      }
+     },
+     "offset": -11.716391497084267,
+     "example": 0.005137018746531395
+    }
+   },
+   "transitions": [
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "both",
+     "n": 772,
+     "before": 5.656754356301054,
+     "after": 5.473620947979985,
+     "higher": 132
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "gained",
+     "n": 24,
+     "before": 0.21738911850408738,
+     "after": 0.21209411612610787,
+     "higher": 3
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "lost",
+     "n": 439,
+     "before": 3.1408575179410585,
+     "after": 3.021840047810973,
+     "higher": 43
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "neither",
+     "n": 263,
+     "before": 1.629271500002214,
+     "after": 1.5756227383339776,
+     "higher": 47
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "both",
+     "n": 735,
+     "before": 4.953992829018513,
+     "after": 4.78019201418452,
+     "higher": 113
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "gained",
+     "n": 12,
+     "before": 0.08477095549786205,
+     "after": 0.08236474840924816,
+     "higher": 1
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "lost",
+     "n": 522,
+     "before": 3.82247967243298,
+     "after": 3.692669571442176,
+     "higher": 73
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "neither",
+     "n": 229,
+     "before": 1.7830290357990586,
+     "after": 1.7279515162150985,
+     "higher": 38
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "both",
+     "n": 509,
+     "before": 3.278574405399749,
+     "after": 4.507767308705381,
+     "higher": 473
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "gained",
+     "n": 267,
+     "before": 1.5514875236695367,
+     "after": 2.1977722135194715,
+     "higher": 257
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "lost",
+     "n": 287,
+     "before": 2.4071406587063437,
+     "after": 2.90979353754505,
+     "higher": 251
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "neither",
+     "n": 435,
+     "before": 3.0459752624754133,
+     "after": 3.8261290564417285,
+     "higher": 385
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "both",
+     "n": 447,
+     "before": 2.633131881492182,
+     "after": 3.5596325483178903,
+     "higher": 400
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "gained",
+     "n": 203,
+     "before": 1.2638102075040862,
+     "after": 1.7337004124923268,
+     "higher": 193
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "lost",
+     "n": 300,
+     "before": 2.229424881101586,
+     "after": 2.8401604015686575,
+     "higher": 274
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "neither",
+     "n": 548,
+     "before": 4.156810880153188,
+     "after": 5.307968753832755,
+     "higher": 499
+    }
+   ]
+  },
+  {
+   "fold": 3,
+   "seed": 2,
+   "arch": "relu",
+   "arms": {
+    "high": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.006659134029263832,
+       "fitcenter": 0.006653484155145357,
+       "measured": 47,
+       "off": 2,
+       "pre": 4.329729471501576,
+       "own": 1.2567992796315568,
+       "other": 5.340946689601221,
+       "off_without_other": 47
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.006216690290208253,
+       "fitcenter": 0.006209777441389091,
+       "measured": 419,
+       "off": 10,
+       "pre": 4.80667375995205,
+       "own": 1.2568504544402201,
+       "other": 5.81783980324303,
+       "off_without_other": 419
+      },
+      "unused": {
+       "n": 826,
+       "profile": 0.004590854573277332,
+       "fitcenter": 0.0045830353245121256,
+       "measured": 787,
+       "off": 33,
+       "pre": 4.116638042725339,
+       "own": 1.2536541934282892,
+       "other": 5.131000347028251,
+       "off_without_other": 787
+      },
+      "test": {
+       "n": 1498,
+       "profile": 0.006620061785905752,
+       "fitcenter": 0.006609838377598733,
+       "measured": 1375,
+       "off": 39,
+       "pre": 3.1955183723600395,
+       "own": 1.2681989161384106,
+       "other": 4.195335953952828,
+       "off_without_other": 1375
+      }
+     },
+     "offset": -2.2680164977312,
+     "example": 0.0027505175991491405
+    },
+    "low": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.007577487294787136,
+       "fitcenter": 0.007718243683046244,
+       "measured": 47,
+       "off": 0,
+       "pre": 0.838025742094652,
+       "own": 0.039029565562789664,
+       "other": 0.8576130405923774,
+       "off_without_other": 47
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.0053062059006643405,
+       "fitcenter": 0.005438898974509985,
+       "measured": 419,
+       "off": 10,
+       "pre": 0.6612807858515225,
+       "own": 0.039031154782788645,
+       "other": 0.6808664951292487,
+       "off_without_other": 419
+      },
+      "unused": {
+       "n": 826,
+       "profile": 0.005141695528300069,
+       "fitcenter": 0.005270818851816505,
+       "measured": 787,
+       "off": 27,
+       "pre": 0.6468799836768605,
+       "own": 0.03893189575173833,
+       "other": 0.6665649519856368,
+       "off_without_other": 787
+      },
+      "test": {
+       "n": 1498,
+       "profile": 0.007371872857152211,
+       "fitcenter": 0.007514991423287304,
+       "measured": 1375,
+       "off": 17,
+       "pre": 0.6746485103786853,
+       "own": 0.03938357822626497,
+       "other": 0.6938817962129352,
+       "off_without_other": 1375
+      }
+     },
+     "offset": -0.05861686406051479,
+     "example": 0.0031298728555248395
+    },
+    "weighted": {
+     "groups": {
+      "kept": {
+       "n": 50,
+       "profile": 0.2378389408087567,
+       "fitcenter": 0.23744781652918356,
+       "measured": 47,
+       "off": 1,
+       "pre": 5.7968424535981775,
+       "own": 1.5895468070972407,
+       "other": 15.968596570487414,
+       "off_without_other": 47
+      },
+      "omitted": {
+       "n": 450,
+       "profile": 0.0071736873507847534,
+       "fitcenter": 0.007371937440063411,
+       "measured": 419,
+       "off": 397,
+       "pre": -8.707706076744135,
+       "own": 1.5896115308403502,
+       "other": 1.4639833164019906,
+       "off_without_other": 419
+      },
+      "unused": {
+       "n": 826,
+       "profile": 0.007005837188250453,
+       "fitcenter": 0.007200367845322131,
+       "measured": 787,
+       "off": 750,
+       "pre": -8.493792941055391,
+       "own": 1.5855690345018303,
+       "other": 1.6819389484292553,
+       "off_without_other": 787
+      },
+      "test": {
+       "n": 1498,
+       "profile": 0.009273847217855161,
+       "fitcenter": 0.009477709553800171,
+       "measured": 1375,
+       "off": 1263,
+       "pre": -9.255171530011037,
+       "own": 1.6039645873308912,
+       "other": 0.9021648066445473,
+       "off_without_other": 1375
+      }
+     },
+     "offset": -11.761300923986475,
+     "example": 0.005411590910673653
+    }
+   },
+   "transitions": [
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "both",
+     "n": 874,
+     "before": 6.070581379333985,
+     "after": 6.805117957560492,
+     "higher": 860
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "gained",
+     "n": 54,
+     "before": 0.430048729484953,
+     "after": 0.4752992765298598,
+     "higher": 54
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "lost",
+     "n": 322,
+     "before": 2.011297913047298,
+     "after": 2.2096431836407096,
+     "higher": 309
+    },
+    {
+     "start": "high",
+     "family": "logistic",
+     "category": "neither",
+     "n": 248,
+     "before": 1.4049245334205793,
+     "after": 1.5530051222829508,
+     "higher": 243
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "both",
+     "n": 721,
+     "before": 4.534817892994177,
+     "after": 5.0756493694622975,
+     "higher": 700
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "gained",
+     "n": 18,
+     "before": 0.1177300855964802,
+     "after": 0.12993898076069466,
+     "higher": 18
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "lost",
+     "n": 506,
+     "before": 3.5606146091034936,
+     "after": 3.949328013311945,
+     "higher": 496
+    },
+    {
+     "start": "high",
+     "family": "MLP",
+     "category": "neither",
+     "n": 253,
+     "before": 1.703689967592666,
+     "after": 1.8881491764790754,
+     "higher": 252
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "both",
+     "n": 583,
+     "before": 4.153145859301596,
+     "after": 5.34822348457591,
+     "higher": 504
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "gained",
+     "n": 226,
+     "before": 1.3044384275777237,
+     "after": 1.8062512248384728,
+     "higher": 202
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "lost",
+     "n": 345,
+     "before": 3.127271374788755,
+     "after": 3.6838104723634904,
+     "higher": 276
+    },
+    {
+     "start": "low",
+     "family": "logistic",
+     "category": "neither",
+     "n": 344,
+     "before": 2.458209878345936,
+     "after": 3.0539379505691575,
+     "higher": 294
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "both",
+     "n": 478,
+     "before": 3.073012345445286,
+     "after": 3.981986242577527,
+     "higher": 401
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "gained",
+     "n": 201,
+     "before": 1.3664313729391473,
+     "after": 1.8102988999809217,
+     "higher": 179
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "lost",
+     "n": 261,
+     "before": 2.1325760047777065,
+     "after": 2.5015860493168183,
+     "higher": 210
+    },
+    {
+     "start": "low",
+     "family": "MLP",
+     "category": "neither",
+     "n": 558,
+     "before": 4.471045816851873,
+     "after": 5.598351940471764,
+     "higher": 486
+    }
+   ]
+  }
+ ],
+ "source_sha256": {
+  "reproduction_20261118/output/hao/metadata.npz": "0fc9ab44886b2a61b97db9bf74c196109709f574baff26c4e24bfe6b216163fd",
+  "reproduction_20261118/output/hao/log_tcells.npz": "238659b92047e4fedf64c6b0659260e2fe68f1fb8f98d79260ae0446db9addaa",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/split.npz": "bd986a2b9a243b6e51514eccd32b31fb144c9277e71c55f663da221530de5507",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/sample_0_high.npz": "2100888cd8bbb319f131a422ec58e63c263207077a5a626b146a49824d45c785",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/sample_0_low.npz": "bf62f543e7d7050ce995776b494348e395bd4910cada69cf3ef823623dcf59ce",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/sample_0_weighted.npz": "57393d7abbbd7d03a28642c969d2b0593772714546cfb1b6ab9fd2c4a5a31050",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_high/selected.pt": "123b1820769de7a768ccd26c04c8969ebb3c278793d279243739c57b00e39c21",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_high/scale.npz": "f61eee8d554d4626862ffa33b926165a40ba03436d1782285ca1b2eda83c17ee",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_high/model_gdT_logistic.npz": "7e97fe57d22bd94f79803471e97ec822f479d7b36f4f3273b4df7107b5797ac5",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_high/predictions_gdT_logistic.npz": "7f6f48a579570f0c384de57e13373e7410b17119e71066c2d1a12d9ff82bcbe8",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_high/model_gdT_MLP.pt": "4a50d343522a2786bc45b3930fbfd4ca3eb760e00993f6623534143efea735fb",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_high/predictions_gdT_MLP.npz": "14a9082620c6fb0be941364672ef42d5def0c2366a8ad2cce0ae304819bca824",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_low/selected.pt": "f1e4e8241ca94a1085fce2bbc002a1e970183412fea40437bd81808b2c7c242d",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_low/scale.npz": "f5198927f20367443a0f05078588a6c607091c8f617826735189a82cfa3433c9",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_low/model_gdT_logistic.npz": "29e5eae20a4b2fad88177b1e9ce2ba5d62b541d697a1a1c9f9edfc759f882c48",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_low/predictions_gdT_logistic.npz": "2cdbb72d39c099699da9c24c89bfb0c92dea52a6f29e3eee0e74ba41f73f6908",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_low/model_gdT_MLP.pt": "585052fb6eb2cdb0cfaa39fb2ebf65be8e327115351ee8cf3997702efee053d6",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_low/predictions_gdT_MLP.npz": "4febec21237d0603b2b0323a65d1659f2a0b558cb844b100f9323eec7624f92b",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_weighted/selected.pt": "08040f4d0a3975e1bc6fcbce043f6e21868382b541612739972b0dbbc1867c11",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_weighted/scale.npz": "bc8b92db75a74487b1ada9e045207ebab175e8e10893063145ea99bf1376f323",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_weighted/model_gdT_logistic.npz": "8c1d8345a673cb18055b5b9ba0ae9b4f649b418ab437b549c78401f912627078",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_weighted/predictions_gdT_logistic.npz": "07fb392507e9d65fb1dd5721bfc29c567943c48ab96bf95c69d78cea2908ba35",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_weighted/model_gdT_MLP.pt": "5e55d4a4d4bd7404860668ab431510e579b7364cc0cd3e30bfdbb0d38a544e6c",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_0_weighted/predictions_gdT_MLP.npz": "01da9995cbc0cce2d0c9984d1fe5be052d05727a9de7e9fac6d6f801e9fc203d",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/linear_0_high/selected.pt": "2c72c7b80b029f96c4b883911e31545a3e6a6c663daa831e3b0c71a0943f726a",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/linear_0_low/selected.pt": "51cc85154aa2dbdf09ba6207cd2dbbf90066539cd97e57a15aa1bfb6efcb0110",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/linear_0_weighted/selected.pt": "50223ec7ba5153ca98ea7a194f11924033d646936561d77b8d9c11c452e538c5",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/linear_0_high/pca_reference.npz": "b7d245503dc9d0997eb40df502f83ac8651bc641ad239b6f466a7e52498115f7",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/linear_0_low/pca_reference.npz": "bcd5325f393ae2fb15a334008ba3e8f49c785b86f04b9b260c4e9ec83a2d59ba",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/linear_0_weighted/pca_reference.npz": "7c45dd93f021cb84c1cd347fdcf4dc37d037de5b55e6078aa364d49eb5055547",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/sample_1_high.npz": "32b7124c33e9d939f9ba2cc6eb086857b0d73f521f6e65c94a7119c75a9d7108",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/sample_1_low.npz": "723b803e91772804cc626ba25f619a7c4171affe51fbdccfe076001b0fe73c7c",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/sample_1_weighted.npz": "3132a390d8d5d303771b9e10a32baf4092febab887cbaf9dbfd9e45ce19c1ae7",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_high/selected.pt": "b7fd111f47f99d7aa4beedcb2ad7a6d4e5c0ce9fdd3842c673790b5b7f9923e7",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_high/scale.npz": "a71de26300de2cf539fe21c13d3727153d50e0f1118bdaa6c7e799949e8eb38c",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_high/model_gdT_logistic.npz": "6b55935419ec9dc9afa4a058aeb7b60c1918f5895f0106cc655406743b1bc6d5",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_high/predictions_gdT_logistic.npz": "798d4855035e309c9106608a23901debe525cc12d6d68a9185bba452fc761cbd",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_high/model_gdT_MLP.pt": "bd06694761bb5775b8cafb2962e777b3f0f99f0e6da3e785e64964aaf2640143",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_high/predictions_gdT_MLP.npz": "e96efc94e5e34da84d1ed21c4e6fa83873573860efe90a39f1166ec0c95b502a",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_low/selected.pt": "43e956e176f47d6fb93cf990c4192e5a277060d3aa49bd3e10792a72f5ddd3b5",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_low/scale.npz": "e64fa2c4472120a4265776aad45c6fb56c5800b988b5928a8123917636139d22",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_low/model_gdT_logistic.npz": "f94585671202d201616b1a04881131e1d111839260be05c54a296a011cecb022",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_low/predictions_gdT_logistic.npz": "3054e89790d006eb2417bfde6952ed2ee1d2901f76d4eb7cf5a08b9beefef8b4",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_low/model_gdT_MLP.pt": "e2bd91ea33aeabfc94a89fee888cebcc11245c7c220a7904f8269b0d970d1f4b",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_low/predictions_gdT_MLP.npz": "644167f263f7e8cbe6752ff7a15196c69cf2e8e957c0a1b26ec26056522abff9",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_weighted/selected.pt": "1b1fe2d84d7fb6397202a0b75e852489adbd58ec8103f4060870d98d89fd1c08",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_weighted/scale.npz": "095f062f93a9fad34c7e74c3836e633458e455bffb8ce8231f787959670979a3",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_weighted/model_gdT_logistic.npz": "d774402898dbd5e1fe9ff08b9a1317636182baa97e767973d2b150e4e5702265",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_weighted/predictions_gdT_logistic.npz": "4578860efb00a73c79fdff62877dedc6b7ba97f8def7a936425dc3b6dcf11bad",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_weighted/model_gdT_MLP.pt": "0d561a6fb0c217b837c6d2dbfb194a78d65cec0f455ed96bf36b8b26291048a9",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_1_weighted/predictions_gdT_MLP.npz": "e3dbe1c4b3a6c03a02da5d11ada7b9be88412bca9ad4da521786e66f3a4b4fe4",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/sample_2_high.npz": "9328a012cafd75657cfe911e0e8b2aa3394e12ebd6cf39a4db8519a1169be613",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/sample_2_low.npz": "686a4f57daca697fbf95780af194f5dc4cdea7671348181dfd28856e7415bcf7",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/sample_2_weighted.npz": "76194bc265fefb903a19919083c03197e15f43595dac2b977a206bffa940f333",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_high/selected.pt": "76671f88200bd7cf64246735e2512061413287e0c8923ca827e41135cb1233fa",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_high/scale.npz": "9ae78748202d20857222cc79dd98e6efa43c1ac65587af57f6a11a2043d3470e",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_high/model_gdT_logistic.npz": "39a295338058dc9f2cdabaed4f9ba0c4b36da782a35091eb4c67ed2851f16446",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_high/predictions_gdT_logistic.npz": "fcc3ff8ed81c076960503f3476a9f4fba5ac90a5d5f22818f4ce70b90e729555",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_high/model_gdT_MLP.pt": "112094b50936211f6b8003b5383831a323553c2155df10420d3ca699f8242d7c",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_high/predictions_gdT_MLP.npz": "e59fe5ebe5af45fb0c249129e1120cbde640ca360eacfe2db4d3c04d0706c0f0",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_low/selected.pt": "2c7bc116771d2a43418da3d745432aafb128c2c5a0146afcb5821084b2854aa9",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_low/scale.npz": "56f808b097e1eb050d8c621bb94ad3bf04405e629a74750f720245adf50c8714",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_low/model_gdT_logistic.npz": "add1542f663e8b8fe25d36bb92f7859db6829fdcf47a0fa88b7cc5aabf17d1f5",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_low/predictions_gdT_logistic.npz": "951c419a41df3d67aee38186cd77b0f1fa5e1a13b4cd89bfe09896f01dacb32f",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_low/model_gdT_MLP.pt": "04db1b8b26b93533a392d9903449bd6431f87c15ed61f45448451bbef12ff9e6",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_low/predictions_gdT_MLP.npz": "1f65c43645539348f8fac8ceefdabf54df6eb32858d147cbec715f53c4fc50b9",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_weighted/selected.pt": "95608131cc9a2ccd9264f331fe421b503f0ae82bb6ee9b55d0f9deae2fc287ee",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_weighted/scale.npz": "b86c23230e2dd0818ee37798ebedf7e02b93fc93306f624fe548a617237ee908",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_weighted/model_gdT_logistic.npz": "10289de411511a956be29afeea7ee29edfc9e9ccaf382705a9625435189334b0",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_weighted/predictions_gdT_logistic.npz": "62cd1667785f40dce6444532797cccf4613a370339eb8e79231eec4c08d7da3c",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_weighted/model_gdT_MLP.pt": "f283df99ada4577da0c799d969b683e140ee8356706d2e792f7493718e16cc63",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold0/relu_2_weighted/predictions_gdT_MLP.npz": "0e810b78bafd300a6a6024809e3bbbf5415a803387850ffcd5021819892acdca",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/split.npz": "998873b9fc7eed5ab533b12a9b4600cecf184bbd8915b56db54577f84b4f955a",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/sample_0_high.npz": "409e320072ce81aa74d2a9509c0333f100d285bee993877752c4f0d5545a8ef1",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/sample_0_low.npz": "d68eff2a2107aa0b5fbf22b2e4bf77da14338add8886dc997e5bc796c9e85606",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/sample_0_weighted.npz": "b2ccfcea4c522ae8769710592fdf3cc1b5f57a19608f80f4169868f0b6abd276",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_high/selected.pt": "11a59bfbe174a9cfc17532391fa97e8afbd8abfbcdeafe0e53c88105c3b3480b",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_high/scale.npz": "be2d9e7a69ee66429e921e14c3ca1d9005ebc7929318bab4df8c68871679b9ce",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_high/model_gdT_logistic.npz": "78950e22d61b970c2282e43e260cc94ee691b964b49bb818cf672cdeae9df870",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_high/predictions_gdT_logistic.npz": "87b2f9ffa923c51b5cdc9d7830d2385ea6bab1b1b7a3a835c4a0f8043e0ca2a3",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_high/model_gdT_MLP.pt": "ddff0bcb29743ae1630302664e35b3925bf534f0cbdcceaefef911b9904e90a0",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_high/predictions_gdT_MLP.npz": "8a3859c7313646ead00f4c095ea2b6583f8e4acf190db18d219a524296cc9927",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_low/selected.pt": "4cc46a3db2822c02fb9595be8ee632f914bda12fd0af5a61a7b4ec5af9188dd1",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_low/scale.npz": "79715e759f7fe14c344c72cbfbb011c9823a9960bee39fcae26c2579465b04c6",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_low/model_gdT_logistic.npz": "8a159807470e2d0673f8729070fb8b64e9d47fc0a23954e9b46eef03c3c94565",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_low/predictions_gdT_logistic.npz": "223790608d4470fac70c22256f0f0828579959246d22d964e65340c556ea2d41",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_low/model_gdT_MLP.pt": "2a74c948ce50efda4fd7ee6aa6e9c49c6eea41769c3f2f260e2b987487798c56",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_low/predictions_gdT_MLP.npz": "0271e270d58337e84d7566b6e8f6c5210b5c64e0516ee9714d5fb84d5abc2181",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_weighted/selected.pt": "0bc50cedbf566d3fe061af8846c689b4a96f2bff9df581e11503eb4aef6136e0",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_weighted/scale.npz": "b8936f1637f9533c2a85f9de877c5719c2ade9e60d0fa90ad4c516d1f1e70e3a",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_weighted/model_gdT_logistic.npz": "439f7be30d0bd303331d91653a8b1a98ac97f1e49aaed78394c8ec7d50e6d223",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_weighted/predictions_gdT_logistic.npz": "f45a8abc0bff3300d9be33d994586de96e386eeb17bd5aa41145ee75119029aa",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_weighted/model_gdT_MLP.pt": "52ed2464509c2967d03dd025f5c7005321d16b7bc160fa6a677ad839332fad77",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_0_weighted/predictions_gdT_MLP.npz": "53a3e1a88a74c1a26b6f05535b4187dad0c2fa02929254734829414b6596f721",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/linear_0_high/selected.pt": "cf541edf72cdd31fe661e60270b2672ad1c3f937e76d8642bb1d0253e64706ee",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/linear_0_low/selected.pt": "9fc4c059ab9dbc8c793529b5d52b9161cbac24cc55a933a024164bd7b0ebe376",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/linear_0_weighted/selected.pt": "d821c50328c99d1ace0d1bcbbb9b75c1f0c9d434f43fd93d40b72252a84ec99f",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/linear_0_high/pca_reference.npz": "560bf5ea282ba2a26323b58dde9a6fc412db18bfd69578b265b5bbb574b27352",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/linear_0_low/pca_reference.npz": "551cc16a5738115cbf70a7490c58f9171ea61a949963ac142e6a0afcea2026fb",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/linear_0_weighted/pca_reference.npz": "71e392130d7d8e4ea762056f103be105114c8640f8ab1d8cc3eb83aae437373f",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/sample_1_high.npz": "e613bceadbefec34b5bebd9348c16dab545d242d19878f8d32ca2471e4363d78",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/sample_1_low.npz": "1c63ad7d08dc0c3ee35d4b0951f156220e372554a602721b2005d2afbfea07c4",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/sample_1_weighted.npz": "1c7fc681d5fd1b41049c97717f2fdba4dbc05fc20a2f49c9e366be058d4955af",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_high/selected.pt": "e79ef1992a5ac3bb7bcf195a7a5d1f06550e3b86d319fd86fd7280702ae126eb",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_high/scale.npz": "5731817d58e4e8615c14dd842af197fb50942cb34d69cf73532a9af573882950",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_high/model_gdT_logistic.npz": "af62f5de50c0a8a4b4445234097b8ee84eeafbc29bd523c46dbcf095ba76f209",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_high/predictions_gdT_logistic.npz": "adf6f4517aadb9f981f70610c0e3b6e531b2ba82fa621e53f63319394781fa0f",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_high/model_gdT_MLP.pt": "5fcad3ae47bd0e0dbdacced2f388227d558029545c754195fe8e758b17abaa76",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_high/predictions_gdT_MLP.npz": "374a432a753a12fb44d8ec94b12ae3b16c28877b52ffcd0321e0ac353f197819",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_low/selected.pt": "adb777b7fd6e3fa64bf690c469e9cf9ac23233089fc40095ce6ad49a02e9e004",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_low/scale.npz": "77b1c71c53038de051469e083a72919f06a4cbff5a28cb7a476b4b618d66e4db",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_low/model_gdT_logistic.npz": "28b5dea4cbbf045399540ac4568ce3ce0de66c7b674f6f180c96e0feb9a0c32e",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_low/predictions_gdT_logistic.npz": "20ef66d8304047d825e2e952304f17aab73a41f2f0777e0c422267f99ff06c1d",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_low/model_gdT_MLP.pt": "1fb40bf02e99df5c9a2d5491c69841e0c7f5c144809d96846010aaa68da662c0",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_low/predictions_gdT_MLP.npz": "9d175928817861175e7290cf15f5d49b113cc59db51076867ecd38328711bce1",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_weighted/selected.pt": "3e14dc348e0e3155415d3aa559aca7d22a5845ab4f94fd81f093186f14a1a109",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_weighted/scale.npz": "d1544f8d8cd3ad5564cc6309a125bbaf7ea9f4aad090caf7017a1100f196e375",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_weighted/model_gdT_logistic.npz": "36cc7656239ff6595ef6d3502b1354cb955f166ca466825fdf3a664910429cf3",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_weighted/predictions_gdT_logistic.npz": "e4c9657e0e01304fd3d5fd337b1c8dd4e0b825d45ebee12c64740972687ba0cc",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_weighted/model_gdT_MLP.pt": "1da3becfa32c390c0d3d0871a3ce4ea8b9a8835c905ccb0eccc679eda4847929",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_1_weighted/predictions_gdT_MLP.npz": "e5514de61f23fd04d3ad3a01c0eba0e50e771a2b265487be2f21c28e3fcdeba4",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/sample_2_high.npz": "6037eb0f417602ad32bc92cf9a97208255bd0dd85009ed7df6fa53187aef17fd",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/sample_2_low.npz": "5e52680adc06ed6fbef5a522f7e925c7ef167a4760608b7b8ab2f6e13003c987",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/sample_2_weighted.npz": "c3646bfeb47302e094998be5ce9d13db5c16cc7e3ff7a68760425ab8be717f14",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_high/selected.pt": "0f5d71c27a8c8806c679e9bd282bbe5531647b4c9acccc1761db424d19f5e6d3",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_high/scale.npz": "f6e10c82a09e9f9be10f568c9215d11a8f77363bdcb07e7ba230c70cfc97d40c",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_high/model_gdT_logistic.npz": "4574ab28ac0c1bdd23405df1e03272f8a4edf16b8ca3c6aec62c0f1fe01121b4",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_high/predictions_gdT_logistic.npz": "79dc11a42351efdfdc3e0956ae1b3dd109660e60f4751b376a2502116b4a1633",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_high/model_gdT_MLP.pt": "27d5dbfd0b1959890ed77be54d9c3f28cf8bc307f9a0d533858de5bee3de8059",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_high/predictions_gdT_MLP.npz": "0871e2c3ca89d22a8c3330549398501c408f7db3d465b362a832a158f67bb541",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_low/selected.pt": "f793a4623b019919872e72dc9204d99b639027c2ccf1a92f8df4cb6098face89",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_low/scale.npz": "321d5a75cc3d7861fe81f0fa8c347231f07c10e4393203b7bdefa9666b182f63",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_low/model_gdT_logistic.npz": "0dbc26b05ebebeef6d31d734124ce845daa2603c71f6cd3f1ef7f415c06c93c4",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_low/predictions_gdT_logistic.npz": "29988b63e99fc729066412a0223e1880754e4a9482ea157dd83aac8274acaa06",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_low/model_gdT_MLP.pt": "5ece9b52ca34bc8538bd648cd88a103522bc6230f7e025cdc5f6c0983d828632",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_low/predictions_gdT_MLP.npz": "c8964b16d7114c763808ed5130fd8c0d8f55a5220a2775d957b8e68d47a76e90",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_weighted/selected.pt": "02e6d2919ed452d4dfc811efedbce1ae302107dea4747d2651f401206e765678",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_weighted/scale.npz": "5672067d35b05e4449967d658f9cbabf5c8ba5a0c086d8400670837fb34a519e",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_weighted/model_gdT_logistic.npz": "916d05132d1c5189b7557b013ebb62452d4de30dd9825d4231b68a2a974d5347",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_weighted/predictions_gdT_logistic.npz": "417f2b6b9d93dbadbf0b76f6ccdf7477077a7e2d99bde0f04eeb2f8bff6d3afb",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_weighted/model_gdT_MLP.pt": "e807c1148e6a70273fead95cf075ce2cbf4700247a20bc4abc893a671bb22716",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold1/relu_2_weighted/predictions_gdT_MLP.npz": "d9be5b2b8e295384f3486bba3b6e1cc6d8599dc62fc048fb8fd599d9b97f2d82",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/split.npz": "e22065a70bdb93c6902992ae734e433b2dbad64bf1868c3b82ac170d7e635603",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/sample_0_high.npz": "e4df8ffc572200bc470f9dbb638b286c071d3c49540f1f187d966c68cf215278",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/sample_0_low.npz": "20f2c21c52d73e45aa9c7d78f77172ac1e6dd1d851fe04068a63f78404338093",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/sample_0_weighted.npz": "cdaa49ce823d6eb3d55b0141c12002a30d65dbaa5ec095c3ac9909e1931fcb01",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_high/selected.pt": "a8b29c527b892b1f457042c7c43597ec55deaa09f98d8c2bbb5b09259ed51e2c",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_high/scale.npz": "1f8f9decc2a454b4a453dd1cfd73356751491d9459854473560b73c85c396174",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_high/model_gdT_logistic.npz": "c10c8c7f4f33ff620cf1fb5c3f246562d3283c6d53e29e13f9c6afcb4011c148",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_high/predictions_gdT_logistic.npz": "b65002784607d9c1e8b6559e55c4af87d3986150fabc9c1999e6717678815bf6",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_high/model_gdT_MLP.pt": "c811ff7276af016fb3c356f50d9d316d41fac4440ad691dc351343510ac06013",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_high/predictions_gdT_MLP.npz": "ab011969b8e3f496044f143e9d0bce69106342cfbc13aa6ccecb1044589bec12",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_low/selected.pt": "b61989f03d31e44ae1f84a505d3feadb062d53ab26334d0abde480518d57019f",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_low/scale.npz": "752d2b33759987fd844d37044dcc8b566488b7a6bb9dc255f419694dd86d4602",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_low/model_gdT_logistic.npz": "9d580c6a45c101c0226a0748dd86a6192fae5f68515e1a20e0b163d7acd56431",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_low/predictions_gdT_logistic.npz": "48d32355b1406fb9c5c94866564cf4ad01aca5c045d7eab668b4a8cdbb1afa07",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_low/model_gdT_MLP.pt": "85ba75214076ef63a79993d599f3768f805ddd9d784196a0b2bad4ec0a51110a",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_low/predictions_gdT_MLP.npz": "58e77656173f2bab49bb0ff3a736cc9688b70c70cc0dd85bdbc8769dbe773777",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_weighted/selected.pt": "ad7a96495086962fc39d06e16867fc3d8d893dfd637e153d12511ed2ca47ce75",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_weighted/scale.npz": "d9d9d2beeee021c5f692937a6851609dfe8c9887c471ed1c70f56471c1fe774f",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_weighted/model_gdT_logistic.npz": "936b62ff1c7a5878ebc3a41a1f0b9af487d6479ef652ecd84021d3c8c1288e1c",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_weighted/predictions_gdT_logistic.npz": "c39dfdf05b505dbdcc7f75963583c6a8914a07c8087a71bca109b46cbaa11fdd",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_weighted/model_gdT_MLP.pt": "ee36807457b0d1beeb7af1e3bb6a60e87d71403fcc333a24d6d4a279d9985774",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_0_weighted/predictions_gdT_MLP.npz": "2746ed33860c8f4b403d84587a9bcec5319785aa553222641c836194e948cacb",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/linear_0_high/selected.pt": "72354eff2f5178e3645fbcab953609a6a57ade40e203bbdd1e1036da27c6e4f5",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/linear_0_low/selected.pt": "23192ecfb03d880b1afa24e3cd6da1566bbcf20e4eb17ebebfbce751cdac8a48",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/linear_0_weighted/selected.pt": "8ce155a82c05c4b57b62800b570ee3be685a08db7267757e0792ef22bd2b5c9d",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/linear_0_high/pca_reference.npz": "6fb87879f94d0b6d0e2c912288aaedb62319606475182cb33e27c8d378fa54d9",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/linear_0_low/pca_reference.npz": "83d01a1c00e25eae6c2f8270c081f9a6f78b5e7aa6d8e8fd0cae71aff2fdfc4c",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/linear_0_weighted/pca_reference.npz": "a328f49c998f8c44e241801c5b0c421bc3c874e67d84fb96d6751bc4308fd444",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/sample_1_high.npz": "93a18bc322c2273e536b0a6a5063d95908b33550c8441ec15745eacc826afbf4",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/sample_1_low.npz": "d681a105c02f1489388578c5f22b320b54bf3bee7ff2d2b19b464fc95c5c09f6",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/sample_1_weighted.npz": "22c3b6bc460ba00ee7ea8bfe22330c997d934ed41b6446005288ed0948956efd",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_high/selected.pt": "be6c71fbad0d240e189055f5a16260fd0ca23f6c055a979b9ba4dd81f53e8f56",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_high/scale.npz": "0b0d8c09adc01b16667f6b1b870f7a89c342c01852b467c193f3d624efc2927a",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_high/model_gdT_logistic.npz": "033fa141a5ddca6eb3ce22b24868b8ccc6030d87adc3cf6f96e4d896ea8044e4",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_high/predictions_gdT_logistic.npz": "eef797b0a1577b44e3912f1f000f6e43c89c96961d611a425e8a582e89d44f8a",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_high/model_gdT_MLP.pt": "84f8dc8e4989d7b1fdc5f808806d562156206a84de7f921acf8b6965b2d85f09",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_high/predictions_gdT_MLP.npz": "a3a96e18e6426c60388678e871e24433ff6d10ad5fa94e7a21bc805c456a51fa",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_low/selected.pt": "e192d73b6a0eacef1e3512685bbcca0220f842df46ccaeef725c188aca995760",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_low/scale.npz": "2dfc29cedddce307a71913ef5541f0f44121c96b72c205ed709c57390fb40a55",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_low/model_gdT_logistic.npz": "29a90b265446f16df20070aec55dd155192460cb2fcf7c6e8a53af93f3dc7cde",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_low/predictions_gdT_logistic.npz": "cf64c7ba097ca283c926b6e9713c0d9c4fa93cc8daf532188826716757e7dcfb",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_low/model_gdT_MLP.pt": "4e142828f482c22a8ca94b66574e6fa1848d9a1f784e2c47ab18b678b4322e1e",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_low/predictions_gdT_MLP.npz": "8d3535684ed72af12502c7990f43b6ce1c6aaa2d4861b400ec5903bcfe55a6b4",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_weighted/selected.pt": "d40de26ad5f073cef5633ccbc17ce7f057571da14e2fef722d21691592b9f31c",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_weighted/scale.npz": "d39de1c386d1efb10df980c74612307574963917bb71f89c03950f1c22e05563",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_weighted/model_gdT_logistic.npz": "580a2e7fc7edc34487550cd9155ef4e2c18caf0b925a767b28bd2bbbd5e73779",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_weighted/predictions_gdT_logistic.npz": "3d0145ee3991e6f7d3242996cc94d1d5f0c7ad072bc304aca0af32de18289f99",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_weighted/model_gdT_MLP.pt": "e73373568e635fd078fbcdb11567ce5dea45d874de4e413d307a06b89c051a31",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_1_weighted/predictions_gdT_MLP.npz": "3ee490a046e25c6c0714137669cd8293938db59b9cf34d02688ad018a815409a",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/sample_2_high.npz": "216b8122d5d9cad2b44a208c0865b487b9b14b0a2292ec127205d12e77033911",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/sample_2_low.npz": "eea6ab7e96146ef6be0f3bcdac28bc7a771191d5df1d123cf82472fadf64c231",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/sample_2_weighted.npz": "e99142b61c5649a0a52b7e251732836a8cac4fede5cb8cba39f0b50aba1fcfa3",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_high/selected.pt": "6ca7c69f1322d303163868f8a052ff41d7540708c7608de0aa96198761f372c4",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_high/scale.npz": "36bca4641b4c87ee55d6c0c9ee6777004c55c3fb087a45b34033e26eeb590e4e",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_high/model_gdT_logistic.npz": "806cd245943dceee1320b883ad1f4db697048dc1228b188dedc4963034f34c7b",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_high/predictions_gdT_logistic.npz": "3082011cce2c7b497d2810c0539e6febe0fc1df0f02e832d30656887706c58d1",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_high/model_gdT_MLP.pt": "69b631fffabd1d6ad0d3505c6afd9ec1e65563484134569f28107e8fea79ed57",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_high/predictions_gdT_MLP.npz": "b4e2f75172c8dfa5a0c152b7cf92d4c7749197699df432584783f88f834f1f7e",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_low/selected.pt": "1312cb7ece7ad6cbe10d8235fbb844c619e79ed0fc8ba8e873228ed02762b974",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_low/scale.npz": "2d57df08c00730dcafcc42a3770aea18a6598b8ac2c3f829f3e78e2a82c42429",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_low/model_gdT_logistic.npz": "4fe9046cb10d2f6a45b5283cb1877153ddfca7756c546349dd0dc159ce830dfb",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_low/predictions_gdT_logistic.npz": "bb704f43200be4802c337aa017a5faf4cd1f39c0e887d85095c7703aef6f77f7",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_low/model_gdT_MLP.pt": "61d73116aa9cf52291910333eb539a4305546e510194569d5358bdf94359e979",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_low/predictions_gdT_MLP.npz": "13e9776886530912a1d5786e98e960f97025052749967b03bcb3f71640372cbe",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_weighted/selected.pt": "f0191fa1936b744da84c8e86df3e72fd63dca360d5bd93cd65bf7b51c0311912",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_weighted/scale.npz": "550f659515c79e5539bbb755bc83cd063374e35b7ece521997ad36d1e827e77e",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_weighted/model_gdT_logistic.npz": "0c3363d33ec38f6c181a5b5b0e8b414f5e25bf941397a8082263f149adbee69d",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_weighted/predictions_gdT_logistic.npz": "ac460d95d94f1ce92c75da0d24ace639ef7dabfa85a7c299b0c6d010c78039c7",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_weighted/model_gdT_MLP.pt": "8e84c6248364fd0330c87bc5f24868427cd1d9c3bbaa362a81c36cbc99ad0080",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold2/relu_2_weighted/predictions_gdT_MLP.npz": "0a0b80cfdc0a49dd0aaa84061218a9548b641acdc78f9b26f50fe11e580f5673",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/split.npz": "d5e81a77d29c88c4443c029b3e3113de0b4e3b201cc34e0688b601475ba5c7b8",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/sample_0_high.npz": "2ebdb1223e5c32a049bf994b76eb8fc089747bb6cb9b99503b279ffbb2a1f817",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/sample_0_low.npz": "a6e4696aba795c6aee1e2dc0f36fc54678224db299d165b2f164b097435b130f",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/sample_0_weighted.npz": "84e10f30f27fd2cad6b9027012cba3fc4d3d316fa91373a8f3f7f838f21a443d",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_high/selected.pt": "4f43b4f518ea1f8006fe80be60bacd3d941e7f7d51cb338eb94916df6f4b47de",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_high/scale.npz": "eedbb887b25f60f0546f6aaea786bc806bbbb24cb93bd8e6744c633d6b88d17e",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_high/model_gdT_logistic.npz": "7c3fccd83d59cbf3dcb1f733ea737dc447d03a6c0bca0ba1563bbf52ff192293",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_high/predictions_gdT_logistic.npz": "86cfc0a939b3fa48be0561e1b2f5ffb78a30346314cb715c782132460c12c850",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_high/model_gdT_MLP.pt": "df4bad455a18057a7a8c3df938a49cb484e386de37611d4b4986a5e6365e8c19",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_high/predictions_gdT_MLP.npz": "f0daf8e08d99f922de0c115e0fa32f3a793e6156d0f3ede4aafd678106717b77",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_low/selected.pt": "18805e13fbadf5c552263f6f890024fcea3b946a80bd1dc68c873cab811d22fe",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_low/scale.npz": "e5e9ea62d63c98d74ba8894b9e86e5e2277a500ee7f2a38b9b5efe7192b854a2",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_low/model_gdT_logistic.npz": "e5aab69e85835180b1bb0759a94c23b60e959ebc643ca63976d239f8ce82b410",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_low/predictions_gdT_logistic.npz": "0e33863211bd16b893db74e84e01f55ece75f6c6861a239217b74c240d36405c",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_low/model_gdT_MLP.pt": "c165eb8bc0a5382f890bff66f13aaafb84372801843717ff25a98d0f9e3804ca",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_low/predictions_gdT_MLP.npz": "4c37be101aea6388ce79562073fbb220a4d78cfe5360a1fcfc816522823fe49d",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_weighted/selected.pt": "9636be18dc2baa5c939e4be49461f90f670cd2759f63aafb884f2f0ae579418d",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_weighted/scale.npz": "f82752683a11cdca2ffb8d477c4b376e1213efa5c2cf41549d5fbd32a06cb3a0",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_weighted/model_gdT_logistic.npz": "101236b85d31e894c57d34c6bca238633d3a39def6ad02c3558111a03f4cf229",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_weighted/predictions_gdT_logistic.npz": "c9c428b0d669fa7d96d4c2bc050cc3c95983b855e374d58602a97f3fb6a35551",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_weighted/model_gdT_MLP.pt": "e3395f130e0db24d3e552cbc15902e2b909532066d7c440288fc802b00c754d5",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_0_weighted/predictions_gdT_MLP.npz": "979dfaa90b80770f9680b935aa426742949cc7d2a2b238e746a926336e3a82fd",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/linear_0_high/selected.pt": "824659aad609969de6c0176a8342bc004d13e3fb7a5a028ffdfb7d4d161f378f",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/linear_0_low/selected.pt": "19c9d904f4ecb4f1c9a3eff88376487bc05017e9ca20bc5b739a3214cef4a372",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/linear_0_weighted/selected.pt": "af0a475b606467dc01e8aada2d10072e3ecbc20f43184e904b44fcd67293a025",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/linear_0_high/pca_reference.npz": "912cb7a7e1f8788e2ff628957060b908449de694889a6bcfd5a05253d990cc3b",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/linear_0_low/pca_reference.npz": "3bba0735d998c80472687de36e1b00d33f5c3212e4ec07762c4a94fa2b7f69eb",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/linear_0_weighted/pca_reference.npz": "811c48b018e1c3b7ca3b52fd2d02c3c1687ec5c1ea1887c3457eb016a178c373",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/sample_1_high.npz": "aa3cf79eaa1f28de31d93eef2d0c439e7f93b2efadd7bffcc5ff780d34c09d03",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/sample_1_low.npz": "2b22b1c710f8423a328b3c233f119f91c90d5ad5feab3f7087dfffdeb53427e2",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/sample_1_weighted.npz": "a4c65263b04b4b986c34849a092d6e83b22f80c8aa28f4b8a4dedef1bf3c25f2",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_high/selected.pt": "ffa9cf971e71c513c551f2fa09d30932302b2e427e95216b37e8e1dcebdaae43",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_high/scale.npz": "03fff26359ae7674497ad2df86d407dcfb225d931adce30f7a43aa192faab42e",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_high/model_gdT_logistic.npz": "598b9d7a331b7fd5516ce0b525a565dafe922aecc2e1713abc857e4e0133e19d",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_high/predictions_gdT_logistic.npz": "0077d8af84b8dd7a1896e500025f67c1307b9890d01e7793da7a650b47ed0e6a",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_high/model_gdT_MLP.pt": "17b456d78bf998750dc8857f3639ad0acd0e2b57eb3ad5cdff4d727242c13148",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_high/predictions_gdT_MLP.npz": "73ecff7f2acd5cf709675a379327d3d2a19c0ddff60ce218178e98a303eeda7e",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_low/selected.pt": "59da2578a8c97a6dadf12bcc1d7247be5a44aa4b516278666d021c7ddba38639",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_low/scale.npz": "53380e69f55a872354783ff4522a907cedc5a440d9b346bd9f3ea7c9a79ae292",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_low/model_gdT_logistic.npz": "e8808d0c9d17854d68f0ca6ba84fdad4ff94035126a194a2e1803fcd50ec87b6",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_low/predictions_gdT_logistic.npz": "c5f6636c481a07e4527c7f67f6fdb4e778d0ea3a9738409855105d3c532f4675",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_low/model_gdT_MLP.pt": "3ef57cfefbbf7d73974a3ec23eb4081141b300db68deb518754d0ff1edac5c1a",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_low/predictions_gdT_MLP.npz": "1222110d5b484af5f007243981c84ffe57e3ebc97892861f91e23a16096dd056",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_weighted/selected.pt": "12ad06e77ea2b92b2bd1f5db9a3dd403b66779732e7da4fdff2d42f6fe951acd",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_weighted/scale.npz": "8cd52ee4a89822759231c289d5160231113bbbfeb354c5e51f0377e55597ebbc",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_weighted/model_gdT_logistic.npz": "96067473db2a4568f7209eb5ea5ea4cc9174d179e925e6e32640889a3fcfc1a8",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_weighted/predictions_gdT_logistic.npz": "d8db3e697af68a5f979ba2a0ff18567e717c4d8d32758b582fea755134f8793f",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_weighted/model_gdT_MLP.pt": "c6d8685376aeb97bdcfe9af9b15234e88eba3e1c1de54a8dd9aa1ec655f8f15f",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_1_weighted/predictions_gdT_MLP.npz": "fc8657982f67a881abc77be9876966b8a47d992026fffb58c857dbf0b31277d8",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/sample_2_high.npz": "f53c5f6596c68e07662a5990b9e59515c215dbece20ea7f8f34c9a7812fbf0d9",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/sample_2_low.npz": "eb2eca81dacce8bae836b5a0e5f74479c38498b5a5f5642faf63625acf292722",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/sample_2_weighted.npz": "ad8be23bf87012934bf39e4799f942d779c74f36798c9a96ce264237688b8ae8",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_high/selected.pt": "9dfaac7fe188dbd148879891ba7614b3674dd8bed4742eb0616beaa8b06588a7",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_high/scale.npz": "e82d5fbee52ea03c3183b1c1e6fcba0febb934ac5a9e9640483d725505c35442",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_high/model_gdT_logistic.npz": "e051d1f017d124096599af3dc0e72de22848049878a0e2f3dee0aae448d2cecc",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_high/predictions_gdT_logistic.npz": "633de73c3bae9c08b58be89ce40dbad8631d0c99245e333427b8f6b6ad4fcc4d",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_high/model_gdT_MLP.pt": "a1dc7025de8d8001344c2343dc535765fb0dc06fb97cbbe39179e4c6b2b58647",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_high/predictions_gdT_MLP.npz": "2c4a53a0a0e0655fdcc810b1823c99f3bd72131cc79891474f192f6f22c7848a",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_low/selected.pt": "53bcd00fcf7e2294f4b81ac10a4cc9451de52aa698b7f9c87793be5284899474",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_low/scale.npz": "ff8f0a8eaa6af23bd181b6f614091a23d730cdef95dbc51aa7109a004a119dce",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_low/model_gdT_logistic.npz": "8997b6b0201529cd9e71ecd51f70b67ecc6ca315be10f2e85a87b5929a72f294",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_low/predictions_gdT_logistic.npz": "f21cc9e729d8da1657d4c80f42928fce34901419c8ef6e5d24b2886c5509dab2",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_low/model_gdT_MLP.pt": "580ac05754e2f2d5ff43952b084a0b1c174d8bcd0704674a5db53b5b644fab23",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_low/predictions_gdT_MLP.npz": "7eaea9554d872f04edac8de5c4c6065e77c848a95ec3cc165239040f001089fb",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_weighted/selected.pt": "546007852a7d9474a8467f6b1b4f64549f467342344e4b730f7b7d76fb097300",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_weighted/scale.npz": "e629069c0f5fcddb6c2590ac1fdf7ef7cec0342cd79928c75270c736ea4e2458",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_weighted/model_gdT_logistic.npz": "d8aebb51f50591eb22a3acc18fd27b6081239cec54453156136445173500d889",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_weighted/predictions_gdT_logistic.npz": "d43d4f2ce3d9786f027b4974e61a75c559a62cff48a239ec3f7305c99bc7f409",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_weighted/model_gdT_MLP.pt": "32adeec3fa4d167c27d33d55de9aea6251e1331286c7304f0cee7dd274cb699d",
+  "reproduction_20261118/output/hao/rarity_mechanism/fold3/relu_2_weighted/predictions_gdT_MLP.npz": "212c325f171cdba25c736195926d396897baac9a98ca082f662a252b47e8eb2a"
+ },
+ "paired_sha256": "4321f0f29374678cd04a84af59663c84d0fcec172db61c97ac535ca4ea9ba6ff",
+ "script_sha256": "5de7a380ced6ac1003b13a8091b50e2dfe8402c2ce8e4224a04f1a81f61942f3"
+}

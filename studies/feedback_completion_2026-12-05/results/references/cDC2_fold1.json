@@ -1,0 +1,181 @@
+{
+  "pop": "cDC2",
+  "fold": 1,
+  "draw": null,
+  "representation": "all_genes",
+  "condition": "all_genes",
+  "d": 13953,
+  "selection": {
+    "C": 0.001,
+    "validation_loss": 0.015568422497066164,
+    "iterations": 58,
+    "grid": {
+      "0.001": 0.015568422497066164
+    },
+    "warnings": [],
+    "reused_selected_C": true
+  },
+  "AP": 0.6687819775215351,
+  "AP_by_group": {
+    "s2d4": 0.5688888594547553,
+    "s2d5": 0.7686750955883148
+  },
+  "thresholds": {
+    "0.01": {
+      "threshold": 0.03661364378400204,
+      "validation_false_positives_allowed": 224,
+      "validation": {
+        "TP": 73,
+        "FN": 35,
+        "FP": 224,
+        "TN": 22176,
+        "positives": 108,
+        "negatives": 22400,
+        "recall": 0.6759259259259259,
+        "precision": 0.24579124579124578,
+        "FPR": 0.01
+      },
+      "test": {
+        "TP": 77,
+        "FN": 12,
+        "FP": 81,
+        "TN": 14536,
+        "positives": 89,
+        "negatives": 14617,
+        "recall": 0.8651685393258427,
+        "precision": 0.4873417721518987,
+        "FPR": 0.0055414927823766846
+      },
+      "validation_by_group": {
+        "s3d6": {
+          "TP": 21,
+          "FN": 17,
+          "FP": 114,
+          "TN": 10883,
+          "positives": 38,
+          "negatives": 10997,
+          "recall": 0.5526315789473685,
+          "precision": 0.15555555555555556,
+          "FPR": 0.01036646358097663
+        },
+        "s3d7": {
+          "TP": 52,
+          "FN": 18,
+          "FP": 110,
+          "TN": 11293,
+          "positives": 70,
+          "negatives": 11403,
+          "recall": 0.7428571428571429,
+          "precision": 0.32098765432098764,
+          "FPR": 0.00964658423221959
+        }
+      },
+      "test_by_group": {
+        "s2d4": {
+          "TP": 26,
+          "FN": 3,
+          "FP": 56,
+          "TN": 5499,
+          "positives": 29,
+          "negatives": 5555,
+          "recall": 0.896551724137931,
+          "precision": 0.3170731707317073,
+          "FPR": 0.010081008100810081
+        },
+        "s2d5": {
+          "TP": 51,
+          "FN": 9,
+          "FP": 25,
+          "TN": 9037,
+          "positives": 60,
+          "negatives": 9062,
+          "recall": 0.85,
+          "precision": 0.6710526315789473,
+          "FPR": 0.002758772897815052
+        }
+      }
+    },
+    "0.001": {
+      "threshold": 0.2304099472202633,
+      "validation_false_positives_allowed": 22,
+      "validation": {
+        "TP": 16,
+        "FN": 92,
+        "FP": 22,
+        "TN": 22378,
+        "positives": 108,
+        "negatives": 22400,
+        "recall": 0.14814814814814814,
+        "precision": 0.42105263157894735,
+        "FPR": 0.0009821428571428572
+      },
+      "test": {
+        "TP": 27,
+        "FN": 62,
+        "FP": 19,
+        "TN": 14598,
+        "positives": 89,
+        "negatives": 14617,
+        "recall": 0.30337078651685395,
+        "precision": 0.5869565217391305,
+        "FPR": 0.001299856331668605
+      },
+      "validation_by_group": {
+        "s3d6": {
+          "TP": 6,
+          "FN": 32,
+          "FP": 11,
+          "TN": 10986,
+          "positives": 38,
+          "negatives": 10997,
+          "recall": 0.15789473684210525,
+          "precision": 0.35294117647058826,
+          "FPR": 0.0010002728016731835
+        },
+        "s3d7": {
+          "TP": 10,
+          "FN": 60,
+          "FP": 11,
+          "TN": 11392,
+          "positives": 70,
+          "negatives": 11403,
+          "recall": 0.14285714285714285,
+          "precision": 0.47619047619047616,
+          "FPR": 0.0009646584232219592
+        }
+      },
+      "test_by_group": {
+        "s2d4": {
+          "TP": 17,
+          "FN": 12,
+          "FP": 18,
+          "TN": 5537,
+          "positives": 29,
+          "negatives": 5555,
+          "recall": 0.5862068965517241,
+          "precision": 0.4857142857142857,
+          "FPR": 0.0032403240324032404
+        },
+        "s2d5": {
+          "TP": 10,
+          "FN": 50,
+          "FP": 1,
+          "TN": 9061,
+          "positives": 60,
+          "negatives": 9062,
+          "recall": 0.16666666666666666,
+          "precision": 0.9090909090909091,
+          "FPR": 0.00011035091591260208
+        }
+      }
+    }
+  },
+  "old_AP": 0.6687819775215351,
+  "AP_replay_difference": 0.0,
+  "predictions": "predictions/references/cDC2_fold1.npz",
+  "prediction_sha256": "06c0373d9f2e3b6b1c1ae1c8ec0ad44ea2e2b38a821029e6f9e3277f4026e3e2",
+  "complete": true,
+  "seconds": 25.485125611070544,
+  "utc": "2026-12-05T20:01:15.697102+00:00",
+  "old_reference_sha256": "59d83305c00049d5e93b13ed43998e897e9f5c87dce6e188af626ffe87227af7"
+}

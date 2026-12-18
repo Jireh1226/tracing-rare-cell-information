@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "norm_change_without_angle_change": {
+    "original_D": 0.5,
+    "rescaled_D": 0.009900990099009905,
+    "original_cosine": 0.7071067811865475,
+    "rescaled_cosine": 0.7071067811865475
+  },
+  "exact_linear_pooling": {
+    "D": 0.5,
+    "reconstruction_mse": 1.0732682326448869e-32,
+    "other_feature_contribution_benefit": 0.08750000000000005
+  },
+  "meaning": "Lower D does not prove angles became more aligned. Useful cross-contributions and exact retention can arise from correlated pooling in a linear model."
+}

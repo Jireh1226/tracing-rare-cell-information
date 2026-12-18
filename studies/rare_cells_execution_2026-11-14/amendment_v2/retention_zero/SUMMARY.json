@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "utc": "2026-11-15T04:33:40.769306+00:00",
+  "source": "zero",
+  "fits": 45,
+  "seconds": 7.319805902021471,
+  "script_sha256": "9e13b723c35f813affdca28b19644127705f0e0c4da471faf59714bb1f1fcb2c",
+  "spec_sha256": "9671c5f4f42f61631c31c1716c0b504adc873fb2fe149b2ecc5e45788f93793e"
+}

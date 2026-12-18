@@ -1,0 +1,1969 @@
+{
+ "cells": 73259,
+ "donors": [
+  "P1",
+  "P2",
+  "P3",
+  "P4",
+  "P5",
+  "P6",
+  "P7",
+  "P8"
+ ],
+ "cells_by_type_and_donor": {
+  "CD4 CTL": {
+   "P1": 509,
+   "P2": 262,
+   "P3": 5,
+   "P4": 10,
+   "P5": 35,
+   "P6": 4,
+   "P7": 514,
+   "P8": 397
+  },
+  "CD4 Naive": {
+   "P1": 2498,
+   "P2": 2998,
+   "P3": 1646,
+   "P4": 1907,
+   "P5": 1377,
+   "P6": 1520,
+   "P7": 2441,
+   "P8": 3092
+  },
+  "CD4 Proliferating": {
+   "P1": 21,
+   "P2": 15,
+   "P3": 13,
+   "P4": 12,
+   "P5": 7,
+   "P6": 11,
+   "P7": 22,
+   "P8": 7
+  },
+  "CD4 TCM": {
+   "P1": 2421,
+   "P2": 1523,
+   "P3": 2114,
+   "P4": 2260,
+   "P5": 1050,
+   "P6": 2225,
+   "P7": 1722,
+   "P8": 1574
+  },
+  "CD4 TEM": {
+   "P1": 481,
+   "P2": 225,
+   "P3": 701,
+   "P4": 528,
+   "P5": 380,
+   "P6": 629,
+   "P7": 490,
+   "P8": 848
+  },
+  "CD8 Naive": {
+   "P1": 1246,
+   "P2": 2236,
+   "P3": 710,
+   "P4": 1802,
+   "P5": 1360,
+   "P6": 622,
+   "P7": 1229,
+   "P8": 1563
+  },
+  "CD8 Proliferating": {
+   "P1": 16,
+   "P2": 6,
+   "P3": 2,
+   "P4": 4,
+   "P5": 16,
+   "P6": 9,
+   "P7": 21,
+   "P8": 17
+  },
+  "CD8 TCM": {
+   "P1": 384,
+   "P2": 229,
+   "P3": 213,
+   "P4": 765,
+   "P5": 228,
+   "P6": 389,
+   "P7": 227,
+   "P8": 448
+  },
+  "CD8 TEM": {
+   "P1": 1587,
+   "P2": 1026,
+   "P3": 698,
+   "P4": 478,
+   "P5": 2001,
+   "P6": 483,
+   "P7": 1755,
+   "P8": 3699
+  },
+  "MAIT": {
+   "P1": 43,
+   "P2": 235,
+   "P3": 373,
+   "P4": 1048,
+   "P5": 226,
+   "P6": 435,
+   "P7": 281,
+   "P8": 143
+  },
+  "Treg": {
+   "P1": 570,
+   "P2": 694,
+   "P3": 242,
+   "P4": 386,
+   "P5": 76,
+   "P6": 68,
+   "P7": 240,
+   "P8": 231
+  },
+  "dnT": {
+   "P1": 64,
+   "P2": 129,
+   "P3": 27,
+   "P4": 42,
+   "P5": 7,
+   "P6": 10,
+   "P7": 40,
+   "P8": 37
+  },
+  "gdT": {
+   "P1": 129,
+   "P2": 696,
+   "P3": 50,
+   "P4": 189,
+   "P5": 848,
+   "P6": 239,
+   "P7": 438,
+   "P8": 1060
+  }
+ },
+ "cells_by_donor": {
+  "P1": 9969,
+  "P2": 10274,
+  "P3": 6794,
+  "P4": 9431,
+  "P5": 7611,
+  "P6": 6644,
+  "P7": 9420,
+  "P8": 13116
+ },
+ "folds": [
+  {
+   "fold": 0,
+   "genes": 21522,
+   "donors": {
+    "training": [
+     "P5",
+     "P6",
+     "P7",
+     "P8"
+    ],
+    "validation": [
+     "P3",
+     "P4"
+    ],
+    "test": [
+     "P1",
+     "P2"
+    ]
+   },
+   "cells": {
+    "training": 36791,
+    "validation": 16225,
+    "test": 20243
+   },
+   "representation_pool_cells": 36291,
+   "classifier_cells_excluded_from_pool": 500,
+   "pool_cells_by_type": {
+    "CD4 CTL": 941,
+    "CD4 Naive": 8366,
+    "CD4 Proliferating": 46,
+    "CD4 TCM": 6497,
+    "CD4 TEM": 2326,
+    "CD8 Naive": 4732,
+    "CD8 Proliferating": 63,
+    "CD8 TCM": 1280,
+    "CD8 TEM": 7866,
+    "MAIT": 985,
+    "Treg": 610,
+    "dnT": 94,
+    "gdT": 2485
+   },
+   "targets": {
+    "gdT": {
+     "pool_target_cells": 2485,
+     "pool_other_cells": 33806,
+     "natural_pool_share": 0.06847427736904467,
+     "largest_N_at_0.5_percent": 33975,
+     "by_fitting_donor": {
+      "P5": {
+       "pool_target_cells": 815,
+       "pool_other_cells": 6683,
+       "detection_rate": {
+        "TRGV9": 0.30552147239263805,
+        "TRDV2": 0.2883435582822086,
+        "TRDC": 0.9619631901840491
+       }
+      },
+      "P6": {
+       "pool_target_cells": 230,
+       "pool_other_cells": 6311,
+       "detection_rate": {
+        "TRGV9": 0.3173913043478261,
+        "TRDV2": 0.30434782608695654,
+        "TRDC": 0.9434782608695652
+       }
+      },
+      "P7": {
+       "pool_target_cells": 421,
+       "pool_other_cells": 8877,
+       "detection_rate": {
+        "TRGV9": 0.0997624703087886,
+        "TRDV2": 0.08076009501187649,
+        "TRDC": 0.8788598574821853
+       }
+      },
+      "P8": {
+       "pool_target_cells": 1019,
+       "pool_other_cells": 11935,
+       "detection_rate": {
+        "TRGV9": 0.0873405299313052,
+        "TRDV2": 0.03434739941118744,
+        "TRDC": 0.9342492639842983
+       }
+      }
+     },
+     "evaluation_target_cells": {
+      "validation": {
+       "P3": 50,
+       "P4": 189
+      },
+      "test": {
+       "P1": 129,
+       "P2": 696
+      }
+     },
+     "evaluation_prevalence": {
+      "validation": 0.014730354391371341,
+      "test": 0.04075482882971892
+     },
+     "marker_detection": {
+      "target": {
+       "TRGV9": {
+        "detection_rate": 0.1822937625754527,
+        "mean_log_expression": 0.9634009003639221,
+        "mean_when_detected": 5.284881591796875
+       },
+       "TRDV2": {
+        "detection_rate": 0.1505030181086519,
+        "mean_log_expression": 0.8007004857063293,
+        "mean_when_detected": 5.320161819458008
+       },
+       "TRDC": {
+        "detection_rate": 0.9348088531187123,
+        "mean_log_expression": 6.49033260345459,
+        "mean_when_detected": 6.942951679229736
+       }
+      },
+      "other": {
+       "TRGV9": {
+        "detection_rate": 0.014760693368041176,
+        "mean_log_expression": 0.07675129175186157,
+        "mean_when_detected": 5.199707984924316
+       },
+       "TRDV2": {
+        "detection_rate": 0.0010057386262793586,
+        "mean_log_expression": 0.004918596241623163,
+        "mean_when_detected": 4.890531539916992
+       },
+       "TRDC": {
+        "detection_rate": 0.056143879784653614,
+        "mean_log_expression": 0.29482969641685486,
+        "mean_when_detected": 5.251323699951172
+       }
+      }
+     },
+     "distinctiveness": {
+      "squared_centroid_distance_to_other_cells": 756.0091599112861,
+      "uncorrected": 770.43603515625,
+      "target_total_variance": 33526.14453125,
+      "other_total_variance": 31624.46484375,
+      "distance_over_within_target_sd": 0.15016603794964775,
+      "genes_standardized_difference_above_1": 7,
+      "genes_standardized_difference_above_0.5": 71,
+      "genes_standardized_difference_below_minus_0.5": 89,
+      "top_genes": [
+       {
+        "symbol": "TRDC",
+        "standardized_difference": 3.950854539871216,
+        "mean_difference": 6.195498466491699
+       },
+       {
+        "symbol": "TRGC1",
+        "standardized_difference": 1.5944888591766357,
+        "mean_difference": 3.8313660621643066
+       },
+       {
+        "symbol": "KLRD1",
+        "standardized_difference": 1.2469514608383179,
+        "mean_difference": 3.4255354404449463
+       },
+       {
+        "symbol": "NKG7",
+        "standardized_difference": 1.1271262168884277,
+        "mean_difference": 3.4068474769592285
+       },
+       {
+        "symbol": "CST7",
+        "standardized_difference": 1.1055141687393188,
+        "mean_difference": 3.132453203201294
+       },
+       {
+        "symbol": "TRGC2",
+        "standardized_difference": 1.031040072441101,
+        "mean_difference": 2.722029685974121
+       },
+       {
+        "symbol": "PRF1",
+        "standardized_difference": 1.0308759212493896,
+        "mean_difference": 2.9073033332824707
+       },
+       {
+        "symbol": "GZMA",
+        "standardized_difference": 0.9974890947341919,
+        "mean_difference": 2.9153847694396973
+       },
+       {
+        "symbol": "CCL5",
+        "standardized_difference": 0.9963818788528442,
+        "mean_difference": 2.8994078636169434
+       },
+       {
+        "symbol": "CTSW",
+        "standardized_difference": 0.98032546043396,
+        "mean_difference": 2.5399422645568848
+       },
+       {
+        "symbol": "KLRC1",
+        "standardized_difference": 0.947070837020874,
+        "mean_difference": 2.152608633041382
+       },
+       {
+        "symbol": "HLA-B",
+        "standardized_difference": 0.9190194606781006,
+        "mean_difference": 0.4242982864379883
+       }
+      ],
+      "marker_standardized_difference": {
+       "TRGV9": 0.5844386219978333,
+       "TRDV2": 0.5865927338600159,
+       "TRDC": 3.950854539871216
+      },
+      "marker_share_of_squared_distance": {
+       "TRGV9": 0.0010203927142358523,
+       "TRDV2": 0.0008219613703469133,
+       "TRDC": 0.04982139917756625
+      },
+      "nearest_types": [
+       {
+        "type": "CD8 TEM",
+        "squared_centroid_distance": 182.06133349447978,
+        "pool_cells": 7866
+       },
+       {
+        "type": "CD4 CTL",
+        "squared_centroid_distance": 450.5797682013192,
+        "pool_cells": 941
+       },
+       {
+        "type": "MAIT",
+        "squared_centroid_distance": 897.0324500689047,
+        "pool_cells": 985
+       },
+       {
+        "type": "CD4 TEM",
+        "squared_centroid_distance": 973.2941116975898,
+        "pool_cells": 2326
+       }
+      ],
+      "between_group_variance_at_0.5_percent": 3.7611455705586487,
+      "between_group_variance_at_5_percent": 35.91043509578609,
+      "share_where_between_group_variance_equals_eigenvalue_50": 0.014228106380191674
+     }
+    },
+    "MAIT": {
+     "pool_target_cells": 985,
+     "pool_other_cells": 35306,
+     "natural_pool_share": 0.02714171557686479,
+     "largest_N_at_0.5_percent": 35483,
+     "by_fitting_donor": {
+      "P5": {
+       "pool_target_cells": 205,
+       "pool_other_cells": 7293,
+       "detection_rate": {
+        "SLC4A10": 0.6487804878048781,
+        "TRAV1-2": 0.014634146341463415,
+        "LTK": 0.375609756097561
+       }
+      },
+      "P6": {
+       "pool_target_cells": 395,
+       "pool_other_cells": 6146,
+       "detection_rate": {
+        "SLC4A10": 0.6354430379746835,
+        "TRAV1-2": 0.02531645569620253,
+        "LTK": 0.34177215189873417
+       }
+      },
+      "P7": {
+       "pool_target_cells": 255,
+       "pool_other_cells": 9043,
+       "detection_rate": {
+        "SLC4A10": 0.6039215686274509,
+        "TRAV1-2": 0.03529411764705882,
+        "LTK": 0.30980392156862746
+       }
+      },
+      "P8": {
+       "pool_target_cells": 130,
+       "pool_other_cells": 12824,
+       "detection_rate": {
+        "SLC4A10": 0.4,
+        "TRAV1-2": 0.007692307692307693,
+        "LTK": 0.3076923076923077
+       }
+      }
+     },
+     "evaluation_target_cells": {
+      "validation": {
+       "P3": 373,
+       "P4": 1048
+      },
+      "test": {
+       "P1": 43,
+       "P2": 235
+      }
+     },
+     "evaluation_prevalence": {
+      "validation": 0.0875808936825886,
+      "test": 0.013733142320802253
+     },
+     "marker_detection": {
+      "target": {
+       "SLC4A10": {
+        "detection_rate": 0.5989847715736041,
+        "mean_log_expression": 3.2548580169677734,
+        "mean_when_detected": 5.433958053588867
+       },
+       "TRAV1-2": {
+        "detection_rate": 0.023350253807106598,
+        "mean_log_expression": 0.11892160773277283,
+        "mean_when_detected": 5.092947483062744
+       },
+       "LTK": {
+        "detection_rate": 0.33604060913705586,
+        "mean_log_expression": 1.734723687171936,
+        "mean_when_detected": 5.1622443199157715
+       }
+      },
+      "other": {
+       "SLC4A10": {
+        "detection_rate": 0.014983288959383674,
+        "mean_log_expression": 0.07605080306529999,
+        "mean_when_detected": 5.075707912445068
+       },
+       "TRAV1-2": {
+        "detection_rate": 0.0028890273607885346,
+        "mean_log_expression": 0.014411347918212414,
+        "mean_when_detected": 4.98830509185791
+       },
+       "LTK": {
+        "detection_rate": 0.02039313431144848,
+        "mean_log_expression": 0.10073573142290115,
+        "mean_when_detected": 4.9396891593933105
+       }
+      }
+     },
+     "distinctiveness": {
+      "squared_centroid_distance_to_other_cells": 915.6732839935619,
+      "uncorrected": 948.709716796875,
+      "target_total_variance": 31654.1953125,
+      "other_total_variance": 31782.24609375,
+      "distance_over_within_target_sd": 0.17008054262906738,
+      "genes_standardized_difference_above_1": 19,
+      "genes_standardized_difference_above_0.5": 121,
+      "genes_standardized_difference_below_minus_0.5": 37,
+      "top_genes": [
+       {
+        "symbol": "GZMK",
+        "standardized_difference": 2.556244134902954,
+        "mean_difference": 5.161815166473389
+       },
+       {
+        "symbol": "KLRB1",
+        "standardized_difference": 2.4369747638702393,
+        "mean_difference": 5.325733184814453
+       },
+       {
+        "symbol": "NCR3",
+        "standardized_difference": 1.7627123594284058,
+        "mean_difference": 3.822643280029297
+       },
+       {
+        "symbol": "SLC4A10",
+        "standardized_difference": 1.6251386404037476,
+        "mean_difference": 3.178807258605957
+       },
+       {
+        "symbol": "DUSP2",
+        "standardized_difference": 1.6021168231964111,
+        "mean_difference": 3.860173225402832
+       },
+       {
+        "symbol": "GZMA",
+        "standardized_difference": 1.4753609895706177,
+        "mean_difference": 3.6113836765289307
+       },
+       {
+        "symbol": "CEBPD",
+        "standardized_difference": 1.3781177997589111,
+        "mean_difference": 3.114419460296631
+       },
+       {
+        "symbol": "PHACTR2",
+        "standardized_difference": 1.2433509826660156,
+        "mean_difference": 3.0360851287841797
+       },
+       {
+        "symbol": "NKG7",
+        "standardized_difference": 1.2320778369903564,
+        "mean_difference": 3.154474973678589
+       },
+       {
+        "symbol": "KLRG1",
+        "standardized_difference": 1.2197402715682983,
+        "mean_difference": 2.992062568664551
+       },
+       {
+        "symbol": "ZBTB16",
+        "standardized_difference": 1.2177516222000122,
+        "mean_difference": 2.458513021469116
+       },
+       {
+        "symbol": "DUSP1",
+        "standardized_difference": 1.1638519763946533,
+        "mean_difference": 2.819838523864746
+       }
+      ],
+      "marker_standardized_difference": {
+       "SLC4A10": 1.6251386404037476,
+       "TRAV1-2": 0.18107929825782776,
+       "LTK": 0.9069021344184875
+      },
+      "marker_share_of_squared_distance": {
+       "SLC4A10": 0.010651114253876064,
+       "TRAV1-2": 1.1512891332801384e-05,
+       "LTK": 0.002814258644091992
+      },
+      "nearest_types": [
+       {
+        "type": "CD4 TEM",
+        "squared_centroid_distance": 602.5052360829006,
+        "pool_cells": 2326
+       },
+       {
+        "type": "gdT",
+        "squared_centroid_distance": 897.0324500689047,
+        "pool_cells": 2485
+       },
+       {
+        "type": "CD8 TCM",
+        "squared_centroid_distance": 1050.4487311968342,
+        "pool_cells": 1280
+       },
+       {
+        "type": "CD4 TCM",
+        "squared_centroid_distance": 1123.270662508976,
+        "pool_cells": 6497
+       }
+      ],
+      "between_group_variance_at_0.5_percent": 4.5554745878679705,
+      "between_group_variance_at_5_percent": 43.49448098969419,
+      "share_where_between_group_variance_equals_eigenvalue_50": 0.011717335681662222
+     }
+    }
+   },
+   "uniform_28000_cell_pca_eigenvalues": {
+    "1": 524.920932351008,
+    "10": 25.90637811795102,
+    "50": 10.60353300485218,
+    "51": 10.595799982114391,
+    "100": 10.132602746120384
+   }
+  },
+  {
+   "fold": 1,
+   "genes": 21310,
+   "donors": {
+    "training": [
+     "P1",
+     "P2",
+     "P7",
+     "P8"
+    ],
+    "validation": [
+     "P5",
+     "P6"
+    ],
+    "test": [
+     "P3",
+     "P4"
+    ]
+   },
+   "cells": {
+    "training": 42779,
+    "validation": 14255,
+    "test": 16225
+   },
+   "representation_pool_cells": 42279,
+   "classifier_cells_excluded_from_pool": 500,
+   "pool_cells_by_type": {
+    "CD4 CTL": 1673,
+    "CD4 Naive": 10941,
+    "CD4 Proliferating": 65,
+    "CD4 TCM": 7183,
+    "CD4 TEM": 2028,
+    "CD8 Naive": 6227,
+    "CD8 Proliferating": 59,
+    "CD8 TCM": 1279,
+    "CD8 TEM": 8001,
+    "MAIT": 602,
+    "Treg": 1730,
+    "dnT": 268,
+    "gdT": 2223
+   },
+   "targets": {
+    "gdT": {
+     "pool_target_cells": 2223,
+     "pool_other_cells": 40056,
+     "natural_pool_share": 0.05257929468530476,
+     "largest_N_at_0.5_percent": 40257,
+     "by_fitting_donor": {
+      "P1": {
+       "pool_target_cells": 124,
+       "pool_other_cells": 9760,
+       "detection_rate": {
+        "TRGV9": 0.04838709677419355,
+        "TRDV2": 0.008064516129032258,
+        "TRDC": 0.8790322580645161
+       }
+      },
+      "P2": {
+       "pool_target_cells": 666,
+       "pool_other_cells": 9474,
+       "detection_rate": {
+        "TRGV9": 0.2012012012012012,
+        "TRDV2": 0.15765765765765766,
+        "TRDC": 0.9534534534534534
+       }
+      },
+      "P7": {
+       "pool_target_cells": 419,
+       "pool_other_cells": 8876,
+       "detection_rate": {
+        "TRGV9": 0.10501193317422435,
+        "TRDV2": 0.08353221957040573,
+        "TRDC": 0.8735083532219571
+       }
+      },
+      "P8": {
+       "pool_target_cells": 1014,
+       "pool_other_cells": 11946,
+       "detection_rate": {
+        "TRGV9": 0.09072978303747535,
+        "TRDV2": 0.03550295857988166,
+        "TRDC": 0.9349112426035503
+       }
+      }
+     },
+     "evaluation_target_cells": {
+      "validation": {
+       "P5": 848,
+       "P6": 239
+      },
+      "test": {
+       "P3": 50,
+       "P4": 189
+      }
+     },
+     "evaluation_prevalence": {
+      "validation": 0.07625394598386531,
+      "test": 0.014730354391371341
+     },
+     "marker_detection": {
+      "target": {
+       "TRGV9": {
+        "detection_rate": 0.1241565452091768,
+        "mean_log_expression": 0.6768844127655029,
+        "mean_when_detected": 5.451862812042236
+       },
+       "TRDV2": {
+        "detection_rate": 0.0796221322537112,
+        "mean_log_expression": 0.4406956136226654,
+        "mean_when_detected": 5.5348381996154785
+       },
+       "TRDC": {
+        "detection_rate": 0.9257759784075573,
+        "mean_log_expression": 6.478628635406494,
+        "mean_when_detected": 6.998052597045898
+       }
+      },
+      "other": {
+       "TRGV9": {
+        "detection_rate": 0.012632314759336929,
+        "mean_log_expression": 0.06696048378944397,
+        "mean_when_detected": 5.300730228424072
+       },
+       "TRDV2": {
+        "detection_rate": 0.0006490912722188936,
+        "mean_log_expression": 0.003194154007360339,
+        "mean_when_detected": 4.920962810516357
+       },
+       "TRDC": {
+        "detection_rate": 0.03867086079488716,
+        "mean_log_expression": 0.20739255845546722,
+        "mean_when_detected": 5.363018989562988
+       }
+      }
+     },
+     "distinctiveness": {
+      "squared_centroid_distance_to_other_cells": 862.2978866293616,
+      "uncorrected": 877.6829833984375,
+      "target_total_variance": 32540.6640625,
+      "other_total_variance": 29918.6796875,
+      "distance_over_within_target_sd": 0.16278540154743143,
+      "genes_standardized_difference_above_1": 12,
+      "genes_standardized_difference_above_0.5": 83,
+      "genes_standardized_difference_below_minus_0.5": 95,
+      "top_genes": [
+       {
+        "symbol": "TRDC",
+        "standardized_difference": 3.9834744930267334,
+        "mean_difference": 6.2712297439575195
+       },
+       {
+        "symbol": "TRGC1",
+        "standardized_difference": 1.6910479068756104,
+        "mean_difference": 4.011305809020996
+       },
+       {
+        "symbol": "KLRD1",
+        "standardized_difference": 1.353041648864746,
+        "mean_difference": 3.6851072311401367
+       },
+       {
+        "symbol": "NKG7",
+        "standardized_difference": 1.246902585029602,
+        "mean_difference": 3.9519083499908447
+       },
+       {
+        "symbol": "CST7",
+        "standardized_difference": 1.1706030368804932,
+        "mean_difference": 3.3503944873809814
+       },
+       {
+        "symbol": "CCL5",
+        "standardized_difference": 1.1695111989974976,
+        "mean_difference": 3.6369431018829346
+       },
+       {
+        "symbol": "TRGC2",
+        "standardized_difference": 1.1071454286575317,
+        "mean_difference": 2.8968708515167236
+       },
+       {
+        "symbol": "GZMA",
+        "standardized_difference": 1.1005566120147705,
+        "mean_difference": 3.243070363998413
+       },
+       {
+        "symbol": "GNLY",
+        "standardized_difference": 1.0860425233840942,
+        "mean_difference": 3.867927074432373
+       },
+       {
+        "symbol": "HLA-B",
+        "standardized_difference": 1.0846290588378906,
+        "mean_difference": 0.5574655532836914
+       },
+       {
+        "symbol": "PRF1",
+        "standardized_difference": 1.0559183359146118,
+        "mean_difference": 2.992293357849121
+       },
+       {
+        "symbol": "CTSW",
+        "standardized_difference": 1.009643316268921,
+        "mean_difference": 2.7422168254852295
+       }
+      ],
+      "marker_standardized_difference": {
+       "TRGV9": 0.4538305401802063,
+       "TRDV2": 0.4101088047027588,
+       "TRDC": 3.9834744930267334
+      },
+      "marker_share_of_squared_distance": {
+       "TRGV9": 0.00042385189877392436,
+       "TRDV2": 0.00021808264155595493,
+       "TRDC": 0.0448092571525268
+      },
+      "nearest_types": [
+       {
+        "type": "CD8 TEM",
+        "squared_centroid_distance": 187.53562535228386,
+        "pool_cells": 8001
+       },
+       {
+        "type": "CD4 CTL",
+        "squared_centroid_distance": 412.67558394430387,
+        "pool_cells": 1673
+       },
+       {
+        "type": "MAIT",
+        "squared_centroid_distance": 815.8389481106217,
+        "pool_cells": 602
+       },
+       {
+        "type": "CD4 TEM",
+        "squared_centroid_distance": 870.8708562917942,
+        "pool_cells": 2028
+       }
+      ],
+      "between_group_variance_at_0.5_percent": 4.289931985981075,
+      "between_group_variance_at_5_percent": 40.95914961489468,
+      "share_where_between_group_variance_equals_eigenvalue_50": 0.01241891085720409
+     }
+    },
+    "MAIT": {
+     "pool_target_cells": 602,
+     "pool_other_cells": 41677,
+     "natural_pool_share": 0.014238747368670025,
+     "largest_N_at_0.5_percent": 41886,
+     "by_fitting_donor": {
+      "P1": {
+       "pool_target_cells": 37,
+       "pool_other_cells": 9847,
+       "detection_rate": {
+        "SLC4A10": 0.5135135135135135,
+        "TRAV1-2": 0.02702702702702703,
+        "LTK": 0.21621621621621623
+       }
+      },
+      "P2": {
+       "pool_target_cells": 201,
+       "pool_other_cells": 9939,
+       "detection_rate": {
+        "SLC4A10": 0.6169154228855721,
+        "TRAV1-2": 0.0,
+        "LTK": 0.26865671641791045
+       }
+      },
+      "P7": {
+       "pool_target_cells": 241,
+       "pool_other_cells": 9054,
+       "detection_rate": {
+        "SLC4A10": 0.6265560165975104,
+        "TRAV1-2": 0.04149377593360996,
+        "LTK": 0.3029045643153527
+       }
+      },
+      "P8": {
+       "pool_target_cells": 123,
+       "pool_other_cells": 12837,
+       "detection_rate": {
+        "SLC4A10": 0.44715447154471544,
+        "TRAV1-2": 0.016260162601626018,
+        "LTK": 0.34146341463414637
+       }
+      }
+     },
+     "evaluation_target_cells": {
+      "validation": {
+       "P5": 226,
+       "P6": 435
+      },
+      "test": {
+       "P3": 373,
+       "P4": 1048
+      }
+     },
+     "evaluation_prevalence": {
+      "validation": 0.046369694843914414,
+      "test": 0.0875808936825886
+     },
+     "marker_detection": {
+      "target": {
+       "SLC4A10": {
+        "detection_rate": 0.579734219269103,
+        "mean_log_expression": 3.236999273300171,
+        "mean_when_detected": 5.583591938018799
+       },
+       "TRAV1-2": {
+        "detection_rate": 0.02159468438538206,
+        "mean_log_expression": 0.11342167109251022,
+        "mean_when_detected": 5.252296447753906
+       },
+       "LTK": {
+        "detection_rate": 0.29401993355481726,
+        "mean_log_expression": 1.558366060256958,
+        "mean_when_detected": 5.300205707550049
+       }
+      },
+      "other": {
+       "SLC4A10": {
+        "detection_rate": 0.010269453175612448,
+        "mean_log_expression": 0.05341947078704834,
+        "mean_when_detected": 5.201783180236816
+       },
+       "TRAV1-2": {
+        "detection_rate": 0.0019915061064855917,
+        "mean_log_expression": 0.010074679739773273,
+        "mean_when_detected": 5.05882453918457
+       },
+       "LTK": {
+        "detection_rate": 0.01257288192528253,
+        "mean_log_expression": 0.0638425275683403,
+        "mean_when_detected": 5.077795505523682
+       }
+      }
+     },
+     "distinctiveness": {
+      "squared_centroid_distance_to_other_cells": 960.0066293092283,
+      "uncorrected": 1011.8123779296875,
+      "target_total_variance": 30752.625,
+      "other_total_variance": 30076.37109375,
+      "distance_over_within_target_sd": 0.1766835105808966,
+      "genes_standardized_difference_above_1": 20,
+      "genes_standardized_difference_above_0.5": 132,
+      "genes_standardized_difference_below_minus_0.5": 43,
+      "top_genes": [
+       {
+        "symbol": "KLRB1",
+        "standardized_difference": 2.6449732780456543,
+        "mean_difference": 5.7372846603393555
+       },
+       {
+        "symbol": "GZMK",
+        "standardized_difference": 2.627117872238159,
+        "mean_difference": 5.314308166503906
+       },
+       {
+        "symbol": "NCR3",
+        "standardized_difference": 1.719412922859192,
+        "mean_difference": 3.8119113445281982
+       },
+       {
+        "symbol": "DUSP2",
+        "standardized_difference": 1.7082912921905518,
+        "mean_difference": 4.220512390136719
+       },
+       {
+        "symbol": "GZMA",
+        "standardized_difference": 1.6546251773834229,
+        "mean_difference": 4.042296409606934
+       },
+       {
+        "symbol": "SLC4A10",
+        "standardized_difference": 1.5881417989730835,
+        "mean_difference": 3.183579683303833
+       },
+       {
+        "symbol": "NKG7",
+        "standardized_difference": 1.4795318841934204,
+        "mean_difference": 3.8758230209350586
+       },
+       {
+        "symbol": "PHACTR2",
+        "standardized_difference": 1.3604315519332886,
+        "mean_difference": 3.2809643745422363
+       },
+       {
+        "symbol": "MYBL1",
+        "standardized_difference": 1.3254622220993042,
+        "mean_difference": 3.2889962196350098
+       },
+       {
+        "symbol": "KLRG1",
+        "standardized_difference": 1.3112070560455322,
+        "mean_difference": 3.1934852600097656
+       },
+       {
+        "symbol": "CEBPD",
+        "standardized_difference": 1.291747808456421,
+        "mean_difference": 2.8995821475982666
+       },
+       {
+        "symbol": "DUSP1",
+        "standardized_difference": 1.2288975715637207,
+        "mean_difference": 3.1134297847747803
+       }
+      ],
+      "marker_standardized_difference": {
+       "SLC4A10": 1.5881417989730835,
+       "TRAV1-2": 0.18311239778995514,
+       "LTK": 0.8488020300865173
+      },
+      "marker_share_of_squared_distance": {
+       "SLC4A10": 0.010016856702902723,
+       "TRAV1-2": 1.055591269401241e-05,
+       "LTK": 0.002207525158670824
+      },
+      "nearest_types": [
+       {
+        "type": "CD4 TEM",
+        "squared_centroid_distance": 586.342783753808,
+        "pool_cells": 2028
+       },
+       {
+        "type": "gdT",
+        "squared_centroid_distance": 815.8389481106217,
+        "pool_cells": 2223
+       },
+       {
+        "type": "CD8 TEM",
+        "squared_centroid_distance": 986.7528836248446,
+        "pool_cells": 8001
+       },
+       {
+        "type": "CD8 TCM",
+        "squared_centroid_distance": 991.8104927809501,
+        "pool_cells": 1279
+       }
+      ],
+      "between_group_variance_at_0.5_percent": 4.776032980813411,
+      "between_group_variance_at_5_percent": 45.600314892188344,
+      "share_where_between_group_variance_equals_eigenvalue_50": 0.011140502371707606
+     }
+    }
+   },
+   "uniform_28000_cell_pca_eigenvalues": {
+    "1": 712.8556377822687,
+    "10": 26.15355947587189,
+    "50": 10.575808946535366,
+    "51": 10.569414957291004,
+    "100": 10.10426553527941
+   }
+  },
+  {
+   "fold": 2,
+   "genes": 19975,
+   "donors": {
+    "training": [
+     "P1",
+     "P2",
+     "P3",
+     "P4"
+    ],
+    "validation": [
+     "P7",
+     "P8"
+    ],
+    "test": [
+     "P5",
+     "P6"
+    ]
+   },
+   "cells": {
+    "training": 36468,
+    "validation": 22536,
+    "test": 14255
+   },
+   "representation_pool_cells": 35968,
+   "classifier_cells_excluded_from_pool": 500,
+   "pool_cells_by_type": {
+    "CD4 CTL": 780,
+    "CD4 Naive": 8959,
+    "CD4 Proliferating": 61,
+    "CD4 TCM": 8255,
+    "CD4 TEM": 1916,
+    "CD8 Naive": 5944,
+    "CD8 Proliferating": 27,
+    "CD8 TCM": 1572,
+    "CD8 TEM": 3757,
+    "MAIT": 1599,
+    "Treg": 1874,
+    "dnT": 260,
+    "gdT": 964
+   },
+   "targets": {
+    "gdT": {
+     "pool_target_cells": 964,
+     "pool_other_cells": 35004,
+     "natural_pool_share": 0.026801601423487545,
+     "largest_N_at_0.5_percent": 35179,
+     "by_fitting_donor": {
+      "P1": {
+       "pool_target_cells": 117,
+       "pool_other_cells": 9751,
+       "detection_rate": {
+        "TRGV9": 0.042735042735042736,
+        "TRDV2": 0.0,
+        "TRDC": 0.8803418803418803
+       }
+      },
+      "P2": {
+       "pool_target_cells": 631,
+       "pool_other_cells": 9481,
+       "detection_rate": {
+        "TRGV9": 0.19809825673534073,
+        "TRDV2": 0.1537242472266244,
+        "TRDC": 0.9524564183835182
+       }
+      },
+      "P3": {
+       "pool_target_cells": 45,
+       "pool_other_cells": 6665,
+       "detection_rate": {
+        "TRGV9": 0.1111111111111111,
+        "TRDV2": 0.13333333333333333,
+        "TRDC": 0.8
+       }
+      },
+      "P4": {
+       "pool_target_cells": 171,
+       "pool_other_cells": 9107,
+       "detection_rate": {
+        "TRGV9": 0.08771929824561403,
+        "TRDV2": 0.05263157894736842,
+        "TRDC": 0.9005847953216374
+       }
+      }
+     },
+     "evaluation_target_cells": {
+      "validation": {
+       "P7": 438,
+       "P8": 1060
+      },
+      "test": {
+       "P5": 848,
+       "P6": 239
+      }
+     },
+     "evaluation_prevalence": {
+      "validation": 0.0664714235001775,
+      "test": 0.07625394598386531
+     },
+     "marker_detection": {
+      "target": {
+       "TRGV9": {
+        "detection_rate": 0.15560165975103735,
+        "mean_log_expression": 0.8559548854827881,
+        "mean_when_detected": 5.500936508178711
+       },
+       "TRDV2": {
+        "detection_rate": 0.11618257261410789,
+        "mean_log_expression": 0.6436728835105896,
+        "mean_when_detected": 5.540184497833252
+       },
+       "TRDC": {
+        "detection_rate": 0.9273858921161826,
+        "mean_log_expression": 6.505843162536621,
+        "mean_when_detected": 7.015249252319336
+       }
+      },
+      "other": {
+       "TRGV9": {
+        "detection_rate": 0.007456290709633185,
+        "mean_log_expression": 0.040894683450460434,
+        "mean_when_detected": 5.484587669372559
+       },
+       "TRDV2": {
+        "detection_rate": 0.00011427265455376528,
+        "mean_log_expression": 0.0006057060090824962,
+        "mean_when_detected": 5.300533294677734
+       },
+       "TRDC": {
+        "detection_rate": 0.016769512055765056,
+        "mean_log_expression": 0.09425394982099533,
+        "mean_when_detected": 5.620554447174072
+       }
+      }
+     },
+     "distinctiveness": {
+      "squared_centroid_distance_to_other_cells": 745.8948407322654,
+      "uncorrected": 776.8662109375,
+      "target_total_variance": 29106.388671875,
+      "other_total_variance": 27233.845703125,
+      "distance_over_within_target_sd": 0.16008278801455544,
+      "genes_standardized_difference_above_1": 13,
+      "genes_standardized_difference_above_0.5": 72,
+      "genes_standardized_difference_below_minus_0.5": 83,
+      "top_genes": [
+       {
+        "symbol": "TRDC",
+        "standardized_difference": 4.389209747314453,
+        "mean_difference": 6.411586284637451
+       },
+       {
+        "symbol": "TRGC1",
+        "standardized_difference": 2.038403034210205,
+        "mean_difference": 4.472548484802246
+       },
+       {
+        "symbol": "KLRD1",
+        "standardized_difference": 1.5707032680511475,
+        "mean_difference": 4.003115177154541
+       },
+       {
+        "symbol": "NKG7",
+        "standardized_difference": 1.5036767721176147,
+        "mean_difference": 4.574896335601807
+       },
+       {
+        "symbol": "CST7",
+        "standardized_difference": 1.3405847549438477,
+        "mean_difference": 3.6826012134552
+       },
+       {
+        "symbol": "CCL5",
+        "standardized_difference": 1.3143614530563354,
+        "mean_difference": 4.196798324584961
+       },
+       {
+        "symbol": "DUSP2",
+        "standardized_difference": 1.3017072677612305,
+        "mean_difference": 3.6275553703308105
+       },
+       {
+        "symbol": "TRGC2",
+        "standardized_difference": 1.2765623331069946,
+        "mean_difference": 3.2245991230010986
+       },
+       {
+        "symbol": "GZMA",
+        "standardized_difference": 1.2632951736450195,
+        "mean_difference": 3.6351962089538574
+       },
+       {
+        "symbol": "KLRG1",
+        "standardized_difference": 1.1516308784484863,
+        "mean_difference": 2.9001407623291016
+       },
+       {
+        "symbol": "GNLY",
+        "standardized_difference": 1.134356141090393,
+        "mean_difference": 4.005273342132568
+       },
+       {
+        "symbol": "B2M",
+        "standardized_difference": 1.0221489667892456,
+        "mean_difference": 0.33227062225341797
+       }
+      ],
+      "marker_standardized_difference": {
+       "TRGV9": 0.5613325238227844,
+       "TRDV2": 0.5109987258911133,
+       "TRDC": 4.389209747314453
+      },
+      "marker_share_of_squared_distance": {
+       "TRGV9": 0.000855130961045238,
+       "TRDV2": 0.0005323123470408058,
+       "TRDC": 0.052915724878473715
+      },
+      "nearest_types": [
+       {
+        "type": "CD8 TEM",
+        "squared_centroid_distance": 249.73696457641807,
+        "pool_cells": 3757
+       },
+       {
+        "type": "CD4 CTL",
+        "squared_centroid_distance": 473.2548760407731,
+        "pool_cells": 780
+       },
+       {
+        "type": "MAIT",
+        "squared_centroid_distance": 478.96470436517757,
+        "pool_cells": 1599
+       },
+       {
+        "type": "CD4 TEM",
+        "squared_centroid_distance": 592.8566947414039,
+        "pool_cells": 1916
+       }
+      ],
+      "between_group_variance_at_0.5_percent": 3.7108268326430203,
+      "between_group_variance_at_5_percent": 35.43000493478261,
+      "share_where_between_group_variance_equals_eigenvalue_50": 0.014615997228011046
+     }
+    },
+    "MAIT": {
+     "pool_target_cells": 1599,
+     "pool_other_cells": 34369,
+     "natural_pool_share": 0.04445618327402135,
+     "largest_N_at_0.5_percent": 34541,
+     "by_fitting_donor": {
+      "P1": {
+       "pool_target_cells": 41,
+       "pool_other_cells": 9827,
+       "detection_rate": {
+        "SLC4A10": 0.5609756097560976,
+        "TRAV1-2": 0.024390243902439025,
+        "LTK": 0.21951219512195122
+       }
+      },
+      "P2": {
+       "pool_target_cells": 221,
+       "pool_other_cells": 9891,
+       "detection_rate": {
+        "SLC4A10": 0.6063348416289592,
+        "TRAV1-2": 0.0,
+        "LTK": 0.28054298642533937
+       }
+      },
+      "P3": {
+       "pool_target_cells": 351,
+       "pool_other_cells": 6359,
+       "detection_rate": {
+        "SLC4A10": 0.49572649572649574,
+        "TRAV1-2": 0.008547008547008548,
+        "LTK": 0.25071225071225073
+       }
+      },
+      "P4": {
+       "pool_target_cells": 986,
+       "pool_other_cells": 8292,
+       "detection_rate": {
+        "SLC4A10": 0.5202839756592292,
+        "TRAV1-2": 0.013184584178498986,
+        "LTK": 0.18661257606490872
+       }
+      }
+     },
+     "evaluation_target_cells": {
+      "validation": {
+       "P7": 281,
+       "P8": 143
+      },
+      "test": {
+       "P5": 226,
+       "P6": 435
+      }
+     },
+     "evaluation_prevalence": {
+      "validation": 0.018814341498047567,
+      "test": 0.046369694843914414
+     },
+     "marker_detection": {
+      "target": {
+       "SLC4A10": {
+        "detection_rate": 0.5278298936835523,
+        "mean_log_expression": 3.0119130611419678,
+        "mean_when_detected": 5.70621919631958
+       },
+       "TRAV1-2": {
+        "detection_rate": 0.010631644777986242,
+        "mean_log_expression": 0.05875604227185249,
+        "mean_when_detected": 5.526524543762207
+       },
+       "LTK": {
+        "detection_rate": 0.21450906816760476,
+        "mean_log_expression": 1.178322672843933,
+        "mean_when_detected": 5.4931135177612305
+       }
+      },
+      "other": {
+       "SLC4A10": {
+        "detection_rate": 0.00782682068142803,
+        "mean_log_expression": 0.04190368950366974,
+        "mean_when_detected": 5.353858470916748
+       },
+       "TRAV1-2": {
+        "detection_rate": 0.0010474555558788443,
+        "mean_log_expression": 0.005594426300376654,
+        "mean_when_detected": 5.340967655181885
+       },
+       "LTK": {
+        "detection_rate": 0.010009019756175623,
+        "mean_log_expression": 0.05252864956855774,
+        "mean_when_detected": 5.248131275177002
+       }
+      }
+     },
+     "distinctiveness": {
+      "squared_centroid_distance_to_other_cells": 979.9570748243168,
+      "uncorrected": 998.1976318359375,
+      "target_total_variance": 27899.685546875,
+      "other_total_variance": 27232.22265625,
+      "distance_over_within_target_sd": 0.18741479495538385,
+      "genes_standardized_difference_above_1": 22,
+      "genes_standardized_difference_above_0.5": 105,
+      "genes_standardized_difference_below_minus_0.5": 52,
+      "top_genes": [
+       {
+        "symbol": "KLRB1",
+        "standardized_difference": 3.0068156719207764,
+        "mean_difference": 6.182481288909912
+       },
+       {
+        "symbol": "GZMK",
+        "standardized_difference": 2.8806729316711426,
+        "mean_difference": 5.659997463226318
+       },
+       {
+        "symbol": "NKG7",
+        "standardized_difference": 2.2888989448547363,
+        "mean_difference": 5.219632625579834
+       },
+       {
+        "symbol": "DUSP2",
+        "standardized_difference": 2.2555012702941895,
+        "mean_difference": 5.049764156341553
+       },
+       {
+        "symbol": "GZMA",
+        "standardized_difference": 2.21954607963562,
+        "mean_difference": 4.901050567626953
+       },
+       {
+        "symbol": "CCL5",
+        "standardized_difference": 1.8319051265716553,
+        "mean_difference": 4.847043991088867
+       },
+       {
+        "symbol": "NCR3",
+        "standardized_difference": 1.7958472967147827,
+        "mean_difference": 3.916832447052002
+       },
+       {
+        "symbol": "CST7",
+        "standardized_difference": 1.6063995361328125,
+        "mean_difference": 3.903334617614746
+       },
+       {
+        "symbol": "ID2",
+        "standardized_difference": 1.4948996305465698,
+        "mean_difference": 3.758396863937378
+       },
+       {
+        "symbol": "SLC4A10",
+        "standardized_difference": 1.4451851844787598,
+        "mean_difference": 2.970008373260498
+       },
+       {
+        "symbol": "KLRG1",
+        "standardized_difference": 1.3134610652923584,
+        "mean_difference": 3.191368579864502
+       },
+       {
+        "symbol": "LYAR",
+        "standardized_difference": 1.26398766040802,
+        "mean_difference": 3.2270474433898926
+       }
+      ],
+      "marker_standardized_difference": {
+       "SLC4A10": 1.4451851844787598,
+       "TRAV1-2": 0.1266644448041916,
+       "LTK": 0.686263382434845
+      },
+      "marker_share_of_squared_distance": {
+       "SLC4A10": 0.008836877043089669,
+       "TRAV1-2": 2.8312605350831164e-06,
+       "LTK": 0.001269700180307621
+      },
+      "nearest_types": [
+       {
+        "type": "gdT",
+        "squared_centroid_distance": 478.96470436517757,
+        "pool_cells": 964
+       },
+       {
+        "type": "CD4 TEM",
+        "squared_centroid_distance": 534.7435590217299,
+        "pool_cells": 1916
+       },
+       {
+        "type": "CD8 TEM",
+        "squared_centroid_distance": 708.4692268059628,
+        "pool_cells": 3757
+       },
+       {
+        "type": "CD4 CTL",
+        "squared_centroid_distance": 910.0061202039116,
+        "pool_cells": 780
+       }
+      ],
+      "between_group_variance_at_0.5_percent": 4.875286447250977,
+      "between_group_variance_at_5_percent": 46.547961054155046,
+      "share_where_between_group_variance_equals_eigenvalue_50": 0.011085254217618412
+     }
+    }
+   },
+   "uniform_28000_cell_pca_eigenvalues": {
+    "1": 372.57302984674124,
+    "10": 20.612328898236242,
+    "50": 10.742653367701825,
+    "51": 10.734517842087405,
+    "100": 10.251475000320006
+   }
+  },
+  {
+   "fold": 3,
+   "genes": 20480,
+   "donors": {
+    "training": [
+     "P3",
+     "P4",
+     "P5",
+     "P6"
+    ],
+    "validation": [
+     "P1",
+     "P2"
+    ],
+    "test": [
+     "P7",
+     "P8"
+    ]
+   },
+   "cells": {
+    "training": 30480,
+    "validation": 20243,
+    "test": 22536
+   },
+   "representation_pool_cells": 29980,
+   "classifier_cells_excluded_from_pool": 500,
+   "pool_cells_by_type": {
+    "CD4 CTL": 54,
+    "CD4 Naive": 6367,
+    "CD4 Proliferating": 43,
+    "CD4 TCM": 7575,
+    "CD4 TEM": 2212,
+    "CD8 Naive": 4443,
+    "CD8 Proliferating": 30,
+    "CD8 TCM": 1572,
+    "CD8 TEM": 3627,
+    "MAIT": 1982,
+    "Treg": 764,
+    "dnT": 85,
+    "gdT": 1226
+   },
+   "targets": {
+    "gdT": {
+     "pool_target_cells": 1226,
+     "pool_other_cells": 28754,
+     "natural_pool_share": 0.040893929286190796,
+     "largest_N_at_0.5_percent": 28898,
+     "by_fitting_donor": {
+      "P3": {
+       "pool_target_cells": 46,
+       "pool_other_cells": 6655,
+       "detection_rate": {
+        "TRGV9": 0.13043478260869565,
+        "TRDV2": 0.13043478260869565,
+        "TRDC": 0.8260869565217391
+       }
+      },
+      "P4": {
+       "pool_target_cells": 175,
+       "pool_other_cells": 9101,
+       "detection_rate": {
+        "TRGV9": 0.10285714285714286,
+        "TRDV2": 0.05714285714285714,
+        "TRDC": 0.9028571428571428
+       }
+      },
+      "P5": {
+       "pool_target_cells": 784,
+       "pool_other_cells": 6680,
+       "detection_rate": {
+        "TRGV9": 0.3048469387755102,
+        "TRDV2": 0.29336734693877553,
+        "TRDC": 0.9642857142857143
+       }
+      },
+      "P6": {
+       "pool_target_cells": 221,
+       "pool_other_cells": 6318,
+       "detection_rate": {
+        "TRGV9": 0.31221719457013575,
+        "TRDV2": 0.27601809954751133,
+        "TRDC": 0.9411764705882353
+       }
+      }
+     },
+     "evaluation_target_cells": {
+      "validation": {
+       "P1": 129,
+       "P2": 696
+      },
+      "test": {
+       "P7": 438,
+       "P8": 1060
+      }
+     },
+     "evaluation_prevalence": {
+      "validation": 0.04075482882971892,
+      "test": 0.0664714235001775
+     },
+     "marker_detection": {
+      "target": {
+       "TRGV9": {
+        "detection_rate": 0.2707993474714519,
+        "mean_log_expression": 1.4278076887130737,
+        "mean_when_detected": 5.272566318511963
+       },
+       "TRDV2": {
+        "detection_rate": 0.25040783034257746,
+        "mean_log_expression": 1.3262429237365723,
+        "mean_when_detected": 5.296331882476807
+       },
+       "TRDC": {
+        "detection_rate": 0.9461663947797716,
+        "mean_log_expression": 6.544280052185059,
+        "mean_when_detected": 6.916626930236816
+       }
+      },
+      "other": {
+       "TRGV9": {
+        "detection_rate": 0.008833553592543645,
+        "mean_log_expression": 0.04681222885847092,
+        "mean_when_detected": 5.299365520477295
+       },
+       "TRDV2": {
+        "detection_rate": 0.0003477777004938443,
+        "mean_log_expression": 0.0017285100184381008,
+        "mean_when_detected": 4.970158100128174
+       },
+       "TRDC": {
+        "detection_rate": 0.03230854837587814,
+        "mean_log_expression": 0.17109312117099762,
+        "mean_when_detected": 5.295599937438965
+       }
+      }
+     },
+     "distinctiveness": {
+      "squared_centroid_distance_to_other_cells": 1046.7966957982087,
+      "uncorrected": 1074.154052734375,
+      "target_total_variance": 32286.89453125,
+      "other_total_variance": 29392.5234375,
+      "distance_over_within_target_sd": 0.18006032680626416,
+      "genes_standardized_difference_above_1": 17,
+      "genes_standardized_difference_above_0.5": 117,
+      "genes_standardized_difference_below_minus_0.5": 82,
+      "top_genes": [
+       {
+        "symbol": "TRDC",
+        "standardized_difference": 4.663095474243164,
+        "mean_difference": 6.373179912567139
+       },
+       {
+        "symbol": "TRGC1",
+        "standardized_difference": 1.9407002925872803,
+        "mean_difference": 4.258923053741455
+       },
+       {
+        "symbol": "KLRD1",
+        "standardized_difference": 1.574912190437317,
+        "mean_difference": 3.937774658203125
+       },
+       {
+        "symbol": "NKG7",
+        "standardized_difference": 1.5324227809906006,
+        "mean_difference": 4.449261665344238
+       },
+       {
+        "symbol": "CST7",
+        "standardized_difference": 1.3916934728622437,
+        "mean_difference": 3.7144298553466797
+       },
+       {
+        "symbol": "CCL5",
+        "standardized_difference": 1.2404358386993408,
+        "mean_difference": 3.7975656986236572
+       },
+       {
+        "symbol": "GZMA",
+        "standardized_difference": 1.2394829988479614,
+        "mean_difference": 3.494743824005127
+       },
+       {
+        "symbol": "TRGC2",
+        "standardized_difference": 1.2305700778961182,
+        "mean_difference": 3.0844507217407227
+       },
+       {
+        "symbol": "DUSP2",
+        "standardized_difference": 1.1932774782180786,
+        "mean_difference": 3.259002208709717
+       },
+       {
+        "symbol": "KLRC1",
+        "standardized_difference": 1.1618375778198242,
+        "mean_difference": 2.6504619121551514
+       },
+       {
+        "symbol": "CTSW",
+        "standardized_difference": 1.1584599018096924,
+        "mean_difference": 2.905229091644287
+       },
+       {
+        "symbol": "KLRG1",
+        "standardized_difference": 1.1466896533966064,
+        "mean_difference": 2.8945956230163574
+       }
+      ],
+      "marker_standardized_difference": {
+       "TRGV9": 0.8114600777626038,
+       "TRDV2": 0.8114772439002991,
+       "TRDC": 4.663095474243164
+      },
+      "marker_share_of_squared_distance": {
+       "TRGV9": 0.0017754885996829368,
+       "TRDV2": 0.0016332278990179078,
+       "TRDC": 0.03781340497161767
+      },
+      "nearest_types": [
+       {
+        "type": "CD8 TEM",
+        "squared_centroid_distance": 295.67863499959867,
+        "pool_cells": 3627
+       },
+       {
+        "type": "CD4 TEM",
+        "squared_centroid_distance": 994.3084807700798,
+        "pool_cells": 2212
+       },
+       {
+        "type": "MAIT",
+        "squared_centroid_distance": 1014.4885818015481,
+        "pool_cells": 1982
+       },
+       {
+        "type": "CD8 TCM",
+        "squared_centroid_distance": 1149.5151397204831,
+        "pool_cells": 1572
+       }
+      ],
+      "between_group_variance_at_0.5_percent": 5.2078135615960885,
+      "between_group_variance_at_5_percent": 49.722843050414916,
+      "share_where_between_group_variance_equals_eigenvalue_50": 0.01013771995105578
+     }
+    },
+    "MAIT": {
+     "pool_target_cells": 1982,
+     "pool_other_cells": 27998,
+     "natural_pool_share": 0.06611074049366245,
+     "largest_N_at_0.5_percent": 28138,
+     "by_fitting_donor": {
+      "P3": {
+       "pool_target_cells": 355,
+       "pool_other_cells": 6346,
+       "detection_rate": {
+        "SLC4A10": 0.49014084507042255,
+        "TRAV1-2": 0.008450704225352112,
+        "LTK": 0.23661971830985915
+       }
+      },
+      "P4": {
+       "pool_target_cells": 998,
+       "pool_other_cells": 8278,
+       "detection_rate": {
+        "SLC4A10": 0.5150300601202404,
+        "TRAV1-2": 0.013026052104208416,
+        "LTK": 0.19238476953907815
+       }
+      },
+      "P5": {
+       "pool_target_cells": 215,
+       "pool_other_cells": 7249,
+       "detection_rate": {
+        "SLC4A10": 0.6372093023255814,
+        "TRAV1-2": 0.013953488372093023,
+        "LTK": 0.39069767441860465
+       }
+      },
+      "P6": {
+       "pool_target_cells": 414,
+       "pool_other_cells": 6125,
+       "detection_rate": {
+        "SLC4A10": 0.6304347826086957,
+        "TRAV1-2": 0.021739130434782608,
+        "LTK": 0.34541062801932365
+       }
+      }
+     },
+     "evaluation_target_cells": {
+      "validation": {
+       "P1": 43,
+       "P2": 235
+      },
+      "test": {
+       "P7": 281,
+       "P8": 143
+      }
+     },
+     "evaluation_prevalence": {
+      "validation": 0.013733142320802253,
+      "test": 0.018814341498047567
+     },
+     "marker_detection": {
+      "target": {
+       "SLC4A10": {
+        "detection_rate": 0.5479313824419778,
+        "mean_log_expression": 3.065906524658203,
+        "mean_when_detected": 5.595419883728027
+       },
+       "TRAV1-2": {
+        "detection_rate": 0.014127144298688193,
+        "mean_log_expression": 0.07503332197666168,
+        "mean_when_detected": 5.311287879943848
+       },
+       "LTK": {
+        "detection_rate": 0.2537840565085772,
+        "mean_log_expression": 1.355173110961914,
+        "mean_when_detected": 5.339867115020752
+       }
+      },
+      "other": {
+       "SLC4A10": {
+        "detection_rate": 0.013358097006929066,
+        "mean_log_expression": 0.06855645775794983,
+        "mean_when_detected": 5.132202625274658
+       },
+       "TRAV1-2": {
+        "detection_rate": 0.0020001428673476675,
+        "mean_log_expression": 0.010213215835392475,
+        "mean_when_detected": 5.10624361038208
+       },
+       "LTK": {
+        "detection_rate": 0.019715693978141297,
+        "mean_log_expression": 0.09862898290157318,
+        "mean_when_detected": 5.002562522888184
+       }
+      }
+     },
+     "distinctiveness": {
+      "squared_centroid_distance_to_other_cells": 922.7856245180672,
+      "uncorrected": 938.595703125,
+      "target_total_variance": 29246.3515625,
+      "other_total_variance": 29512.6640625,
+      "distance_over_within_target_sd": 0.17762928269887107,
+      "genes_standardized_difference_above_1": 15,
+      "genes_standardized_difference_above_0.5": 91,
+      "genes_standardized_difference_below_minus_0.5": 49,
+      "top_genes": [
+       {
+        "symbol": "GZMK",
+        "standardized_difference": 2.7963972091674805,
+        "mean_difference": 5.515158176422119
+       },
+       {
+        "symbol": "KLRB1",
+        "standardized_difference": 2.6109023094177246,
+        "mean_difference": 5.648170471191406
+       },
+       {
+        "symbol": "GZMA",
+        "standardized_difference": 2.0463004112243652,
+        "mean_difference": 4.620008945465088
+       },
+       {
+        "symbol": "DUSP2",
+        "standardized_difference": 1.9441337585449219,
+        "mean_difference": 4.48027229309082
+       },
+       {
+        "symbol": "NKG7",
+        "standardized_difference": 1.9182554483413696,
+        "mean_difference": 4.607564926147461
+       },
+       {
+        "symbol": "NCR3",
+        "standardized_difference": 1.8139184713363647,
+        "mean_difference": 3.919811248779297
+       },
+       {
+        "symbol": "CCL5",
+        "standardized_difference": 1.5993603467941284,
+        "mean_difference": 4.171600341796875
+       },
+       {
+        "symbol": "CST7",
+        "standardized_difference": 1.48941171169281,
+        "mean_difference": 3.667548656463623
+       },
+       {
+        "symbol": "SLC4A10",
+        "standardized_difference": 1.476381778717041,
+        "mean_difference": 2.9973502159118652
+       },
+       {
+        "symbol": "ID2",
+        "standardized_difference": 1.3096671104431152,
+        "mean_difference": 3.266522169113159
+       },
+       {
+        "symbol": "CEBPD",
+        "standardized_difference": 1.2140271663665771,
+        "mean_difference": 2.7631940841674805
+       },
+       {
+        "symbol": "KLRG1",
+        "standardized_difference": 1.2063214778900146,
+        "mean_difference": 2.992039680480957
+       }
+      ],
+      "marker_standardized_difference": {
+       "SLC4A10": 1.476381778717041,
+       "TRAV1-2": 0.13704335689544678,
+       "LTK": 0.7297457456588745
+      },
+      "marker_share_of_squared_distance": {
+       "SLC4A10": 0.009571861757852542,
+       "TRAV1-2": 4.476524609968456e-06,
+       "LTK": 0.0016821978858683265
+      },
+      "nearest_types": [
+       {
+        "type": "CD4 TEM",
+        "squared_centroid_distance": 577.6039602810869,
+        "pool_cells": 2212
+       },
+       {
+        "type": "CD8 TCM",
+        "squared_centroid_distance": 987.9278067314903,
+        "pool_cells": 1572
+       },
+       {
+        "type": "gdT",
+        "squared_centroid_distance": 1014.488581801548,
+        "pool_cells": 1226
+       },
+       {
+        "type": "CD4 TCM",
+        "squared_centroid_distance": 1080.0444156040007,
+        "pool_cells": 7575
+       }
+      ],
+      "between_group_variance_at_0.5_percent": 4.590858481977384,
+      "between_group_variance_at_5_percent": 43.83231716460819,
+      "share_where_between_group_variance_equals_eigenvalue_50": 0.01151614186540384
+     }
+    }
+   },
+   "uniform_28000_cell_pca_eigenvalues": {
+    "1": 676.3391301114611,
+    "10": 25.26175218740833,
+    "50": 10.504548927950973,
+    "51": 10.49445081827774,
+    "100": 10.031343238429626
+   }
+  }
+ ]
+}

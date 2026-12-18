@@ -1,0 +1,701 @@
+{
+  "status": "passed",
+  "fits": 24,
+  "checkpoints": 72,
+  "contrasts": [
+    {
+      "target": "gdT",
+      "epoch": 100,
+      "metric": "D",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": 0.008323133961258082,
+      "ci95": [
+        0.0012374052554489767,
+        0.015408862667067187
+      ],
+      "values": [
+        0.005211119117154943,
+        0.008944984308332384,
+        0.010813298458286921
+      ]
+    },
+    {
+      "target": "gdT",
+      "epoch": 100,
+      "metric": "leverage",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": 0.01338565501913109,
+      "ci95": [
+        0.007168746347089148,
+        0.019602563691173032
+      ],
+      "values": [
+        0.010528978887300228,
+        0.014436142969612533,
+        0.01519184320048051
+      ]
+    },
+    {
+      "target": "gdT",
+      "epoch": 100,
+      "metric": "norm",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": 0.1354092042335456,
+      "ci95": [
+        0.0901358072812044,
+        0.1806826011858868
+      ],
+      "values": [
+        0.11509705036758511,
+        0.14079949261303337,
+        0.15033106972001833
+      ]
+    },
+    {
+      "target": "gdT",
+      "epoch": 100,
+      "metric": "target_marker_mse",
+      "contrast": "weighted-low",
+      "uncertainty": "donor bootstrap after averaging seeds",
+      "mean": -1.5353613051570805,
+      "ci95": [
+        -2.746430387902379,
+        -0.4262100803647895
+      ],
+      "values": [
+        0.3375055110790086,
+        -0.07575530313477448,
+        -2.3783179704821613,
+        -2.0029823273443763,
+        -3.8656777321384843,
+        -4.040722924008336,
+        -0.3300899295678068,
+        0.07315023434028826
+      ]
+    },
+    {
+      "target": "gdT",
+      "epoch": 400,
+      "metric": "D",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": 0.0110197642914802,
+      "ci95": [
+        0.005343555390398872,
+        0.01669597319256153
+      ],
+      "values": [
+        0.010503558978318745,
+        0.013518690424856917,
+        0.009037043471264937
+      ]
+    },
+    {
+      "target": "gdT",
+      "epoch": 400,
+      "metric": "leverage",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": 0.03166123940932563,
+      "ci95": [
+        0.012239787219034164,
+        0.05108269159961709
+      ],
+      "values": [
+        0.029389502267497754,
+        0.0403637089084607,
+        0.02523050705201844
+      ]
+    },
+    {
+      "target": "gdT",
+      "epoch": 400,
+      "metric": "norm",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": 0.5910945330372188,
+      "ci95": [
+        0.485462399414363,
+        0.6967266666600747
+      ],
+      "values": [
+        0.5674284338372766,
+        0.640184972419268,
+        0.5656701928551119
+      ]
+    },
+    {
+      "target": "gdT",
+      "epoch": 400,
+      "metric": "target_marker_mse",
+      "contrast": "weighted-low",
+      "uncertainty": "donor bootstrap after averaging seeds",
+      "mean": 1.3901336875968644,
+      "ci95": [
+        0.7690262471867941,
+        1.9576904512939413
+      ],
+      "values": [
+        1.1793608119840708,
+        1.2333339635622202,
+        0.13789994192577146,
+        -0.005837898798719839,
+        2.38579499285623,
+        1.8789511422593381,
+        1.970872235560421,
+        2.3406943114255845
+      ]
+    },
+    {
+      "target": "gdT",
+      "epoch": 800,
+      "metric": "D",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": 0.008262610367470016,
+      "ci95": [
+        0.0009983829031014677,
+        0.015526837831838565
+      ],
+      "values": [
+        0.00707562990989754,
+        0.011593712199914917,
+        0.006118488992597591
+      ]
+    },
+    {
+      "target": "gdT",
+      "epoch": 800,
+      "metric": "leverage",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": 0.027015890421763306,
+      "ci95": [
+        0.009741004643113966,
+        0.04429077620041265
+      ],
+      "values": [
+        0.024415511903805177,
+        0.03489541972126221,
+        0.021736739640222533
+      ]
+    },
+    {
+      "target": "gdT",
+      "epoch": 800,
+      "metric": "norm",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": 0.804334446416469,
+      "ci95": [
+        0.6300657498736071,
+        0.9786031429593309
+      ],
+      "values": [
+        0.7742800515597873,
+        0.8845071426719513,
+        0.7542161450176685
+      ]
+    },
+    {
+      "target": "gdT",
+      "epoch": 800,
+      "metric": "target_marker_mse",
+      "contrast": "weighted-low",
+      "uncertainty": "donor bootstrap after averaging seeds",
+      "mean": 1.8129567073006299,
+      "ci95": [
+        1.345872637795875,
+        2.2880981842438923
+      ],
+      "values": [
+        1.3765970833284242,
+        1.3849110056660692,
+        0.8032515017238957,
+        1.1332090099887775,
+        2.7992645227556388,
+        2.2270977879371983,
+        2.168695210438169,
+        2.6106275365668643
+      ]
+    },
+    {
+      "target": "MAIT",
+      "epoch": 100,
+      "metric": "D",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": 0.0006648351104425002,
+      "ci95": [
+        -0.0019475107311361962,
+        0.0032771809520211964
+      ],
+      "values": [
+        0.0016905062648761462,
+        0.0007149241405600178,
+        -0.00041092507410866324
+      ]
+    },
+    {
+      "target": "MAIT",
+      "epoch": 100,
+      "metric": "leverage",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": 0.0006557281375352015,
+      "ci95": [
+        -0.0022586032511392206,
+        0.0035700595262096236
+      ],
+      "values": [
+        0.0019834326391942004,
+        0.00022477737450483205,
+        -0.00024102560109342765
+      ]
+    },
+    {
+      "target": "MAIT",
+      "epoch": 100,
+      "metric": "norm",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": 0.008094649941207456,
+      "ci95": [
+        -0.024008305073140036,
+        0.040197604955554946
+      ],
+      "values": [
+        0.02227329915081155,
+        0.005034341585677032,
+        -0.0030236909128662157
+      ]
+    },
+    {
+      "target": "MAIT",
+      "epoch": 100,
+      "metric": "target_marker_mse",
+      "contrast": "weighted-low",
+      "uncertainty": "donor bootstrap after averaging seeds",
+      "mean": -0.7956109918309249,
+      "ci95": [
+        -1.7190915389525623,
+        -0.07014930075280551
+      ],
+      "values": [
+        -0.7573291464313382,
+        -0.8157101071678502,
+        0.3046953247477037,
+        0.2674183895798749,
+        -0.05358465225758913,
+        -0.07879792882082388,
+        -3.587005319825407,
+        -1.6445744944719698
+      ]
+    },
+    {
+      "target": "MAIT",
+      "epoch": 400,
+      "metric": "D",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": -0.001222661590867393,
+      "ci95": [
+        -0.004334457442334034,
+        0.0018891342605992473
+      ],
+      "values": [
+        0.00022291629525922314,
+        -0.0019890572779943873,
+        -0.0019018437898670154
+      ]
+    },
+    {
+      "target": "MAIT",
+      "epoch": 400,
+      "metric": "leverage",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": -0.0007646856725391825,
+      "ci95": [
+        -0.004299817968461295,
+        0.0027704466233829292
+      ],
+      "values": [
+        0.0008182355360941819,
+        -0.0019381586316951408,
+        -0.0011741339220165885
+      ]
+    },
+    {
+      "target": "MAIT",
+      "epoch": 400,
+      "metric": "norm",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": 0.009531985386447745,
+      "ci95": [
+        -0.022494343308055924,
+        0.04155831408095141
+      ],
+      "values": [
+        0.02435687560069421,
+        0.0009451455273095585,
+        0.003293935031339467
+      ]
+    },
+    {
+      "target": "MAIT",
+      "epoch": 400,
+      "metric": "target_marker_mse",
+      "contrast": "weighted-low",
+      "uncertainty": "donor bootstrap after averaging seeds",
+      "mean": -0.7835435523969936,
+      "ci95": [
+        -1.902701617138391,
+        0.19463665666457278
+      ],
+      "values": [
+        -0.8834655273274903,
+        -1.0745668022910604,
+        0.8398584898466094,
+        0.9307092943331966,
+        0.05697544678885554,
+        -0.026530482480512003,
+        -3.949015307418731,
+        -2.162313530626816
+      ]
+    },
+    {
+      "target": "MAIT",
+      "epoch": 800,
+      "metric": "D",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": -0.0019123771463755341,
+      "ci95": [
+        -0.004066551630913589,
+        0.00024179733816252053
+      ],
+      "values": [
+        -0.0009565973554675428,
+        -0.002648822438489925,
+        -0.002131711645169135
+      ]
+    },
+    {
+      "target": "MAIT",
+      "epoch": 800,
+      "metric": "leverage",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": -0.0015016557335457553,
+      "ci95": [
+        -0.0044480105612642665,
+        0.0014446990941727556
+      ],
+      "values": [
+        -0.00022913785051342252,
+        -0.0025764116795134358,
+        -0.001699417670610407
+      ]
+    },
+    {
+      "target": "MAIT",
+      "epoch": 800,
+      "metric": "norm",
+      "contrast": "weighted-low",
+      "uncertainty": "seed t interval conditional on fitting folds",
+      "mean": 0.01024294434287818,
+      "ci95": [
+        -0.046108262848428234,
+        0.06659415153418459
+      ],
+      "values": [
+        0.03641964840785568,
+        -0.0036625623614635477,
+        -0.0020282530177575947
+      ]
+    },
+    {
+      "target": "MAIT",
+      "epoch": 800,
+      "metric": "target_marker_mse",
+      "contrast": "weighted-low",
+      "uncertainty": "donor bootstrap after averaging seeds",
+      "mean": -0.8628314013101754,
+      "ci95": [
+        -1.9486349779010559,
+        0.056749299635586635
+      ],
+      "values": [
+        -0.8313719428451026,
+        -1.151044868774987,
+        0.5674225860639316,
+        0.6773701727606053,
+        0.012825573090209671,
+        -0.017394354234408382,
+        -3.97611930483705,
+        -2.1843390717046014
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "target": "gdT",
+      "epoch": 100,
+      "metric": "D",
+      "condition": "low",
+      "mean": 0.001877451276371814
+    },
+    {
+      "target": "gdT",
+      "epoch": 100,
+      "metric": "D",
+      "condition": "weighted",
+      "mean": 0.010200585237629898
+    },
+    {
+      "target": "gdT",
+      "epoch": 100,
+      "metric": "leverage",
+      "condition": "low",
+      "mean": 0.0021823151114918073
+    },
+    {
+      "target": "gdT",
+      "epoch": 100,
+      "metric": "leverage",
+      "condition": "weighted",
+      "mean": 0.0155679701306229
+    },
+    {
+      "target": "gdT",
+      "epoch": 100,
+      "metric": "norm",
+      "condition": "low",
+      "mean": 0.06867328807064316
+    },
+    {
+      "target": "gdT",
+      "epoch": 100,
+      "metric": "norm",
+      "condition": "weighted",
+      "mean": 0.20408249230418876
+    },
+    {
+      "target": "gdT",
+      "epoch": 400,
+      "metric": "D",
+      "condition": "low",
+      "mean": 0.0018274836208252443
+    },
+    {
+      "target": "gdT",
+      "epoch": 400,
+      "metric": "D",
+      "condition": "weighted",
+      "mean": 0.012847247912305444
+    },
+    {
+      "target": "gdT",
+      "epoch": 400,
+      "metric": "leverage",
+      "condition": "low",
+      "mean": 0.0020569979770300715
+    },
+    {
+      "target": "gdT",
+      "epoch": 400,
+      "metric": "leverage",
+      "condition": "weighted",
+      "mean": 0.0337182373863557
+    },
+    {
+      "target": "gdT",
+      "epoch": 400,
+      "metric": "norm",
+      "condition": "low",
+      "mean": 0.09223871372621227
+    },
+    {
+      "target": "gdT",
+      "epoch": 400,
+      "metric": "norm",
+      "condition": "weighted",
+      "mean": 0.6833332467634311
+    },
+    {
+      "target": "gdT",
+      "epoch": 800,
+      "metric": "D",
+      "condition": "low",
+      "mean": 0.0018169886910899145
+    },
+    {
+      "target": "gdT",
+      "epoch": 800,
+      "metric": "D",
+      "condition": "weighted",
+      "mean": 0.010079599058559931
+    },
+    {
+      "target": "gdT",
+      "epoch": 800,
+      "metric": "leverage",
+      "condition": "low",
+      "mean": 0.002162850752791512
+    },
+    {
+      "target": "gdT",
+      "epoch": 800,
+      "metric": "leverage",
+      "condition": "weighted",
+      "mean": 0.02917874117455482
+    },
+    {
+      "target": "gdT",
+      "epoch": 800,
+      "metric": "norm",
+      "condition": "low",
+      "mean": 0.11356656171588643
+    },
+    {
+      "target": "gdT",
+      "epoch": 800,
+      "metric": "norm",
+      "condition": "weighted",
+      "mean": 0.9179010081323554
+    },
+    {
+      "target": "MAIT",
+      "epoch": 100,
+      "metric": "D",
+      "condition": "low",
+      "mean": 0.0023800629576196217
+    },
+    {
+      "target": "MAIT",
+      "epoch": 100,
+      "metric": "D",
+      "condition": "weighted",
+      "mean": 0.0030448980680621214
+    },
+    {
+      "target": "MAIT",
+      "epoch": 100,
+      "metric": "leverage",
+      "condition": "low",
+      "mean": 0.002895656641850945
+    },
+    {
+      "target": "MAIT",
+      "epoch": 100,
+      "metric": "leverage",
+      "condition": "weighted",
+      "mean": 0.0035513847793861466
+    },
+    {
+      "target": "MAIT",
+      "epoch": 100,
+      "metric": "norm",
+      "condition": "low",
+      "mean": 0.0787292044976075
+    },
+    {
+      "target": "MAIT",
+      "epoch": 100,
+      "metric": "norm",
+      "condition": "weighted",
+      "mean": 0.08682385443881495
+    },
+    {
+      "target": "MAIT",
+      "epoch": 400,
+      "metric": "D",
+      "condition": "low",
+      "mean": 0.004708995795273967
+    },
+    {
+      "target": "MAIT",
+      "epoch": 400,
+      "metric": "D",
+      "condition": "weighted",
+      "mean": 0.0034863342044065735
+    },
+    {
+      "target": "MAIT",
+      "epoch": 400,
+      "metric": "leverage",
+      "condition": "low",
+      "mean": 0.005620109141136784
+    },
+    {
+      "target": "MAIT",
+      "epoch": 400,
+      "metric": "leverage",
+      "condition": "weighted",
+      "mean": 0.004855423468597601
+    },
+    {
+      "target": "MAIT",
+      "epoch": 400,
+      "metric": "norm",
+      "condition": "low",
+      "mean": 0.13493959699686428
+    },
+    {
+      "target": "MAIT",
+      "epoch": 400,
+      "metric": "norm",
+      "condition": "weighted",
+      "mean": 0.144471582383312
+    },
+    {
+      "target": "MAIT",
+      "epoch": 800,
+      "metric": "D",
+      "condition": "low",
+      "mean": 0.004320194838465641
+    },
+    {
+      "target": "MAIT",
+      "epoch": 800,
+      "metric": "D",
+      "condition": "weighted",
+      "mean": 0.0024078176920901066
+    },
+    {
+      "target": "MAIT",
+      "epoch": 800,
+      "metric": "leverage",
+      "condition": "low",
+      "mean": 0.005102207648447112
+    },
+    {
+      "target": "MAIT",
+      "epoch": 800,
+      "metric": "leverage",
+      "condition": "weighted",
+      "mean": 0.003600551914901358
+    },
+    {
+      "target": "MAIT",
+      "epoch": 800,
+      "metric": "norm",
+      "condition": "low",
+      "mean": 0.16571239780013505
+    },
+    {
+      "target": "MAIT",
+      "epoch": 800,
+      "metric": "norm",
+      "condition": "weighted",
+      "mean": 0.17595534214301325
+    }
+  ],
+  "primary_epoch": 800,
+  "scope": "Matched sample, initialization, permutation and LR history. Geometry and marker reconstruction, no new classifier fits."
+}

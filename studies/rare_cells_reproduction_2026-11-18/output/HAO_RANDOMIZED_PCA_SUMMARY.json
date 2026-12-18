@@ -1,0 +1,607 @@
+{
+  "means": [
+    {
+      "representation": "expression",
+      "family": "logistic",
+      "target": "MAIT",
+      "metric": "AP",
+      "donor_mean": 0.8626851953696157,
+      "by_donor": {
+        "P1": 0.7740786244009074,
+        "P2": 0.8894357728778507,
+        "P3": 0.9165011531734694,
+        "P4": 0.9801673777490899,
+        "P5": 0.8526380210595547,
+        "P6": 0.9648770993088455,
+        "P7": 0.9282877707182643,
+        "P8": 0.5954957436689435
+      }
+    },
+    {
+      "representation": "PCA20",
+      "family": "logistic",
+      "target": "MAIT",
+      "metric": "AP",
+      "donor_mean": 0.8450436861540602,
+      "by_donor": {
+        "P1": 0.750794652210833,
+        "P2": 0.8373555357306749,
+        "P3": 0.8963354938141741,
+        "P4": 0.9619172351742996,
+        "P5": 0.8456805316201371,
+        "P6": 0.9489334122096569,
+        "P7": 0.9236768386290981,
+        "P8": 0.5956557898436078
+      }
+    },
+    {
+      "representation": "PCA50",
+      "family": "logistic",
+      "target": "MAIT",
+      "metric": "AP",
+      "donor_mean": 0.8356555723720688,
+      "by_donor": {
+        "P1": 0.6822269670865637,
+        "P2": 0.8780996556002733,
+        "P3": 0.9161396235472953,
+        "P4": 0.9693037341508766,
+        "P5": 0.8414947188513436,
+        "P6": 0.9423756126153302,
+        "P7": 0.912197267287549,
+        "P8": 0.5434069998373184
+      }
+    },
+    {
+      "representation": "expression",
+      "family": "logistic",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "donor_mean": 0.08183718763112674,
+      "by_donor": {
+        "P1": 0.014831284003560088,
+        "P2": 0.04617108018472194,
+        "P3": 0.09816080573063139,
+        "P4": 0.3127769556828699,
+        "P5": 0.04020329722278046,
+        "P6": 0.06319607280551087,
+        "P7": 0.038780933051347874,
+        "P8": 0.04057707236759136
+      }
+    },
+    {
+      "representation": "PCA20",
+      "family": "logistic",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "donor_mean": 0.04680173548452432,
+      "by_donor": {
+        "P1": 0.011183606856737792,
+        "P2": 0.02654086971563718,
+        "P3": 0.05611272946797868,
+        "P4": 0.12801823683253769,
+        "P5": 0.03885575754880424,
+        "P6": 0.062336317033450384,
+        "P7": 0.02350339487518868,
+        "P8": 0.027862971545859944
+      }
+    },
+    {
+      "representation": "PCA50",
+      "family": "logistic",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "donor_mean": 0.04316601688894525,
+      "by_donor": {
+        "P1": 0.016437657575591957,
+        "P2": 0.027576006001851117,
+        "P3": 0.0471782436833152,
+        "P4": 0.10197765665947754,
+        "P5": 0.037249044126305475,
+        "P6": 0.05699962143211681,
+        "P7": 0.025395447003391008,
+        "P8": 0.03251445862951287
+      }
+    },
+    {
+      "representation": "expression",
+      "family": "logistic",
+      "target": "gdT",
+      "metric": "AP",
+      "donor_mean": 0.2582400188983377,
+      "by_donor": {
+        "P1": 0.0396713873643943,
+        "P2": 0.470027476599366,
+        "P3": 0.09703416406659877,
+        "P4": 0.2569484875547609,
+        "P5": 0.26355573654218983,
+        "P6": 0.3913383733330851,
+        "P7": 0.09233359798791692,
+        "P8": 0.45501092773838986
+      }
+    },
+    {
+      "representation": "PCA20",
+      "family": "logistic",
+      "target": "gdT",
+      "metric": "AP",
+      "donor_mean": 0.3920639735579369,
+      "by_donor": {
+        "P1": 0.19269186852763018,
+        "P2": 0.6645818139258767,
+        "P3": 0.17795203083574895,
+        "P4": 0.5296533499804698,
+        "P5": 0.45595526824804306,
+        "P6": 0.5268124334192806,
+        "P7": 0.16781761227622694,
+        "P8": 0.4210474112502187
+      }
+    },
+    {
+      "representation": "PCA50",
+      "family": "logistic",
+      "target": "gdT",
+      "metric": "AP",
+      "donor_mean": 0.4870748514735811,
+      "by_donor": {
+        "P1": 0.41190425873391745,
+        "P2": 0.8271051817377894,
+        "P3": 0.189813298502806,
+        "P4": 0.5151108958154831,
+        "P5": 0.5524367811529814,
+        "P6": 0.642266741849785,
+        "P7": 0.2779608292047146,
+        "P8": 0.48000082479117173
+      }
+    },
+    {
+      "representation": "expression",
+      "family": "logistic",
+      "target": "gdT",
+      "metric": "log_loss",
+      "donor_mean": 0.15054931794107967,
+      "by_donor": {
+        "P1": 0.06440110897741493,
+        "P2": 0.21040424927648538,
+        "P3": 0.04762295413810858,
+        "P4": 0.08133404376975978,
+        "P5": 0.29248591152449216,
+        "P6": 0.11053340967745769,
+        "P7": 0.2035750306856173,
+        "P8": 0.19403783547930162
+      }
+    },
+    {
+      "representation": "PCA20",
+      "family": "logistic",
+      "target": "gdT",
+      "metric": "log_loss",
+      "donor_mean": 0.1364669006612296,
+      "by_donor": {
+        "P1": 0.05172519550901362,
+        "P2": 0.17677372047243178,
+        "P3": 0.04160574184783067,
+        "P4": 0.058668651107950776,
+        "P5": 0.24707026928805273,
+        "P6": 0.09901727068455794,
+        "P7": 0.21694917082852827,
+        "P8": 0.19992518555147099
+      }
+    },
+    {
+      "representation": "PCA50",
+      "family": "logistic",
+      "target": "gdT",
+      "metric": "log_loss",
+      "donor_mean": 0.11825172996223254,
+      "by_donor": {
+        "P1": 0.046835394668200685,
+        "P2": 0.09906855123830166,
+        "P3": 0.04198710063784769,
+        "P4": 0.058037679231743744,
+        "P5": 0.22245229576701395,
+        "P6": 0.08748645703917063,
+        "P7": 0.1917563932358403,
+        "P8": 0.19838996787974175
+      }
+    },
+    {
+      "representation": "expression",
+      "family": "MLP",
+      "target": "MAIT",
+      "metric": "AP",
+      "donor_mean": 0.7167843076965841,
+      "by_donor": {
+        "P1": 0.7100158235003559,
+        "P2": 0.8916878345685606,
+        "P3": 0.8182427102490842,
+        "P4": 0.896735306190386,
+        "P5": 0.7773887947408821,
+        "P6": 0.9047444717552281,
+        "P7": 0.5615223270482051,
+        "P8": 0.17393719351997083
+      }
+    },
+    {
+      "representation": "PCA20",
+      "family": "MLP",
+      "target": "MAIT",
+      "metric": "AP",
+      "donor_mean": 0.8411561566436874,
+      "by_donor": {
+        "P1": 0.7863845128275703,
+        "P2": 0.8588193956408766,
+        "P3": 0.8975238231378654,
+        "P4": 0.9737303055499763,
+        "P5": 0.8036873888062092,
+        "P6": 0.9245798162660827,
+        "P7": 0.9018122961941607,
+        "P8": 0.5827117147267572
+      }
+    },
+    {
+      "representation": "PCA50",
+      "family": "MLP",
+      "target": "MAIT",
+      "metric": "AP",
+      "donor_mean": 0.8530383141816158,
+      "by_donor": {
+        "P1": 0.74398994760042,
+        "P2": 0.9030945788534122,
+        "P3": 0.9088289176556982,
+        "P4": 0.9697429250243021,
+        "P5": 0.8388535795167908,
+        "P6": 0.9460039316744279,
+        "P7": 0.9302986875556719,
+        "P8": 0.5834939455722036
+      }
+    },
+    {
+      "representation": "expression",
+      "family": "MLP",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "donor_mean": 0.09501669892683146,
+      "by_donor": {
+        "P1": 0.03327923683540698,
+        "P2": 0.04025505036387853,
+        "P3": 0.0918445697608747,
+        "P4": 0.12620686236858664,
+        "P5": 0.08416405410927702,
+        "P6": 0.17424596190713873,
+        "P7": 0.12593420226388238,
+        "P8": 0.08420365380560668
+      }
+    },
+    {
+      "representation": "PCA20",
+      "family": "MLP",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "donor_mean": 0.0412117454530786,
+      "by_donor": {
+        "P1": 0.009210253154957914,
+        "P2": 0.028783766976839847,
+        "P3": 0.049347689066518485,
+        "P4": 0.07044052295616769,
+        "P5": 0.041750545718142885,
+        "P6": 0.0710561738496877,
+        "P7": 0.027687383705857865,
+        "P8": 0.03141762819645643
+      }
+    },
+    {
+      "representation": "PCA50",
+      "family": "MLP",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "donor_mean": 0.03834068754664129,
+      "by_donor": {
+        "P1": 0.012163588490097651,
+        "P2": 0.02071504130643659,
+        "P3": 0.048402429726594594,
+        "P4": 0.08297733672660021,
+        "P5": 0.03670758324658804,
+        "P6": 0.0463148739937612,
+        "P7": 0.022627798285919088,
+        "P8": 0.036816848597132995
+      }
+    },
+    {
+      "representation": "expression",
+      "family": "MLP",
+      "target": "gdT",
+      "metric": "AP",
+      "donor_mean": 0.28670507737183043,
+      "by_donor": {
+        "P1": 0.058197467534360114,
+        "P2": 0.4558002646880612,
+        "P3": 0.12942626465615473,
+        "P4": 0.29599642701677803,
+        "P5": 0.5433554363623317,
+        "P6": 0.45209226233060495,
+        "P7": 0.10712126848935304,
+        "P8": 0.2516512278969996
+      }
+    },
+    {
+      "representation": "PCA20",
+      "family": "MLP",
+      "target": "gdT",
+      "metric": "AP",
+      "donor_mean": 0.4915401316803014,
+      "by_donor": {
+        "P1": 0.24377919897508113,
+        "P2": 0.7431471414512242,
+        "P3": 0.3024708996226773,
+        "P4": 0.6072157049194636,
+        "P5": 0.6829838269223508,
+        "P6": 0.6311564865239009,
+        "P7": 0.24894504071095716,
+        "P8": 0.4726227543167562
+      }
+    },
+    {
+      "representation": "PCA50",
+      "family": "MLP",
+      "target": "gdT",
+      "metric": "AP",
+      "donor_mean": 0.5083387989569347,
+      "by_donor": {
+        "P1": 0.40574418446809096,
+        "P2": 0.8500170988884298,
+        "P3": 0.19896754199398878,
+        "P4": 0.5295481846565989,
+        "P5": 0.6215050947520532,
+        "P6": 0.653482701988822,
+        "P7": 0.31010314530545563,
+        "P8": 0.49734243960203833
+      }
+    },
+    {
+      "representation": "expression",
+      "family": "MLP",
+      "target": "gdT",
+      "metric": "log_loss",
+      "donor_mean": 0.16419787234237238,
+      "by_donor": {
+        "P1": 0.09128430812314638,
+        "P2": 0.17591909216269538,
+        "P3": 0.06756607833329814,
+        "P4": 0.07493757738253241,
+        "P5": 0.2525736315570706,
+        "P6": 0.11653537381145762,
+        "P7": 0.2386749091100162,
+        "P8": 0.29609200825876236
+      }
+    },
+    {
+      "representation": "PCA20",
+      "family": "MLP",
+      "target": "gdT",
+      "metric": "log_loss",
+      "donor_mean": 0.11684189834140307,
+      "by_donor": {
+        "P1": 0.04375598057538854,
+        "P2": 0.14107860023647487,
+        "P3": 0.03332218255954363,
+        "P4": 0.043268697256102495,
+        "P5": 0.19080406617099424,
+        "P6": 0.0816368860292565,
+        "P7": 0.18693974264541433,
+        "P8": 0.21392903125804993
+      }
+    },
+    {
+      "representation": "PCA50",
+      "family": "MLP",
+      "target": "gdT",
+      "metric": "log_loss",
+      "donor_mean": 0.11085989314461028,
+      "by_donor": {
+        "P1": 0.044495335530590964,
+        "P2": 0.08274661856390424,
+        "P3": 0.04211556001895397,
+        "P4": 0.054059097101802865,
+        "P5": 0.20326820614757188,
+        "P6": 0.08118300745689039,
+        "P7": 0.1816938073624614,
+        "P8": 0.1973175129747066
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "comparison": "PCA20 minus expression",
+      "family": "logistic",
+      "target": "MAIT",
+      "metric": "AP",
+      "difference": -0.017641509215555476,
+      "paired_donor_bootstrap_95": [
+        -0.028982997789673996,
+        -0.008415398368465055
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "PCA50 minus expression",
+      "family": "logistic",
+      "target": "MAIT",
+      "metric": "AP",
+      "difference": -0.027029622997546895,
+      "paired_donor_bootstrap_95": [
+        -0.048554433346834666,
+        -0.01043989470039954
+      ],
+      "material_accessibility_loss": true
+    },
+    {
+      "comparison": "PCA20 minus expression",
+      "family": "logistic",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "difference": -0.03503545214660241,
+      "paired_donor_bootstrap_95": [
+        -0.08166171316800877,
+        -0.0072198991240715405
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "PCA50 minus expression",
+      "family": "logistic",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "difference": -0.03867117074218149,
+      "paired_donor_bootstrap_95": [
+        -0.09273841900783084,
+        -0.006431313527784752
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "PCA20 minus expression",
+      "family": "logistic",
+      "target": "gdT",
+      "metric": "AP",
+      "difference": 0.13382395465959918,
+      "paired_donor_bootstrap_95": [
+        0.07170468331603827,
+        0.19415697635606644
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "PCA50 minus expression",
+      "family": "logistic",
+      "target": "gdT",
+      "metric": "AP",
+      "difference": 0.2288348325752434,
+      "paired_donor_bootstrap_95": [
+        0.1467437999681095,
+        0.30135322843858003
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "PCA20 minus expression",
+      "family": "logistic",
+      "target": "gdT",
+      "metric": "log_loss",
+      "difference": -0.014082417279850082,
+      "paired_donor_bootstrap_95": [
+        -0.027142090439666016,
+        -0.0018974707344806881
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "PCA50 minus expression",
+      "family": "logistic",
+      "target": "gdT",
+      "metric": "log_loss",
+      "difference": -0.03229758797884713,
+      "paired_donor_bootstrap_95": [
+        -0.05994045497557052,
+        -0.010505273499296636
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "PCA20 minus expression",
+      "family": "MLP",
+      "target": "MAIT",
+      "metric": "AP",
+      "difference": 0.12437184894710318,
+      "paired_donor_bootstrap_95": [
+        0.029995845799262816,
+        0.240021125195096
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "PCA50 minus expression",
+      "family": "MLP",
+      "target": "MAIT",
+      "metric": "AP",
+      "difference": 0.13625400648503172,
+      "paired_donor_bootstrap_95": [
+        0.045837821997954484,
+        0.25638955108310413
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "PCA20 minus expression",
+      "family": "MLP",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "difference": -0.05380495347375286,
+      "paired_donor_bootstrap_95": [
+        -0.07528907215846692,
+        -0.03367824870965591
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "PCA50 minus expression",
+      "family": "MLP",
+      "target": "MAIT",
+      "metric": "log_loss",
+      "difference": -0.05667601138019016,
+      "paired_donor_bootstrap_95": [
+        -0.08357682618319064,
+        -0.03388322387008598
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "PCA20 minus expression",
+      "family": "MLP",
+      "target": "gdT",
+      "metric": "AP",
+      "difference": 0.204835054308471,
+      "paired_donor_bootstrap_95": [
+        0.16624182585295297,
+        0.24886878055070505
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "PCA50 minus expression",
+      "family": "MLP",
+      "target": "gdT",
+      "metric": "AP",
+      "difference": 0.22163372158510428,
+      "paired_donor_bootstrap_95": [
+        0.14852091955811306,
+        0.29503323891657607
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "PCA20 minus expression",
+      "family": "MLP",
+      "target": "gdT",
+      "metric": "log_loss",
+      "difference": -0.04735597400096932,
+      "paired_donor_bootstrap_95": [
+        -0.05970604274868773,
+        -0.03715222284459652
+      ],
+      "material_accessibility_loss": false
+    },
+    {
+      "comparison": "PCA50 minus expression",
+      "family": "MLP",
+      "target": "gdT",
+      "metric": "log_loss",
+      "difference": -0.0533379791977621,
+      "paired_donor_bootstrap_95": [
+        -0.07312060294306745,
+        -0.03567076694983794
+      ],
+      "material_accessibility_loss": false
+    }
+  ],
+  "interval_scope": "Exploratory paired donor bootstrap after averaging 3 seeds; eight donors; outer training folds overlap."
+}

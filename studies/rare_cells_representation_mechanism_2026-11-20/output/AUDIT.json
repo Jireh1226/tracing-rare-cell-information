@@ -1,0 +1,184 @@
+{
+  "status": "passed",
+  "replays": [
+    {
+      "fold": 0,
+      "model": "pca",
+      "condition": "low",
+      "ridge_replay_max_error": 3.6637359812630166e-15
+    },
+    {
+      "fold": 0,
+      "model": "pca",
+      "condition": "weighted",
+      "ridge_replay_max_error": 4.440892098500626e-15
+    },
+    {
+      "fold": 0,
+      "model": "relu",
+      "condition": "low",
+      "ridge_replay_max_error": 2.9976021664879227e-15
+    },
+    {
+      "fold": 0,
+      "model": "relu",
+      "condition": "weighted",
+      "ridge_replay_max_error": 7.993605777301127e-15
+    },
+    {
+      "fold": 1,
+      "model": "pca",
+      "condition": "low",
+      "ridge_replay_max_error": 2.6645352591003757e-15
+    },
+    {
+      "fold": 1,
+      "model": "pca",
+      "condition": "weighted",
+      "ridge_replay_max_error": 3.6637359812630166e-15
+    },
+    {
+      "fold": 1,
+      "model": "relu",
+      "condition": "low",
+      "ridge_replay_max_error": 3.219646771412954e-15
+    },
+    {
+      "fold": 1,
+      "model": "relu",
+      "condition": "weighted",
+      "ridge_replay_max_error": 5.773159728050814e-15
+    },
+    {
+      "fold": 2,
+      "model": "pca",
+      "condition": "low",
+      "ridge_replay_max_error": 2.220446049250313e-15
+    },
+    {
+      "fold": 2,
+      "model": "pca",
+      "condition": "weighted",
+      "ridge_replay_max_error": 3.9968028886505635e-15
+    },
+    {
+      "fold": 2,
+      "model": "relu",
+      "condition": "low",
+      "ridge_replay_max_error": 2.220446049250313e-15
+    },
+    {
+      "fold": 2,
+      "model": "relu",
+      "condition": "weighted",
+      "ridge_replay_max_error": 9.769962616701378e-15
+    },
+    {
+      "fold": 3,
+      "model": "pca",
+      "condition": "low",
+      "ridge_replay_max_error": 2.6645352591003757e-15
+    },
+    {
+      "fold": 3,
+      "model": "pca",
+      "condition": "weighted",
+      "ridge_replay_max_error": 3.9968028886505635e-15
+    },
+    {
+      "fold": 3,
+      "model": "relu",
+      "condition": "low",
+      "ridge_replay_max_error": 2.6645352591003757e-15
+    },
+    {
+      "fold": 3,
+      "model": "relu",
+      "condition": "weighted",
+      "ridge_replay_max_error": 8.881784197001252e-15
+    }
+  ],
+  "source_hashes": {
+    "/work/rare-cell-study/claude_review_20261118/out/pca_large/fold0_low.npz": "fdb225361e95881bbdf8f765d7a2e5b3c40091df8796be2885d2885897a35cd0",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold0/pca_low_codes.npz": "47dbaced854287f8aae31cff3e8501e5e14ca76077f0e986e4ad4099ff3b0dff",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold0/pca_low_ridge.npy": "5144ac92c6727d2464a217ff9e3c720c6b837735b33999d75fd1f5c937a0df2a",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold0/pca_low_predictions.npz": "e51c5553a258d01f12db452ea2afeaeb05be7f9fbedfec1d88250f3fa8a3bc42",
+    "/work/rare-cell-study/reproduction_20261118/output/hao/rarity_mechanism/fold0/split.npz": "bd986a2b9a243b6e51514eccd32b31fb144c9277e71c55f663da221530de5507",
+    "/work/rare-cell-study/claude_review_20261118/out/pca_large/fold0_weighted.npz": "e1abb2b981e5fbe53a66f805853307736364b351fc714a60b99e5dab7f7ee29c",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold0/pca_weighted_codes.npz": "65ea2fd7a1bab47a1051e230f7e4295bddd426c7eabb20045c841e9906015cc6",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold0/pca_weighted_ridge.npy": "9b7d71a4cad07c7d8f6c256fd0d04f38eaa4d7d8e84382186ba035506adfb1a2",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold0/pca_weighted_predictions.npz": "55611157f2f9cbaee96733e6abd86088cadfa0f1a428091e45ed4ff063cd128c",
+    "/work/rare-cell-study/claude_review_20261118/out/models_large/fold0_relu_low.npz": "5a15eb33e378fa6342ba2f0adaa23f75daf9fd114eeadb972f2c7e6e47a6a5ab",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold0/relu_low_codes.npz": "b5727b963255263a4dc0fde17a1827b44c8a69ea8c84e5cc87074f245733407a",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold0/relu_low_ridge.npy": "6e164b045c288201ff0ce85d44f631c75bf326dbbf30104036ed65932ad7dff2",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold0/relu_low_predictions.npz": "6f30066dd4b8b43d952cbce159fe6e86cf05b88ba59ec1cec11012f304dc6198",
+    "/work/rare-cell-study/claude_review_20261118/out/models_large/fold0_relu_weighted.npz": "923b436f9e7b5cbe085182c782c3200ef4dedf13e5eb1e166b6979c529921d00",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold0/relu_weighted_codes.npz": "c1d67bfc2bf594dae8f367f76a6d7bd237dac4a83f9da3577eb162280c9c1121",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold0/relu_weighted_ridge.npy": "f475c31fe78006f55e771306750aba7a53be592b03bcb2d35b29d81285f6737a",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold0/relu_weighted_predictions.npz": "23e1f352af6c75cc926bc5224972143f905b10ac17bba49ecc09d34749b4bd93",
+    "/work/rare-cell-study/claude_review_20261118/out/pca_large/fold1_low.npz": "6664bdcd0d70e7696d57479420e889006bdf77b253987337c5c0af612b08b8ea",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold1/pca_low_codes.npz": "a7bd4e454ec6f7cf576cd227f9a08b4a591c2987262ca431590d80027543ac97",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold1/pca_low_ridge.npy": "d852c33c452f2e4773d1225da6a9cded0bcaeaa1aa7cf5a456eff5feafb3709d",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold1/pca_low_predictions.npz": "45a2aab5d564986829b12134dd1bbe153f56c2eac30ebde3e0680a7316134eb9",
+    "/work/rare-cell-study/reproduction_20261118/output/hao/rarity_mechanism/fold1/split.npz": "998873b9fc7eed5ab533b12a9b4600cecf184bbd8915b56db54577f84b4f955a",
+    "/work/rare-cell-study/claude_review_20261118/out/pca_large/fold1_weighted.npz": "94620c972c90c045ad55e2f6a6c16d24f6ddd0a1c1b40099da2b167131e84157",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold1/pca_weighted_codes.npz": "aead0374ad034310dc1c63718c5d7b10fb36fddb2f60fb18e27dcc214724ae65",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold1/pca_weighted_ridge.npy": "ed2b159143ec4706a48760b6698017c4cc6400661fddaa0dadaf421ba5d7652a",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold1/pca_weighted_predictions.npz": "72074bb7154775332e4882a90544ef665ba06eba62c753752a42072853b27072",
+    "/work/rare-cell-study/claude_review_20261118/out/models_large/fold1_relu_low.npz": "5c7fd83576472bbf1bdda5ed7c96648c9e024d0e10e00a4fb14d14005ec77ecc",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold1/relu_low_codes.npz": "855672ba9bc5a723b55a56d3b0b6bc69d1809ed65f41eea374bad51346a41bce",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold1/relu_low_ridge.npy": "7c78861765970f2f956e135a6f2a47d6609e5e6dfa4a87226fe8946c35c5a367",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold1/relu_low_predictions.npz": "1bf7fda28debc05e91a061d7bfbb39bc22d656b46d27c666618f4e3e37b85d0a",
+    "/work/rare-cell-study/claude_review_20261118/out/models_large/fold1_relu_weighted.npz": "fe7c898edef280016bcc0b80864fa1d434f9297235fc5eb8e2eab34253d3561a",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold1/relu_weighted_codes.npz": "a0ba2c5708983800c6732e838ae5b8c3c50f4757a098da6f074413af9bac661e",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold1/relu_weighted_ridge.npy": "79cb6b994615fec8f58e9cfb92dc008dc50f8c8b5dd1d70bc90a2c563bd24dea",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold1/relu_weighted_predictions.npz": "bc6264992d44de00d0302b5ef1b9404d4baadd9b33b5723771863e3f9eeff496",
+    "/work/rare-cell-study/claude_review_20261118/out/pca_large/fold2_low.npz": "930e410157e4e9da5da908dbd71ab9d91ef0f09292806f887c3d3f686ca2fd92",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold2/pca_low_codes.npz": "83280464010241a8772fdec2486d9f72a4dbcede45ad6949285c4ab761aecac6",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold2/pca_low_ridge.npy": "80806c8518b336a9dc0d03ece625599c8049975c1f74d620a59238bd6de86b30",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold2/pca_low_predictions.npz": "6bb48626e8a94fd1cc156fbf5fcfa44ce543d2229ecd4e3ad12fbf0b22938bff",
+    "/work/rare-cell-study/reproduction_20261118/output/hao/rarity_mechanism/fold2/split.npz": "e22065a70bdb93c6902992ae734e433b2dbad64bf1868c3b82ac170d7e635603",
+    "/work/rare-cell-study/claude_review_20261118/out/pca_large/fold2_weighted.npz": "eab9911c4006ae8054c338d07ffb22d276ebadef352a56da66834407c0e7e379",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold2/pca_weighted_codes.npz": "0b1e7e2c8ba7737a7f9fce909bc63a9d4d84133e61d42f7eadf67f965c598c22",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold2/pca_weighted_ridge.npy": "3d5916ebda4ef7ccd898179c92e413f49d187bb392b753d24ec192571369e258",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold2/pca_weighted_predictions.npz": "38590881f7153cc64cfa40864474c64a6a085785c1a148f5b401e912e3bb5f20",
+    "/work/rare-cell-study/claude_review_20261118/out/models_large/fold2_relu_low.npz": "9a5661e8b399b0f9a352a597d19b9b97a84071a26167d8a2dda76025b53a8a5c",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold2/relu_low_codes.npz": "b72faa7ceb6dd94d391a70775569ccbd91e2a30e7e9792974883aa7d0bacb3ec",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold2/relu_low_ridge.npy": "dc7478122ced1195b2e9b46524bd35188a701a68bc43f1a3e5281d796ea8a3db",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold2/relu_low_predictions.npz": "87a5cdef5f788abcd954b81ba560240385517c15db65d7c10ae865606f84c0c9",
+    "/work/rare-cell-study/claude_review_20261118/out/models_large/fold2_relu_weighted.npz": "26050ca9c485a53718fd9ca0808894353a508d2372753c238d18d8d4e5878b08",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold2/relu_weighted_codes.npz": "1ff892e9646733d687eef46ac28f65e52c4d3983295df52fcb7973730afcd0df",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold2/relu_weighted_ridge.npy": "8447cea490617dc924d15e4db56c69d9fbc70f42393692155b139bf68fa57258",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold2/relu_weighted_predictions.npz": "8c30f53efed6c174ed8046344b47442871bf4a1e12aad4cd9a3e3b85b6406c6c",
+    "/work/rare-cell-study/claude_review_20261118/out/pca_large/fold3_low.npz": "09b558255098d97ab2d72d4d0543bb4a0b05cbd726604340a3e4c7f1ef32eadc",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold3/pca_low_codes.npz": "85f6fd929ccac20e8c552e71c2fd51ade596a756f0df79ebcd915512cb89d828",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold3/pca_low_ridge.npy": "85177b0d2d4fbdfdd7f5af31ac05104298a5260f94644108eda6ab9969770876",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold3/pca_low_predictions.npz": "e2cb058ebad2931cfea133bd010007d0e8a5f4dcabb19ce819bea8cc56469c6b",
+    "/work/rare-cell-study/reproduction_20261118/output/hao/rarity_mechanism/fold3/split.npz": "d5e81a77d29c88c4443c029b3e3113de0b4e3b201cc34e0688b601475ba5c7b8",
+    "/work/rare-cell-study/claude_review_20261118/out/pca_large/fold3_weighted.npz": "79480b59a9ded9e0ec66fc899f54e223b95691701c8948df56324ba78264697a",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold3/pca_weighted_codes.npz": "cfa5dd7c78917f9c572d7f066f030267e2a533a95c26c5db37d097d72bf71c3a",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold3/pca_weighted_ridge.npy": "26d65ac8e5219e23dd0daf91a850802313f523c60f1cdda674d04f4171120c2c",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold3/pca_weighted_predictions.npz": "94ebd5a6f42fc21a0b34dc235dfc3628e5e680fb8da894bd36eac51102c49d5c",
+    "/work/rare-cell-study/claude_review_20261118/out/models_large/fold3_relu_low.npz": "3efd44634a387e4facbc22a9299412c8c8ccbfcaacfc5f892ad1dcce3d841355",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold3/relu_low_codes.npz": "65688558c7ccaaab2cbf952e895403316afde5a1cc69377899ba41ec80c1906e",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold3/relu_low_ridge.npy": "66e5c2f20dbda487b0bb6bd3f643ea6061f5f8dfe94c07683d153481015d1a7d",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold3/relu_low_predictions.npz": "ad11c3387b8a452cb57065ffe03644c840fd951f1404f41aa421ce02befcc0d7",
+    "/work/rare-cell-study/claude_review_20261118/out/models_large/fold3_relu_weighted.npz": "8784bbed44d4524a25ada58a1dde5ee20a06e61bcce761e0dcd9a68ebfd8fac0",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold3/relu_weighted_codes.npz": "18effbe3112e44e19cfead8d70d063de1b0be82eb5f7730be6a92587e9c50d09",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold3/relu_weighted_ridge.npy": "49244865cba672e6b6093a0945fe08c5d2b38bbee7201266003b2d50055121f9",
+    "/work/rare-cell-study/reproduction_20261118/decoder_completion_2026-11-19/output/fold3/relu_weighted_predictions.npz": "708b3078bf0d63c167bfc3d6c79e3859c15f33cfcc3a2c842e7c2d1588852f2d"
+  },
+  "controls": {
+    "status": "passed",
+    "controls": [
+      "dedicated",
+      "sparse_triangular",
+      "correlated_pooling",
+      "neglect",
+      "closed_gate",
+      "rotation_invariance"
+    ]
+  },
+  "script_hash": "2d1fba19785d3dc793129d989325d7dc39dd455dd3cfe48e982dbb90633e002f",
+  "protocol_hash": "32dab037ab815bfde0a843cf8b0850b7e82ff3de51fb3c78d5fde004fc72aeb9"
+}

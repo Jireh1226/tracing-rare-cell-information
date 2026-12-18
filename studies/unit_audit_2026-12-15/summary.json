@@ -1,0 +1,1413 @@
+{
+  "source_hashes_checked": 222,
+  "max_probability_error": 2.418014611260677e-06,
+  "max_rotation_error": 1.2789769243681803e-13,
+  "conditions": {
+    "relu_high": {
+      "fits": 12,
+      "mean_on_gd": 28.219631339411155,
+      "mean_on_cd8": 32.34479935933146,
+      "shared_pair_gd_cd8": 19.767410866945657,
+      "shared_pair_gd_mait": 20.049866114985864,
+      "avg_AP": {
+        "gdT": 0.6416124806319208,
+        "MAIT": 0.9092834440665528,
+        "MLP": 0.7851119511822027
+      },
+      "count_sensitivity": {
+        "0.25": {
+          "nfits_any": 12,
+          "mean_units": 30.5,
+          "units": [
+            26,
+            31,
+            42,
+            29,
+            28,
+            26,
+            31,
+            27,
+            32,
+            35,
+            33,
+            26
+          ]
+        },
+        "0.5": {
+          "nfits_any": 12,
+          "mean_units": 16.5,
+          "units": [
+            8,
+            10,
+            13,
+            18,
+            18,
+            17,
+            25,
+            18,
+            19,
+            24,
+            15,
+            13
+          ]
+        },
+        "0.75": {
+          "nfits_any": 12,
+          "mean_units": 6.166666666666667,
+          "units": [
+            2,
+            2,
+            3,
+            5,
+            5,
+            3,
+            13,
+            9,
+            14,
+            9,
+            3,
+            6
+          ]
+        }
+      },
+      "ablation_sensitivity": {
+        "0.001": {
+          "nfits_shared_input": 12,
+          "nfits_shared_classifier": 9,
+          "input_units": [
+            7,
+            6,
+            6,
+            6,
+            6,
+            4,
+            3,
+            7,
+            5,
+            5,
+            3,
+            2
+          ],
+          "classifier_units": [
+            3,
+            0,
+            3,
+            2,
+            0,
+            1,
+            3,
+            7,
+            8,
+            0,
+            2,
+            1
+          ],
+          "mean_coordinate_intersection": 5.0,
+          "mean_uniform_index_reference": 4.908333333333334
+        },
+        "0.005": {
+          "nfits_shared_input": 10,
+          "nfits_shared_classifier": 4,
+          "input_units": [
+            2,
+            2,
+            3,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "classifier_units": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            2,
+            4,
+            0,
+            0,
+            1
+          ],
+          "mean_coordinate_intersection": 1.1666666666666667,
+          "mean_uniform_index_reference": 0.8866666666666667
+        },
+        "0.01": {
+          "nfits_shared_input": 4,
+          "nfits_shared_classifier": 3,
+          "input_units": [
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "classifier_units": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            4,
+            0,
+            0,
+            0
+          ],
+          "mean_coordinate_intersection": 0.4166666666666667,
+          "mean_uniform_index_reference": 0.22833333333333336
+        },
+        "0.02": {
+          "nfits_shared_input": 0,
+          "nfits_shared_classifier": 2,
+          "input_units": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "classifier_units": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "mean_coordinate_intersection": 0.0,
+          "mean_uniform_index_reference": 0.013333333333333334
+        }
+      },
+      "mean_shared_both_donors": 16.5
+    },
+    "relu_low": {
+      "fits": 12,
+      "mean_on_gd": 26.397031141091265,
+      "mean_on_cd8": 32.12507799428581,
+      "shared_pair_gd_cd8": 18.560874341066985,
+      "shared_pair_gd_mait": 15.871145962052623,
+      "avg_AP": {
+        "gdT": 0.3351402607966336,
+        "MAIT": 0.8974052343684983,
+        "MLP": 0.5290109867771281
+      },
+      "count_sensitivity": {
+        "0.25": {
+          "nfits_any": 12,
+          "mean_units": 31.666666666666668,
+          "units": [
+            34,
+            27,
+            37,
+            38,
+            34,
+            37,
+            33,
+            33,
+            29,
+            29,
+            27,
+            22
+          ]
+        },
+        "0.5": {
+          "nfits_any": 12,
+          "mean_units": 15.75,
+          "units": [
+            12,
+            9,
+            12,
+            23,
+            15,
+            22,
+            23,
+            24,
+            13,
+            13,
+            14,
+            9
+          ]
+        },
+        "0.75": {
+          "nfits_any": 10,
+          "mean_units": 4.416666666666667,
+          "units": [
+            0,
+            0,
+            1,
+            4,
+            1,
+            7,
+            11,
+            12,
+            8,
+            4,
+            2,
+            3
+          ]
+        }
+      },
+      "ablation_sensitivity": {
+        "0.001": {
+          "nfits_shared_input": 12,
+          "nfits_shared_classifier": 12,
+          "input_units": [
+            7,
+            3,
+            6,
+            5,
+            4,
+            1,
+            6,
+            3,
+            2,
+            4,
+            1,
+            1
+          ],
+          "classifier_units": [
+            5,
+            2,
+            3,
+            4,
+            1,
+            2,
+            7,
+            5,
+            3,
+            2,
+            1,
+            2
+          ],
+          "mean_coordinate_intersection": 3.5833333333333335,
+          "mean_uniform_index_reference": 3.1399999999999992
+        },
+        "0.005": {
+          "nfits_shared_input": 6,
+          "nfits_shared_classifier": 9,
+          "input_units": [
+            0,
+            1,
+            2,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "classifier_units": [
+            4,
+            0,
+            1,
+            1,
+            0,
+            2,
+            3,
+            3,
+            2,
+            2,
+            0,
+            2
+          ],
+          "mean_coordinate_intersection": 0.5833333333333334,
+          "mean_uniform_index_reference": 0.39000000000000007
+        },
+        "0.01": {
+          "nfits_shared_input": 2,
+          "nfits_shared_classifier": 6,
+          "input_units": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "classifier_units": [
+            3,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "mean_coordinate_intersection": 0.16666666666666666,
+          "mean_uniform_index_reference": 0.09333333333333334
+        },
+        "0.02": {
+          "nfits_shared_input": 0,
+          "nfits_shared_classifier": 3,
+          "input_units": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "classifier_units": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "mean_coordinate_intersection": 0.0,
+          "mean_uniform_index_reference": 0.005
+        }
+      },
+      "mean_shared_both_donors": 15.75
+    },
+    "relu_weighted": {
+      "fits": 12,
+      "mean_on_gd": 31.744671635158483,
+      "mean_on_cd8": 32.20951691755524,
+      "shared_pair_gd_cd8": 22.079673762611026,
+      "shared_pair_gd_mait": 22.674098151259326,
+      "avg_AP": {
+        "gdT": 0.6028442553358937,
+        "MAIT": 0.8856321872404824,
+        "MLP": 0.5275885465627994
+      },
+      "count_sensitivity": {
+        "0.25": {
+          "nfits_any": 12,
+          "mean_units": 37.25,
+          "units": [
+            40,
+            42,
+            45,
+            41,
+            37,
+            43,
+            35,
+            36,
+            35,
+            32,
+            30,
+            31
+          ]
+        },
+        "0.5": {
+          "nfits_any": 12,
+          "mean_units": 23.5,
+          "units": [
+            32,
+            18,
+            22,
+            20,
+            22,
+            20,
+            28,
+            24,
+            32,
+            24,
+            20,
+            20
+          ]
+        },
+        "0.75": {
+          "nfits_any": 12,
+          "mean_units": 9.25,
+          "units": [
+            19,
+            1,
+            8,
+            3,
+            9,
+            3,
+            15,
+            15,
+            19,
+            10,
+            5,
+            4
+          ]
+        }
+      },
+      "ablation_sensitivity": {
+        "0.001": {
+          "nfits_shared_input": 12,
+          "nfits_shared_classifier": 12,
+          "input_units": [
+            3,
+            8,
+            6,
+            7,
+            5,
+            8,
+            3,
+            2,
+            3,
+            4,
+            1,
+            3
+          ],
+          "classifier_units": [
+            7,
+            7,
+            3,
+            1,
+            3,
+            6,
+            11,
+            8,
+            14,
+            2,
+            4,
+            3
+          ],
+          "mean_coordinate_intersection": 4.416666666666667,
+          "mean_uniform_index_reference": 4.708333333333333
+        },
+        "0.005": {
+          "nfits_shared_input": 4,
+          "nfits_shared_classifier": 9,
+          "input_units": [
+            0,
+            4,
+            2,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "classifier_units": [
+            3,
+            2,
+            2,
+            0,
+            1,
+            0,
+            9,
+            1,
+            5,
+            1,
+            2,
+            0
+          ],
+          "mean_coordinate_intersection": 0.8333333333333334,
+          "mean_uniform_index_reference": 0.9683333333333334
+        },
+        "0.01": {
+          "nfits_shared_input": 2,
+          "nfits_shared_classifier": 5,
+          "input_units": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "classifier_units": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            2,
+            0,
+            2,
+            1,
+            0,
+            0
+          ],
+          "mean_coordinate_intersection": 0.16666666666666666,
+          "mean_uniform_index_reference": 0.19500000000000003
+        },
+        "0.02": {
+          "nfits_shared_input": 0,
+          "nfits_shared_classifier": 1,
+          "input_units": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "classifier_units": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "mean_coordinate_intersection": 0.0,
+          "mean_uniform_index_reference": 0.03666666666666667
+        }
+      },
+      "mean_shared_both_donors": 23.5
+    },
+    "linear_high": {
+      "fits": 4,
+      "mean_on_gd": 30.482804144399147,
+      "mean_on_cd8": 36.62879933673493,
+      "shared_pair_gd_cd8": 22.308450622499997,
+      "shared_pair_gd_mait": 20.747162630165356,
+      "avg_AP": {
+        "gdT": 0.5274016963716057,
+        "MAIT": 0.907835369382608,
+        "MLP": 0.6827708870303641
+      },
+      "count_sensitivity": {
+        "0.25": {
+          "nfits_any": 4,
+          "mean_units": 37.25,
+          "units": [
+            43,
+            39,
+            32,
+            35
+          ]
+        },
+        "0.5": {
+          "nfits_any": 4,
+          "mean_units": 18.5,
+          "units": [
+            8,
+            25,
+            27,
+            14
+          ]
+        },
+        "0.75": {
+          "nfits_any": 4,
+          "mean_units": 6.75,
+          "units": [
+            2,
+            5,
+            17,
+            3
+          ]
+        }
+      },
+      "ablation_sensitivity": {
+        "0.001": {
+          "nfits_shared_input": 4,
+          "nfits_shared_classifier": 4,
+          "input_units": [
+            2,
+            4,
+            4,
+            4
+          ],
+          "classifier_units": [
+            2,
+            2,
+            6,
+            1
+          ],
+          "mean_coordinate_intersection": 3.5,
+          "mean_uniform_index_reference": 4.895
+        },
+        "0.005": {
+          "nfits_shared_input": 3,
+          "nfits_shared_classifier": 2,
+          "input_units": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "classifier_units": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "mean_coordinate_intersection": 0.75,
+          "mean_uniform_index_reference": 1.005
+        },
+        "0.01": {
+          "nfits_shared_input": 0,
+          "nfits_shared_classifier": 1,
+          "input_units": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "classifier_units": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "mean_coordinate_intersection": 0.0,
+          "mean_uniform_index_reference": 0.29000000000000004
+        },
+        "0.02": {
+          "nfits_shared_input": 0,
+          "nfits_shared_classifier": 1,
+          "input_units": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "classifier_units": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "mean_coordinate_intersection": 0.0,
+          "mean_uniform_index_reference": 0.04
+        }
+      },
+      "mean_shared_both_donors": 18.5
+    },
+    "linear_low": {
+      "fits": 4,
+      "mean_on_gd": 29.141674669913122,
+      "mean_on_cd8": 34.52104199425254,
+      "shared_pair_gd_cd8": 20.77674973894934,
+      "shared_pair_gd_mait": 18.552891814103724,
+      "avg_AP": {
+        "gdT": 0.34229593414890697,
+        "MAIT": 0.9042362320960756,
+        "MLP": 0.5371656074380544
+      },
+      "count_sensitivity": {
+        "0.25": {
+          "nfits_any": 4,
+          "mean_units": 36.5,
+          "units": [
+            46,
+            34,
+            35,
+            31
+          ]
+        },
+        "0.5": {
+          "nfits_any": 4,
+          "mean_units": 15.75,
+          "units": [
+            8,
+            24,
+            25,
+            6
+          ]
+        },
+        "0.75": {
+          "nfits_any": 2,
+          "mean_units": 4.5,
+          "units": [
+            0,
+            6,
+            12,
+            0
+          ]
+        }
+      },
+      "ablation_sensitivity": {
+        "0.001": {
+          "nfits_shared_input": 4,
+          "nfits_shared_classifier": 3,
+          "input_units": [
+            4,
+            3,
+            1,
+            3
+          ],
+          "classifier_units": [
+            1,
+            2,
+            6,
+            0
+          ],
+          "mean_coordinate_intersection": 2.75,
+          "mean_uniform_index_reference": 3.465
+        },
+        "0.005": {
+          "nfits_shared_input": 1,
+          "nfits_shared_classifier": 2,
+          "input_units": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "classifier_units": [
+            0,
+            1,
+            4,
+            0
+          ],
+          "mean_coordinate_intersection": 0.25,
+          "mean_uniform_index_reference": 0.505
+        },
+        "0.01": {
+          "nfits_shared_input": 1,
+          "nfits_shared_classifier": 2,
+          "input_units": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "classifier_units": [
+            0,
+            1,
+            3,
+            0
+          ],
+          "mean_coordinate_intersection": 0.25,
+          "mean_uniform_index_reference": 0.13499999999999998
+        },
+        "0.02": {
+          "nfits_shared_input": 0,
+          "nfits_shared_classifier": 1,
+          "input_units": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "classifier_units": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "mean_coordinate_intersection": 0.0,
+          "mean_uniform_index_reference": 0.005
+        }
+      },
+      "mean_shared_both_donors": 15.75
+    },
+    "linear_weighted": {
+      "fits": 4,
+      "mean_on_gd": 31.03544249832185,
+      "mean_on_cd8": 33.17202729587103,
+      "shared_pair_gd_cd8": 22.140889195244842,
+      "shared_pair_gd_mait": 21.148218091461374,
+      "avg_AP": {
+        "gdT": 0.5190631894476161,
+        "MAIT": 0.8756561537639982,
+        "MLP": 0.6118807238458218
+      },
+      "count_sensitivity": {
+        "0.25": {
+          "nfits_any": 4,
+          "mean_units": 36.25,
+          "units": [
+            45,
+            36,
+            32,
+            32
+          ]
+        },
+        "0.5": {
+          "nfits_any": 4,
+          "mean_units": 21.25,
+          "units": [
+            15,
+            23,
+            27,
+            20
+          ]
+        },
+        "0.75": {
+          "nfits_any": 4,
+          "mean_units": 7.25,
+          "units": [
+            1,
+            9,
+            13,
+            6
+          ]
+        }
+      },
+      "ablation_sensitivity": {
+        "0.001": {
+          "nfits_shared_input": 4,
+          "nfits_shared_classifier": 4,
+          "input_units": [
+            4,
+            10,
+            6,
+            7
+          ],
+          "classifier_units": [
+            1,
+            4,
+            5,
+            3
+          ],
+          "mean_coordinate_intersection": 6.75,
+          "mean_uniform_index_reference": 6.095
+        },
+        "0.005": {
+          "nfits_shared_input": 3,
+          "nfits_shared_classifier": 3,
+          "input_units": [
+            3,
+            3,
+            0,
+            2
+          ],
+          "classifier_units": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "mean_coordinate_intersection": 2.0,
+          "mean_uniform_index_reference": 1.58
+        },
+        "0.01": {
+          "nfits_shared_input": 3,
+          "nfits_shared_classifier": 2,
+          "input_units": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "classifier_units": [
+            0,
+            2,
+            0,
+            1
+          ],
+          "mean_coordinate_intersection": 0.75,
+          "mean_uniform_index_reference": 0.6799999999999999
+        },
+        "0.02": {
+          "nfits_shared_input": 2,
+          "nfits_shared_classifier": 1,
+          "input_units": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "classifier_units": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "mean_coordinate_intersection": 0.5,
+          "mean_uniform_index_reference": 0.165
+        }
+      },
+      "mean_shared_both_donors": 21.25
+    }
+  },
+  "dictionaries": [
+    {
+      "tag": "normal50",
+      "width": 100,
+      "penalty": 0.1,
+      "fits": 3,
+      "F": 99.37785322424041,
+      "folds": [
+        99.37785322424043
+      ],
+      "fraction": 0.9956776845889787,
+      "active": 46.358072916666664
+    },
+    {
+      "tag": "sparse100",
+      "width": 100,
+      "penalty": 0.1,
+      "fits": 3,
+      "F": 95.27220343669048,
+      "folds": [
+        95.27220343669048
+      ],
+      "fraction": 0.9961678195589533,
+      "active": 41.4825439453125
+    },
+    {
+      "tag": "sparse50",
+      "width": 100,
+      "penalty": 0.1,
+      "fits": 3,
+      "F": 77.45755159285603,
+      "folds": [
+        77.45755159285603
+      ],
+      "fraction": 0.9978315981182581,
+      "active": 5.505330403645833
+    },
+    {
+      "tag": "normal50",
+      "width": 200,
+      "penalty": 0.1,
+      "fits": 3,
+      "F": 103.07966249017838,
+      "folds": [
+        103.07966249017836
+      ],
+      "fraction": 0.9964050866353015,
+      "active": 47.940144856770836
+    },
+    {
+      "tag": "pca_high",
+      "width": 200,
+      "penalty": 0.1,
+      "fits": 12,
+      "F": 58.85231075870067,
+      "folds": [
+        50.68620801789293,
+        67.29058527821154,
+        50.85591754768422,
+        66.57653219101397
+      ],
+      "fraction": 0.9966143145963239,
+      "active": 44.13611094156901
+    },
+    {
+      "tag": "pca_low",
+      "width": 200,
+      "penalty": 0.1,
+      "fits": 12,
+      "F": 58.72155640758744,
+      "folds": [
+        49.464093298346064,
+        67.41877448176662,
+        51.400073185411564,
+        66.60328466482554
+      ],
+      "fraction": 0.996800770808477,
+      "active": 44.088602701822914
+    },
+    {
+      "tag": "pca_weighted",
+      "width": 200,
+      "penalty": 0.1,
+      "fits": 12,
+      "F": 51.76921555053575,
+      "folds": [
+        43.61545640380842,
+        60.02415662242725,
+        44.65434734743354,
+        58.78290182847375
+      ],
+      "fraction": 0.9965946360607632,
+      "active": 44.25076134999593
+    },
+    {
+      "tag": "relu_high",
+      "width": 200,
+      "penalty": 0.1,
+      "fits": 12,
+      "F": 57.02083753121987,
+      "folds": [
+        50.38136153042631,
+        62.40166303153294,
+        48.73723307545378,
+        66.56309248746646
+      ],
+      "fraction": 0.9967836206002781,
+      "active": 43.867807388305664
+    },
+    {
+      "tag": "relu_low",
+      "width": 200,
+      "penalty": 0.1,
+      "fits": 12,
+      "F": 56.78203352088326,
+      "folds": [
+        49.787508725211524,
+        62.52943201231284,
+        49.038894805704246,
+        65.77229854030445
+      ],
+      "fraction": 0.9967980290045185,
+      "active": 43.85419178009033
+    },
+    {
+      "tag": "relu_weighted",
+      "width": 200,
+      "penalty": 0.1,
+      "fits": 12,
+      "F": 57.39337150455943,
+      "folds": [
+        49.657148888454195,
+        67.45791512271184,
+        49.838082773998565,
+        62.62033923307312
+      ],
+      "fraction": 0.9965994039278788,
+      "active": 44.204267501831055
+    },
+    {
+      "tag": "sparse100",
+      "width": 200,
+      "penalty": 0.1,
+      "fits": 3,
+      "F": 99.02663306747199,
+      "folds": [
+        99.02663306747199
+      ],
+      "fraction": 0.9967594709402571,
+      "active": 41.992431640625
+    },
+    {
+      "tag": "sparse50",
+      "width": 200,
+      "penalty": 0.1,
+      "fits": 3,
+      "F": 63.652534107874274,
+      "folds": [
+        63.65253410787428
+      ],
+      "fraction": 0.9993292610549057,
+      "active": 3.712646484375
+    },
+    {
+      "tag": "normal50",
+      "width": 200,
+      "penalty": 1.0,
+      "fits": 3,
+      "F": 115.38448021259964,
+      "folds": [
+        115.38448021259963
+      ],
+      "fraction": 0.7494265337785085,
+      "active": 22.4307861328125
+    },
+    {
+      "tag": "pca_high",
+      "width": 200,
+      "penalty": 1.0,
+      "fits": 12,
+      "F": 16.588153267351327,
+      "folds": [
+        12.099710738385106,
+        19.714834754241725,
+        14.133906497368686,
+        20.404161079409793
+      ],
+      "fraction": 0.838436821475625,
+      "active": 9.387647032737732
+    },
+    {
+      "tag": "pca_low",
+      "width": 200,
+      "penalty": 1.0,
+      "fits": 12,
+      "F": 16.743407237349775,
+      "folds": [
+        12.024416918627407,
+        19.42339110309155,
+        14.202404589338471,
+        21.32341633834167
+      ],
+      "fraction": 0.8362199906259775,
+      "active": 9.374783158302307
+    },
+    {
+      "tag": "pca_weighted",
+      "width": 200,
+      "penalty": 1.0,
+      "fits": 12,
+      "F": 10.761521788470638,
+      "folds": [
+        8.213202060094785,
+        12.13932618874057,
+        9.873345368319479,
+        12.820213536727719
+      ],
+      "fraction": 0.8695295310268799,
+      "active": 7.966411272684733
+    },
+    {
+      "tag": "relu_high",
+      "width": 200,
+      "penalty": 1.0,
+      "fits": 12,
+      "F": 15.194468420599511,
+      "folds": [
+        12.021729406006871,
+        16.082283513520153,
+        12.705050185210988,
+        19.968810577660026
+      ],
+      "fraction": 0.8459248089541992,
+      "active": 8.9632039864858
+    },
+    {
+      "tag": "relu_low",
+      "width": 200,
+      "penalty": 1.0,
+      "fits": 12,
+      "F": 15.362798779091046,
+      "folds": [
+        12.495689895556415,
+        16.51756525724158,
+        12.795158001056476,
+        19.642781962509716
+      ],
+      "fraction": 0.8479505609720945,
+      "active": 9.124908367792765
+    },
+    {
+      "tag": "relu_weighted",
+      "width": 200,
+      "penalty": 1.0,
+      "fits": 12,
+      "F": 13.19272488819895,
+      "folds": [
+        10.256035550348019,
+        15.633521254093614,
+        11.894577321667512,
+        14.98676542668665
+      ],
+      "fraction": 0.8415803493311008,
+      "active": 8.621563951174418
+    },
+    {
+      "tag": "sparse100",
+      "width": 200,
+      "penalty": 1.0,
+      "fits": 3,
+      "F": 100.85163725431278,
+      "folds": [
+        100.85163725431278
+      ],
+      "fraction": 0.8658633877833685,
+      "active": 5.364908854166667
+    },
+    {
+      "tag": "sparse50",
+      "width": 200,
+      "penalty": 1.0,
+      "fits": 3,
+      "F": 55.460248188208794,
+      "folds": [
+        55.460248188208794
+      ],
+      "fraction": 0.984110822280248,
+      "active": 2.6663004557291665
+    }
+  ],
+  "marrow": {
+    "groups": {
+      "high": {
+        "AP": 0.9820935061963935,
+        "common": 88.36539234130068,
+        "cdc_on": 122.07514505699238,
+        "precursor_on": 143.2439566512731
+      },
+      "low": {
+        "AP": 0.9809796391555231,
+        "common": 90.77389142466966,
+        "cdc_on": 126.44008729977809,
+        "precursor_on": 149.17157993670747
+      }
+    },
+    "thresholds": {
+      "0": {
+        "high": {
+          "mean": 6.65,
+          "positive": 120
+        },
+        "low": {
+          "mean": 6.541666666666667,
+          "positive": 120
+        },
+        "weighted": {
+          "mean": 6.675,
+          "positive": 120
+        },
+        "rarity": [
+          -0.10833333333333325,
+          -0.3416282863188155,
+          0.12496161965214897
+        ],
+        "weighting": [
+          0.13333333333333336,
+          -0.08633939157113443,
+          0.3530060582378012
+        ]
+      },
+      "0.001": {
+        "high": {
+          "mean": 6.291666666666667,
+          "positive": 120
+        },
+        "low": {
+          "mean": 6.166666666666667,
+          "positive": 120
+        },
+        "weighted": {
+          "mean": 6.25,
+          "positive": 120
+        },
+        "rarity": [
+          -0.12500000000000003,
+          -0.3913078407160431,
+          0.141307840716043
+        ],
+        "weighting": [
+          0.08333333333333334,
+          -0.18084593307669153,
+          0.34751259974335824
+        ]
+      },
+      "0.01": {
+        "high": {
+          "mean": 3.8333333333333335,
+          "positive": 120
+        },
+        "low": {
+          "mean": 3.783333333333333,
+          "positive": 120
+        },
+        "weighted": {
+          "mean": 3.6083333333333334,
+          "positive": 120
+        },
+        "rarity": [
+          -0.05000000000000001,
+          -0.3106256213770205,
+          0.21062562137702048
+        ],
+        "weighting": [
+          -0.175,
+          -0.3769627190737527,
+          0.026962719073752694
+        ]
+      },
+      "0.05": {
+        "high": {
+          "mean": 1.0666666666666667,
+          "positive": 87
+        },
+        "low": {
+          "mean": 1.0666666666666667,
+          "positive": 96
+        },
+        "weighted": {
+          "mean": 0.9833333333333333,
+          "positive": 86
+        },
+        "rarity": [
+          -2.7755575615628915e-18,
+          -0.160135384560179,
+          0.160135384560179
+        ],
+        "weighting": [
+          -0.08333333333333333,
+          -0.20343487175346758,
+          0.036768205086800926
+        ]
+      },
+      "0.1": {
+        "high": {
+          "mean": 0.425,
+          "positive": 47
+        },
+        "low": {
+          "mean": 0.4583333333333333,
+          "positive": 53
+        },
+        "weighted": {
+          "mean": 0.38333333333333336,
+          "positive": 43
+        },
+        "rarity": [
+          0.03333333333333332,
+          -0.0685189970178588,
+          0.13518566368452542
+        ],
+        "weighting": [
+          -0.075,
+          -0.1700061301551249,
+          0.02000613015512491
+        ]
+      }
+    }
+  }
+}

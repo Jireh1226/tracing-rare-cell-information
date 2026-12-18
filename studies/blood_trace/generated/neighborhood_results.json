@@ -1,0 +1,1867 @@
+{
+ "script_sha256": "7e80e7d92e555c3bf48a456c68d9af8ae694754ec501ba632a97b82590901417",
+ "source_sha256": {
+  "reproduction_20261118/output/hao/cell_tracking/fold0/identities.npz": "2ea30723b662478fcfece3c753850700adfdad4560c6abe0e9afde25011baa6a",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/expression/neighbors_original.npz": "75de2264c8d992216c42685c86977697aa5363e79540265b8c49a2f55dd261c6",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/expression/cell_metrics_original.npz": "d964848a37175c394a3cc2a426540ff2a9d6fd5e021e418fa129b7cb52c3ce17",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_0_high/neighbors_original.npz": "6992161a075581a76886f2c94f7364f0271045e38026d740087bbf969ead163f",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_0_high/cell_metrics_original.npz": "6fa83d6296e1b8eca8b9e1910a82585ef92cbb0ae6dca71e3299d63b4f63b340",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_0_low/neighbors_original.npz": "8c98156b570523b3b9ead540a6bb91077d2c5f9e095218a88d9c45250482ae8e",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_0_low/cell_metrics_original.npz": "203c9ffb480be8079b8e71a370124c60bdf0913cf7f483102f25b6c47d80a519",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_0_weighted/neighbors_original.npz": "4bd1214c035683df5605476b3aa5b38350af223bfe08c3bc06d1c6d09998e439",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_0_weighted/cell_metrics_original.npz": "60b4b2c0a7187d07fac68468e38da626cf4a351ecd41acc9edc75ddb8546fc1f",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_1_high/neighbors_original.npz": "21fb4c555f23fa6ebb00a795e6f4db27fa7f316f57cb20ec05c7aec51c98c6d4",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_1_high/cell_metrics_original.npz": "ebb8e929ab6bc66aff57ebd5ed45a6e6047c368353941fbaf402ebd71fa30a9a",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_1_low/neighbors_original.npz": "c63ae689a970bf8012ca5f2ff21ae6e1f421bbcd6d2b24897e7069aaf8e0dff7",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_1_low/cell_metrics_original.npz": "f4dc41aa01070fc5a2a5038ad8d19cacf2aa70b9573f257474fa4550608fb81c",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_1_weighted/neighbors_original.npz": "25094435e5b693dcc64884b4774c740b78a033077e50ea02e7b1cb4ca53214bf",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_1_weighted/cell_metrics_original.npz": "b806af1604c98c9db62046c944bbcda24bfac3ebdcc74c80b6f064a035912eea",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_2_high/neighbors_original.npz": "6d8b67849a48e396ede5295f3a5f855f407a360651b718a5fe87e1a3e6d6a766",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_2_high/cell_metrics_original.npz": "0b825554a5ddc021032512f924f04b7245bbca163a062f15e23e985340a121df",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_2_low/neighbors_original.npz": "f8dcc9f1070b7e9cbb12ecb20c37fd4be51772f46d73872aa76685a8cfe101e1",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_2_low/cell_metrics_original.npz": "2650549b89a55976c08299eb5085a0c2d36c00e1a21815727f0e76646cf3869a",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_2_weighted/neighbors_original.npz": "2874994534c1f17067786cb4d517fa28def6b2c379010384bb8fdd1ce61dc5a2",
+  "reproduction_20261118/output/hao/cell_tracking/fold0/relu_2_weighted/cell_metrics_original.npz": "2aafb81960aae5b503620c5ec2000828da49eb406b3538b39a21cb31e48b05e6",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/identities.npz": "308bd244bd219a8cff4cb9d6cca52174a14a3f316048d983fd8c3a85a0f86904",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/expression/neighbors_original.npz": "183a5807df5cfd853c938e3b386790f716ef08696c5ce531394d814665bef345",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/expression/cell_metrics_original.npz": "5a6d5367add78b8ed0f931603db022512447022d363abe9e4c0a828a341995ef",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_0_high/neighbors_original.npz": "8790a6c842d6fc17b56e3bd71a64a33c2120ee8ce9193980c813810a1fa24e9b",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_0_high/cell_metrics_original.npz": "07d509139a26062fdc8bc2ebc51da82ee48b781639012823d37728dd9f4100cb",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_0_low/neighbors_original.npz": "f114ee1dc59d7b87207bd5e88851daf575f3124c25cc920dc0bf791479408730",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_0_low/cell_metrics_original.npz": "7a0c351acad3a5ae798bd6a988a33c2362776b767c8e456c8bf392374d2a660d",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_0_weighted/neighbors_original.npz": "ddd2660a8bd1aa1fe92461e4fa080a08c685f7f2defb2f6a8166c80b2d26c633",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_0_weighted/cell_metrics_original.npz": "00af6378c4223635f77ac7c3b2e7343762298e15911f34c8eba1fe71117c5d99",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_1_high/neighbors_original.npz": "41fd944d04604725ae8ffa2c96b42814bdb0374e3f6056136fd83a0a09056667",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_1_high/cell_metrics_original.npz": "86587777a0f6db9f2ae693159610248b985c324899bab56ce8a3a1c8ea7d33ed",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_1_low/neighbors_original.npz": "6e4fd3992728e1dcd14dc82a712ac6f24ceba4c3413b8a7c273fb4898fcc9d0e",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_1_low/cell_metrics_original.npz": "8fbdebeb9da63948e4ef3865940b3a8fd6ccb05f254f4deeaf2c487cccb6ecf1",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_1_weighted/neighbors_original.npz": "2267e343d4868f5c34f32bd8602a3d1be6dff34cdbea23abaf3bf574852f0e4f",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_1_weighted/cell_metrics_original.npz": "5cf220a678c40e806bbda405ce7bdb9a735b456175b8ead41335fd701ab2b170",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_2_high/neighbors_original.npz": "8457414e6c3b9c715bf9c85c047f5ae7dae42abe7f02cde76f410b08f6e41b59",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_2_high/cell_metrics_original.npz": "5d96327f08cddd5f6750e738d2a1d77cb4b9604ad002a71191840494d6ec61a5",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_2_low/neighbors_original.npz": "6722b062a3f3752a62a33ebaf7fb800cdd949c324f3ec20a1c88de148d405611",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_2_low/cell_metrics_original.npz": "7ebd012f8a2d3d6a7aec4b41df8be63f3dbe048f75f9a4269cc8f9eae873536a",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_2_weighted/neighbors_original.npz": "eb056c2bdf78c96d85e8f750a8660d880471e5c4494e95112723f18a513ad9b5",
+  "reproduction_20261118/output/hao/cell_tracking/fold1/relu_2_weighted/cell_metrics_original.npz": "7345161db5222d59e2efc9f6c1cee09fecc71d9289f1b2ca9a750d887e93c3ed",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/identities.npz": "aa852a8f482b9c074980078d8cbc6214720f0a61c3a01371fad3c907678166bf",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/expression/neighbors_original.npz": "ff854cf255b23c0b6793b643fc03e972a30b38d385ed52328fd0f7300d5f4a44",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/expression/cell_metrics_original.npz": "31693715a3a62a9d02bd4a9c8b916ef8629f0ca0334998c503b6a2955d0bc531",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_0_high/neighbors_original.npz": "aac3bf146460855944f0c3e9df5a6f8e8b5f7684bfb2ac4777f4bcfa5108ab86",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_0_high/cell_metrics_original.npz": "77c9571d7df819c84af957c642c7ae0e8fd42dc5ce9b0afae0ede99c4720757c",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_0_low/neighbors_original.npz": "e34c8d4462a4c752e57cd0b601da34ed728c1d6e927722d45ade860e8cbc7617",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_0_low/cell_metrics_original.npz": "c6921acfe02de1f5e8e781395d62228c9a5e83439259ca0d759b676eb61eed7c",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_0_weighted/neighbors_original.npz": "6bbbebe2d3c5d8cc06b820dc7401516f30ac93bbaf687e394267f832186066c5",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_0_weighted/cell_metrics_original.npz": "fccd76331bd6174f6d099b09e7d0be717d8af01e3f58e0aa4a7ce2b8ebaa69df",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_1_high/neighbors_original.npz": "70bed849d02fcb5be4d0186e5c38ebc58f62038dd22cb02fda54b8ac4df90e6a",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_1_high/cell_metrics_original.npz": "d206e3b1b56dfe4d1b8e8b52a9b7a75e46d19c3419f0033e2ff17ad7a48e5b21",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_1_low/neighbors_original.npz": "63cfce9feadbc93de0f74971359475e938a384e80205cdbb9cb18cb72d6800a1",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_1_low/cell_metrics_original.npz": "08ce247b56eff6bea97d80c1dd2abc3d93d91d2e8e39cfa656138565d3a6c800",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_1_weighted/neighbors_original.npz": "950afafcf0267f8e94cf4de9516242cec8b6e4ac88d3853a87af84b73489cf02",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_1_weighted/cell_metrics_original.npz": "764635379220fc7c507dac8abc5c73dbaba38cde59fe76c59df279c6b9767faa",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_2_high/neighbors_original.npz": "369e751dbd9a8fa9d2cff13a3043817c8449d6a57f4e078ac2f102b0551db00b",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_2_high/cell_metrics_original.npz": "f22b2b7e660ebb43ab8b0848a7692da15f70003cc2aab057c752f41474056899",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_2_low/neighbors_original.npz": "6ec756f611cc72559e561651c01bd82d39e0c2814d1817db1f8c49902302bd10",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_2_low/cell_metrics_original.npz": "0a2bdeed1176890477147ce899b9c77ec522e19bcf9b9559a4f515c795f9352a",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_2_weighted/neighbors_original.npz": "c2ca6e69cbabe2e3f8d5d71d6a39eea74282946443333b6b366cb1674fa6e49f",
+  "reproduction_20261118/output/hao/cell_tracking/fold2/relu_2_weighted/cell_metrics_original.npz": "09913b9cbf4df656f06896c8d56127a458745089ae83756ec2c9a9022dcb657a",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/identities.npz": "50ba25bf4061368a13cd30b1a9176171313ffec62e9beb8703d5d7dc7b12bfa8",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/expression/neighbors_original.npz": "aaa1ba3796f10be6319d26ec854e64ab56d6bd979619217365af8d72a1a1139d",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/expression/cell_metrics_original.npz": "da2543c561d4b1a98b466c73aa48f12f1224bfbcc8778066fb9589cab769dfe9",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_0_high/neighbors_original.npz": "69948b8192b4fd6b59e0021135c09c6e105106f0b1db267b824e574c69449fac",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_0_high/cell_metrics_original.npz": "3262c82fa24cff5428dca44959fdc0403099227446de6c63bd839d2ce4f1ad58",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_0_low/neighbors_original.npz": "599a9971f8912dc4cbf6fd66a84cb153786d4544a914b2e106da8970cf89e514",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_0_low/cell_metrics_original.npz": "af3186f00388f976d8ae05913623862a6d060e93f2b019c75c8d34bff1a16733",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_0_weighted/neighbors_original.npz": "086934a7b95925b3b44663f3a2c276e58c67fcb910cb1ce514b184056d3a3ba1",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_0_weighted/cell_metrics_original.npz": "a705caef24338a568968acf6a3a31b8b1dc837d2562e055d8d031cd1d3cdc553",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_1_high/neighbors_original.npz": "684af2ca2a116a48b6b31e9f717ecf89ff9c9072cf83fe06e8b7d59f4636c827",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_1_high/cell_metrics_original.npz": "e706fb367c7fae736afa44dba80eed81f4c6cabbf7231faf71f15989aae37045",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_1_low/neighbors_original.npz": "33ab32532719520f38effcaa9dd21793ab23bcf6318f37375e959b2b3574e6a3",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_1_low/cell_metrics_original.npz": "9ef2960c70ff8e5b859ebe53e376cf4cac70103e464d9c6fa2dc8620df39f74f",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_1_weighted/neighbors_original.npz": "7fab9348ca46474ad79a802c8b59b918c1b6ffc0959e23266b3bf560a419d7e9",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_1_weighted/cell_metrics_original.npz": "3a3e071f6e989287b06acc13fee1c33b4f0c256a200cb1a1942e181cb2527cff",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_2_high/neighbors_original.npz": "59f61ec04c52ef95c59432dd3d711ed41d6cd638a14afc7e5be9381bd088d7c3",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_2_high/cell_metrics_original.npz": "ab5e7252b40d1ae64f3b8af1ad27ca1ada407e15495dee8db1584c27f59b57a3",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_2_low/neighbors_original.npz": "6e2d0a21641087db2e5332557c1a24a2fab3acb3d1bcc6f701a9a200b410e1d1",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_2_low/cell_metrics_original.npz": "639b199d1f59250b6d125d282ff35fb5e52856a7cde5277a5f053a414000079b",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_2_weighted/neighbors_original.npz": "b920dbceebf771548467dbb9305ef311a4ce165e9733788774a7ef25c19338d4",
+  "reproduction_20261118/output/hao/cell_tracking/fold3/relu_2_weighted/cell_metrics_original.npz": "c5ee624524b7e8cc70eaae48c66c0bd81a808d2f6a0a5468ce10247487184bba"
+ },
+ "rows": [
+  {
+   "fold": 0,
+   "donor": "P1",
+   "seed": 0,
+   "target": "MAIT",
+   "cells": 43,
+   "means": {
+    "raw": {
+     "same": 0.017054263565891473,
+     "margin": 0.0014330817093699468,
+     "high": 0.8837209302325582,
+     "low": 0.9302325581395349,
+     "weighted": 0.7906976744186046
+    },
+    "high": {
+     "same": 0.5922480620155038,
+     "margin": 0.047628817563556095,
+     "raw": 0.8837209302325582,
+     "low": 12.325581395348838,
+     "weighted": 8.186046511627907
+    },
+    "low": {
+     "same": 0.5441860465116279,
+     "margin": 0.041367458110588756,
+     "raw": 0.9302325581395349,
+     "high": 12.325581395348838,
+     "weighted": 8.209302325581396
+    },
+    "weighted": {
+     "same": 0.5829457364341085,
+     "margin": 0.04016553777872586,
+     "raw": 0.7906976744186046,
+     "high": 8.186046511627907,
+     "low": 8.209302325581396
+    }
+   }
+  },
+  {
+   "fold": 0,
+   "donor": "P1",
+   "seed": 0,
+   "target": "gdT",
+   "cells": 129,
+   "means": {
+    "raw": {
+     "same": 0.0036175710594315244,
+     "margin": -0.011198157298435318,
+     "high": 1.1395348837209303,
+     "low": 1.2015503875968991,
+     "weighted": 2.1705426356589146
+    },
+    "high": {
+     "same": 0.08940568475452196,
+     "margin": -0.16326955618358435,
+     "raw": 1.1395348837209303,
+     "low": 12.031007751937985,
+     "weighted": 6.217054263565892
+    },
+    "low": {
+     "same": 0.09715762273901808,
+     "margin": -0.16871941532034804,
+     "raw": 1.2015503875968991,
+     "high": 12.031007751937985,
+     "weighted": 6.589147286821706
+    },
+    "weighted": {
+     "same": 0.12041343669250645,
+     "margin": -0.09994670292170937,
+     "raw": 2.1705426356589146,
+     "high": 6.217054263565892,
+     "low": 6.589147286821706
+    }
+   }
+  },
+  {
+   "fold": 0,
+   "donor": "P2",
+   "seed": 0,
+   "target": "MAIT",
+   "cells": 235,
+   "means": {
+    "raw": {
+     "same": 0.020141843971631206,
+     "margin": 0.0035366583382225275,
+     "high": 0.3191489361702128,
+     "low": 0.31063829787234043,
+     "weighted": 0.39148936170212767
+    },
+    "high": {
+     "same": 0.7948936170212766,
+     "margin": 0.08167201484514394,
+     "raw": 0.3191489361702128,
+     "low": 12.178723404255319,
+     "weighted": 8.208510638297872
+    },
+    "low": {
+     "same": 0.7421276595744681,
+     "margin": 0.07620702724114962,
+     "raw": 0.31063829787234043,
+     "high": 12.178723404255319,
+     "weighted": 8.012765957446808
+    },
+    "weighted": {
+     "same": 0.7438297872340426,
+     "margin": 0.06621779479370013,
+     "raw": 0.39148936170212767,
+     "high": 8.208510638297872,
+     "low": 8.012765957446808
+    }
+   }
+  },
+  {
+   "fold": 0,
+   "donor": "P2",
+   "seed": 0,
+   "target": "gdT",
+   "cells": 696,
+   "means": {
+    "raw": {
+     "same": 0.002011494252873563,
+     "margin": -0.0037354154941630353,
+     "high": 0.49712643678160917,
+     "low": 0.5359195402298851,
+     "weighted": 1.3735632183908046
+    },
+    "high": {
+     "same": 0.1882183908045977,
+     "margin": -0.06657790166720101,
+     "raw": 0.49712643678160917,
+     "low": 12.331896551724139,
+     "weighted": 6.669540229885057
+    },
+    "low": {
+     "same": 0.1960727969348659,
+     "margin": -0.0719315826575019,
+     "raw": 0.5359195402298851,
+     "high": 12.331896551724139,
+     "weighted": 7.045977011494253
+    },
+    "weighted": {
+     "same": 0.335727969348659,
+     "margin": 0.03431573050961025,
+     "raw": 1.3735632183908046,
+     "high": 6.669540229885057,
+     "low": 7.045977011494253
+    }
+   }
+  },
+  {
+   "fold": 0,
+   "donor": "P1",
+   "seed": 1,
+   "target": "MAIT",
+   "cells": 43,
+   "means": {
+    "raw": {
+     "same": 0.017054263565891473,
+     "margin": 0.0014330817093699468,
+     "high": 0.8604651162790697,
+     "low": 0.7674418604651163,
+     "weighted": 0.7674418604651163
+    },
+    "high": {
+     "same": 0.5457364341085271,
+     "margin": 0.04210483712591635,
+     "raw": 0.8604651162790697,
+     "low": 11.883720930232558,
+     "weighted": 7.72093023255814
+    },
+    "low": {
+     "same": 0.5550387596899224,
+     "margin": 0.046287526323849845,
+     "raw": 0.7674418604651163,
+     "high": 11.883720930232558,
+     "weighted": 7.627906976744186
+    },
+    "weighted": {
+     "same": 0.5658914728682171,
+     "margin": 0.04764057592374965,
+     "raw": 0.7674418604651163,
+     "high": 7.72093023255814,
+     "low": 7.627906976744186
+    }
+   }
+  },
+  {
+   "fold": 0,
+   "donor": "P1",
+   "seed": 1,
+   "target": "gdT",
+   "cells": 129,
+   "means": {
+    "raw": {
+     "same": 0.0036175710594315244,
+     "margin": -0.011198157298435318,
+     "high": 1.2945736434108528,
+     "low": 1.3565891472868217,
+     "weighted": 1.689922480620155
+    },
+    "high": {
+     "same": 0.10542635658914729,
+     "margin": -0.16526969631775532,
+     "raw": 1.2945736434108528,
+     "low": 11.604651162790697,
+     "weighted": 6.875968992248062
+    },
+    "low": {
+     "same": 0.09664082687338502,
+     "margin": -0.16516827885930804,
+     "raw": 1.3565891472868217,
+     "high": 11.604651162790697,
+     "weighted": 7.1395348837209305
+    },
+    "weighted": {
+     "same": 0.15193798449612403,
+     "margin": -0.1067382020020425,
+     "raw": 1.689922480620155,
+     "high": 6.875968992248062,
+     "low": 7.1395348837209305
+    }
+   }
+  },
+  {
+   "fold": 0,
+   "donor": "P2",
+   "seed": 1,
+   "target": "MAIT",
+   "cells": 235,
+   "means": {
+    "raw": {
+     "same": 0.020141843971631206,
+     "margin": 0.0035366583382225275,
+     "high": 0.3446808510638298,
+     "low": 0.30638297872340425,
+     "weighted": 0.3617021276595745
+    },
+    "high": {
+     "same": 0.7279432624113475,
+     "margin": 0.07648392662618089,
+     "raw": 0.3446808510638298,
+     "low": 11.897872340425533,
+     "weighted": 7.212765957446808
+    },
+    "low": {
+     "same": 0.7645390070921986,
+     "margin": 0.08158314232496963,
+     "raw": 0.30638297872340425,
+     "high": 11.897872340425533,
+     "weighted": 7.319148936170213
+    },
+    "weighted": {
+     "same": 0.7265248226950355,
+     "margin": 0.07737623724795574,
+     "raw": 0.3617021276595745,
+     "high": 7.212765957446808,
+     "low": 7.319148936170213
+    }
+   }
+  },
+  {
+   "fold": 0,
+   "donor": "P2",
+   "seed": 1,
+   "target": "gdT",
+   "cells": 696,
+   "means": {
+    "raw": {
+     "same": 0.002011494252873563,
+     "margin": -0.0037354154941630353,
+     "high": 0.5617816091954023,
+     "low": 0.6005747126436781,
+     "weighted": 1.110632183908046
+    },
+    "high": {
+     "same": 0.22873563218390805,
+     "margin": -0.06347787475193409,
+     "raw": 0.5617816091954023,
+     "low": 11.629310344827585,
+     "weighted": 7.110632183908046
+    },
+    "low": {
+     "same": 0.20306513409961685,
+     "margin": -0.0692178503989789,
+     "raw": 0.6005747126436781,
+     "high": 11.629310344827585,
+     "weighted": 6.943965517241379
+    },
+    "weighted": {
+     "same": 0.36906130268199233,
+     "margin": 0.024852749622399358,
+     "raw": 1.110632183908046,
+     "high": 7.110632183908046,
+     "low": 6.943965517241379
+    }
+   }
+  },
+  {
+   "fold": 0,
+   "donor": "P1",
+   "seed": 2,
+   "target": "MAIT",
+   "cells": 43,
+   "means": {
+    "raw": {
+     "same": 0.017054263565891473,
+     "margin": 0.0014330817093699468,
+     "high": 0.8604651162790697,
+     "low": 0.7906976744186046,
+     "weighted": 0.8372093023255814
+    },
+    "high": {
+     "same": 0.4806201550387597,
+     "margin": 0.039890551096521225,
+     "raw": 0.8604651162790697,
+     "low": 12.069767441860465,
+     "weighted": 7.5813953488372094
+    },
+    "low": {
+     "same": 0.47131782945736433,
+     "margin": 0.041028684249765426,
+     "raw": 0.7906976744186046,
+     "high": 12.069767441860465,
+     "weighted": 7.744186046511628
+    },
+    "weighted": {
+     "same": 0.5286821705426357,
+     "margin": 0.027525016294934045,
+     "raw": 0.8372093023255814,
+     "high": 7.5813953488372094,
+     "low": 7.744186046511628
+    }
+   }
+  },
+  {
+   "fold": 0,
+   "donor": "P1",
+   "seed": 2,
+   "target": "gdT",
+   "cells": 129,
+   "means": {
+    "raw": {
+     "same": 0.0036175710594315244,
+     "margin": -0.011198157298435318,
+     "high": 1.178294573643411,
+     "low": 1.2790697674418605,
+     "weighted": 2.364341085271318
+    },
+    "high": {
+     "same": 0.12144702842377261,
+     "margin": -0.1647384105005133,
+     "raw": 1.178294573643411,
+     "low": 11.96124031007752,
+     "weighted": 6.10077519379845
+    },
+    "low": {
+     "same": 0.10025839793281653,
+     "margin": -0.16713080702572686,
+     "raw": 1.2790697674418605,
+     "high": 11.96124031007752,
+     "weighted": 6.046511627906977
+    },
+    "weighted": {
+     "same": 0.13850129198966407,
+     "margin": -0.08950508809694775,
+     "raw": 2.364341085271318,
+     "high": 6.10077519379845,
+     "low": 6.046511627906977
+    }
+   }
+  },
+  {
+   "fold": 0,
+   "donor": "P2",
+   "seed": 2,
+   "target": "MAIT",
+   "cells": 235,
+   "means": {
+    "raw": {
+     "same": 0.020141843971631206,
+     "margin": 0.0035366583382225275,
+     "high": 0.4,
+     "low": 0.3872340425531915,
+     "weighted": 0.39148936170212767
+    },
+    "high": {
+     "same": 0.6936170212765957,
+     "margin": 0.0776988930987991,
+     "raw": 0.4,
+     "low": 12.051063829787234,
+     "weighted": 7.5574468085106385
+    },
+    "low": {
+     "same": 0.6734751773049645,
+     "margin": 0.07886801459874482,
+     "raw": 0.3872340425531915,
+     "high": 12.051063829787234,
+     "weighted": 7.404255319148936
+    },
+    "weighted": {
+     "same": 0.7066666666666667,
+     "margin": 0.062217842033233904,
+     "raw": 0.39148936170212767,
+     "high": 7.5574468085106385,
+     "low": 7.404255319148936
+    }
+   }
+  },
+  {
+   "fold": 0,
+   "donor": "P2",
+   "seed": 2,
+   "target": "gdT",
+   "cells": 696,
+   "means": {
+    "raw": {
+     "same": 0.002011494252873563,
+     "margin": -0.0037354154941630353,
+     "high": 0.5818965517241379,
+     "low": 0.6867816091954023,
+     "weighted": 1.4971264367816093
+    },
+    "high": {
+     "same": 0.22624521072796935,
+     "margin": -0.06370208123215501,
+     "raw": 0.5818965517241379,
+     "low": 12.110632183908047,
+     "weighted": 6.627873563218391
+    },
+    "low": {
+     "same": 0.18812260536398467,
+     "margin": -0.07120916340807759,
+     "raw": 0.6867816091954023,
+     "high": 12.110632183908047,
+     "weighted": 6.637931034482759
+    },
+    "weighted": {
+     "same": 0.3382183908045977,
+     "margin": 0.044316590096748855,
+     "raw": 1.4971264367816093,
+     "high": 6.627873563218391,
+     "low": 6.637931034482759
+    }
+   }
+  },
+  {
+   "fold": 1,
+   "donor": "P3",
+   "seed": 0,
+   "target": "MAIT",
+   "cells": 373,
+   "means": {
+    "raw": {
+     "same": 0.05040214477211796,
+     "margin": 0.004378288418837712,
+     "high": 0.15281501340482573,
+     "low": 0.16085790884718498,
+     "weighted": 0.19571045576407506
+    },
+    "high": {
+     "same": 0.8026809651474531,
+     "margin": 0.12059625488291363,
+     "raw": 0.15281501340482573,
+     "low": 12.777479892761393,
+     "weighted": 7.142091152815014
+    },
+    "low": {
+     "same": 0.7774798927613941,
+     "margin": 0.11806324721666041,
+     "raw": 0.16085790884718498,
+     "high": 12.777479892761393,
+     "weighted": 7.171581769436997
+    },
+    "weighted": {
+     "same": 0.7204647006255586,
+     "margin": 0.09431860855827277,
+     "raw": 0.19571045576407506,
+     "high": 7.142091152815014,
+     "low": 7.171581769436997
+    }
+   }
+  },
+  {
+   "fold": 1,
+   "donor": "P3",
+   "seed": 0,
+   "target": "gdT",
+   "cells": 50,
+   "means": {
+    "raw": {
+     "same": 0.014666666666666666,
+     "margin": -0.0016879690349306709,
+     "high": 0.02,
+     "low": 0.02,
+     "weighted": 0.08
+    },
+    "high": {
+     "same": 0.33066666666666666,
+     "margin": -0.04667234041737823,
+     "raw": 0.02,
+     "low": 11.06,
+     "weighted": 5.56
+    },
+    "low": {
+     "same": 0.36533333333333334,
+     "margin": -0.053742872491824134,
+     "raw": 0.02,
+     "high": 11.06,
+     "weighted": 5.94
+    },
+    "weighted": {
+     "same": 0.392,
+     "margin": 0.015442490204984363,
+     "raw": 0.08,
+     "high": 5.56,
+     "low": 5.94
+    }
+   }
+  },
+  {
+   "fold": 1,
+   "donor": "P4",
+   "seed": 0,
+   "target": "MAIT",
+   "cells": 1048,
+   "means": {
+    "raw": {
+     "same": 0.039249363867684475,
+     "margin": 0.003441248296524949,
+     "high": 0.23568702290076335,
+     "low": 0.2452290076335878,
+     "weighted": 0.2547709923664122
+    },
+    "high": {
+     "same": 0.7274809160305343,
+     "margin": 0.0995307497069046,
+     "raw": 0.23568702290076335,
+     "low": 12.94942748091603,
+     "weighted": 7.487595419847328
+    },
+    "low": {
+     "same": 0.6938295165394402,
+     "margin": 0.09524187376661838,
+     "raw": 0.2452290076335878,
+     "high": 12.94942748091603,
+     "weighted": 7.555343511450381
+    },
+    "weighted": {
+     "same": 0.6176844783715013,
+     "margin": 0.07810745410344065,
+     "raw": 0.2547709923664122,
+     "high": 7.487595419847328,
+     "low": 7.555343511450381
+    }
+   }
+  },
+  {
+   "fold": 1,
+   "donor": "P4",
+   "seed": 0,
+   "target": "gdT",
+   "cells": 189,
+   "means": {
+    "raw": {
+     "same": 0.015167548500881834,
+     "margin": -0.004811701477560989,
+     "high": 0.08465608465608465,
+     "low": 0.08994708994708994,
+     "weighted": 0.1746031746031746
+    },
+    "high": {
+     "same": 0.27019400352733686,
+     "margin": -0.11332894149243809,
+     "raw": 0.08465608465608465,
+     "low": 11.455026455026456,
+     "weighted": 5.8201058201058204
+    },
+    "low": {
+     "same": 0.2765432098765432,
+     "margin": -0.12700361299492635,
+     "raw": 0.08994708994708994,
+     "high": 11.455026455026456,
+     "weighted": 6.137566137566138
+    },
+    "weighted": {
+     "same": 0.3125220458553792,
+     "margin": -0.06848895021957789,
+     "raw": 0.1746031746031746,
+     "high": 5.8201058201058204,
+     "low": 6.137566137566138
+    }
+   }
+  },
+  {
+   "fold": 1,
+   "donor": "P3",
+   "seed": 1,
+   "target": "MAIT",
+   "cells": 373,
+   "means": {
+    "raw": {
+     "same": 0.05040214477211796,
+     "margin": 0.004378288418837712,
+     "high": 0.16085790884718498,
+     "low": 0.16085790884718498,
+     "weighted": 0.1554959785522788
+    },
+    "high": {
+     "same": 0.7864164432529044,
+     "margin": 0.11953949502440903,
+     "raw": 0.16085790884718498,
+     "low": 12.750670241286864,
+     "weighted": 7.493297587131368
+    },
+    "low": {
+     "same": 0.7731903485254692,
+     "margin": 0.11800912439064122,
+     "raw": 0.16085790884718498,
+     "high": 12.750670241286864,
+     "weighted": 7.418230563002681
+    },
+    "weighted": {
+     "same": 0.7336907953529938,
+     "margin": 0.10285916696855231,
+     "raw": 0.1554959785522788,
+     "high": 7.493297587131368,
+     "low": 7.418230563002681
+    }
+   }
+  },
+  {
+   "fold": 1,
+   "donor": "P3",
+   "seed": 1,
+   "target": "gdT",
+   "cells": 50,
+   "means": {
+    "raw": {
+     "same": 0.014666666666666666,
+     "margin": -0.0016879690349306709,
+     "high": 0.04,
+     "low": 0.02,
+     "weighted": 0.04
+    },
+    "high": {
+     "same": 0.408,
+     "margin": -0.04564482579501839,
+     "raw": 0.04,
+     "low": 11.28,
+     "weighted": 6.68
+    },
+    "low": {
+     "same": 0.4013333333333333,
+     "margin": -0.05071467010834705,
+     "raw": 0.02,
+     "high": 11.28,
+     "weighted": 6.66
+    },
+    "weighted": {
+     "same": 0.3426666666666667,
+     "margin": -0.01139909293132899,
+     "raw": 0.04,
+     "high": 6.68,
+     "low": 6.66
+    }
+   }
+  },
+  {
+   "fold": 1,
+   "donor": "P4",
+   "seed": 1,
+   "target": "MAIT",
+   "cells": 1048,
+   "means": {
+    "raw": {
+     "same": 0.039249363867684475,
+     "margin": 0.003441248296524949,
+     "high": 0.23282442748091603,
+     "low": 0.2480916030534351,
+     "weighted": 0.2032442748091603
+    },
+    "high": {
+     "same": 0.7312977099236642,
+     "margin": 0.09828685613941758,
+     "raw": 0.23282442748091603,
+     "low": 13.037213740458014,
+     "weighted": 7.807251908396947
+    },
+    "low": {
+     "same": 0.7064885496183206,
+     "margin": 0.09479047767324364,
+     "raw": 0.2480916030534351,
+     "high": 13.037213740458014,
+     "weighted": 7.885496183206107
+    },
+    "weighted": {
+     "same": 0.6489185750636133,
+     "margin": 0.08212179060182653,
+     "raw": 0.2032442748091603,
+     "high": 7.807251908396947,
+     "low": 7.885496183206107
+    }
+   }
+  },
+  {
+   "fold": 1,
+   "donor": "P4",
+   "seed": 1,
+   "target": "gdT",
+   "cells": 189,
+   "means": {
+    "raw": {
+     "same": 0.015167548500881834,
+     "margin": -0.004811701477560989,
+     "high": 0.06349206349206349,
+     "low": 0.06349206349206349,
+     "weighted": 0.12698412698412698
+    },
+    "high": {
+     "same": 0.3181657848324515,
+     "margin": -0.11565404421039242,
+     "raw": 0.06349206349206349,
+     "low": 11.756613756613756,
+     "weighted": 6.365079365079365
+    },
+    "low": {
+     "same": 0.2984126984126984,
+     "margin": -0.1257201092922184,
+     "raw": 0.06349206349206349,
+     "high": 11.756613756613756,
+     "weighted": 6.597883597883598
+    },
+    "weighted": {
+     "same": 0.273015873015873,
+     "margin": -0.09746416357097297,
+     "raw": 0.12698412698412698,
+     "high": 6.365079365079365,
+     "low": 6.597883597883598
+    }
+   }
+  },
+  {
+   "fold": 1,
+   "donor": "P3",
+   "seed": 2,
+   "target": "MAIT",
+   "cells": 373,
+   "means": {
+    "raw": {
+     "same": 0.05040214477211796,
+     "margin": 0.004378288418837712,
+     "high": 0.15013404825737264,
+     "low": 0.14209115281501342,
+     "weighted": 0.18230563002680966
+    },
+    "high": {
+     "same": 0.8268096514745308,
+     "margin": 0.12221569889923015,
+     "raw": 0.15013404825737264,
+     "low": 12.839142091152816,
+     "weighted": 7.541554959785523
+    },
+    "low": {
+     "same": 0.8105451295799821,
+     "margin": 0.1213223225616669,
+     "raw": 0.14209115281501342,
+     "high": 12.839142091152816,
+     "weighted": 7.418230563002681
+    },
+    "weighted": {
+     "same": 0.7551385165326184,
+     "margin": 0.10029076684102559,
+     "raw": 0.18230563002680966,
+     "high": 7.541554959785523,
+     "low": 7.418230563002681
+    }
+   }
+  },
+  {
+   "fold": 1,
+   "donor": "P3",
+   "seed": 2,
+   "target": "gdT",
+   "cells": 50,
+   "means": {
+    "raw": {
+     "same": 0.014666666666666666,
+     "margin": -0.0016879690349306709,
+     "high": 0.04,
+     "low": 0.04,
+     "weighted": 0.12
+    },
+    "high": {
+     "same": 0.3333333333333333,
+     "margin": -0.04710362583315406,
+     "raw": 0.04,
+     "low": 11.52,
+     "weighted": 6.16
+    },
+    "low": {
+     "same": 0.3426666666666667,
+     "margin": -0.051943866538177945,
+     "raw": 0.04,
+     "high": 11.52,
+     "weighted": 6.16
+    },
+    "weighted": {
+     "same": 0.4666666666666667,
+     "margin": 0.01839299890500162,
+     "raw": 0.12,
+     "high": 6.16,
+     "low": 6.16
+    }
+   }
+  },
+  {
+   "fold": 1,
+   "donor": "P4",
+   "seed": 2,
+   "target": "MAIT",
+   "cells": 1048,
+   "means": {
+    "raw": {
+     "same": 0.039249363867684475,
+     "margin": 0.003441248296524949,
+     "high": 0.2433206106870229,
+     "low": 0.23950381679389313,
+     "weighted": 0.29389312977099236
+    },
+    "high": {
+     "same": 0.7625954198473283,
+     "margin": 0.09891786801600165,
+     "raw": 0.2433206106870229,
+     "low": 13.016221374045802,
+     "weighted": 7.606870229007634
+    },
+    "low": {
+     "same": 0.7400763358778626,
+     "margin": 0.09692124506419694,
+     "raw": 0.23950381679389313,
+     "high": 13.016221374045802,
+     "weighted": 7.633587786259542
+    },
+    "weighted": {
+     "same": 0.6993002544529262,
+     "margin": 0.08387318724452503,
+     "raw": 0.29389312977099236,
+     "high": 7.606870229007634,
+     "low": 7.633587786259542
+    }
+   }
+  },
+  {
+   "fold": 1,
+   "donor": "P4",
+   "seed": 2,
+   "target": "gdT",
+   "cells": 189,
+   "means": {
+    "raw": {
+     "same": 0.015167548500881834,
+     "margin": -0.004811701477560989,
+     "high": 0.0582010582010582,
+     "low": 0.0582010582010582,
+     "weighted": 0.20105820105820105
+    },
+    "high": {
+     "same": 0.28641975308641976,
+     "margin": -0.11541950871757338,
+     "raw": 0.0582010582010582,
+     "low": 11.751322751322752,
+     "weighted": 5.973544973544974
+    },
+    "low": {
+     "same": 0.2776014109347443,
+     "margin": -0.12847447136921386,
+     "raw": 0.0582010582010582,
+     "high": 11.751322751322752,
+     "weighted": 5.968253968253968
+    },
+    "weighted": {
+     "same": 0.3340388007054674,
+     "margin": -0.0673555826900243,
+     "raw": 0.20105820105820105,
+     "high": 5.973544973544974,
+     "low": 5.968253968253968
+    }
+   }
+  },
+  {
+   "fold": 2,
+   "donor": "P5",
+   "seed": 0,
+   "target": "MAIT",
+   "cells": 226,
+   "means": {
+    "raw": {
+     "same": 0.14896755162241887,
+     "margin": 0.0023183384920370635,
+     "high": 0.03982300884955752,
+     "low": 0.03982300884955752,
+     "weighted": 0.035398230088495575
+    },
+    "high": {
+     "same": 0.7690265486725664,
+     "margin": 0.046701078195483074,
+     "raw": 0.03982300884955752,
+     "low": 13.123893805309734,
+     "weighted": 8.902654867256636
+    },
+    "low": {
+     "same": 0.7135693215339233,
+     "margin": 0.04046148818203732,
+     "raw": 0.03982300884955752,
+     "high": 13.123893805309734,
+     "weighted": 8.68141592920354
+    },
+    "weighted": {
+     "same": 0.7846607669616519,
+     "margin": 0.06087344693840253,
+     "raw": 0.035398230088495575,
+     "high": 8.902654867256636,
+     "low": 8.68141592920354
+    }
+   }
+  },
+  {
+   "fold": 2,
+   "donor": "P5",
+   "seed": 0,
+   "target": "gdT",
+   "cells": 848,
+   "means": {
+    "raw": {
+     "same": 0.04583333333333333,
+     "margin": 0.00015978749299412357,
+     "high": 0.055424528301886794,
+     "low": 0.054245283018867926,
+     "weighted": 0.07311320754716981
+    },
+    "high": {
+     "same": 0.42830188679245285,
+     "margin": -0.005445887703795505,
+     "raw": 0.055424528301886794,
+     "low": 11.602594339622641,
+     "weighted": 6.596698113207547
+    },
+    "low": {
+     "same": 0.4372641509433962,
+     "margin": -0.021732463622937074,
+     "raw": 0.054245283018867926,
+     "high": 11.602594339622641,
+     "weighted": 6.9870283018867925
+    },
+    "weighted": {
+     "same": 0.2813679245283019,
+     "margin": -0.07123015827009258,
+     "raw": 0.07311320754716981,
+     "high": 6.596698113207547,
+     "low": 6.9870283018867925
+    }
+   }
+  },
+  {
+   "fold": 2,
+   "donor": "P6",
+   "seed": 0,
+   "target": "MAIT",
+   "cells": 435,
+   "means": {
+    "raw": {
+     "same": 0.1546360153256705,
+     "margin": 0.003168617534146921,
+     "high": 0.03218390804597701,
+     "low": 0.02528735632183908,
+     "weighted": 0.03908045977011494
+    },
+    "high": {
+     "same": 0.8110344827586207,
+     "margin": 0.06536098433433576,
+     "raw": 0.03218390804597701,
+     "low": 13.15632183908046,
+     "weighted": 8.535632183908046
+    },
+    "low": {
+     "same": 0.7612260536398467,
+     "margin": 0.057479976575064394,
+     "raw": 0.02528735632183908,
+     "high": 13.15632183908046,
+     "weighted": 8.310344827586206
+    },
+    "weighted": {
+     "same": 0.8326436781609196,
+     "margin": 0.07526728598437578,
+     "raw": 0.03908045977011494,
+     "high": 8.535632183908046,
+     "low": 8.310344827586206
+    }
+   }
+  },
+  {
+   "fold": 2,
+   "donor": "P6",
+   "seed": 0,
+   "target": "gdT",
+   "cells": 239,
+   "means": {
+    "raw": {
+     "same": 0.04211994421199442,
+     "margin": -0.0006407143032002905,
+     "high": 0.04602510460251046,
+     "low": 0.0502092050209205,
+     "weighted": 0.0502092050209205
+    },
+    "high": {
+     "same": 0.40334728033472805,
+     "margin": -0.017958177420281028,
+     "raw": 0.04602510460251046,
+     "low": 11.585774058577407,
+     "weighted": 6.882845188284519
+    },
+    "low": {
+     "same": 0.4136680613668061,
+     "margin": -0.03282376435457111,
+     "raw": 0.0502092050209205,
+     "high": 11.585774058577407,
+     "weighted": 7.192468619246862
+    },
+    "weighted": {
+     "same": 0.2864714086471409,
+     "margin": -0.07619396792534926,
+     "raw": 0.0502092050209205,
+     "high": 6.882845188284519,
+     "low": 7.192468619246862
+    }
+   }
+  },
+  {
+   "fold": 2,
+   "donor": "P5",
+   "seed": 1,
+   "target": "MAIT",
+   "cells": 226,
+   "means": {
+    "raw": {
+     "same": 0.14896755162241887,
+     "margin": 0.0023183384920370635,
+     "high": 0.02654867256637168,
+     "low": 0.022123893805309734,
+     "weighted": 0.035398230088495575
+    },
+    "high": {
+     "same": 0.7914454277286136,
+     "margin": 0.04590896481973453,
+     "raw": 0.02654867256637168,
+     "low": 12.367256637168142,
+     "weighted": 8.70796460176991
+    },
+    "low": {
+     "same": 0.6967551622418879,
+     "margin": 0.040340853309445535,
+     "raw": 0.022123893805309734,
+     "high": 12.367256637168142,
+     "weighted": 8.783185840707965
+    },
+    "weighted": {
+     "same": 0.7233038348082595,
+     "margin": 0.06163583376221549,
+     "raw": 0.035398230088495575,
+     "high": 8.70796460176991,
+     "low": 8.783185840707965
+    }
+   }
+  },
+  {
+   "fold": 2,
+   "donor": "P5",
+   "seed": 1,
+   "target": "gdT",
+   "cells": 848,
+   "means": {
+    "raw": {
+     "same": 0.04583333333333333,
+     "margin": 0.00015978749299412357,
+     "high": 0.054245283018867926,
+     "low": 0.05070754716981132,
+     "weighted": 0.0695754716981132
+    },
+    "high": {
+     "same": 0.4022798742138365,
+     "margin": -0.004849445174946303,
+     "raw": 0.054245283018867926,
+     "low": 11.34433962264151,
+     "weighted": 6.699292452830188
+    },
+    "low": {
+     "same": 0.4238207547169811,
+     "margin": -0.02205506890789082,
+     "raw": 0.05070754716981132,
+     "high": 11.34433962264151,
+     "weighted": 7.319575471698113
+    },
+    "weighted": {
+     "same": 0.28702830188679246,
+     "margin": -0.07589785177368905,
+     "raw": 0.0695754716981132,
+     "high": 6.699292452830188,
+     "low": 7.319575471698113
+    }
+   }
+  },
+  {
+   "fold": 2,
+   "donor": "P6",
+   "seed": 1,
+   "target": "MAIT",
+   "cells": 435,
+   "means": {
+    "raw": {
+     "same": 0.1546360153256705,
+     "margin": 0.003168617534146921,
+     "high": 0.02528735632183908,
+     "low": 0.013793103448275862,
+     "weighted": 0.029885057471264367
+    },
+    "high": {
+     "same": 0.8534865900383142,
+     "margin": 0.06670905758541368,
+     "raw": 0.02528735632183908,
+     "low": 12.333333333333334,
+     "weighted": 8.501149425287357
+    },
+    "low": {
+     "same": 0.7577011494252873,
+     "margin": 0.05851512750354209,
+     "raw": 0.013793103448275862,
+     "high": 12.333333333333334,
+     "weighted": 8.48735632183908
+    },
+    "weighted": {
+     "same": 0.7909578544061303,
+     "margin": 0.07930834910259472,
+     "raw": 0.029885057471264367,
+     "high": 8.501149425287357,
+     "low": 8.48735632183908
+    }
+   }
+  },
+  {
+   "fold": 2,
+   "donor": "P6",
+   "seed": 1,
+   "target": "gdT",
+   "cells": 239,
+   "means": {
+    "raw": {
+     "same": 0.04211994421199442,
+     "margin": -0.0006407143032002905,
+     "high": 0.05439330543933055,
+     "low": 0.0502092050209205,
+     "weighted": 0.06694560669456066
+    },
+    "high": {
+     "same": 0.35313807531380753,
+     "margin": -0.02137913346979251,
+     "raw": 0.05439330543933055,
+     "low": 11.548117154811715,
+     "weighted": 6.907949790794979
+    },
+    "low": {
+     "same": 0.3852161785216178,
+     "margin": -0.034707920680040784,
+     "raw": 0.0502092050209205,
+     "high": 11.548117154811715,
+     "weighted": 7.309623430962343
+    },
+    "weighted": {
+     "same": 0.27587168758716873,
+     "margin": -0.08366002760313947,
+     "raw": 0.06694560669456066,
+     "high": 6.907949790794979,
+     "low": 7.309623430962343
+    }
+   }
+  },
+  {
+   "fold": 2,
+   "donor": "P5",
+   "seed": 2,
+   "target": "MAIT",
+   "cells": 226,
+   "means": {
+    "raw": {
+     "same": 0.14896755162241887,
+     "margin": 0.0023183384920370635,
+     "high": 0.02654867256637168,
+     "low": 0.02654867256637168,
+     "weighted": 0.030973451327433628
+    },
+    "high": {
+     "same": 0.8073746312684366,
+     "margin": 0.04612464946003336,
+     "raw": 0.02654867256637168,
+     "low": 12.08849557522124,
+     "weighted": 8.504424778761061
+    },
+    "low": {
+     "same": 0.7020648967551623,
+     "margin": 0.03829736717800607,
+     "raw": 0.02654867256637168,
+     "high": 12.08849557522124,
+     "weighted": 8.141592920353983
+    },
+    "weighted": {
+     "same": 0.7814159292035399,
+     "margin": 0.06508743448577725,
+     "raw": 0.030973451327433628,
+     "high": 8.504424778761061,
+     "low": 8.141592920353983
+    }
+   }
+  },
+  {
+   "fold": 2,
+   "donor": "P5",
+   "seed": 2,
+   "target": "gdT",
+   "cells": 848,
+   "means": {
+    "raw": {
+     "same": 0.04583333333333333,
+     "margin": 0.00015978749299412357,
+     "high": 0.04716981132075472,
+     "low": 0.04834905660377359,
+     "weighted": 0.07783018867924528
+    },
+    "high": {
+     "same": 0.3884433962264151,
+     "margin": -0.005371366846771606,
+     "raw": 0.04716981132075472,
+     "low": 11.007075471698114,
+     "weighted": 6.714622641509434
+    },
+    "low": {
+     "same": 0.44174528301886795,
+     "margin": -0.022395391428152323,
+     "raw": 0.04834905660377359,
+     "high": 11.007075471698114,
+     "weighted": 7.349056603773585
+    },
+    "weighted": {
+     "same": 0.30683962264150944,
+     "margin": -0.06325301406313101,
+     "raw": 0.07783018867924528,
+     "high": 6.714622641509434,
+     "low": 7.349056603773585
+    }
+   }
+  },
+  {
+   "fold": 2,
+   "donor": "P6",
+   "seed": 2,
+   "target": "MAIT",
+   "cells": 435,
+   "means": {
+    "raw": {
+     "same": 0.1546360153256705,
+     "margin": 0.003168617534146921,
+     "high": 0.016091954022988506,
+     "low": 0.013793103448275862,
+     "weighted": 0.0367816091954023
+    },
+    "high": {
+     "same": 0.8609961685823755,
+     "margin": 0.06722981922797507,
+     "raw": 0.016091954022988506,
+     "low": 12.229885057471265,
+     "weighted": 8.416091954022988
+    },
+    "low": {
+     "same": 0.7583141762452107,
+     "margin": 0.056427993147924925,
+     "raw": 0.013793103448275862,
+     "high": 12.229885057471265,
+     "weighted": 7.997701149425287
+    },
+    "weighted": {
+     "same": 0.824367816091954,
+     "margin": 0.07763277682885007,
+     "raw": 0.0367816091954023,
+     "high": 8.416091954022988,
+     "low": 7.997701149425287
+    }
+   }
+  },
+  {
+   "fold": 2,
+   "donor": "P6",
+   "seed": 2,
+   "target": "gdT",
+   "cells": 239,
+   "means": {
+    "raw": {
+     "same": 0.04211994421199442,
+     "margin": -0.0006407143032002905,
+     "high": 0.03765690376569038,
+     "low": 0.029288702928870293,
+     "weighted": 0.058577405857740586
+    },
+    "high": {
+     "same": 0.33668061366806135,
+     "margin": -0.02048932303024845,
+     "raw": 0.03765690376569038,
+     "low": 11.129707112970712,
+     "weighted": 6.99163179916318
+    },
+    "low": {
+     "same": 0.38465829846582983,
+     "margin": -0.03569244328480172,
+     "raw": 0.029288702928870293,
+     "high": 11.129707112970712,
+     "weighted": 7.543933054393306
+    },
+    "weighted": {
+     "same": 0.2892608089260809,
+     "margin": -0.07394676605462126,
+     "raw": 0.058577405857740586,
+     "high": 6.99163179916318,
+     "low": 7.543933054393306
+    }
+   }
+  },
+  {
+   "fold": 3,
+   "donor": "P7",
+   "seed": 0,
+   "target": "MAIT",
+   "cells": 281,
+   "means": {
+    "raw": {
+     "same": 0.22846975088967972,
+     "margin": 0.0016784207074821069,
+     "high": 0.2669039145907473,
+     "low": 0.24555160142348753,
+     "weighted": 0.26334519572953735
+    },
+    "high": {
+     "same": 0.7295373665480427,
+     "margin": 0.049359662881962904,
+     "raw": 0.2669039145907473,
+     "low": 12.135231316725978,
+     "weighted": 8.444839857651246
+    },
+    "low": {
+     "same": 0.668564650059312,
+     "margin": 0.038513571875057474,
+     "raw": 0.24555160142348753,
+     "high": 12.135231316725978,
+     "weighted": 8.729537366548042
+    },
+    "weighted": {
+     "same": 0.7058125741399762,
+     "margin": 0.055173062159291346,
+     "raw": 0.26334519572953735,
+     "high": 8.444839857651246,
+     "low": 8.729537366548042
+    }
+   }
+  },
+  {
+   "fold": 3,
+   "donor": "P7",
+   "seed": 0,
+   "target": "gdT",
+   "cells": 438,
+   "means": {
+    "raw": {
+     "same": 0.014003044140030441,
+     "margin": -0.0028468256736094728,
+     "high": 0.14383561643835616,
+     "low": 0.1415525114155251,
+     "weighted": 0.17123287671232876
+    },
+    "high": {
+     "same": 0.3219178082191781,
+     "margin": -0.06388485440501815,
+     "raw": 0.14383561643835616,
+     "low": 11.568493150684931,
+     "weighted": 7.591324200913242
+    },
+    "low": {
+     "same": 0.33135464231354644,
+     "margin": -0.07395032888718667,
+     "raw": 0.1415525114155251,
+     "high": 11.568493150684931,
+     "weighted": 7.947488584474886
+    },
+    "weighted": {
+     "same": 0.27884322678843226,
+     "margin": -0.09409155845979766,
+     "raw": 0.17123287671232876,
+     "high": 7.591324200913242,
+     "low": 7.947488584474886
+    }
+   }
+  },
+  {
+   "fold": 3,
+   "donor": "P8",
+   "seed": 0,
+   "target": "MAIT",
+   "cells": 143,
+   "means": {
+    "raw": {
+     "same": 0.1641025641025641,
+     "margin": -0.0027114572300179526,
+     "high": 0.055944055944055944,
+     "low": 0.055944055944055944,
+     "weighted": 0.06993006993006994
+    },
+    "high": {
+     "same": 0.5337995337995338,
+     "margin": -0.04493747320564346,
+     "raw": 0.055944055944055944,
+     "low": 10.762237762237762,
+     "weighted": 7.195804195804196
+    },
+    "low": {
+     "same": 0.4358974358974359,
+     "margin": -0.06159546616535529,
+     "raw": 0.055944055944055944,
+     "high": 10.762237762237762,
+     "weighted": 7.160839160839161
+    },
+    "weighted": {
+     "same": 0.4811188811188811,
+     "margin": -0.042945322939995555,
+     "raw": 0.06993006993006994,
+     "high": 7.195804195804196,
+     "low": 7.160839160839161
+    }
+   }
+  },
+  {
+   "fold": 3,
+   "donor": "P8",
+   "seed": 0,
+   "target": "gdT",
+   "cells": 1060,
+   "means": {
+    "raw": {
+     "same": 0.059182389937106915,
+     "margin": -0.0018150384956084143,
+     "high": 0.4358490566037736,
+     "low": 0.4160377358490566,
+     "weighted": 0.4509433962264151
+    },
+    "high": {
+     "same": 0.3568553459119497,
+     "margin": -0.0351302455697637,
+     "raw": 0.4358490566037736,
+     "low": 11.934905660377359,
+     "weighted": 8.183018867924527
+    },
+    "low": {
+     "same": 0.37559748427672957,
+     "margin": -0.0414809734965003,
+     "raw": 0.4160377358490566,
+     "high": 11.934905660377359,
+     "weighted": 8.471698113207546
+    },
+    "weighted": {
+     "same": 0.2678616352201258,
+     "margin": -0.06554393319044487,
+     "raw": 0.4509433962264151,
+     "high": 8.183018867924527,
+     "low": 8.471698113207546
+    }
+   }
+  },
+  {
+   "fold": 3,
+   "donor": "P7",
+   "seed": 1,
+   "target": "MAIT",
+   "cells": 281,
+   "means": {
+    "raw": {
+     "same": 0.22846975088967972,
+     "margin": 0.0016784207074821069,
+     "high": 0.2597864768683274,
+     "low": 0.2597864768683274,
+     "weighted": 0.24555160142348753
+    },
+    "high": {
+     "same": 0.6944246737841044,
+     "margin": 0.04909384576669733,
+     "raw": 0.2597864768683274,
+     "low": 12.277580071174377,
+     "weighted": 8.576512455516013
+    },
+    "low": {
+     "same": 0.6341637010676157,
+     "margin": 0.03836809897013593,
+     "raw": 0.2597864768683274,
+     "high": 12.277580071174377,
+     "weighted": 8.537366548042705
+    },
+    "weighted": {
+     "same": 0.7387900355871886,
+     "margin": 0.06004395226076015,
+     "raw": 0.24555160142348753,
+     "high": 8.576512455516013,
+     "low": 8.537366548042705
+    }
+   }
+  },
+  {
+   "fold": 3,
+   "donor": "P7",
+   "seed": 1,
+   "target": "gdT",
+   "cells": 438,
+   "means": {
+    "raw": {
+     "same": 0.014003044140030441,
+     "margin": -0.0028468256736094728,
+     "high": 0.1506849315068493,
+     "low": 0.13470319634703196,
+     "weighted": 0.1689497716894977
+    },
+    "high": {
+     "same": 0.2974124809741248,
+     "margin": -0.06369679132995247,
+     "raw": 0.1506849315068493,
+     "low": 11.447488584474886,
+     "weighted": 6.899543378995434
+    },
+    "low": {
+     "same": 0.3242009132420091,
+     "margin": -0.07401261720463048,
+     "raw": 0.13470319634703196,
+     "high": 11.447488584474886,
+     "weighted": 7.383561643835616
+    },
+    "weighted": {
+     "same": 0.27823439878234396,
+     "margin": -0.09664076299576717,
+     "raw": 0.1689497716894977,
+     "high": 6.899543378995434,
+     "low": 7.383561643835616
+    }
+   }
+  },
+  {
+   "fold": 3,
+   "donor": "P8",
+   "seed": 1,
+   "target": "MAIT",
+   "cells": 143,
+   "means": {
+    "raw": {
+     "same": 0.1641025641025641,
+     "margin": -0.0027114572300179526,
+     "high": 0.06293706293706294,
+     "low": 0.06293706293706294,
+     "weighted": 0.055944055944055944
+    },
+    "high": {
+     "same": 0.47878787878787876,
+     "margin": -0.04718041368341318,
+     "raw": 0.06293706293706294,
+     "low": 11.195804195804195,
+     "weighted": 7.188811188811189
+    },
+    "low": {
+     "same": 0.40466200466200464,
+     "margin": -0.06151724954802089,
+     "raw": 0.06293706293706294,
+     "high": 11.195804195804195,
+     "weighted": 7.041958041958042
+    },
+    "weighted": {
+     "same": 0.47925407925407926,
+     "margin": -0.03845521560487831,
+     "raw": 0.055944055944055944,
+     "high": 7.188811188811189,
+     "low": 7.041958041958042
+    }
+   }
+  },
+  {
+   "fold": 3,
+   "donor": "P8",
+   "seed": 1,
+   "target": "gdT",
+   "cells": 1060,
+   "means": {
+    "raw": {
+     "same": 0.059182389937106915,
+     "margin": -0.0018150384956084143,
+     "high": 0.5528301886792453,
+     "low": 0.5424528301886793,
+     "weighted": 0.46037735849056605
+    },
+    "high": {
+     "same": 0.33842767295597487,
+     "margin": -0.03691233664284027,
+     "raw": 0.5528301886792453,
+     "low": 11.985849056603774,
+     "weighted": 8.257547169811321
+    },
+    "low": {
+     "same": 0.3736477987421384,
+     "margin": -0.04253729500245115,
+     "raw": 0.5424528301886793,
+     "high": 11.985849056603774,
+     "weighted": 8.375471698113207
+    },
+    "weighted": {
+     "same": 0.2706289308176101,
+     "margin": -0.06847233933670557,
+     "raw": 0.46037735849056605,
+     "high": 8.257547169811321,
+     "low": 8.375471698113207
+    }
+   }
+  },
+  {
+   "fold": 3,
+   "donor": "P7",
+   "seed": 2,
+   "target": "MAIT",
+   "cells": 281,
+   "means": {
+    "raw": {
+     "same": 0.22846975088967972,
+     "margin": 0.0016784207074821069,
+     "high": 0.2313167259786477,
+     "low": 0.2206405693950178,
+     "weighted": 0.2775800711743772
+    },
+    "high": {
+     "same": 0.7122182680901542,
+     "margin": 0.04561793104620093,
+     "raw": 0.2313167259786477,
+     "low": 11.98932384341637,
+     "weighted": 8.277580071174377
+    },
+    "low": {
+     "same": 0.6384341637010676,
+     "margin": 0.039672927198206594,
+     "raw": 0.2206405693950178,
+     "high": 11.98932384341637,
+     "weighted": 8.370106761565836
+    },
+    "weighted": {
+     "same": 0.7461447212336892,
+     "margin": 0.05713570244076337,
+     "raw": 0.2775800711743772,
+     "high": 8.277580071174377,
+     "low": 8.370106761565836
+    }
+   }
+  },
+  {
+   "fold": 3,
+   "donor": "P7",
+   "seed": 2,
+   "target": "gdT",
+   "cells": 438,
+   "means": {
+    "raw": {
+     "same": 0.014003044140030441,
+     "margin": -0.0028468256736094728,
+     "high": 0.1187214611872146,
+     "low": 0.12557077625570776,
+     "weighted": 0.14383561643835616
+    },
+    "high": {
+     "same": 0.30776255707762556,
+     "margin": -0.06448959896881237,
+     "raw": 0.1187214611872146,
+     "low": 11.321917808219178,
+     "weighted": 6.892694063926941
+    },
+    "low": {
+     "same": 0.32252663622526634,
+     "margin": -0.07455101929853207,
+     "raw": 0.12557077625570776,
+     "high": 11.321917808219178,
+     "weighted": 7.458904109589041
+    },
+    "weighted": {
+     "same": 0.29269406392694064,
+     "margin": -0.09554999151006041,
+     "raw": 0.14383561643835616,
+     "high": 6.892694063926941,
+     "low": 7.458904109589041
+    }
+   }
+  },
+  {
+   "fold": 3,
+   "donor": "P8",
+   "seed": 2,
+   "target": "MAIT",
+   "cells": 143,
+   "means": {
+    "raw": {
+     "same": 0.1641025641025641,
+     "margin": -0.0027114572300179526,
+     "high": 0.06293706293706294,
+     "low": 0.055944055944055944,
+     "weighted": 0.06993006993006994
+    },
+    "high": {
+     "same": 0.503030303030303,
+     "margin": -0.04922846160072487,
+     "raw": 0.06293706293706294,
+     "low": 10.811188811188812,
+     "weighted": 7.405594405594406
+    },
+    "low": {
+     "same": 0.40606060606060607,
+     "margin": -0.061207211932651176,
+     "raw": 0.055944055944055944,
+     "high": 10.811188811188812,
+     "weighted": 7.391608391608392
+    },
+    "weighted": {
+     "same": 0.4881118881118881,
+     "margin": -0.03986153011130318,
+     "raw": 0.06993006993006994,
+     "high": 7.405594405594406,
+     "low": 7.391608391608392
+    }
+   }
+  },
+  {
+   "fold": 3,
+   "donor": "P8",
+   "seed": 2,
+   "target": "gdT",
+   "cells": 1060,
+   "means": {
+    "raw": {
+     "same": 0.059182389937106915,
+     "margin": -0.0018150384956084143,
+     "high": 0.43113207547169813,
+     "low": 0.40849056603773587,
+     "weighted": 0.4867924528301887
+    },
+    "high": {
+     "same": 0.32044025157232703,
+     "margin": -0.03513694713785467,
+     "raw": 0.43113207547169813,
+     "low": 11.526415094339622,
+     "weighted": 8.154716981132076
+    },
+    "low": {
+     "same": 0.39905660377358493,
+     "margin": -0.03892064917076663,
+     "raw": 0.40849056603773587,
+     "high": 11.526415094339622,
+     "weighted": 8.364150943396226
+    },
+    "weighted": {
+     "same": 0.30660377358490565,
+     "margin": -0.06179394117495893,
+     "raw": 0.4867924528301887,
+     "high": 8.154716981132076,
+     "low": 8.364150943396226
+    }
+   }
+  }
+ ]
+}

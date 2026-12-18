@@ -1,0 +1,128 @@
+% We adapted the tied autoencoder and the measure of how distinctly it represents each marker.
+@misc{elhage2022,
+  title = {Toy Models of Superposition},
+  author = {Elhage, Nelson and Hume, Tristan and Olsson, Catherine and Schiefer, Nicholas and others},
+  howpublished = {Transformer Circuits},
+  year = {2022},
+  url = {https://transformer-circuits.pub/2022/toy_model/index.html}
+}
+
+% Their finding that PCA can obscure gamma delta T cells motivated our blood comparison.
+@article{demeo2023,
+  title = {{SCA}: recovering single-cell heterogeneity through information-based dimensionality reduction},
+  author = {DeMeo, Benjamin and Berger, Bonnie},
+  journal = {Genome Biology}, volume = {24}, pages = {195}, year = {2023},
+  doi = {10.1186/s13059-023-02998-7}
+}
+
+% This study illustrates how autoencoders reduce the dimensions of single-cell RNA data.
+@article{eraslan2019,
+  title = {Single-cell {RNA}-seq denoising using a deep count autoencoder},
+  author = {Eraslan, G{\"o}kcen and Simon, Lukas M. and Mircea, Maria and Mueller, Nikola S. and Theis, Fabian J.},
+  journal = {Nature Communications}, volume = {10}, pages = {390}, year = {2019},
+  doi = {10.1038/s41467-018-07931-2}
+}
+
+% Paired blood RNA and surface proteins let us label V-delta-2-positive cells independently of RNA.
+@article{hao2021,
+  title = {Integrated analysis of multimodal single-cell data},
+  author = {Hao, Yuhan and Hao, Stephanie and Andersen-Nissen, Erica and others},
+  journal = {Cell}, volume = {184}, number = {13}, pages = {3573--3587.e29},
+  year = {2021}, doi = {10.1016/j.cell.2021.04.048}
+}
+
+% We used the Human Immune Health Atlas to test marker recovery in a second blood cohort.
+@article{gong2025,
+  title = {Multi-omic profiling reveals age-related immune dynamics in healthy adults},
+  author = {Gong, Qiuyu and Sharma, Mehul and Glass, Marla C. and others},
+  journal = {Nature}, volume = {648}, pages = {696--706}, year = {2025},
+  doi = {10.1038/s41586-025-09686-5}
+}
+
+% BoneMarrowMap supplied the cell annotations for our primary marrow cohort.
+@article{zeng2025,
+  title = {Single-cell Transcriptional Atlas of Human Hematopoiesis Reveals Genetic and Hierarchy-Based Determinants of Aberrant {AML} Differentiation},
+  author = {Zeng, Andy G. X. and Iacobucci, Ilaria and Shah, Sayyam and others},
+  journal = {Blood Cancer Discovery}, volume = {6}, number = {4}, pages = {307--324},
+  year = {2025}, doi = {10.1158/2643-3230.BCD-24-0342}
+}
+
+% We used GSE194122 to check cDC2 separation and identification in a second marrow cohort.
+@inproceedings{luecken2021,
+ title={A sandbox for prediction and integration of {DNA}, {RNA}, and proteins in single cells},
+ author={Luecken, Malte and Burkhardt, Daniel and Cannoodt, Robrecht and Lance, Christopher and others},
+ booktitle={Proceedings of the Neural Information Processing Systems Track on Datasets and Benchmarks},
+ volume={1}, year={2021},
+ url={https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/hash/158f3069a435b314a80bdcb024f8e422-Abstract-round2.html}
+}
+
+% This paper describes the eight Human Cell Atlas donors in our primary marrow cohort.
+@article{hay2018,author={Hay, Stuart B. and Ferchen, Kyle and Chetal, Kashish and Grimes, H. Leighton and Salomonis, Nathan},title={The {Human Cell Atlas} bone marrow single-cell interactive web portal},journal={Experimental Hematology},volume={68},pages={51--61},year=2018,doi={10.1016/j.exphem.2018.09.004}}
+
+% We used their nonlinear superposition criterion to compare linear and nonlinear gene recovery.
+@inproceedings{prieto2026, author={Prieto, Lucas and Stevinson, Edward and Barsbey, Melih and Birdal, Tolga and Mediano, Pedro A. M.},title={From Data Statistics to Feature Geometry: How Correlations Shape Superposition}, booktitle={International Conference on Learning Representations},year={2026},url={https://proceedings.iclr.cc/paper_files/paper/2026/hash/85cae4ea32697bbdc2a48e7ca0d15988-Abstract-Conference.html}}
+
+% Following their approach, we fit ridge regression to fixed activations to recover marker expression.
+@article{richter2026,
+  author = {Richter, Till and Zimmermann, Eric and Hall, James and Theis, Fabian J. and Raghavan, Srivatsan and Winter, Peter S. and Amini, Ava P. and Crawford, Lorin},
+  title = {Multimodal cell foundation models require synergistic integration beyond alignment},
+  journal = {Nature Machine Intelligence}, volume = {8}, number = {11},
+  pages = {1756--1772}, year = {2026}, doi = {10.1038/s42256-026-01328-3}
+}
+
+% We adapted their probability ratios to control how much rare cells contribute to the loss.
+@article{dockes2021,
+  author = {Dock{\`e}s, J{\'e}r{\^o}me and Varoquaux, Ga{\"e}l and Poline, Jean-Baptiste},
+  title = {Preventing dataset shift from breaking machine-learning biomarkers},
+  journal = {GigaScience}, volume = {10}, pages = {giab055}, year = {2021},
+  doi = {10.1093/gigascience/giab055}
+}
+
+% We compared removing receptor gene directions with removing random directions.
+@article{elazar2021,
+  title = {Amnesic Probing: Behavioral Explanation with Amnesic Counterfactuals},
+  author = {Elazar, Yanai and Ravfogel, Shauli and Jacovi, Alon and Goldberg, Yoav},
+  journal = {Transactions of the Association for Computational Linguistics},
+  volume = {9}, pages = {160--175}, year = {2021}, doi = {10.1162/tacl_a_00359}
+}
+
+% We adapted their neuron test by replacing each activation in turn with its training mean.
+@article{bau2020,
+  author = {Bau, David and Zhu, Jun-Yan and Strobelt, Hendrik and Lapedriza, Agata and Zhou, Bolei and Torralba, Antonio},
+  title = {Understanding the role of individual units in a deep neural network},
+  journal = {Proceedings of the National Academy of Sciences},
+  year = {2020}, volume = {117}, number = {48}, pages = {30071--30078},
+  doi = {10.1073/pnas.1907375117}
+}
+
+
+% Their work on gene programs motivated tracing groups of genes that vary together.
+@article{kotliar2019,
+ author = {Kotliar, Dylan and Veres, Adrian and Nagy, M. Aurel and Tabrizi, Shervin and Hodis, Eran and Melton, Douglas A. and Sabeti, Pardis C.},
+ title = {Identifying gene expression programs of cell-type identity and cellular activity with single-cell {RNA-Seq}},
+ journal = {eLife}, year = {2019}, volume = {8}, pages = {e43803}, doi = {10.7554/eLife.43803}
+}
+
+% We varied five analysis choices in all 32 combinations to explain why the marrow studies differed.
+@article{steegen2016,
+ author={Steegen, Sara and Tuerlinckx, Francis and Gelman, Andrew and Vanpaemel, Wolf},
+ title={Increasing Transparency Through a Multiverse Analysis},
+ journal={Perspectives on Psychological Science}, volume={11}, number={5}, pages={702--712},
+ year={2016}, doi={10.1177/1745691616658637}
+}
+
+% We compared the same cell's profile across models trained with and without that cell.
+@inproceedings{feldman2020,
+ author={Feldman, Vitaly and Zhang, Chiyuan},
+ title={What Neural Networks Memorize and Why: Discovering the Long Tail via Influence Estimation},
+ booktitle={Advances in Neural Information Processing Systems}, volume={33}, year={2020},
+ url={https://proceedings.neurips.cc/paper_files/paper/2020/hash/1e14bfe2714193e7af5abc64ecbd6b46-Abstract.html}
+}
+
+% We used their vector projection to separate the part of the cDC2 profile aligned with monocytes.
+@inproceedings{bolukbasi2016,
+  author = {Bolukbasi, Tolga and Chang, Kai-Wei and Zou, James Y. and Saligrama, Venkatesh and Kalai, Adam T.},
+  title = {Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings},
+  booktitle = {Advances in Neural Information Processing Systems}, volume = {29}, year = {2016},
+  url = {https://proceedings.neurips.cc/paper/2016/hash/a486cd07e4ac3d270571622f4f316ec5-Abstract.html}
+}

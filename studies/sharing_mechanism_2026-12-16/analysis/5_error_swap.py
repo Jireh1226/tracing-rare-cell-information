@@ -1,0 +1,10 @@
+"""How much of the score change comes from the remaining error alone, with the neurons' effects on the output held fixed?"""
+from common import *
+N = ['HCA_BM_BM3', 'HCA_BM_BM7', 'HCA_BM_BM8', 'HCA_BM_BM1', 'HCA_BM_BM6', 'HCA_BM_BM2', 'HCA_BM_BM4', 'HCA_BM_BM5']; R = {(r['seed'], N.index(r['donor'])): r['pairs'] for r in load(HERE / 'results/b_error_swap.json')}
+def grid(A, B, kind='', c='cDC2', p='Pre-cDC'): return np.array([[schoener(share(R[s, d][f'{A}_effects_{B}_error'][c + kind]), share(R[s, d][f'{A}_effects_{B}_error'][p + kind])) for d in range(8)] for s in SEEDS])
+def show(name, D):
+    P = np.array([[D[i, list(ds)].mean() for i in range(5)] for ds in FOLD_DONORS]); m, lo, hi = interval(P); q = interval(P.mean(0)); don = D.mean(0); print(f'{name:74s} {m:+.4f} [{lo:+.4f}, {hi:+.4f}] up in {int((P > 0).sum()):2d}/15 pairs, {int((don > 0).sum())}/8 donors; 5-seed interval [{q[1]:+.4f}, {q[2]:+.4f}]')
+for lab, A, B in [('RARITY (5% to 0.5%)', 'high', 'low'), ('WEIGHTING (0.5% to 0.5% weighted)', 'low', 'weighted')]:
+    AA, BB, AB, BA = grid(A, A), grid(B, B), grid(A, B), grid(B, A); print(lab); show('total change in the score', BB - AA); show("part from the remaining error, neurons' effects held fixed", ((AB - AA) + (BB - BA)) / 2); show("part from the neurons' effects, remaining error held fixed", ((BA - AA) + (BB - AB)) / 2)
+    show(f'first network with only its output biases moved to match the second', grid(A, B, '_bias') - AA); show('second network with only its output biases moved to match the first (sign reversed)', BB - grid(B, A, '_bias'))
+tot = lambda A, B: np.array([[np.maximum(R[s, d][f'{A}_effects_{B}_error']['cDC2'], 0).sum() for d in range(8)] for s in SEEDS]); print('TOTAL cDC2 DAMAGE'); show('total change', tot('low', 'low') - tot('high', 'high')); show('part from the remaining error', ((tot('high', 'low') - tot('high', 'high')) + (tot('low', 'low') - tot('low', 'high'))) / 2); show("part from the neurons' effects", ((tot('low', 'high') - tot('high', 'high')) + (tot('low', 'low') - tot('high', 'low'))) / 2)

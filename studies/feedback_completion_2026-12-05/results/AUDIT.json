@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-05T20:49:31.065804+00:00",
+  "status": "passed",
+  "records": 588,
+  "integer_count_checks": 28224,
+  "matched_control_checks": 6,
+  "frozen_files_unchanged": true,
+  "same_sample_and_batch_order_pairs": 36,
+  "original_data_files_matching_pre_fit_hashes": 46,
+  "unique_test_cells": {
+    "Vd2": 73259,
+    "MAIT": 73259,
+    "cDC2": 59592
+  },
+  "unique_test_targets": {
+    "Vd2": 1619,
+    "MAIT": 2712,
+    "cDC2": 318
+  },
+  "threshold_optimality_checks": 1176,
+  "marker_mse_checks": 648,
+  "max_independent_probability_replay_error": 4.336808689942018e-18,
+  "max_independent_decoder_replay_error": 0.0,
+  "max_independent_ridge_replay_error": 0.0
+}

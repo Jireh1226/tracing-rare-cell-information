@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "splits": 12,
+  "predictions": 144,
+  "scores": 576,
+  "grid_boundaries": 61,
+  "model_replays": 144,
+  "test_cells": 73259,
+  "checks": [
+    "all cells tested once per seed",
+    "disjoint donors and cells",
+    "training-only gene filter",
+    "exact labels and predictions in [0,1]",
+    "independent AP and log-loss recalculation",
+    "validation-optimal selection",
+    "saved-weight and preprocessing prediction replay",
+    "protocol and source hashes unchanged"
+  ],
+  "scope": "Does not claim independent confirmation of the exploratory dataset choice."
+}

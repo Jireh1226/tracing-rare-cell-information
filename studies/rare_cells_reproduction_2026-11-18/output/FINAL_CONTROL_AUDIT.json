@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "readouts": 72,
+  "replays": 72,
+  "warm_models": 8,
+  "boundary_selections": 59,
+  "late_warm_checkpoints": 0,
+  "checks": [
+    "upstream audits",
+    "unchanged source hashes",
+    "validation checkpoint and hyperparameter minima",
+    "cell IDs and labels",
+    "independent score recalculation",
+    "saved-weight and preprocessing replay"
+  ]
+}

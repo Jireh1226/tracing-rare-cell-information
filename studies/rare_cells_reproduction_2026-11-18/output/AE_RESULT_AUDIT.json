@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "readouts": 96,
+  "ae_models": 24,
+  "late_ae_checkpoints": 23,
+  "ae_rate_boundaries": 0,
+  "readout_boundaries": 38,
+  "model_replays": 96,
+  "checks": [
+    "upstream split audit passed",
+    "protocol/source hashes",
+    "validation-only chosen settings and epochs",
+    "independent prediction score recalculation",
+    "saved AE plus classifier replay on 64 cells per fit"
+  ]
+}

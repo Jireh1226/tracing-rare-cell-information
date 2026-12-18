@@ -1,0 +1,455 @@
+{
+ "file": "/work/rare-cell-study/framework_groundtruth_2026-12-04/stage3/data/GSE194122_cite_BMMC_processed.h5ad",
+ "cells": 90261,
+ "genes": 13953,
+ "antibodies": 134,
+ "gate": {
+  "rule": "CD19 below, CD11c above, then CD1c above its threshold among CD19-low CD11c-high cells; thresholds per batch",
+  "windows": {
+   "CD19": [
+    0.0,
+    2.0
+   ],
+   "CD11c": [
+    -0.75,
+    1.25
+   ],
+   "CD1c": [
+    0.25,
+    1.75
+   ]
+  },
+  "bandwidth": 0.15,
+  "CD19": {
+   "s1d1": {
+    "threshold": 1.28,
+    "own_density_minimum": true
+   },
+   "s1d2": {
+    "threshold": 0.6,
+    "own_density_minimum": true
+   },
+   "s1d3": {
+    "threshold": 0.73,
+    "own_density_minimum": true
+   },
+   "s2d1": {
+    "threshold": 0.65,
+    "own_density_minimum": true
+   },
+   "s2d4": {
+    "threshold": 0.76,
+    "own_density_minimum": true
+   },
+   "s2d5": {
+    "threshold": 0.75,
+    "own_density_minimum": true
+   },
+   "s3d1": {
+    "threshold": 0.73,
+    "own_density_minimum": false
+   },
+   "s3d6": {
+    "threshold": 0.73,
+    "own_density_minimum": false
+   },
+   "s3d7": {
+    "threshold": 0.73,
+    "own_density_minimum": false
+   },
+   "s4d1": {
+    "threshold": 0.36,
+    "own_density_minimum": true
+   },
+   "s4d8": {
+    "threshold": 0.64,
+    "own_density_minimum": true
+   },
+   "s4d9": {
+    "threshold": 0.73,
+    "own_density_minimum": true
+   }
+  },
+  "CD11c": {
+   "s1d1": {
+    "threshold": 0.5700000000000001,
+    "own_density_minimum": true
+   },
+   "s1d2": {
+    "threshold": 0.20999999999999996,
+    "own_density_minimum": true
+   },
+   "s1d3": {
+    "threshold": 0.56,
+    "own_density_minimum": true
+   },
+   "s2d1": {
+    "threshold": 0.13,
+    "own_density_minimum": true
+   },
+   "s2d4": {
+    "threshold": 0.6400000000000001,
+    "own_density_minimum": true
+   },
+   "s2d5": {
+    "threshold": 0.21999999999999997,
+    "own_density_minimum": true
+   },
+   "s3d1": {
+    "threshold": -0.27,
+    "own_density_minimum": true
+   },
+   "s3d6": {
+    "threshold": 0.09999999999999998,
+    "own_density_minimum": true
+   },
+   "s3d7": {
+    "threshold": -0.59,
+    "own_density_minimum": true
+   },
+   "s4d1": {
+    "threshold": -0.030000000000000027,
+    "own_density_minimum": true
+   },
+   "s4d8": {
+    "threshold": -0.25,
+    "own_density_minimum": true
+   },
+   "s4d9": {
+    "threshold": 0.13,
+    "own_density_minimum": false
+   }
+  },
+  "CD1c": {
+   "s1d1": {
+    "threshold": 1.0375,
+    "own_density_minimum": true
+   },
+   "s1d2": {
+    "threshold": 0.565,
+    "own_density_minimum": true
+   },
+   "s1d3": {
+    "threshold": 0.7075,
+    "own_density_minimum": true
+   },
+   "s2d1": {
+    "threshold": 1.15,
+    "own_density_minimum": true
+   },
+   "s2d4": {
+    "threshold": 1.0375,
+    "own_density_minimum": false
+   },
+   "s2d5": {
+    "threshold": 1.18,
+    "own_density_minimum": true
+   },
+   "s3d1": {
+    "threshold": 1.0375,
+    "own_density_minimum": false
+   },
+   "s3d6": {
+    "threshold": 1.0375,
+    "own_density_minimum": false
+   },
+   "s3d7": {
+    "threshold": 1.0375,
+    "own_density_minimum": false
+   },
+   "s4d1": {
+    "threshold": 1.0375,
+    "own_density_minimum": false
+   },
+   "s4d8": {
+    "threshold": 1.0375,
+    "own_density_minimum": false
+   },
+   "s4d9": {
+    "threshold": 1.0375,
+    "own_density_minimum": false
+   }
+  }
+ },
+ "batches": [
+  "s1d1",
+  "s1d2",
+  "s1d3",
+  "s2d1",
+  "s2d4",
+  "s2d5",
+  "s3d1",
+  "s3d6",
+  "s3d7",
+  "s4d1",
+  "s4d8",
+  "s4d9"
+ ],
+ "cells_by_batch": [
+  5227,
+  4978,
+  6106,
+  10465,
+  5584,
+  9122,
+  9521,
+  11035,
+  11473,
+  5456,
+  3929,
+  7365
+ ],
+ "gated_cells": 464,
+ "gated_by_batch": [
+  19,
+  48,
+  45,
+  47,
+  29,
+  60,
+  60,
+  38,
+  70,
+  20,
+  22,
+  6
+ ],
+ "parent_cells": 28339,
+ "published_cDC2_share_among_gated": 0.9547413793103449,
+ "published_types_among_gated": {
+  "B1 B IGKC+": 4,
+  "B1 B IGKC-": 2,
+  "CD14+ Mono": 9,
+  "CD16+ Mono": 1,
+  "CD4+ T activated": 1,
+  "CD8+ T CD57+ CD45RA+": 1,
+  "G/M prog": 2,
+  "Naive CD20+ B IGKC+": 1,
+  "cDC2": 443
+ },
+ "published_cDC2_cells": 1702,
+ "folds": [
+  {
+   "test_site": "site1",
+   "validation_site": "site2",
+   "cells": {
+    "training": 48779,
+    "validation": 14706,
+    "test": 11084
+   },
+   "target_cells": {
+    "training": 216,
+    "validation": 89,
+    "test": 93
+   },
+   "target_by_batch": {
+    "training": {
+     "s3d1": 60,
+     "s3d6": 38,
+     "s3d7": 70,
+     "s4d1": 20,
+     "s4d8": 22,
+     "s4d9": 6
+    },
+    "validation": {
+     "s2d4": 29,
+     "s2d5": 60
+    },
+    "test": {
+     "s1d2": 48,
+     "s1d3": 45
+    }
+   },
+   "unseen_target_cells": 116,
+   "enough_unseen_target_cells": true
+  },
+  {
+   "test_site": "site2",
+   "validation_site": "site3",
+   "cells": {
+    "training": 33061,
+    "validation": 22508,
+    "test": 14706
+   },
+   "target_cells": {
+    "training": 160,
+    "validation": 108,
+    "test": 89
+   },
+   "target_by_batch": {
+    "training": {
+     "s1d1": 19,
+     "s1d2": 48,
+     "s1d3": 45,
+     "s4d1": 20,
+     "s4d8": 22,
+     "s4d9": 6
+    },
+    "validation": {
+     "s3d6": 38,
+     "s3d7": 70
+    },
+    "test": {
+     "s2d4": 29,
+     "s2d5": 60
+    }
+   },
+   "unseen_target_cells": 60,
+   "enough_unseen_target_cells": true
+  },
+  {
+   "test_site": "site3",
+   "validation_site": "site4",
+   "cells": {
+    "training": 41482,
+    "validation": 11294,
+    "test": 22508
+   },
+   "target_cells": {
+    "training": 248,
+    "validation": 28,
+    "test": 108
+   },
+   "target_by_batch": {
+    "training": {
+     "s1d1": 19,
+     "s1d2": 48,
+     "s1d3": 45,
+     "s2d1": 47,
+     "s2d4": 29,
+     "s2d5": 60
+    },
+    "validation": {
+     "s4d8": 22,
+     "s4d9": 6
+    },
+    "test": {
+     "s3d6": 38,
+     "s3d7": 70
+    }
+   },
+   "unseen_target_cells": 148,
+   "enough_unseen_target_cells": true
+  },
+  {
+   "test_site": "site4",
+   "validation_site": "site1",
+   "cells": {
+    "training": 57200,
+    "validation": 11084,
+    "test": 11294
+   },
+   "target_cells": {
+    "training": 304,
+    "validation": 93,
+    "test": 28
+   },
+   "target_by_batch": {
+    "training": {
+     "s2d1": 47,
+     "s2d4": 29,
+     "s2d5": 60,
+     "s3d1": 60,
+     "s3d6": 38,
+     "s3d7": 70
+    },
+    "validation": {
+     "s1d2": 48,
+     "s1d3": 45
+    },
+    "test": {
+     "s4d8": 22,
+     "s4d9": 6
+    }
+   },
+   "unseen_target_cells": 204,
+   "enough_unseen_target_cells": true
+  }
+ ],
+ "units": [
+  {
+   "unit": "site1_draw0",
+   "fitted_target": 100,
+   "fitted_other": 19900,
+   "unseen_target": 116,
+   "unseen_other": 20000
+  },
+  {
+   "unit": "site1_draw1",
+   "fitted_target": 100,
+   "fitted_other": 19900,
+   "unseen_target": 116,
+   "unseen_other": 20000
+  },
+  {
+   "unit": "site1_draw2",
+   "fitted_target": 100,
+   "fitted_other": 19900,
+   "unseen_target": 116,
+   "unseen_other": 20000
+  },
+  {
+   "unit": "site2_draw0",
+   "fitted_target": 100,
+   "fitted_other": 19900,
+   "unseen_target": 60,
+   "unseen_other": 13001
+  },
+  {
+   "unit": "site2_draw1",
+   "fitted_target": 100,
+   "fitted_other": 19900,
+   "unseen_target": 60,
+   "unseen_other": 13001
+  },
+  {
+   "unit": "site2_draw2",
+   "fitted_target": 100,
+   "fitted_other": 19900,
+   "unseen_target": 60,
+   "unseen_other": 13001
+  },
+  {
+   "unit": "site3_draw0",
+   "fitted_target": 100,
+   "fitted_other": 19900,
+   "unseen_target": 148,
+   "unseen_other": 20000
+  },
+  {
+   "unit": "site3_draw1",
+   "fitted_target": 100,
+   "fitted_other": 19900,
+   "unseen_target": 148,
+   "unseen_other": 20000
+  },
+  {
+   "unit": "site3_draw2",
+   "fitted_target": 100,
+   "fitted_other": 19900,
+   "unseen_target": 148,
+   "unseen_other": 20000
+  },
+  {
+   "unit": "site4_draw0",
+   "fitted_target": 100,
+   "fitted_other": 19900,
+   "unseen_target": 204,
+   "unseen_other": 20000
+  },
+  {
+   "unit": "site4_draw1",
+   "fitted_target": 100,
+   "fitted_other": 19900,
+   "unseen_target": 204,
+   "unseen_other": 20000
+  },
+  {
+   "unit": "site4_draw2",
+   "fitted_target": 100,
+   "fitted_other": 19900,
+   "unseen_target": 204,
+   "unseen_other": 20000
+  }
+ ]
+}

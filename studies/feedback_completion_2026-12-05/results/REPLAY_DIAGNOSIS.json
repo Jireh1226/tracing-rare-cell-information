@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-05T20:01:05.404618+00:00",
+  "results": {
+    "old": {
+      "max_W_difference_old_vs_new_training": 0.0,
+      "max_b_difference_old_vs_new_training": 0.0
+    },
+    "new": {
+      "max_W_difference_old_vs_new_training": 0.0,
+      "max_b_difference_old_vs_new_training": 0.0
+    },
+    "original_function_original_layout_vs_saved": {
+      "W": 0.0
+    }
+  },
+  "scope": "fitting cells only; no untied biological outcome scored"
+}

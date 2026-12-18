@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "cells": 73259,
+  "genes": 33538,
+  "nnz": 129313501,
+  "donor_target_counts": {
+    "P1": {
+      "MAIT": 43,
+      "gdT": 129
+    },
+    "P2": {
+      "MAIT": 235,
+      "gdT": 696
+    },
+    "P3": {
+      "MAIT": 373,
+      "gdT": 50
+    },
+    "P4": {
+      "MAIT": 1048,
+      "gdT": 189
+    },
+    "P5": {
+      "MAIT": 226,
+      "gdT": 848
+    },
+    "P6": {
+      "MAIT": 435,
+      "gdT": 239
+    },
+    "P7": {
+      "MAIT": 281,
+      "gdT": 438
+    },
+    "P8": {
+      "MAIT": 143,
+      "gdT": 1060
+    }
+  },
+  "raw_sha256": {
+    "barcodes.tsv.gz": "aae8e3ab848d9b80a3c52bde969e81c6696db2c778e9747603d0c24e6a86cee2",
+    "features.tsv.gz": "9f3a435942cab5fa1bf41aac342d17ec4818d8c20139b5bcb3713cdedfdee7d1",
+    "matrix.mtx.gz": "0ecba0d5463c9ecf53b1f191a4c1629cee02c99741d5e442ef3a2154b3ab0af4"
+  },
+  "cell_metadata_sha256": "6728d61bca5ea87406de20b1b108a88d94e5b387f61e541bc8c990edf5912af4",
+  "normalization": "log1p(raw / all-gene cell total * 1e6)",
+  "source": "GSM5008737 raw RNA, exact barcode join; no SCT expression"
+}

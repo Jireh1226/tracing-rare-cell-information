@@ -1,0 +1,435 @@
+Frozen values: {'m_safe': 0.4, 'm_unsafe': 0.9, 'gap_threshold': 1.25, 'ap_margin': 0.05, 'gap_ratio': 'relative to condition A of the same unit, dimension and model', 'frozen_utc': '2026-12-05T08:07:35.361591+00:00'}
+Units evaluated: 24 of 24 | run checks: all units pass True | code-path check passed True | GPU-hours used by the fits 13.2
+Frozen files unchanged: True | SPEC.md amended since the freeze: False | references: 8 of 8, fitted with frozen files True | index equals the frozen prediction: True
+
+===== primary
+Vd2+ gamma-delta T cells
+   G1a pca        supported    as predicted 12, opposite  0 of 12 units | fold means 0.178 ; 0.383 ; 0.169 ; 0.406 | mean 0.284
+   G2 pca d=5     obscured     reference minus code above the margin in 12 of 12 units | fold means 0.601 0.753 0.726 0.792 | AP code 0.126, reference 0.844 (all genes)
+   G2 pca d=10    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.537 0.773 0.558 0.733 | AP code 0.194, reference 0.844 (all genes)
+   G2 pca d=25    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.345 0.668 0.267 0.538 | AP code 0.390, reference 0.844 (all genes)
+   G2 pca d=50    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.289 0.640 0.213 0.485 | AP code 0.438, reference 0.844 (all genes)
+   G2 pca d=100   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.284 0.626 0.205 0.480 | AP code 0.446, reference 0.844 (all genes)
+   G2 pca d=200   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.268 0.590 0.198 0.477 | AP code 0.461, reference 0.844 (all genes)
+   F1 pca         unresolved   as predicted  4, opposite  0 of 12 units | fold means 0.790 ; 0.829 ; 0.600 ; 0.600 | mean 0.705
+   F2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 1.050 1.339 1.522 ; 1.075 1.387 1.473 ; 1.073 1.291 1.495 ; 1.085 1.231 1.579 | mean 1.071 1.312 1.517
+   F4 pca         supported    correct overall 97% | safe band 96 of 100 | unsafe band 85 of 87 | not scored (between) 41
+   D1 pca         contradicted as predicted  0, opposite 12 of 12 units | fold means -1.826 ; -3.176 ; -5.113 ; -3.585 | mean -3.425
+   D2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 5.995 8.127 12.729 ; 5.740 7.453 13.571 ; 9.432 11.360 19.614 ; 8.386 10.359 18.520 | mean 7.389 9.325 16.109
+   G1a relu       supported    as predicted 12, opposite  0 of 12 units | fold means 0.050 ; 0.059 ; 0.048 ; 0.117 | mean 0.069
+   G2 relu d=5    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.596 0.758 0.744 0.804 | AP code 0.119, reference 0.844 (all genes)
+   G2 relu d=10   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.558 0.765 0.509 0.752 | AP code 0.198, reference 0.844 (all genes)
+   G2 relu d=25   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.245 0.405 0.108 0.331 | AP code 0.572, reference 0.844 (all genes)
+   G2 relu d=50   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.175 0.348 0.062 0.184 | AP code 0.652, reference 0.844 (all genes)
+   G2 relu d=100  obscured     reference minus code above the margin in 12 of 12 units | fold means 0.161 0.284 0.057 0.185 | AP code 0.672, reference 0.844 (all genes)
+   G2 relu d=200  obscured     reference minus code above the margin in 11 of 12 units | fold means 0.139 0.268 0.050 0.225 | AP code 0.674, reference 0.844 (all genes)
+   F1 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 0.962 ; 0.962 ; 0.981 ; 1.000 | mean 0.976
+   F2 relu        supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 1.053 1.255 1.949 ; 1.068 1.286 1.834 ; 1.000 1.207 1.602 ; 1.023 1.119 1.940 | mean 1.036 1.217 1.831
+   F4 relu        supported    correct overall 98% | safe band 96 of 100 | unsafe band 87 of 87 | not scored (between) 41
+   D1 relu        supported    as predicted 10, opposite  2 of 12 units | fold means 0.252 ; 1.965 ; 17.462 ; 16.661 | mean 9.085
+   D2 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 4.940 8.614 8.460 ; 4.705 10.001 8.496 ; 8.137 25.997 12.899 ; 6.416 22.892 10.492 | mean 6.049 16.876 10.087
+MAIT cells
+   G1b pca        contradicted as predicted  1, opposite 11 of 12 units | fold means 0.027 ; 0.004 ; 0.006 ; 0.023 | mean 0.015
+   G2 pca d=5     obscured     reference minus code above the margin in 12 of 12 units | fold means 0.600 0.481 0.270 0.414 | AP code 0.409, reference 0.850 (all genes)
+   G2 pca d=10    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.143 0.071 0.073 0.158 | AP code 0.739, reference 0.850 (all genes)
+   G2 pca d=25    unresolved   reference minus code above the margin in  4 of 12 units | fold means 0.044 0.014 0.014 0.064 | AP code 0.816, reference 0.850 (all genes)
+   G2 pca d=50    retained     reference minus code above the margin in  0 of 12 units | fold means -0.010 0.003 0.008 0.046 | AP code 0.838, reference 0.850 (all genes)
+   G2 pca d=100   retained     reference minus code above the margin in  0 of 12 units | fold means -0.010 0.003 0.007 0.043 | AP code 0.839, reference 0.850 (all genes)
+   G2 pca d=200   retained     reference minus code above the margin in  0 of 12 units | fold means -0.007 0.007 0.016 0.046 | AP code 0.834, reference 0.850 (all genes)
+   F1 pca         unresolved   as predicted  7, opposite  0 of 12 units | fold means 0.733 ; 0.771 ; 0.829 ; 0.829 | mean 0.790
+   F2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 1.069 1.285 1.348 ; 1.138 1.253 1.288 ; 1.176 1.256 1.283 ; 1.211 1.328 1.398 | mean 1.148 1.280 1.329
+   F4 pca         supported    correct overall 100% | safe band 102 of 102 | unsafe band 84 of 84 | not scored (between) 42
+   D1 pca         contradicted as predicted  0, opposite 12 of 12 units | fold means -0.861 ; -0.810 ; -1.321 ; -0.880 | mean -0.968
+   D2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 4.808 5.212 6.456 ; 4.630 4.753 5.862 ; 4.909 5.239 6.895 ; 4.864 5.127 6.254 | mean 4.803 5.083 6.367
+   G1b relu       supported    as predicted 12, opposite  0 of 12 units | fold means -0.058 ; -0.004 ; -0.031 ; -0.022 | mean -0.029
+   G2 relu d=5    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.625 0.469 0.306 0.420 | AP code 0.395, reference 0.850 (all genes)
+   G2 relu d=10   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.197 0.081 0.138 0.185 | AP code 0.700, reference 0.850 (all genes)
+   G2 relu d=25   unresolved   reference minus code above the margin in  3 of 12 units | fold means -0.034 0.010 0.015 0.055 | AP code 0.839, reference 0.850 (all genes)
+   G2 relu d=50   retained     reference minus code above the margin in  0 of 12 units | fold means -0.057 0.001 0.001 0.028 | AP code 0.857, reference 0.850 (all genes)
+   G2 relu d=100  retained     reference minus code above the margin in  0 of 12 units | fold means -0.050 0.001 0.001 0.031 | AP code 0.854, reference 0.850 (all genes)
+   G2 relu d=200  retained     reference minus code above the margin in  0 of 12 units | fold means -0.036 0.003 0.009 0.026 | AP code 0.849, reference 0.850 (all genes)
+   F1 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 0.943 ; 0.962 ; 0.943 ; 0.943 | mean 0.948
+   F2 relu        supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 1.043 1.241 1.715 ; 1.102 1.234 1.625 ; 1.134 1.227 1.605 ; 1.132 1.236 1.765 | mean 1.103 1.234 1.677
+   F4 relu        supported    correct overall 96% | safe band 94 of 102 | unsafe band 84 of 84 | not scored (between) 42
+   D1 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 3.897 ; 3.960 ; 5.343 ; 3.915 | mean 4.279
+   D2 relu        supported    as predicted 11, opposite  0 of 12 units | fold means 4.273 7.653 4.396 ; 4.231 7.678 4.346 ; 4.189 9.315 4.451 ; 4.307 7.841 4.462 | mean 4.250 8.122 4.414
+framework claims (PCA in both populations): {'F1': 'unresolved', 'F2': 'supported', 'F3': 'supported', 'F4': 'supported'}
+framework claims, ReLU model: {'F1': 'supported', 'F2': 'supported', 'F3': 'supported', 'F4': 'supported'}
+
+===== K2 gating genes removed (G1, G2 at d = 50)
+Vd2+ gamma-delta T cells
+   G1a pca        supported    as predicted 12, opposite  0 of 12 units | fold means 0.179 ; 0.368 ; 0.169 ; 0.405 | mean 0.280
+   G2 pca d=50    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.290 0.615 0.219 0.481 | AP code 0.432, reference 0.833 (all genes)
+   G1a relu       unresolved   as predicted 10, opposite  2 of 12 units | fold means 0.053 ; -0.021 ; 0.036 ; 0.120 | mean 0.047
+   G2 relu d=50   obscured     reference minus code above the margin in 11 of 12 units | fold means 0.181 0.308 0.053 0.220 | AP code 0.642, reference 0.833 (all genes)
+MAIT cells
+   G1b pca        contradicted as predicted  1, opposite 11 of 12 units | fold means 0.029 ; 0.007 ; 0.009 ; 0.029 | mean 0.019
+   G2 pca d=50    unresolved   reference minus code above the margin in  3 of 12 units | fold means -0.008 0.008 0.009 0.055 | AP code 0.830, reference 0.845 (all genes)
+   G1b relu       supported    as predicted 11, opposite  1 of 12 units | fold means -0.053 ; -0.003 ; -0.026 ; -0.014 | mean -0.024
+   G2 relu d=50   retained     reference minus code above the margin in  0 of 12 units | fold means -0.055 0.003 0.002 0.037 | AP code 0.849, reference 0.845 (all genes)
+
+===== K3 cells near a gate threshold dropped (G1, G2)
+Vd2+ gamma-delta T cells
+   G1a pca        supported    as predicted 12, opposite  0 of 12 units | fold means 0.183 ; 0.383 ; 0.169 ; 0.408 | mean 0.286
+   G2 pca d=5     obscured     reference minus code above the margin in 12 of 12 units | fold means 0.611 0.753 0.727 0.797 | AP code 0.126, reference 0.848 (all genes)
+   G2 pca d=10    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.546 0.773 0.558 0.737 | AP code 0.195, reference 0.848 (all genes)
+   G2 pca d=25    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.353 0.668 0.268 0.541 | AP code 0.391, reference 0.848 (all genes)
+   G2 pca d=50    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.296 0.640 0.213 0.488 | AP code 0.439, reference 0.848 (all genes)
+   G2 pca d=100   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.292 0.626 0.205 0.482 | AP code 0.447, reference 0.848 (all genes)
+   G2 pca d=200   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.275 0.590 0.198 0.480 | AP code 0.463, reference 0.848 (all genes)
+   F1 pca         unresolved   as predicted  4, opposite  0 of 12 units | fold means 0.790 ; 0.829 ; 0.600 ; 0.600 | mean 0.705
+   F2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 1.050 1.339 1.522 ; 1.075 1.387 1.473 ; 1.073 1.291 1.495 ; 1.085 1.231 1.579 | mean 1.071 1.312 1.517
+   F4 pca         supported    correct overall 97% | safe band 96 of 100 | unsafe band 85 of 87 | not scored (between) 41
+   D1 pca         contradicted as predicted  0, opposite 12 of 12 units | fold means -1.826 ; -3.176 ; -5.113 ; -3.585 | mean -3.425
+   D2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 5.995 8.127 12.729 ; 5.740 7.453 13.571 ; 9.432 11.360 19.614 ; 8.386 10.359 18.520 | mean 7.389 9.325 16.109
+   G1a relu       supported    as predicted 12, opposite  0 of 12 units | fold means 0.054 ; 0.059 ; 0.048 ; 0.117 | mean 0.069
+   G2 relu d=5    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.606 0.758 0.745 0.809 | AP code 0.119, reference 0.848 (all genes)
+   G2 relu d=10   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.567 0.765 0.510 0.756 | AP code 0.199, reference 0.848 (all genes)
+   G2 relu d=25   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.252 0.405 0.108 0.333 | AP code 0.573, reference 0.848 (all genes)
+   G2 relu d=50   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.180 0.348 0.062 0.185 | AP code 0.655, reference 0.848 (all genes)
+   G2 relu d=100  obscured     reference minus code above the margin in 12 of 12 units | fold means 0.168 0.284 0.057 0.186 | AP code 0.674, reference 0.848 (all genes)
+   G2 relu d=200  unresolved   reference minus code above the margin in 11 of 12 units | fold means 0.143 0.268 0.050 0.226 | AP code 0.677, reference 0.848 (all genes)
+   F1 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 0.962 ; 0.962 ; 0.981 ; 1.000 | mean 0.976
+   F2 relu        supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 1.053 1.255 1.949 ; 1.068 1.286 1.834 ; 1.000 1.207 1.602 ; 1.023 1.119 1.940 | mean 1.036 1.217 1.831
+   F4 relu        supported    correct overall 98% | safe band 96 of 100 | unsafe band 87 of 87 | not scored (between) 41
+   D1 relu        supported    as predicted 10, opposite  2 of 12 units | fold means 0.252 ; 1.965 ; 17.462 ; 16.661 | mean 9.085
+   D2 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 4.940 8.614 8.460 ; 4.705 10.001 8.496 ; 8.137 25.997 12.899 ; 6.416 22.892 10.492 | mean 6.049 16.876 10.087
+MAIT cells
+   G1b pca        contradicted as predicted  2, opposite 10 of 12 units | fold means 0.015 ; 0.004 ; 0.005 ; 0.028 | mean 0.013
+   G2 pca d=5     obscured     reference minus code above the margin in 12 of 12 units | fold means 0.601 0.496 0.283 0.446 | AP code 0.410, reference 0.866 (all genes)
+   G2 pca d=10    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.136 0.074 0.075 0.167 | AP code 0.753, reference 0.866 (all genes)
+   G2 pca d=25    unresolved   reference minus code above the margin in  4 of 12 units | fold means 0.038 0.018 0.016 0.069 | AP code 0.831, reference 0.866 (all genes)
+   G2 pca d=50    retained     reference minus code above the margin in  1 of 12 units | fold means -0.022 0.006 0.009 0.049 | AP code 0.856, reference 0.866 (all genes)
+   G2 pca d=100   retained     reference minus code above the margin in  0 of 12 units | fold means -0.019 0.007 0.007 0.046 | AP code 0.856, reference 0.866 (all genes)
+   G2 pca d=200   retained     reference minus code above the margin in  1 of 12 units | fold means -0.021 0.011 0.016 0.048 | AP code 0.853, reference 0.866 (all genes)
+   F1 pca         unresolved   as predicted  7, opposite  0 of 12 units | fold means 0.733 ; 0.771 ; 0.829 ; 0.829 | mean 0.790
+   F2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 1.069 1.285 1.348 ; 1.138 1.253 1.288 ; 1.176 1.256 1.283 ; 1.211 1.328 1.398 | mean 1.148 1.280 1.329
+   F4 pca         supported    correct overall 100% | safe band 102 of 102 | unsafe band 84 of 84 | not scored (between) 42
+   D1 pca         contradicted as predicted  0, opposite 12 of 12 units | fold means -0.861 ; -0.810 ; -1.321 ; -0.880 | mean -0.968
+   D2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 4.808 5.212 6.456 ; 4.630 4.753 5.862 ; 4.909 5.239 6.895 ; 4.864 5.127 6.254 | mean 4.803 5.083 6.367
+   G1b relu       supported    as predicted 12, opposite  0 of 12 units | fold means -0.078 ; -0.003 ; -0.033 ; -0.023 | mean -0.034
+   G2 relu d=5    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.627 0.484 0.322 0.452 | AP code 0.395, reference 0.866 (all genes)
+   G2 relu d=10   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.196 0.084 0.145 0.194 | AP code 0.711, reference 0.866 (all genes)
+   G2 relu d=25   unresolved   reference minus code above the margin in  3 of 12 units | fold means -0.045 0.013 0.015 0.058 | AP code 0.856, reference 0.866 (all genes)
+   G2 relu d=50   retained     reference minus code above the margin in  0 of 12 units | fold means -0.077 0.005 0.002 0.030 | AP code 0.876, reference 0.866 (all genes)
+   G2 relu d=100  retained     reference minus code above the margin in  0 of 12 units | fold means -0.068 0.005 0.002 0.032 | AP code 0.873, reference 0.866 (all genes)
+   G2 relu d=200  retained     reference minus code above the margin in  0 of 12 units | fold means -0.053 0.006 0.007 0.028 | AP code 0.869, reference 0.866 (all genes)
+   F1 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 0.943 ; 0.962 ; 0.943 ; 0.943 | mean 0.948
+   F2 relu        supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 1.043 1.241 1.715 ; 1.102 1.234 1.625 ; 1.134 1.227 1.605 ; 1.132 1.236 1.765 | mean 1.103 1.234 1.677
+   F4 relu        supported    correct overall 96% | safe band 94 of 102 | unsafe band 84 of 84 | not scored (between) 42
+   D1 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 3.897 ; 3.960 ; 5.343 ; 3.915 | mean 4.279
+   D2 relu        supported    as predicted 11, opposite  0 of 12 units | fold means 4.273 7.653 4.396 ; 4.231 7.678 4.346 ; 4.189 9.315 4.451 ; 4.307 7.841 4.462 | mean 4.250 8.122 4.414
+framework claims (PCA in both populations): {'F1': 'unresolved', 'F2': 'supported', 'F3': 'supported', 'F4': 'supported'}
+framework claims, ReLU model: {'F1': 'supported', 'F2': 'supported', 'F3': 'supported', 'F4': 'supported'}
+
+===== K4 400-epoch ReLU checkpoint where it exists (F4)
+Vd2+ gamma-delta T cells
+   G1a pca        supported    as predicted 12, opposite  0 of 12 units | fold means 0.178 ; 0.383 ; 0.169 ; 0.406 | mean 0.284
+   G2 pca d=5     obscured     reference minus code above the margin in 12 of 12 units | fold means 0.601 0.753 0.726 0.792 | AP code 0.126, reference 0.844 (all genes)
+   G2 pca d=10    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.537 0.773 0.558 0.733 | AP code 0.194, reference 0.844 (all genes)
+   G2 pca d=25    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.345 0.668 0.267 0.538 | AP code 0.390, reference 0.844 (all genes)
+   G2 pca d=50    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.289 0.640 0.213 0.485 | AP code 0.438, reference 0.844 (all genes)
+   G2 pca d=100   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.284 0.626 0.205 0.480 | AP code 0.446, reference 0.844 (all genes)
+   G2 pca d=200   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.268 0.590 0.198 0.477 | AP code 0.461, reference 0.844 (all genes)
+   F1 pca         unresolved   as predicted  4, opposite  0 of 12 units | fold means 0.790 ; 0.829 ; 0.600 ; 0.600 | mean 0.705
+   F2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 1.050 1.339 1.522 ; 1.075 1.387 1.473 ; 1.073 1.291 1.495 ; 1.085 1.231 1.579 | mean 1.071 1.312 1.517
+   F4 pca         supported    correct overall 97% | safe band 96 of 100 | unsafe band 85 of 87 | not scored (between) 41
+   D1 pca         contradicted as predicted  0, opposite 12 of 12 units | fold means -1.826 ; -3.176 ; -5.113 ; -3.585 | mean -3.425
+   D2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 5.995 8.127 12.729 ; 5.740 7.453 13.571 ; 9.432 11.360 19.614 ; 8.386 10.359 18.520 | mean 7.389 9.325 16.109
+   G1a relu       supported    as predicted 12, opposite  0 of 12 units | fold means 0.050 ; 0.059 ; 0.048 ; 0.117 | mean 0.069
+   G2 relu d=5    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.596 0.758 0.744 0.804 | AP code 0.119, reference 0.844 (all genes)
+   G2 relu d=10   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.558 0.765 0.509 0.752 | AP code 0.198, reference 0.844 (all genes)
+   G2 relu d=25   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.245 0.405 0.108 0.331 | AP code 0.572, reference 0.844 (all genes)
+   G2 relu d=50   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.175 0.348 0.062 0.184 | AP code 0.652, reference 0.844 (all genes)
+   G2 relu d=100  obscured     reference minus code above the margin in 12 of 12 units | fold means 0.161 0.284 0.057 0.185 | AP code 0.672, reference 0.844 (all genes)
+   G2 relu d=200  obscured     reference minus code above the margin in 11 of 12 units | fold means 0.139 0.268 0.050 0.225 | AP code 0.674, reference 0.844 (all genes)
+   F1 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 0.962 ; 0.962 ; 0.981 ; 1.000 | mean 0.976
+   F2 relu        supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 1.053 1.255 1.949 ; 1.068 1.286 1.834 ; 1.000 1.207 1.602 ; 1.023 1.119 1.940 | mean 1.036 1.217 1.831
+   F4 relu        supported    correct overall 98% | safe band 96 of 100 | unsafe band 87 of 87 | not scored (between) 41
+   D1 relu        supported    as predicted 10, opposite  2 of 12 units | fold means 0.252 ; 1.965 ; 17.462 ; 16.661 | mean 9.085
+   D2 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 4.940 8.614 8.460 ; 4.705 10.001 8.496 ; 8.137 25.997 12.899 ; 6.416 22.892 10.492 | mean 6.049 16.876 10.087
+MAIT cells
+   G1b pca        contradicted as predicted  1, opposite 11 of 12 units | fold means 0.027 ; 0.004 ; 0.006 ; 0.023 | mean 0.015
+   G2 pca d=5     obscured     reference minus code above the margin in 12 of 12 units | fold means 0.600 0.481 0.270 0.414 | AP code 0.409, reference 0.850 (all genes)
+   G2 pca d=10    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.143 0.071 0.073 0.158 | AP code 0.739, reference 0.850 (all genes)
+   G2 pca d=25    unresolved   reference minus code above the margin in  4 of 12 units | fold means 0.044 0.014 0.014 0.064 | AP code 0.816, reference 0.850 (all genes)
+   G2 pca d=50    retained     reference minus code above the margin in  0 of 12 units | fold means -0.010 0.003 0.008 0.046 | AP code 0.838, reference 0.850 (all genes)
+   G2 pca d=100   retained     reference minus code above the margin in  0 of 12 units | fold means -0.010 0.003 0.007 0.043 | AP code 0.839, reference 0.850 (all genes)
+   G2 pca d=200   retained     reference minus code above the margin in  0 of 12 units | fold means -0.007 0.007 0.016 0.046 | AP code 0.834, reference 0.850 (all genes)
+   F1 pca         unresolved   as predicted  7, opposite  0 of 12 units | fold means 0.733 ; 0.771 ; 0.829 ; 0.829 | mean 0.790
+   F2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 1.069 1.285 1.348 ; 1.138 1.253 1.288 ; 1.176 1.256 1.283 ; 1.211 1.328 1.398 | mean 1.148 1.280 1.329
+   F4 pca         supported    correct overall 100% | safe band 102 of 102 | unsafe band 84 of 84 | not scored (between) 42
+   D1 pca         contradicted as predicted  0, opposite 12 of 12 units | fold means -0.861 ; -0.810 ; -1.321 ; -0.880 | mean -0.968
+   D2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 4.808 5.212 6.456 ; 4.630 4.753 5.862 ; 4.909 5.239 6.895 ; 4.864 5.127 6.254 | mean 4.803 5.083 6.367
+   G1b relu       supported    as predicted 12, opposite  0 of 12 units | fold means -0.058 ; -0.004 ; -0.031 ; -0.022 | mean -0.029
+   G2 relu d=5    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.625 0.469 0.306 0.420 | AP code 0.395, reference 0.850 (all genes)
+   G2 relu d=10   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.197 0.081 0.138 0.185 | AP code 0.700, reference 0.850 (all genes)
+   G2 relu d=25   unresolved   reference minus code above the margin in  3 of 12 units | fold means -0.034 0.010 0.015 0.055 | AP code 0.839, reference 0.850 (all genes)
+   G2 relu d=50   retained     reference minus code above the margin in  0 of 12 units | fold means -0.057 0.001 0.001 0.028 | AP code 0.857, reference 0.850 (all genes)
+   G2 relu d=100  retained     reference minus code above the margin in  0 of 12 units | fold means -0.050 0.001 0.001 0.031 | AP code 0.854, reference 0.850 (all genes)
+   G2 relu d=200  retained     reference minus code above the margin in  0 of 12 units | fold means -0.036 0.003 0.009 0.026 | AP code 0.849, reference 0.850 (all genes)
+   F1 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 0.943 ; 0.962 ; 0.943 ; 0.943 | mean 0.948
+   F2 relu        supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 1.043 1.241 1.715 ; 1.102 1.234 1.625 ; 1.134 1.227 1.605 ; 1.132 1.236 1.765 | mean 1.103 1.234 1.677
+   F4 relu        supported    correct overall 96% | safe band 94 of 102 | unsafe band 84 of 84 | not scored (between) 42
+   D1 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 3.897 ; 3.960 ; 5.343 ; 3.915 | mean 4.279
+   D2 relu        supported    as predicted 11, opposite  0 of 12 units | fold means 4.273 7.653 4.396 ; 4.231 7.678 4.346 ; 4.189 9.315 4.451 ; 4.307 7.841 4.462 | mean 4.250 8.122 4.414
+framework claims (PCA in both populations): {'F1': 'unresolved', 'F2': 'supported', 'F3': 'supported', 'F4': 'supported'}
+framework claims, ReLU model: {'F1': 'supported', 'F2': 'supported', 'F3': 'supported', 'F4': 'supported'}
+
+===== K5 ridge readout clipped at zero (D1)
+Vd2+ gamma-delta T cells
+   G1a pca        supported    as predicted 12, opposite  0 of 12 units | fold means 0.178 ; 0.383 ; 0.169 ; 0.406 | mean 0.284
+   G2 pca d=5     obscured     reference minus code above the margin in 12 of 12 units | fold means 0.601 0.753 0.726 0.792 | AP code 0.126, reference 0.844 (all genes)
+   G2 pca d=10    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.537 0.773 0.558 0.733 | AP code 0.194, reference 0.844 (all genes)
+   G2 pca d=25    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.345 0.668 0.267 0.538 | AP code 0.390, reference 0.844 (all genes)
+   G2 pca d=50    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.289 0.640 0.213 0.485 | AP code 0.438, reference 0.844 (all genes)
+   G2 pca d=100   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.284 0.626 0.205 0.480 | AP code 0.446, reference 0.844 (all genes)
+   G2 pca d=200   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.268 0.590 0.198 0.477 | AP code 0.461, reference 0.844 (all genes)
+   F1 pca         unresolved   as predicted  4, opposite  0 of 12 units | fold means 0.790 ; 0.829 ; 0.600 ; 0.600 | mean 0.705
+   F2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 1.050 1.339 1.522 ; 1.075 1.387 1.473 ; 1.073 1.291 1.495 ; 1.085 1.231 1.579 | mean 1.071 1.312 1.517
+   F4 pca         supported    correct overall 97% | safe band 96 of 100 | unsafe band 85 of 87 | not scored (between) 41
+   D1 pca         contradicted as predicted  0, opposite 12 of 12 units | fold means -1.826 ; -3.176 ; -5.113 ; -3.585 | mean -3.425
+   D2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 5.995 8.127 12.729 ; 5.740 7.453 13.571 ; 9.432 11.360 19.614 ; 8.386 10.359 18.520 | mean 7.389 9.325 16.109
+   G1a relu       supported    as predicted 12, opposite  0 of 12 units | fold means 0.050 ; 0.059 ; 0.048 ; 0.117 | mean 0.069
+   G2 relu d=5    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.596 0.758 0.744 0.804 | AP code 0.119, reference 0.844 (all genes)
+   G2 relu d=10   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.558 0.765 0.509 0.752 | AP code 0.198, reference 0.844 (all genes)
+   G2 relu d=25   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.245 0.405 0.108 0.331 | AP code 0.572, reference 0.844 (all genes)
+   G2 relu d=50   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.175 0.348 0.062 0.184 | AP code 0.652, reference 0.844 (all genes)
+   G2 relu d=100  obscured     reference minus code above the margin in 12 of 12 units | fold means 0.161 0.284 0.057 0.185 | AP code 0.672, reference 0.844 (all genes)
+   G2 relu d=200  obscured     reference minus code above the margin in 11 of 12 units | fold means 0.139 0.268 0.050 0.225 | AP code 0.674, reference 0.844 (all genes)
+   F1 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 0.962 ; 0.962 ; 0.981 ; 1.000 | mean 0.976
+   F2 relu        supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 1.053 1.255 1.949 ; 1.068 1.286 1.834 ; 1.000 1.207 1.602 ; 1.023 1.119 1.940 | mean 1.036 1.217 1.831
+   F4 relu        supported    correct overall 98% | safe band 96 of 100 | unsafe band 87 of 87 | not scored (between) 41
+   D1 relu        supported    as predicted 10, opposite  2 of 12 units | fold means 0.252 ; 1.965 ; 17.485 ; 16.661 | mean 9.091
+   D2 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 4.940 8.614 8.460 ; 4.705 10.001 8.496 ; 8.137 25.997 12.899 ; 6.416 22.892 10.492 | mean 6.049 16.876 10.087
+MAIT cells
+   G1b pca        contradicted as predicted  1, opposite 11 of 12 units | fold means 0.027 ; 0.004 ; 0.006 ; 0.023 | mean 0.015
+   G2 pca d=5     obscured     reference minus code above the margin in 12 of 12 units | fold means 0.600 0.481 0.270 0.414 | AP code 0.409, reference 0.850 (all genes)
+   G2 pca d=10    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.143 0.071 0.073 0.158 | AP code 0.739, reference 0.850 (all genes)
+   G2 pca d=25    unresolved   reference minus code above the margin in  4 of 12 units | fold means 0.044 0.014 0.014 0.064 | AP code 0.816, reference 0.850 (all genes)
+   G2 pca d=50    retained     reference minus code above the margin in  0 of 12 units | fold means -0.010 0.003 0.008 0.046 | AP code 0.838, reference 0.850 (all genes)
+   G2 pca d=100   retained     reference minus code above the margin in  0 of 12 units | fold means -0.010 0.003 0.007 0.043 | AP code 0.839, reference 0.850 (all genes)
+   G2 pca d=200   retained     reference minus code above the margin in  0 of 12 units | fold means -0.007 0.007 0.016 0.046 | AP code 0.834, reference 0.850 (all genes)
+   F1 pca         unresolved   as predicted  7, opposite  0 of 12 units | fold means 0.733 ; 0.771 ; 0.829 ; 0.829 | mean 0.790
+   F2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 1.069 1.285 1.348 ; 1.138 1.253 1.288 ; 1.176 1.256 1.283 ; 1.211 1.328 1.398 | mean 1.148 1.280 1.329
+   F4 pca         supported    correct overall 100% | safe band 102 of 102 | unsafe band 84 of 84 | not scored (between) 42
+   D1 pca         contradicted as predicted  0, opposite 12 of 12 units | fold means -0.861 ; -0.810 ; -1.321 ; -0.879 | mean -0.968
+   D2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 4.808 5.212 6.456 ; 4.630 4.753 5.862 ; 4.909 5.239 6.895 ; 4.864 5.127 6.254 | mean 4.803 5.083 6.367
+   G1b relu       supported    as predicted 12, opposite  0 of 12 units | fold means -0.058 ; -0.004 ; -0.031 ; -0.022 | mean -0.029
+   G2 relu d=5    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.625 0.469 0.306 0.420 | AP code 0.395, reference 0.850 (all genes)
+   G2 relu d=10   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.197 0.081 0.138 0.185 | AP code 0.700, reference 0.850 (all genes)
+   G2 relu d=25   unresolved   reference minus code above the margin in  3 of 12 units | fold means -0.034 0.010 0.015 0.055 | AP code 0.839, reference 0.850 (all genes)
+   G2 relu d=50   retained     reference minus code above the margin in  0 of 12 units | fold means -0.057 0.001 0.001 0.028 | AP code 0.857, reference 0.850 (all genes)
+   G2 relu d=100  retained     reference minus code above the margin in  0 of 12 units | fold means -0.050 0.001 0.001 0.031 | AP code 0.854, reference 0.850 (all genes)
+   G2 relu d=200  retained     reference minus code above the margin in  0 of 12 units | fold means -0.036 0.003 0.009 0.026 | AP code 0.849, reference 0.850 (all genes)
+   F1 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 0.943 ; 0.962 ; 0.943 ; 0.943 | mean 0.948
+   F2 relu        supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 1.043 1.241 1.715 ; 1.102 1.234 1.625 ; 1.134 1.227 1.605 ; 1.132 1.236 1.765 | mean 1.103 1.234 1.677
+   F4 relu        supported    correct overall 96% | safe band 94 of 102 | unsafe band 84 of 84 | not scored (between) 42
+   D1 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 3.897 ; 3.960 ; 5.347 ; 3.915 | mean 4.280
+   D2 relu        supported    as predicted 11, opposite  0 of 12 units | fold means 4.273 7.653 4.396 ; 4.231 7.678 4.346 ; 4.189 9.315 4.451 ; 4.307 7.841 4.462 | mean 4.250 8.122 4.414
+framework claims (PCA in both populations): {'F1': 'unresolved', 'F2': 'supported', 'F3': 'supported', 'F4': 'supported'}
+framework claims, ReLU model: {'F1': 'supported', 'F2': 'supported', 'F3': 'supported', 'F4': 'supported'}
+
+===== K6 gap against validation donors (F1 to F4)
+Vd2+ gamma-delta T cells
+   G1a pca        supported    as predicted 12, opposite  0 of 12 units | fold means 0.178 ; 0.383 ; 0.169 ; 0.406 | mean 0.284
+   G2 pca d=5     obscured     reference minus code above the margin in 12 of 12 units | fold means 0.601 0.753 0.726 0.792 | AP code 0.126, reference 0.844 (all genes)
+   G2 pca d=10    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.537 0.773 0.558 0.733 | AP code 0.194, reference 0.844 (all genes)
+   G2 pca d=25    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.345 0.668 0.267 0.538 | AP code 0.390, reference 0.844 (all genes)
+   G2 pca d=50    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.289 0.640 0.213 0.485 | AP code 0.438, reference 0.844 (all genes)
+   G2 pca d=100   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.284 0.626 0.205 0.480 | AP code 0.446, reference 0.844 (all genes)
+   G2 pca d=200   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.268 0.590 0.198 0.477 | AP code 0.461, reference 0.844 (all genes)
+   F1 pca         unresolved   as predicted  6, opposite  0 of 12 units | fold means 1.000 ; 0.905 ; 0.600 ; 0.562 | mean 0.767
+   F2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 pca         unresolved   as predicted  6, opposite  0 of 12 units | fold means 1.105 1.973 1.813 ; 1.070 1.800 1.467 ; 1.053 1.423 1.717 ; 1.066 1.273 2.046 | mean 1.073 1.617 1.761
+   F4 pca         unresolved   correct overall 79% | safe band 61 of 100 | unsafe band 87 of 87 | not scored (between) 41
+   D1 pca         contradicted as predicted  0, opposite 12 of 12 units | fold means -1.826 ; -3.176 ; -5.113 ; -3.585 | mean -3.425
+   D2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 5.995 8.127 12.729 ; 5.740 7.453 13.571 ; 9.432 11.360 19.614 ; 8.386 10.359 18.520 | mean 7.389 9.325 16.109
+   G1a relu       supported    as predicted 12, opposite  0 of 12 units | fold means 0.050 ; 0.059 ; 0.048 ; 0.117 | mean 0.069
+   G2 relu d=5    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.596 0.758 0.744 0.804 | AP code 0.119, reference 0.844 (all genes)
+   G2 relu d=10   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.558 0.765 0.509 0.752 | AP code 0.198, reference 0.844 (all genes)
+   G2 relu d=25   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.245 0.405 0.108 0.331 | AP code 0.572, reference 0.844 (all genes)
+   G2 relu d=50   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.175 0.348 0.062 0.184 | AP code 0.652, reference 0.844 (all genes)
+   G2 relu d=100  obscured     reference minus code above the margin in 12 of 12 units | fold means 0.161 0.284 0.057 0.185 | AP code 0.672, reference 0.844 (all genes)
+   G2 relu d=200  obscured     reference minus code above the margin in 11 of 12 units | fold means 0.139 0.268 0.050 0.225 | AP code 0.674, reference 0.844 (all genes)
+   F1 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 0.867 ; 1.000 ; 0.962 ; 0.981 | mean 0.952
+   F2 relu        supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 1.119 1.973 2.329 ; 1.075 1.543 1.727 ; 0.973 1.320 1.920 ; 1.020 1.179 2.252 | mean 1.047 1.503 2.057
+   F4 relu        unresolved   correct overall 86% | safe band 74 of 100 | unsafe band 87 of 87 | not scored (between) 41
+   D1 relu        supported    as predicted 10, opposite  2 of 12 units | fold means 0.252 ; 1.965 ; 17.462 ; 16.661 | mean 9.085
+   D2 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 4.940 8.614 8.460 ; 4.705 10.001 8.496 ; 8.137 25.997 12.899 ; 6.416 22.892 10.492 | mean 6.049 16.876 10.087
+MAIT cells
+   G1b pca        contradicted as predicted  1, opposite 11 of 12 units | fold means 0.027 ; 0.004 ; 0.006 ; 0.023 | mean 0.015
+   G2 pca d=5     obscured     reference minus code above the margin in 12 of 12 units | fold means 0.600 0.481 0.270 0.414 | AP code 0.409, reference 0.850 (all genes)
+   G2 pca d=10    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.143 0.071 0.073 0.158 | AP code 0.739, reference 0.850 (all genes)
+   G2 pca d=25    unresolved   reference minus code above the margin in  4 of 12 units | fold means 0.044 0.014 0.014 0.064 | AP code 0.816, reference 0.850 (all genes)
+   G2 pca d=50    retained     reference minus code above the margin in  0 of 12 units | fold means -0.010 0.003 0.008 0.046 | AP code 0.838, reference 0.850 (all genes)
+   G2 pca d=100   retained     reference minus code above the margin in  0 of 12 units | fold means -0.010 0.003 0.007 0.043 | AP code 0.839, reference 0.850 (all genes)
+   G2 pca d=200   retained     reference minus code above the margin in  0 of 12 units | fold means -0.007 0.007 0.016 0.046 | AP code 0.834, reference 0.850 (all genes)
+   F1 pca         unresolved   as predicted  5, opposite  0 of 12 units | fold means 0.790 ; 0.790 ; 0.829 ; 0.714 | mean 0.781
+   F2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 pca         unresolved   as predicted 10, opposite  0 of 12 units | fold means 1.138 1.307 1.467 ; 1.071 1.320 1.281 ; 1.199 1.318 1.337 ; 1.182 1.357 1.426 | mean 1.148 1.326 1.378
+   F4 pca         supported    correct overall 96% | safe band 97 of 102 | unsafe band 82 of 84 | not scored (between) 42
+   D1 pca         contradicted as predicted  0, opposite 12 of 12 units | fold means -0.861 ; -0.810 ; -1.321 ; -0.880 | mean -0.968
+   D2 pca         supported    as predicted 12, opposite  0 of 12 units | fold means 4.808 5.212 6.456 ; 4.630 4.753 5.862 ; 4.909 5.239 6.895 ; 4.864 5.127 6.254 | mean 4.803 5.083 6.367
+   G1b relu       supported    as predicted 12, opposite  0 of 12 units | fold means -0.058 ; -0.004 ; -0.031 ; -0.022 | mean -0.029
+   G2 relu d=5    obscured     reference minus code above the margin in 12 of 12 units | fold means 0.625 0.469 0.306 0.420 | AP code 0.395, reference 0.850 (all genes)
+   G2 relu d=10   obscured     reference minus code above the margin in 12 of 12 units | fold means 0.197 0.081 0.138 0.185 | AP code 0.700, reference 0.850 (all genes)
+   G2 relu d=25   unresolved   reference minus code above the margin in  3 of 12 units | fold means -0.034 0.010 0.015 0.055 | AP code 0.839, reference 0.850 (all genes)
+   G2 relu d=50   retained     reference minus code above the margin in  0 of 12 units | fold means -0.057 0.001 0.001 0.028 | AP code 0.857, reference 0.850 (all genes)
+   G2 relu d=100  retained     reference minus code above the margin in  0 of 12 units | fold means -0.050 0.001 0.001 0.031 | AP code 0.854, reference 0.850 (all genes)
+   G2 relu d=200  retained     reference minus code above the margin in  0 of 12 units | fold means -0.036 0.003 0.009 0.026 | AP code 0.849, reference 0.850 (all genes)
+   F1 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 0.943 ; 0.962 ; 0.943 ; 0.962 | mean 0.952
+   F2 relu        supported    as predicted 12, opposite  0 of 12 units | fold means -1.000 ; -1.000 ; -1.000 ; -1.000 | mean -1.000
+   F3 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 1.157 1.251 1.799 ; 1.058 1.274 1.601 ; 1.152 1.302 1.799 ; 1.134 1.279 1.813 | mean 1.125 1.276 1.753
+   F4 relu        supported    correct overall 97% | safe band 96 of 102 | unsafe band 84 of 84 | not scored (between) 42
+   D1 relu        supported    as predicted 12, opposite  0 of 12 units | fold means 3.897 ; 3.960 ; 5.343 ; 3.915 | mean 4.279
+   D2 relu        supported    as predicted 11, opposite  0 of 12 units | fold means 4.273 7.653 4.396 ; 4.231 7.678 4.346 ; 4.189 9.315 4.451 ; 4.307 7.841 4.462 | mean 4.250 8.122 4.414
+framework claims (PCA in both populations): {'F1': 'unresolved', 'F2': 'supported', 'F3': 'unresolved', 'F4': 'unresolved'}
+framework claims, ReLU model: {'F1': 'supported', 'F2': 'supported', 'F3': 'supported', 'F4': 'unresolved'}
+
+Vd2+ gamma-delta T cells, pca: means over units (n) | index, band | relative G, against validation donors | AP | decoder / readout marker error | precision at 50% recall at 0.5% and 5%
+  A      d=50  (12) |  0.10 safe    |  1.00   1.00 | 0.438 |  16.11 /  13.35 | 0.231  0.712
+  W1     d=50  (12) |  0.21 safe    |  1.13   1.19 | 0.513 |  14.31 /  12.49 | 0.347  0.806
+  W2     d=50  (12) |  0.41 between |  1.41   1.60 | 0.667 |  11.15 /  10.66 | 0.595  0.919
+  AW     d=50  (12) |  1.03 unsafe  |  1.52   1.76 | 0.721 |   9.32 /   9.99 | 0.646  0.939
+  W10    d=50  (12) |  2.06 unsafe  |  1.49   1.70 | 0.709 |   8.50 /  10.49 | 0.652  0.940
+  W20    d=50  (12) |  4.12 unsafe  |  1.38   1.59 | 0.577 |   7.40 /  12.02 | 0.401  0.861
+  B      d=50  (12) |  0.42 between |  1.03   1.14 | 0.617 |  10.33 /  11.37 | 0.500  0.885
+  C      d=50  (12) |  0.21 safe    |  1.01   0.99 | 0.386 |  16.52 /  13.72 | 0.177  0.650
+  CW     d=50  (12) |  2.09 unsafe  |  2.33   2.61 | 0.617 |  11.68 /  11.60 | 0.475  0.885
+  E      d=50  (12) |  0.21 safe    |  0.99   1.13 | 0.745 |   8.13 /   9.67 | 0.697  0.951
+  N50W   d=50  (12) |  2.85 unsafe  |  2.45   2.76 | 0.619 |  11.75 /  11.56 | 0.485  0.887
+  N280W  d=50  (12) |  0.52 between |  1.24   1.44 | 0.768 |   8.04 /   9.11 | 0.738  0.962
+  N500W  d=50  (12) |  0.29 safe    |  1.10   1.28 | 0.788 |   7.39 /   8.81 | 0.745  0.963
+  A      d=5   (12) |  0.03 safe    |  1.00   1.00 | 0.126 |  18.16 /  16.33 | 0.032  0.243
+  A      d=10  (12) |  0.05 safe    |  1.00   1.00 | 0.194 |  18.18 /  15.95 | 0.054  0.358
+  A      d=25  (12) |  0.09 safe    |  1.00   1.00 | 0.390 |  16.43 /  13.86 | 0.178  0.659
+  A      d=100 (12) |  0.11 safe    |  1.00   1.00 | 0.446 |  15.92 /  13.12 | 0.246  0.723
+  A      d=200 (12) |  0.11 safe    |  1.00   1.00 | 0.461 |  15.66 /  12.82 | 0.258  0.736
+  AW     d=5   (12) |  0.29 safe    |  1.07   1.07 | 0.188 |  13.47 /  15.94 | 0.051  0.332
+  AW     d=10  (12) |  0.48 between |  1.31   1.62 | 0.511 |  10.65 /  13.04 | 0.355  0.808
+  AW     d=25  (12) |  0.88 between |  1.47   1.76 | 0.712 |   9.48 /  10.41 | 0.650  0.938
+  AW     d=100 (12) |  1.08 unsafe  |  1.56   1.79 | 0.736 |   9.09 /   9.50 | 0.676  0.947
+  AW     d=200 (12) |  1.15 unsafe  |  1.65   1.86 | 0.752 |   9.01 /   8.86 | 0.699  0.952
+  N500W  d=5   (12) |  0.08 safe    |  1.02   1.03 | 0.181 |  13.61 /  15.98 | 0.048  0.321
+  N500W  d=10  (12) |  0.13 safe    |  1.05   1.26 | 0.442 |  11.02 /  13.85 | 0.248  0.715
+  N500W  d=25  (12) |  0.25 safe    |  1.08   1.31 | 0.755 |   7.72 /   9.44 | 0.692  0.948
+  N500W  d=100 (12) |  0.30 safe    |  1.10   1.26 | 0.785 |   7.34 /   8.67 | 0.735  0.961
+  N500W  d=200 (12) |  0.32 safe    |  1.10   1.24 | 0.789 |   7.16 /   8.40 | 0.749  0.964
+
+Vd2+ gamma-delta T cells, relu: means over units (n) | index, band | relative G, against validation donors | AP | decoder / readout marker error | precision at 50% recall at 0.5% and 5%
+  A      d=50  (12) |  0.10 safe    |  1.00   1.00 | 0.652 |  10.09 /  10.96 | 0.566  0.902
+  W1     d=50  (12) |  0.21 safe    |  1.10   1.13 | 0.720 |   8.24 /  10.03 | 0.663  0.940
+  W2     d=50  (12) |  0.41 between |  1.45   1.54 | 0.758 |   9.51 /   9.29 | 0.724  0.958
+  AW     d=50  (12) |  1.03 unsafe  |  1.83   2.06 | 0.721 |  16.88 /   8.67 | 0.655  0.935
+  W10    d=50  (12) |  2.06 unsafe  |  1.98   2.24 | 0.775 |  24.28 /   8.40 | 0.737  0.958
+  W20    d=50  (12) |  4.12 unsafe  |  1.99   2.20 | 0.748 |  22.38 /   9.48 | 0.677  0.948
+  B      d=50  (12) |  0.42 between |  1.17   1.21 | 0.420 |  12.74 /  12.61 | 0.194  0.681
+  C      d=50  (12) |  0.21 safe    |  0.98   0.97 | 0.608 |   9.81 /  10.70 | 0.503  0.890
+  CW     d=50  (12) |  2.09 unsafe  |  2.52   2.77 | 0.703 |  20.82 /   9.79 | 0.612  0.926
+  E      d=50  (12) |  0.21 safe    |  0.96   1.01 | 0.765 |   6.25 /   9.03 | 0.715  0.958
+  N50W   d=50  (12) |  2.85 unsafe  |  2.23   2.46 | 0.696 |  19.10 /   9.92 | 0.610  0.918
+  N280W  d=50  (12) |  0.52 between |  1.32   1.44 | 0.794 |   9.23 /   8.80 | 0.772  0.968
+  N500W  d=50  (12) |  0.29 safe    |  1.10   1.18 | 0.823 |   6.05 /   8.29 | 0.810  0.975
+  A      d=5   (12) |  0.03 safe    |  1.00   1.00 | 0.119 |  18.25 /  16.42 | 0.029  0.228
+  A      d=10  (12) |  0.05 safe    |  1.00   1.00 | 0.198 |  18.07 /  15.83 | 0.052  0.338
+  A      d=25  (12) |  0.09 safe    |  1.00   1.00 | 0.572 |  11.12 /  11.83 | 0.409  0.848
+  A      d=100 (12) |  0.11 safe    |  1.00   1.00 | 0.672 |   9.62 /  10.56 | 0.594  0.921
+  A      d=200 (12) |  0.11 safe    |  1.00   1.00 | 0.674 |   9.56 /  10.33 | 0.573  0.921
+  AW     d=5   (12) |  0.29 safe    |  1.04   1.05 | 0.376 |  10.79 /  15.42 | 0.203  0.541
+  AW     d=10  (12) |  0.48 between |  1.22   1.50 | 0.622 |   8.75 /  12.11 | 0.511  0.889
+  AW     d=25  (12) |  0.88 between |  1.57   1.76 | 0.733 |  11.36 /  10.37 | 0.681  0.949
+  AW     d=100 (12) |  1.08 unsafe  |  1.66   1.85 | 0.778 |  28.49 /   7.52 | 0.723  0.954
+  AW     d=200 (12) |  1.15 unsafe  |  1.62   1.77 | 0.766 |  27.34 /   6.51 | 0.690  0.949
+  N500W  d=5   (12) |  0.08 safe    |  1.01   1.02 | 0.355 |  11.07 /  15.56 | 0.163  0.517
+  N500W  d=10  (12) |  0.13 safe    |  1.00   1.21 | 0.597 |   7.52 /  12.65 | 0.466  0.855
+  N500W  d=25  (12) |  0.25 safe    |  1.04   1.16 | 0.798 |   6.03 /   8.86 | 0.766  0.967
+  N500W  d=100 (12) |  0.30 safe    |  1.13   1.22 | 0.809 |   7.13 /   8.31 | 0.795  0.972
+  N500W  d=200 (12) |  0.32 safe    |  1.18   1.28 | 0.791 |  11.28 /   7.81 | 0.748  0.964
+
+Vd2+ gamma-delta T cells, K1 (140 random background cells at a 5% loss share, PCA, d = 50): means over units
+  dimensions taken: random cells 24.3, the 140 target cells under the same weighting 25.4 (expected without memorisation 2.5)
+  separation of the random cells: fitted 2.46, a second random set of unseen cells 0.17 | index 0.98
+  AP of the real target population: 0.340 under the control weighting, 0.438 at natural frequency
+
+MAIT cells, pca: means over units (n) | index, band | relative G, against validation donors | AP | decoder / readout marker error | precision at 50% recall at 0.5% and 5%
+  A      d=50  (12) |  0.10 safe    |  1.00   1.00 | 0.838 |   6.37 /   5.33 | 0.626  0.941
+  W1     d=50  (12) |  0.20 safe    |  1.09   1.11 | 0.850 |   5.92 /   5.20 | 0.640  0.945
+  W2     d=50  (12) |  0.40 safe    |  1.24   1.29 | 0.859 |   5.44 /   5.06 | 0.648  0.947
+  AW     d=50  (12) |  1.00 unsafe  |  1.33   1.38 | 0.853 |   5.08 /   5.01 | 0.642  0.944
+  W10    d=50  (12) |  2.00 unsafe  |  1.33   1.36 | 0.834 |   4.93 /   5.03 | 0.617  0.938
+  W20    d=50  (12) |  4.00 unsafe  |  1.30   1.32 | 0.826 |   4.84 /   5.12 | 0.601  0.935
+  B      d=50  (12) |  0.40 between |  1.00   1.04 | 0.832 |   5.28 /   5.13 | 0.607  0.935
+  C      d=50  (12) |  0.20 safe    |  1.00   1.01 | 0.813 |   6.59 /   5.44 | 0.583  0.930
+  CW     d=50  (12) |  2.02 unsafe  |  1.83   1.89 | 0.814 |   5.62 /   5.20 | 0.581  0.930
+  E      d=50  (12) |  0.21 safe    |  0.98   1.03 | 0.858 |   4.89 /   4.97 | 0.654  0.947
+  N50W   d=50  (12) |  2.77 unsafe  |  1.91   1.96 | 0.813 |   5.62 /   5.21 | 0.585  0.930
+  N280W  d=50  (12) |  0.50 between |  1.15   1.20 | 0.862 |   4.86 /   4.91 | 0.660  0.949
+  N500W  d=50  (12) |  0.28 safe    |  1.06   1.11 | 0.868 |   4.80 /   4.90 | 0.669  0.951
+  A      d=5   (12) |  0.03 safe    |  1.00   1.00 | 0.409 |   7.71 /   6.92 | 0.113  0.516
+  A      d=10  (12) |  0.05 safe    |  1.00   1.00 | 0.739 |   7.01 /   5.98 | 0.458  0.886
+  A      d=25  (12) |  0.09 safe    |  1.00   1.00 | 0.816 |   6.52 /   5.48 | 0.580  0.929
+  A      d=100 (12) |  0.10 safe    |  1.00   1.00 | 0.839 |   6.32 /   5.29 | 0.628  0.942
+  A      d=200 (12) |  0.11 safe    |  1.00   1.00 | 0.834 |   6.26 /   5.25 | 0.615  0.939
+  AW     d=5   (12) |  0.28 safe    |  1.15   1.15 | 0.647 |   6.05 /   6.29 | 0.311  0.784
+  AW     d=10  (12) |  0.47 between |  1.28   1.33 | 0.810 |   5.17 /   5.20 | 0.576  0.928
+  AW     d=25  (12) |  0.86 between |  1.29   1.33 | 0.850 |   5.11 /   5.06 | 0.640  0.943
+  AW     d=100 (12) |  1.05 unsafe  |  1.37   1.41 | 0.856 |   5.05 /   4.96 | 0.643  0.945
+  AW     d=200 (12) |  1.11 unsafe  |  1.47   1.51 | 0.852 |   5.04 /   4.89 | 0.642  0.945
+  N500W  d=5   (12) |  0.08 safe    |  1.04   1.04 | 0.633 |   6.08 /   6.35 | 0.290  0.768
+  N500W  d=10  (12) |  0.13 safe    |  1.07   1.11 | 0.807 |   5.06 /   5.25 | 0.566  0.923
+  N500W  d=25  (12) |  0.24 safe    |  1.06   1.10 | 0.869 |   4.83 /   4.94 | 0.668  0.950
+  N500W  d=100 (12) |  0.29 safe    |  1.07   1.10 | 0.865 |   4.78 /   4.88 | 0.668  0.950
+  N500W  d=200 (12) |  0.31 safe    |  1.07   1.10 | 0.861 |   4.76 /   4.85 | 0.665  0.950
+
+MAIT cells, relu: means over units (n) | index, band | relative G, against validation donors | AP | decoder / readout marker error | precision at 50% recall at 0.5% and 5%
+  A      d=50  (12) |  0.10 safe    |  1.00   1.00 | 0.857 |   4.41 /   5.11 | 0.669  0.951
+  W1     d=50  (12) |  0.20 safe    |  1.09   1.10 | 0.867 |   4.40 /   5.00 | 0.683  0.955
+  W2     d=50  (12) |  0.40 safe    |  1.32   1.36 | 0.871 |   4.82 /   4.93 | 0.704  0.958
+  AW     d=50  (12) |  1.00 unsafe  |  1.68   1.75 | 0.828 |   8.12 /   4.54 | 0.611  0.938
+  W10    d=50  (12) |  2.00 unsafe  |  1.93   2.05 | 0.789 |   8.85 /   4.61 | 0.565  0.927
+  W20    d=50  (12) |  4.00 unsafe  |  1.88   2.01 | 0.773 |   8.57 /   5.04 | 0.541  0.920
+  B      d=50  (12) |  0.40 between |  1.11   1.14 | 0.772 |   6.58 /   5.37 | 0.529  0.915
+  C      d=50  (12) |  0.20 safe    |  1.00   1.00 | 0.818 |   4.59 /   5.13 | 0.611  0.937
+  CW     d=50  (12) |  2.02 unsafe  |  2.48   2.57 | 0.781 |   8.43 /   4.82 | 0.543  0.919
+  E      d=50  (12) |  0.21 safe    |  0.98   1.03 | 0.857 |   4.30 /   4.89 | 0.676  0.953
+  N50W   d=50  (12) |  2.77 unsafe  |  2.06   2.13 | 0.805 |   8.41 /   4.76 | 0.564  0.925
+  N280W  d=50  (12) |  0.50 between |  1.23   1.26 | 0.870 |   5.15 /   4.85 | 0.703  0.958
+  N500W  d=50  (12) |  0.28 safe    |  1.06   1.10 | 0.877 |   4.25 /   4.82 | 0.701  0.958
+  A      d=5   (12) |  0.03 safe    |  1.00   1.00 | 0.395 |   7.45 /   6.93 | 0.105  0.499
+  A      d=10  (12) |  0.05 safe    |  1.00   1.00 | 0.700 |   4.93 /   5.88 | 0.405  0.862
+  A      d=25  (12) |  0.09 safe    |  1.00   1.00 | 0.839 |   4.45 /   5.32 | 0.642  0.945
+  A      d=100 (12) |  0.10 safe    |  1.00   1.00 | 0.854 |   4.32 /   5.03 | 0.655  0.949
+  A      d=200 (12) |  0.11 safe    |  1.00   1.00 | 0.849 |   4.14 /   4.93 | 0.657  0.949
+  AW     d=5   (12) |  0.28 safe    |  1.10   1.13 | 0.654 |   5.38 /   6.28 | 0.314  0.797
+  AW     d=10  (12) |  0.47 between |  1.23   1.28 | 0.802 |   4.72 /   5.18 | 0.569  0.925
+  AW     d=25  (12) |  0.86 between |  1.41   1.43 | 0.855 |   5.50 /   5.03 | 0.663  0.949
+  AW     d=100 (12) |  1.05 unsafe  |  1.63   1.67 | 0.821 |  10.40 /   4.29 | 0.610  0.939
+  AW     d=200 (12) |  1.11 unsafe  |  1.60   1.63 | 0.831 |  10.71 /   4.05 | 0.626  0.941
+  N500W  d=5   (12) |  0.08 safe    |  1.02   1.04 | 0.641 |   5.29 /   6.33 | 0.300  0.786
+  N500W  d=10  (12) |  0.13 safe    |  1.05   1.08 | 0.790 |   4.44 /   5.24 | 0.571  0.924
+  N500W  d=25  (12) |  0.24 safe    |  1.05   1.08 | 0.877 |   4.27 /   4.91 | 0.709  0.960
+  N500W  d=100 (12) |  0.29 safe    |  1.10   1.12 | 0.875 |   4.58 /   4.76 | 0.709  0.959
+  N500W  d=200 (12) |  0.31 safe    |  1.16   1.17 | 0.856 |   6.59 /   4.53 | 0.693  0.956
+
+MAIT cells, K1 (140 random background cells at a 5% loss share, PCA, d = 50): means over units
+  dimensions taken: random cells 24.5, the 140 target cells under the same weighting 25.0 (expected without memorisation 2.5)
+  separation of the random cells: fitted 2.40, a second random set of unseen cells 0.10 | index 0.99
+  AP of the real target population: 0.789 under the control weighting, 0.838 at natural frequency
