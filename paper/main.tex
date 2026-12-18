@@ -323,9 +323,10 @@ more cDC2 cells across marrow. We therefore recommend testing against all other 
 Across 40 seeds, $A$ barely changed with rarity, giving no support for H1, and fell with weighting,
 contradicting H2. Only the five-seed study supported both. All eight atlas blocks supported H3.
 Even when weighting lowered $A$, it improved identification. In both marrow cohorts, reweighting
-a tenth as many cDC2 cells brought AP within 0.005 of its original value. This suggests reweighting
-labeled cells before collecting more. In blood, weighting cut misses but raised decoder error,
-while adding \vd{} cells reduced both. Future work could compare gains from sampling new and existing donors.
+a tenth as many cDC2 cells brought AP within 0.005 of baseline, so we would try it first.
+In blood, weighting cut misses but raised decoder error, while adding \vd{} cells reduced both.
+We would next add equal numbers from new or existing donors at a
+5\% loss share and compare misses on unseen donors.
 
 \begingroup\small
 \textbf{Contributions and tools.} Tyler Nguyen contributed the five-seed study, sensitivity tests and draft.

@@ -381,9 +381,10 @@ def validate_followups(tex):
         'giving no support for H1', 'contradicting H2', 'Only the five-seed study supported both',
         'All eight atlas blocks supported H3', 'Even when weighting lowered $A$, it improved identification',
         'In both marrow cohorts, reweighting a tenth as many cDC2 cells brought AP within 0.005',
-        'This suggests reweighting labeled cells before collecting more',
+        'so we would try it first',
         r'In blood, weighting cut misses but raised decoder error, while adding \vd{} cells reduced both',
-        'Future work could compare gains from sampling new and existing donors')
+        'add equal numbers', 'from new or existing donors', r'5\% loss share',
+        'compare misses on unseen donors')
     # Compare the mean AP in the high-frequency and reweighted arms. This is
     # descriptive, not an equivalence test. The tenfold change applies to targets.
     has(setup, '1,000 or 100 / 20,000', '500 or 50 / 10,000')
